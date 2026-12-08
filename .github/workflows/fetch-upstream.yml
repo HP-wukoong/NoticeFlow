@@ -12,9 +12,15 @@ jobs:
           python3 - <<'PY'
           import json,urllib.request
           H={'User-Agent':'Mozilla/5.0','Content-Type':'application/json','Referer':'https://pan.quark.cn/'}
+          import time
           def req(url,data=None):
-              r=urllib.request.Request(url,data=json.dumps(data).encode() if data else None,headers=H)
-              return json.load(urllib.request.urlopen(r,timeout=30))
+              for k in range(5):
+                  try:
+                      r=urllib.request.Request(url,data=json.dumps(data).encode() if data else None,headers=H)
+                      return json.load(urllib.request.urlopen(r,timeout=60))
+                  except Exception as e:
+                      print('retry',k,e); time.sleep(3)
+              return {}
           pid='34aeee57f2a6'
           t=req('https://drive-h.quark.cn/1/clouddrive/share/sharepage/token?pr=ucpro&fr=pc',{'pwd_id':pid,'passcode':''})
           st=t.get('data',{}).get('stoken'); print('token ok' if st else t)
@@ -28,7 +34,7 @@ jobs:
                   for f in L:
                       dirp=f.get('dir') or f.get('file_type')==0
                       print('  '*depth+('[DIR] ' if dirp else '')+f.get('file_name','?'),'' if dirp else '%.2f MB'%(f.get('size',0)/1048576))
-                      if dirp and depth<4: ls(f['fid'],depth+1)
+                      if dirp and depth<4 and '历史版本' not in f.get('file_name',''): ls(f['fid'],depth+1)
                   if len(L)<100: break
                   page+=1
           ls('0')
