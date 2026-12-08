@@ -1,6 +1,6 @@
 {
   "latestVersion": "3.2.1",
-  "describe": "",
+  "describe": "- Việt hóa toàn bộ giao diện (giữ tên app 实况通知)\n- Tắt gửi thống kê thiết bị lên server Trung Quốc\n- Cập nhật trong app chuyển sang GitHub HP-wukoong/noticeflow (kiểm tra nền 6 giờ/lần thay vì 3 phút)\n- Báo thức giữ nền: 4 phút chính xác → 15 phút linh hoạt (đỡ đánh thức máy)\n- Tắt màn hình: các vòng làm mới đảo tự giãn về 5 giây\n- Hạ tần suất mặc định để không vượt giới hạn 5 thông báo/giây của Android (đảo bị mất cập nhật)\n- Nhận diện mã OTP / mã nhận hàng trong SMS tiếng Việt",
   "way": true,
   "force": false,
   "downloadUrl": "https://github.com/HP-wukoong/noticeflow/releases/download/v3.2.1-Release/3.2.1-Release.apk"
