@@ -1,0 +1,78 @@
+name: Build & Release
+
+on:
+  push:
+    branches: [main]
+    paths: ['src/**', 'version.txt', 'CHANGELOG.md', 'build.sh', '.github/workflows/release.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Build APK
+        env:
+          KS_PASS: ${{ secrets.KS_PASS || 'hp123456' }}
+        run: ./build.sh
+
+      - name: Read version & changelog
+        id: v
+        run: |
+          VER=$(tr -d ' \r\n' < version.txt)
+          echo "ver=$VER" >> "$GITHUB_OUTPUT"
+          # Lấy mục "## <VER>" trong CHANGELOG.md làm nội dung cập nhật
+          awk -v v="## $VER" '$0==v{f=1;next} /^## /{f=0} f' CHANGELOG.md > notes.md
+          [ -s notes.md ] || echo "- Cập nhật phiên bản $VER" > notes.md
+          if gh release view "v$VER-Release" >/dev/null 2>&1; then echo "exists=1" >> "$GITHUB_OUTPUT"; else echo "exists=0" >> "$GITHUB_OUTPUT"; fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Upload artifact (mọi lần build)
+        uses: actions/upload-artifact@v4
+        with:
+          name: NoticeFlow-${{ steps.v.outputs.ver }}
+          path: dist/*.apk
+
+      - name: Create GitHub Release
+        if: steps.v.outputs.exists == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=${{ steps.v.outputs.ver }}
+          gh release create "v$VER-Release" "dist/$VER-Release.apk" \
+            --title "实况通知 $VER (Việt hóa)" --notes-file notes.md --latest
+
+      - name: Publish update config for in-app updater
+        if: steps.v.outputs.exists == '0'
+        run: |
+          VER=${{ steps.v.outputs.ver }}
+          python3 - "$VER" <<'PY'
+          import json,sys
+          ver=sys.argv[1]
+          notes=open('notes.md',encoding='utf8').read().strip()
+          cfg={"latestVersion":ver,"describe":notes,"way":True,"force":False,
+               "downloadUrl":f"https://github.com/HP-wukoong/noticeflow/releases/download/v{ver}-Release/{ver}-Release.apk"}
+          for ch in ("stable","pengpai"):
+              json.dump(cfg,open(f"update/config/{ch}.json","w",encoding="utf8"),ensure_ascii=False,indent=2)
+          import shutil
+          for ch in ("stable","pengpai"): shutil.copy("CHANGELOG.md",f"update/changelog/{ch}.md")
+          PY
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add update/
+          git diff --cached --quiet || git commit -m "update: config $VER [skip ci]"
+          git push
