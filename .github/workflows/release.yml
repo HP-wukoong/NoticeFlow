@@ -3,7 +3,7 @@ name: Build & Release
 on:
   push:
     branches: [main]
-    paths: ['src/**', 'version.txt', 'shizuku/**', 'CHANGELOG.md', 'build.sh', '.github/workflows/release.yml']
+    paths: ['src/**', 'version.txt', 'shizuku/**', 'companion/**', 'CHANGELOG.md', 'build.sh', '.github/workflows/release.yml']
   workflow_dispatch:
 
 permissions:
@@ -28,6 +28,7 @@ jobs:
         env:
           KS_PASS: ${{ secrets.KS_PASS || 'hp123456' }}
         run: |
+          ./companion/build.sh
           ./build.sh
           ./build.sh shizuku
 
@@ -90,7 +91,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           VER=${{ steps.v.outputs.ver }}
-          gh release create "v$VER-Release" "dist/$VER-Release.apk" \
+          gh release create "v$VER-Release" "dist/$VER-Release.apk" "dist/vivo-companion-HP-$VER.apk" \
             --title "实况通知 $VER (Việt hóa)" --notes-file notes.md --latest
 
       - name: Publish update config for in-app updater

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App phụ "实况蓝岛 HP" cho vivo/iQOO: mượn tên gói nằm trong danh sách vivo cho phép hiện viên thuốc (Atomic Island).
+     Nhận nội dung từ 实况通知 (com.spark.noticeflow) và đăng Live Update chuẩn Android 16. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.linecorp.linemanth">
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <application android:label="@string/app_name" android:icon="@drawable/ic_island" android:allowBackup="false">
+        <activity android:name=".MainActivity" android:exported="true" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider android:name=".IslandProvider" android:authorities="com.linecorp.linemanth.island.provider" android:exported="true"/>
+        <receiver android:name=".VivoCapsuleBridgeReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="com.spark.noticeflow.vivo.ACTION_UPDATE_CAPSULE"/>
+                <action android:name="com.spark.noticeflow.vivo.ACTION_STOP_CAPSULE"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

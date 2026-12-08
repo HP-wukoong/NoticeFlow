@@ -17,6 +17,12 @@ mkdir -p .tools dist
 [ -f .tools/signer.jar ]  || curl -fsSL -o .tools/signer.jar  "https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar"
 
 W=".work/$PROJ"; rm -rf "$W" && mkdir -p "$W" && cp -r "$SRC" "$W/src"
+# Gắn app phụ vivo (实况蓝岛 HP) vào 实况通知 nếu đã build (companion/build.sh)
+if [ "$PROJ" != shizuku ] && [ -f dist/vivo-companion.apk ]; then
+  mkdir -p "$W/src/assets" && cp dist/vivo-companion.apk "$W/src/assets/vivo-companion.apk"
+  grep -q 'vivo-companion.apk' "$W/src/apktool.yml" || sed -i 's#^doNotCompress:#doNotCompress:\n- assets/vivo-companion.apk#' "$W/src/apktool.yml"
+  echo "embedded vivo-companion.apk"
+fi
 grep -rl '__APP_VERSION_CODE__' "$W/src/smali" | xargs -r sed -i "s/__APP_VERSION_CODE__/$(printf '0x%x' "$CODE")/g" || true
 grep -rl '__APP_VERSION__' "$W/src/smali" | xargs -r sed -i "s/__APP_VERSION__/${VNAME}/g" || true
 sed -i -E "s/^(\s*versionCode:).*/\1 ${CODE}/; s/^(\s*versionName:).*/\1 ${VNAME}/" "$W/src/apktool.yml"
