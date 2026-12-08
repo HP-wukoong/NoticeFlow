@@ -1,11 +1,11 @@
 {
-  "latestVersion": "3.12.1",
-  "version": "3.12.1",
+  "latestVersion": "3.12.2",
+  "version": "3.12.2",
   "name": "实况通知",
-  "describe": "- Dựng lại từ bản gốc 3.12.0 còn nguyên vẹn (sửa lỗi 3.2.1 mở app bị trắng rồi thoát)\n- Việt hóa toàn bộ (~1.600 chuỗi), gồm các tính năng mới: Siêu Đảo, đảo cuộc gọi/mạng/VPN/thông tin máy/cảnh báo, kính mờ, chẩn đoán\n- Tắt gửi thống kê thiết bị; điều khoản/cập nhật/bảng tin trỏ về GitHub HP-wukoong/noticeflow\n- Trung tâm cập nhật: báo thức 5 phút/lần → 6 giờ/lần; báo thức giữ nền 4 phút chính xác → 15 phút linh hoạt\n- Lời bài hát mặc định 200 ms → 400 ms (không vượt giới hạn 5 cập nhật/giây của Android)\n- Tắt màn hình: vòng làm mới đảo giãn về 5 giây\n- Nhận diện mã OTP / mã nhận hàng trong SMS tiếng Việt",
+  "describe": "- Thêm app phụ vivo **实况蓝岛 HP** (com.linecorp.linemanth) tự viết, ký cùng khóa: hiện viên thuốc Đảo Nguyên Tử trên vivo/iQOO\n- Gắn sẵn app phụ trong 实况通知: Tính năng → Cách lên đảo → Đảo Nguyên Tử vivo/iQOO → Cài module\n- Kèm Shizuku NEXT Việt hóa + Chế độ ngân hàng (Release shizuku-v2.1.1)",
   "way": true,
   "force": false,
-  "downloadUrl": "https://github.com/HP-wukoong/noticeflow/releases/download/v3.12.1-Release/3.12.1-Release.apk",
+  "downloadUrl": "https://github.com/HP-wukoong/noticeflow/releases/download/v3.12.2-Release/3.12.2-Release.apk",
   "versionType": "release",
-  "versionCode": 31201
+  "versionCode": 31202
 }

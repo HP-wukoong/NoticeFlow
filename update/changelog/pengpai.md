@@ -1,5 +1,10 @@
 # Nhật ký cập nhật – 实况通知 (Việt hóa)
 
+## 3.12.2
+- Thêm app phụ vivo **实况蓝岛 HP** (com.linecorp.linemanth) tự viết, ký cùng khóa: hiện viên thuốc Đảo Nguyên Tử trên vivo/iQOO
+- Gắn sẵn app phụ trong 实况通知: Tính năng → Cách lên đảo → Đảo Nguyên Tử vivo/iQOO → Cài module
+- Kèm Shizuku NEXT Việt hóa + Chế độ ngân hàng (Release shizuku-v2.1.1)
+
 ## 3.12.1
 - Dựng lại từ bản gốc 3.12.0 còn nguyên vẹn (sửa lỗi 3.2.1 mở app bị trắng rồi thoát)
 - Việt hóa toàn bộ (~1.600 chuỗi), gồm các tính năng mới: Siêu Đảo, đảo cuộc gọi/mạng/VPN/thông tin máy/cảnh báo, kính mờ, chẩn đoán
