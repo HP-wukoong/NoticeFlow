@@ -28,12 +28,14 @@ jobs:
             adb shell pm grant moe.shizuku.privileged.api android.permission.WRITE_SECURE_SETTINGS
             adb shell settings put global development_settings_enabled 1
             adb shell 'echo BEFORE dev=$(settings get global development_settings_enabled) adb=$(settings get global adb_enabled) wifi=$(settings get global adb_wifi_enabled)'
-            adb shell cmd statusbar add-tile moe.shizuku.privileged.api/vn.hp.BankTile || true
+            adb shell cmd statusbar add-tile moe.shizuku.privileged.api/vn.hp.BankTile; echo "add-tile rc=$?"
+            adb shell cmd statusbar expand-settings; sleep 4
             adb logcat -c
-            (adb logcat -v brief HPBank:I AndroidRuntime:E '*:S' > bank.txt 2>&1 &) ; sleep 2
-            adb shell cmd statusbar click-tile moe.shizuku.privileged.api/vn.hp.BankTile || true
+            adb shell cmd statusbar click-tile moe.shizuku.privileged.api/vn.hp.BankTile; echo "click-tile rc=$?"
             sleep 8
-            echo "=== logcat HPBank"; cat bank.txt || true
-            adb shell 'echo AFTER dev=$(settings get global development_settings_enabled) adb=$(settings get global adb_enabled) wifi=$(settings get global adb_wifi_enabled)' || echo "ADB_GONE (adb_enabled=0 đã ngắt adb: đúng như mong đợi)"
-            grep -q 'bank_mode=1 ok' bank.txt && echo BANK_TILE_OK || echo BANK_TILE_NOT_CONFIRMED
+            adb logcat -d > all.txt 2>/dev/null || true
+            echo "=== log"; grep -iE 'HPBank|BankTile|vn\.hp|VerifyError|FATAL|TileService|TileLifecycle' all.txt | head -60 || true
+            adb shell dumpsys activity services moe.shizuku.privileged.api 2>/dev/null | grep -iE 'BankTile|ServiceRecord' | head || true
+            adb shell 'echo AFTER dev=$(settings get global development_settings_enabled) adb=$(settings get global adb_enabled) wifi=$(settings get global adb_wifi_enabled)' || echo "ADB_GONE"
+            grep -q 'bank_mode=1 ok' all.txt && echo BANK_TILE_OK || echo BANK_TILE_NOT_CONFIRMED
             true
