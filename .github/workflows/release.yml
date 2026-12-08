@@ -50,8 +50,7 @@ jobs:
             adb logcat -c
             timeout 120 adb shell am start -W -n com.spark.noticeflow/.MainActivity || true
             sleep 20
-            SZ=$(timeout 30 adb shell cmd package resolve-activity --brief -c android.intent.category.LAUNCHER moe.shizuku.privileged.api | tail -1 | tr -d '\r'); echo "Shizuku launcher: $SZ"
-            timeout 90 adb shell am start -n "$SZ" || true
+            SZ=$(timeout 30 adb shell cmd package resolve-activity --brief -c android.intent.category.LAUNCHER moe.shizuku.privileged.api | tail -1 | tr -d '\r'); echo "Shizuku launcher: $SZ"; timeout 90 adb shell am start -n "$SZ" || true
             sleep 20
             timeout 30 adb logcat -d -b crash > crash.txt || true
             cat crash.txt
