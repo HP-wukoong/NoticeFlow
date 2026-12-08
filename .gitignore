@@ -2,3 +2,4 @@
 .work/
 dist/
 *.idsig
+__pycache__/
