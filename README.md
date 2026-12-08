@@ -11,6 +11,12 @@ Chủ dự án bản Việt hóa: **Nguyễn Hồ Hoài Phúc** (HP-wukoong).
 
 Không tăng `version.txt` thì Actions chỉ build thử (tải APK ở mục Artifacts), không phát hành.
 
+## Dựng lại từ APK gốc
+`tools/rebuild_from_apk.sh goc.apk` – kiểm tra APK nguyên vẹn, giải mã, Việt hóa (`tools/vi_map.json`), vá lỗi, ghi đè `src/`.
+Mỗi lần phát hành, Actions chạy thử app trên máy ảo Android 15; app crash thì **không** phát hành.
+
+> ⚠️ Bản 3.2.1 lỗi (crash khi mở) do file APK nguồn bị hỏng 64 KB trong classes.dex – đừng cài.
+
 ## Build trên máy
 ```bash
 ./build.sh          # cần Java 17+, ra dist/<version>-Release.apk
@@ -22,7 +28,7 @@ Không tăng `version.txt` thì Actions chỉ build thử (tải APK ở mục A
 | `src/` | Mã nguồn apktool đã Việt hóa + vá lỗi (`__APP_VERSION__` được thay khi build) |
 | `keystore/key.jks` | Khóa ký (alias `hp`, mật khẩu `hp123456` hoặc secret `KS_PASS`) |
 | `update/` | File app đọc để kiểm tra cập nhật, nhật ký, bảng tin (`announcements/index.json`) |
-| `tools/` | Script đã dùng để dịch/vá (`vi.py` bảng dịch, `find_chinese.py` tìm chuỗi Trung còn sót) |
+| `tools/` | `vi_map.json` bảng dịch Trung→Việt, `patch.py` vá lỗi, `rebuild_from_apk.sh`, `find_chinese.py` |
 
 ## Bảng tin trong app
 Sửa `update/announcements/index.json`:

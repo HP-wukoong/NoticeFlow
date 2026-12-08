@@ -29,6 +29,28 @@ jobs:
           KS_PASS: ${{ secrets.KS_PASS || 'hp123456' }}
         run: ./build.sh
 
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+
+      - name: Smoke test trên máy ảo (mở app, phải không crash)
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          script: |
+            adb install -r -g dist/*.apk
+            adb logcat -c
+            adb shell am start -W -n com.spark.noticeflow/.MainActivity || true
+            sleep 25
+            adb logcat -d -b crash > crash.txt || true
+            cat crash.txt
+            if grep -q 'FATAL EXCEPTION' crash.txt; then echo "::error::App crash khi mở"; exit 1; fi
+            adb shell pidof com.spark.noticeflow || { echo "::error::App không chạy"; exit 1; }
+
       - name: Read version & changelog
         id: v
         run: |

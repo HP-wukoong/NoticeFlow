@@ -1,0 +1,18 @@
+name: Release admin
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:   { description: 'Tag release (vd v3.2.1-Release)', required: true }
+      title: { description: 'Tiêu đề mới', required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  mark:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release edit "${{ inputs.tag }}" -R "${{ github.repository }}" --title "${{ inputs.title }}" --prerelease --latest=false
