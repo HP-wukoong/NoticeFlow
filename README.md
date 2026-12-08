@@ -3,6 +3,12 @@
 Bản Việt hóa + sửa lỗi pin của app 实况通知 / NoticeFlow 3.12.0 (tác giả gốc: SparkWeiyang).
 Chủ dự án bản Việt hóa: **Nguyễn Hồ Hoài Phúc** (HP-wukoong).
 
+## App phụ vivo – `companion/` (实况蓝岛 HP)
+vivo/iQOO chỉ hiện viên thuốc (Atomic Island) cho một số tên gói được phép. App phụ dùng tên gói `com.linecorp.linemanth`
+(giống module gốc của tác giả), nhận nội dung từ 实况通知 qua provider `com.linecorp.linemanth.island.provider`
+(`update` / `stop` / `check_permissions`) rồi đăng Live Update chuẩn Android 16. Phải ký cùng khóa với 实况通知.
+Build trong Actions: `companion/build.sh` (cần Android SDK) → gắn vào `assets/vivo-companion.apk` của 实况通知.
+
 ## Shizuku NEXT (Việt hóa) – `shizuku/`
 Bản Việt hóa của Shizuku NEXT 2.1.0 (cùng tác giả Spark), ký cùng khóa với 实况通知, tắt gửi thống kê.
 Thêm ô cài đặt nhanh **Chế độ ngân hàng** (`shizuku/src/smali/vn/hp/`):
