@@ -7,17 +7,29 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - name: Đọc danh mục tải của tác giả
+      - name: Liệt kê file trong thư mục Quark của tác giả
         run: |
-          mkdir up && cd up
-          for u in "https://skcts.top/noticeflow-api/v1/apps" "https://skcts.top/noticeflow-api/v1/update/config/noticeflow" \
-                   "https://skcts.top/noticeflow-api/v1/updates?app=noticeflow" "https://skcts.top/download/" \
-                   "https://skcts.top/noticeflow-api/v1/update/config/stable"; do
-            f=$(echo "$u" | sed 's#[^A-Za-z0-9]#_#g' | tail -c 60)
-            echo "===== $u"; curl -fsSL -m 30 -A "Mozilla/5.0" "$u" -o "$f.txt" && head -c 6000 "$f.txt"; echo
-          done
-          echo "===== links"; cat *.txt | grep -oiE 'https?://[^"<> ]+' | sort -u | grep -iE 'apk|vivo|companion|linemanth|blue|蓝岛|download|pan\.|139\.com|lanzou|123pan|github' | head -80
-      - uses: actions/upload-artifact@v4
-        with:
-          name: upstream-info
-          path: up/
+          python3 - <<'PY'
+          import json,urllib.request
+          H={'User-Agent':'Mozilla/5.0','Content-Type':'application/json','Referer':'https://pan.quark.cn/'}
+          def req(url,data=None):
+              r=urllib.request.Request(url,data=json.dumps(data).encode() if data else None,headers=H)
+              return json.load(urllib.request.urlopen(r,timeout=30))
+          pid='34aeee57f2a6'
+          t=req('https://drive-h.quark.cn/1/clouddrive/share/sharepage/token?pr=ucpro&fr=pc',{'pwd_id':pid,'passcode':''})
+          st=t.get('data',{}).get('stoken'); print('token ok' if st else t)
+          import urllib.parse
+          def ls(fid,depth=0):
+              page=1
+              while True:
+                  u=('https://drive-h.quark.cn/1/clouddrive/share/sharepage/detail?pr=ucpro&fr=pc&pwd_id=%s&stoken=%s&pdir_fid=%s&force=0&_page=%d&_size=100'
+                     %(pid,urllib.parse.quote(st),fid,page))
+                  d=req(u); L=d.get('data',{}).get('list',[])
+                  for f in L:
+                      dirp=f.get('dir') or f.get('file_type')==0
+                      print('  '*depth+('[DIR] ' if dirp else '')+f.get('file_name','?'),'' if dirp else '%.2f MB'%(f.get('size',0)/1048576))
+                      if dirp and depth<4: ls(f['fid'],depth+1)
+                  if len(L)<100: break
+                  page+=1
+          ls('0')
+          PY
