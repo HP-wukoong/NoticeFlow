@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="37" android:compileSdkVersionCodename="17" package="moe.shizuku.privileged.api" platformBuildVersionCode="37" platformBuildVersionName="17">
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.POST_PROMOTED_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK"/>
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.WRITE_SECURE_SETTINGS"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-feature android:name="android.software.leanback" android:required="false"/>
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <permission-group android:description="@string/APKTOOL_DUMMYVAL_0x7f10029f" android:icon="@drawable/APKTOOL_DUMMYVAL_0x7f0800dd" android:label="@string/APKTOOL_DUMMYVAL_0x7f1002a0" android:name="moe.shizuku.manager.permission-group.API"/>
+    <permission android:name="moe.shizuku.manager.permission.MANAGER" android:protectionLevel="signature"/>
+    <uses-permission android:name="moe.shizuku.manager.permission.MANAGER"/>
+    <permission android:description="@string/APKTOOL_DUMMYVAL_0x7f10029e" android:icon="@drawable/APKTOOL_DUMMYVAL_0x7f0800dd" android:label="@string/APKTOOL_DUMMYVAL_0x7f1002a1" android:name="moe.shizuku.manager.permission.API_V23" android:permissionGroup="moe.shizuku.manager.permission-group.API" android:protectionLevel="dangerous"/>
+    <queries>
+        <intent>
+            <action android:name="android.accessibilityservice.AccessibilityService"/>
+        </intent>
+        <package android:name="com.spark.noticeflow"/>
+        <package android:name="com.spark.key"/>
+        <package android:name="com.spark.net"/>
+        <package android:name="moe.shizuku.privileged.api"/>
+        <provider android:authorities="com.spark.noticeflow.sparkupdatestate"/>
+        <provider android:authorities="com.spark.key.sparkupdatestate"/>
+        <provider android:authorities="com.spark.net.sparkupdatestate"/>
+        <provider android:authorities="moe.shizuku.privileged.api.sparkupdatestate"/>
+    </queries>
+    <application android:allowBackup="true" android:autoRevokePermissions="disallowed" android:banner="@drawable/APKTOOL_DUMMYVAL_0x7f0800bc" android:dataExtractionRules="@xml/APKTOOL_DUMMYVAL_0x7f130001" android:directBootAware="true" android:enableOnBackInvokedCallback="true" android:extractNativeLibs="true" android:fullBackupContent="@xml/APKTOOL_DUMMYVAL_0x7f130000" android:icon="@drawable/APKTOOL_DUMMYVAL_0x7f0800bc" android:label="@string/APKTOOL_DUMMYVAL_0x7f100098" android:localeConfig="@xml/APKTOOL_DUMMYVAL_0x7f130004" android:name="moe.shizuku.manager.ShizukuApplication" android:supportsRtl="true" android:theme="@style/APKTOOL_DUMMYVAL_0x7f11000e">
+        <provider android:authorities="moe.shizuku.privileged.api.sparkupdatestate" android:exported="true" android:name="moe.shizuku.manager.utils.SparkUpdateStateProvider"/>
+        <receiver android:exported="false" android:name="moe.shizuku.manager.utils.SparkUpdateReceiver">
+            <intent-filter>
+                <action android:name="moe.shizuku.manager.action.SPARK_CHECK_UPDATE"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <activity android:banner="@mipmap/APKTOOL_DUMMYVAL_0x7f0e0000" android:exported="true" android:name="moe.shizuku.manager.MainActivity"/>
+        <activity-alias android:enabled="false" android:exported="true" android:label="@string/APKTOOL_DUMMYVAL_0x7f100099" android:name="moe.shizuku.manager.LauncherAlternate" android:targetActivity="moe.shizuku.manager.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:enabled="true" android:exported="true" android:label="@string/APKTOOL_DUMMYVAL_0x7f100098" android:name="moe.shizuku.manager.LauncherDefault" android:targetActivity="moe.shizuku.manager.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:label="@string/APKTOOL_DUMMYVAL_0x7f10017c" android:name="moe.shizuku.manager.management.ApplicationManagementActivity"/>
+        <activity android:label="@string/APKTOOL_DUMMYVAL_0x7f10016a" android:name="moe.shizuku.manager.feature.FirewallActivity"/>
+        <activity android:label="@string/APKTOOL_DUMMYVAL_0x7f10016c" android:name="moe.shizuku.manager.feature.FreezeActivity"/>
+        <activity android:label="@string/APKTOOL_DUMMYVAL_0x7f10005a" android:name="moe.shizuku.manager.adb.AdbPairingTutorialActivity"/>
+        <activity android:label="@string/APKTOOL_DUMMYVAL_0x7f100195" android:name="moe.shizuku.manager.shell.ShellTutorialActivity"/>
+        <activity android:label="@string/APKTOOL_DUMMYVAL_0x7f1002f9" android:name="moe.shizuku.manager.starter.StarterActivity" android:theme="@style/APKTOOL_DUMMYVAL_0x7f1101db"/>
+        <activity android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f1000f3" android:name="moe.shizuku.manager.command.CommandEventActivity"/>
+        <activity android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f100102" android:name="moe.shizuku.manager.command.CommandActivity" android:windowSoftInputMode="adjustResize"/>
+        <activity android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:name="moe.shizuku.manager.authorization.RequestPermissionActivity" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL" android:theme="@style/APKTOOL_DUMMYVAL_0x7f11013e">
+            <intent-filter>
+                <action android:name="moe.shizuku.privileged.api.intent.action.REQUEST_PERMISSION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:directBootAware="true" android:excludeFromRecents="true" android:exported="true" android:name="moe.shizuku.manager.legacy.ShellRequestHandlerActivity" android:theme="@style/APKTOOL_DUMMYVAL_0x7f11013e">
+            <intent-filter>
+                <action android:name="rikka.shizuku.intent.action.REQUEST_BINDER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:excludeFromRecents="true" android:exported="true" android:name="moe.shizuku.manager.legacy.LegacyIsNotSupportedActivity" android:permission="moe.shizuku.manager.permission.API" android:theme="@style/APKTOOL_DUMMYVAL_0x7f11013e">
+            <intent-filter>
+                <action android:name="moe.shizuku.privileged.api.intent.action.REQUEST_AUTHORIZATION"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f100035" android:name="moe.shizuku.manager.accessibility.AccessibilityActivity"/>
+        <activity android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f10014b" android:name="moe.shizuku.manager.deviceinfo.DeviceInfoActivity"/>
+        <activity android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f10008d" android:name="moe.shizuku.manager.appdetail.AppDetailActivity"/>
+        <activity android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f1000be" android:name="moe.shizuku.manager.boot.BootCommandsActivity"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="moe.shizuku.manager.adb.AdbPairingService">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="pair with wireless debugging"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="moe.shizuku.manager.keepalive.KeepAliveService" android:stopWithTask="false">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="keep Shizuku service alive"/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="moe.shizuku.manager.feature.accessibility.AccessibilityKeepAliveService" android:stopWithTask="false">
+            <property android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE" android:value="keep accessibility services enabled"/>
+        </service>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="true" android:name="moe.shizuku.manager.receiver.BootCompleteReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.USER_UNLOCKED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="false" android:name="moe.shizuku.manager.keepalive.MaintenanceBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.LOCKED_BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.USER_UNLOCKED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:enabled="true" android:exported="false" android:name="moe.shizuku.manager.keepalive.HeartbeatReceiver"/>
+        <receiver android:directBootAware="true" android:enabled="true" android:exported="true" android:name="moe.shizuku.manager.receiver.ShizukuReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="rikka.shizuku.intent.action.REQUEST_BINDER"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="moe.shizuku.manager.utils.LiveUpdateActionReceiver"/>
+        <activity android:exported="true" android:label="@string/APKTOOL_DUMMYVAL_0x7f10032e" android:name="moe.shizuku.manager.widget.WidgetConfigActivity">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_CONFIGURE"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="false" android:label="@string/APKTOOL_DUMMYVAL_0x7f100331" android:name="moe.shizuku.manager.widget.ShizukuWidgetProvider">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/APKTOOL_DUMMYVAL_0x7f130005"/>
+        </receiver>
+        <receiver android:exported="false" android:name="moe.shizuku.manager.widget.WidgetCommandReceiver"/>
+        <provider android:authorities="moe.shizuku.privileged.api.shizuku" android:directBootAware="true" android:enabled="true" android:exported="true" android:multiprocess="false" android:name="moe.shizuku.manager.ShizukuManagerProvider" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+        <provider android:authorities="moe.shizuku.privileged.api.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/APKTOOL_DUMMYVAL_0x7f130002"/>
+        </provider>
+        <meta-data android:name="itgsa.sharedview.kit.version" android:value="1.0.0.3"/>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <provider android:authorities="moe.shizuku.privileged.api.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+        </provider>
+        <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
+        <service android:exported="true" android:icon="@drawable/hp_bank" android:label="Chế độ ngân hàng" android:name="vn.hp.BankTile" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+            <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true"/>
+        </service>
+    </application>
+</manifest>

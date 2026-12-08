@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">กลับ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">เสร็จ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">ปิด</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">เปิด</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">ลบ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">Enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">Space</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">เมนู+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">ค้นหา…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">ล้างคำค้นหา</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">ค้นหา</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">ส่งคำค้นหา</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">ค้นหาด้วยเสียง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">ยุบ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">เกี่ยวกับ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">หยุดทำงาน Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"ไม่สามารถสร้างรหัสเพื่อเชื่อมต่อการแก้ไขข้อบกพร่องผ่าน Wi-Fi 
+อาจเป็นเพราะกลไกการจัดเก็บรหัสของอุปกรณ์เสียหาย"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">โปรดทำขั้นตอนการจับคู่ก่อน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">จับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">โปรดเข้าสู่โหมดแยกหน้าจอ (หลายหน้าต่าง) ก่อน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">ระบบจำเป็นจะต้องให้มีหน้าต่างรหัสการจับคู่แสดงอยู่ตลอดเวลา ใช้โหมดแนกหน้าจอเป็นหนทางเดียวที่จะปล่อยแอปและหน้าต่างของระบบแสดงพร้อมกันในเวลาเดียวกัน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">ป้อนรหัสลงไปในการแจ้งเตือนเพื่อเสร็จสิ้นการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">กลับไปที่ Shizuku เพื่อเริ่ม Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">โปรดให้ทราบว่า ส่วนด้านซ้ายของตัวเลือก \"การแก้ไขข้อบกพร่องผ่าน Wi-Fi\" สามารถกดได้ เมื่อแตะแล้วจะเปิดหน้าใหม่ขึ้นมา การแค่เปิดสวิตช์ที่ด้านขวาอย่างเดียวนั้นไม่ถูกต้อง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">ผู้ใช้ MIUI อาจจำเป็นต้องเปลี่ยนสไตล์การแจ้งเตือนเป็น \"Android\" ใน \"การแจ้งเตือน\" -\"เฉดการแจ้งเตือน\" ในการตั้งค่าของระบบ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">ไม่เช่นนั้นจะไม่สามารถป้อนรหัสการจับคู่ลงในการแจ้งเตือน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku จำเป็นต้องเข้าถึงเครือข่ายท้องถิ่น ซึ่งกำลังควบคุมอยู่โดยการอนุญาตเครือข่าย</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">บางระบบ (เช่น MIUI) จะไม่อนุญาตให้แอปเข้าถึงเครือข่ายเมื่อไม่แสดง แม้แอปจะใช้บริการเบื้องหน้าตามปกติ โปรดเปิดใช้งานการเพิ่มประสิทธิภาพแบตเตอรี่ของ Shizuku บนระบบที่เป็นเช่นนั้น</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">การแจ้งเตือนจาก Shizuku จะช่วยให้เสร็จสิ้นกระบวนการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">กระบวนการจับคู่จำเป็นต้องมีการป้อนข้อมูลลงในการแจ้งเตือนของ Shizuku โปรดอนุญาตให้ Shizuku ส่งการแจ้งเตือน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">เข้าไปยัง \"ตัวเลือกสำหรับนักพัฒนาแอป\" - \"การแก้ไขข้อบกพร่องผ่าน Wi-Fi\" แตะ \"จับคู่อุปกรณ์ผ่านรหัสการจับคู่\" ก็จะพบกับรหัสหกตัว</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">จับคู่ Shizuku กับอุปกรณ์</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">เป็นไปได้สูงที่ผู้ผลิตอุปกรณ์ของคุณจะจำกัดการอนุญาตของ adb &lt;p>อาจมีวิธีแก้ไขสำหรับอุปกรณ์ของคุณใน&lt;b>&lt;a href=\"%1$s\">เอกสารนี้&lt;/a>&lt;/b></string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">การอนุญาตของ adb นั้นจำกัด</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* จำเป็นต้องให้ Shizuku ทำงานผ่านรูท</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">ป้อนข้อความอัตโนมัติ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">ยุบ Bottom Sheet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">ขยาย Bottom Sheet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">ขยายรายการครึ่งหนึ่ง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">แตะแฮนเดิลการลากสองครั้ง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">แฮนเดิลการลาก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">ไม่สามารถเชื่อมต่อกับบริการการแก้ไขข้อบกพร่องผ่าน Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">ป้อนอักขระแล้ว %1$d จาก %2$d ตัว</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">เกินจำนวนอักขระสูงสุด %1$d จาก %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">ล้างข้อความ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">อินพุตไม่ถูกต้อง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">หน้าต่างป๊อปอัป</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">ตัวเลือกสำหรับนักพัฒนาแอป</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">กำลังค้นหาบริการการแก้ไขข้อบกพร่อง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"โปรดเปิดใช้งาน \"การแก้ไขข้อบกพร่องผ่าน Wi-Fi\" ใน \"ตัวเลือกสำหรับนักพัฒนาแอป\" \"การแก้ไขข้อบกพร่องผ่าน Wi-Fi\" จะถูกปิดโดยอัตโนมัติเมื่อเปลี่ยนเครือข่าย 
+ 
+หมายเหตุ ห้ามปิดใช้งาน \"ตัวเลือกสำหรับนักพัฒนาแอป\" หรือ \"การแก้ไขข้อบกพร่อง USB\" ไม่เช่นนั้น Shizuku จะหยุดการทำงาน"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">โปรดลองปิดและเปิดใช้งาน \"การแก้ไขข้อบกพร่องผ่าน Wi-Fi\" ใหม่ หากระบบยังคงค้นหาอยู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">พอร์ตคือเลขจำนวนเต็ม ค่าตั้งแต่ 1 ถึง 65535</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">กำลังค้นหาบริการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"โปรดเริ่มจับคู่ตามขั้นตอนนี้: \"ตัวเลือกสำหรับนักพัฒนาแอป\" - \"การแก้ไขข้อบกพร่องผ่าน Wi-Fi\" - \"จับคู่อุปกรณ์ด้วยรหัสการจับคู่\" 
+ 
+หลังจากเริ่มกระบวนการจับคู่ จะสามารถป้อนรหัสการจับคู่"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">รหัสการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">จับคู่กับอุปกรณ์</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">พอร์ต</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">ไม่สามารถเปิดบราวเซอร์</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Shizuku รุ่นเก่าได้ถูกเลิกใช้ไปแล้วตั้งแต่เดือนมีนาคม 2019 นอกจากนี้ Shizuku รุ่นเก่ายังใช้งานไม่ได้กับระบบ Android ที่ใหม่กว่า &lt;p>โปรดติดต่อผู้พัฒนาของ &lt;b>%1$s&lt;/b> เพื่ออัปเดตเป็นเวอร์ชันใหม่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s ไม่รองรับ Shizuku รุ่นใหม่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">เปิด Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> รองรับ Shizuku รุ่นใหม่ แต่กำลังขอร้อง Shizuku รุ่นเก่า นี่อาจเป็นเพราะ Shizuku ไม่ทำงาน โปรดตรวจสอบในแอป Shizuku &lt;p>Shizuku รุ่นเก่าได้ถูกเลิกใช้ไปแล้วตั้งแต่เดือนมีนาคมปี 2019</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s กำลังขอร้อง Shizuku รุ่นเก่า</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">บริการ Shizuku จะถูกหยุดทำงาน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"การแก้ไขข้อบกพร่องผ่าน Wi-Fi ไม่ถูกเปิดไว้ 
+หมายเหตุ หาก Android เป็นรุ่นที่เก่ากว่า 11 การจะเปิดการแก้ไขข้อบกพร่องผ่าน Wi-Fi จำเป็นต้องมีการเชื่อมต่อกับคอมพิวเตอร์"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">ข้อผิดพลาด: ไม่ถูกต้อง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">ข้อผิดพลาด</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">แสดงเมนูแบบเลื่อนลง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">อนุญาตเสมอ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">ปฏิเสธ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">ดูคำสั่ง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">อ่านการช่วยเหลือ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">สำหรับอุปกรณ์ที่ไม่ได้ติดตั้งรูท จะต้องใช้ adb เพื่อเริ่ม Shizuku (จำเป็นต้องเชื่อมต่อกับคอมพิวเตอร์) กระบวนการนี้จะต้องทำทุกครั้งที่อุปกรณ์ปิดและเปิดใหม่ กรุณา<b><a href="%1$s">อ่านการช่วยเหลือ</a></b></string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">ส่ง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">คัดลอก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* มีข้อควรพิจารณาอื่น ๆ โปรดอ่านความช่วยเหลือให้เข้าใจก่อน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"ผู้ผลิตอุปกรณ์ของคุณ จำกัดการอนุญาต adb ทำให้แอปที่ใช้ Shizuku จะไม่ทำงานอย่างถูกต้อง 
+ 
+โดยปกติ ข้อจำกัดนี้สามารถจัดการได้โดยการปรับตัวเลือกใน \"ตัวเลือกสำหรับนักพัฒนาซอฟต์แวร์\" โปรดอ่าน การช่วยเหลือสำหรับรายละเอียดวิธีการแก้ไข 
+ 
+คุณอาจต้องรีสตาร์ท Shizuku เพื่อให้การดำเนินการมีผล"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">คุณต้องทำขั้นตอนเพิ่มเติม</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">เริ่มโดยเชื่อมต่อกับคอมพิวเตอร์</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">แอปที่ขอร้องหรือขอใช้ Shizuku จะแสดงที่นี่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">การจัดการแอปพลิเคชัน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">แตะเพื่อจัดการแอปที่ได้รับอนุญาต</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">เริ่มใหม่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">เริ่ม</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">เริ่ม (สำหรับอุปกรณ์ที่รูทแล้ว)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s กำลังทำงาน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s ไม่ได้กำลังทำงาน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">เวอร์ชัน %2$s ผ่าน %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">สั่งคำสั่งผ่าน Shizuku ในแอปเทอร์มินอลที่คุณเลือก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">ใช้ Shizuku ในแอปเทอร์มินอล</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">ตั้งแต่ Android 11 ขึ้นไป สามารถเปิดใช้งานการแก้ไขข้อบกพร่องผ่าน Wi-Fi เพื่อเริ่ม Shizuku ได้โดยตรงผ่านอุปกรณ์ โดยไม่ต้องเชื่อมต่อกับคอมพิวเตอร์ &lt;p>โปรดอ่านคำแนะนำทีละขั้นตอนก่อน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">หาก Android เป็นรุ่นที่เก่ากว่า 11 นั้นจำเป็นต้องเชื่อมต่อกับคอมพิวเตอร์เพื่อเปิดใช้งานการแก้ไขข้อบกพร่องผ่าน Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">เริ่มผ่านการแก้ไขข้อบกพร่องผ่าน Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">ไอคอนกล่องโต้ตอบ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">กำลังดำเนินการ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">เลือกบางส่วน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">แท็บ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">เลือก AM หรือ PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">เลือกไว้</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">เลือกบางส่วน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">ไม่ได้เลือก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">นำ %1$s ออก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">เปลี่ยนไปที่เดือนถัดไป</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">เปลี่ยนไปที่เดือนก่อนหน้า</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">ยกเลิก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">ตกลง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">ไปยังปีปัจจุบัน %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">ไปที่ปี %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">บันทึก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">สลับไปใช้โหมดป้อนข้อมูลปฏิทิน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">แตะเพื่อเปลี่ยนเป็นมุมมองปฏิทิน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">สลับไปใช้โหมดป้อนข้อมูลข้อความ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">แตะเพื่อเปลี่ยนเป็นมุมมองปี</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">ไม่ได้เลือก</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">ไม่ได้ตั้งค่า</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">การจับคู่ล้มเหลว</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">ป้อนรหัสการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">ลองใหม่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">กำลังค้นหาบริการการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">พบบริการการจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">หยุดค้นหา</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">สามารถเริ่มบริการ Shizuku ได้ทันที</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">การจับคู่สำเร็จ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">กำลังจับคู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">การจับคู่การแก้ไขข้อบกพร่องผ่าน Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">ตัวเลือกการแจ้งเตือน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">รหัสการจับคู่ไม่ถูกต้อง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">แสดงรหัสผ่าน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">อนุญาตให้แอปใช้งาน Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">เข้าถึง Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">อนุญาต <b>%1$s</b> ให้ %2$s ไหม?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">ด้วย %1$s ในแอปเทอร์มินอลใด ๆ คุณจะสามารถเชื่อมต่อและดำเนินการกับ shell ที่รันโดย Shizuku &lt;p>รายละเอียดอื่น ๆ ในการใช้ %1$s แตะเพื่อดูเอกสาร</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">เลือกไว้</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">ธีมมืดมิด</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">ใช้ธีมสีดำสนิทหากธีมมืดถูกเปิดอยู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">ภาษา</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">เริ่มเมื่อเปิดเครื่อง (รูท)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">สำหรับอุปกรณ์ที่รูทแล้ว Shizuku จะสามารถเริ่มได้โดยอัตโนมัติเมื่อเปิดเครื่อง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">เมื่อเริ่มต้น</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">ใช้สีของธีมระบบ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">ลักษณะ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">ชีตด้านข้าง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">การแจ้งเตือน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">ไม่สามารถเริ่มบริการเนื่องจากไม่ได้รับการอนุญาตรูทหรืออุปกรณ์ไม่ได้ถูกรูท</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">ตัวเริ่ม</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">ว่าง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">ปิดอยู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">เปิดอยู่</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">เปลี่ยน</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">แท็บ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d เปอร์เซ็นต์</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">ส่งออกไฟล์</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">ก่อนอื่น ส่งออกไฟล์ไปยังที่ใดก็ได้ จะมีอยู่สองไฟล์ %1$s และ %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"หากมีไฟล์ที่มีชื่อเดียวกันในโฟลเดอร์ที่เลือก ไฟล์เหล่านั้นจะถูกลบออก 
+ 
+ใช้ฟังก์ชันการส่งออก SAF (Storage Access Framework) มีรายงานว่า MIUI ทำลายฟังก์ชันของ SAF หากคุณใช้ MIUI คุณอาจจะต้องแตกไฟล์จาก apk ของ Shizuku หรือดาวน์โหลดจาก GitHub"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">จากนั้น ใช้ตัวแก้ไขไฟล์เปิดและแก้ไข %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">ยกตัวอย่างเช่น ถ้าคุณต้องการใช้ Shizuku ใน %1$s คุณจะต้องแทนที่ %2$s ด้วย %3$s (%4$s คือชื่อแพ็กเกจของ %1$s)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">สุดท้าย ย้ายไฟล์ไปสักที่ที่แอปเทอร์มินอลของคุณสามารถเข้าถึงได้ ทีนี้คุณก็จะสามารถใช้ %1$s เพื่อสั่งคำสั่งผ่าน Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">แนะนำนิดหน่อย: ให้การอนุญาตดำเนิดการแก่ %1$s และเพิ่มเข้าไปใน %2$s ก็จะสามารถใช้ %1$s ได้โดยตรง</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+ได้ถูกคัดลอกไปยังคลิปบอร์ด"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c"><b>%s</b> ได้ถูกคัดลอกไปยังคลิปบอร์ด</string>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f110019" parent="@style/APKTOOL_DUMMYVAL_0x7f1100ca" />
+    <style name="APKTOOL_DUMMYVAL_0x7f11001a" parent="@style/APKTOOL_DUMMYVAL_0x7f1100cb" />
+    <style name="APKTOOL_DUMMYVAL_0x7f1100ca" parent="@style/APKTOOL_DUMMYVAL_0x7f1100c6">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f1100cb" parent="@style/APKTOOL_DUMMYVAL_0x7f1100c7">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

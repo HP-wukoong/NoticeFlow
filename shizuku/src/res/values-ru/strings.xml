@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Перейти вверх</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Готово</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">ВЫКЛ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">ВКЛ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">Delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">Ввод</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Fn +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">Пробел</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Меню +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Введите запрос</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Удалить запрос</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Поиск</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Отправить запрос</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Голосовой поиск</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Свернуть</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">О приложении</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Остановить Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Не удалось сгенерировать ключ для отладки по Wi-Fi. 
+Возможно, что механизм KeyStore у данного устройства нерабочий."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Пожалуйста, сперва пройдите процедуру сопряжения.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Сопряжение</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Пожалуйста, сначала активируйте режим разделения экрана (многооконный режим).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Системе нужно постоянно видеть диалоговое окно сопряжения, и многооконный режим – это единственный способ вывести на экран и это приложение, и системное окно одновременно.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Введите код в уведомление для завершения процедуры сопряжения.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Вернитесь в приложение Shizuku и запустите его.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Обратите внимание, что левая часть опции \"Беспроводная отладка\" является кликабельной, нажатие на нее открывает новую страницу. Нажатие только на переключатель (справа) является неправильным.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">На оболочке MIUI может потребоваться сменить параметр в пункте системных настроек «Уведомления» – «Стиль уведомлений» на «Android».</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">Иначе вы, вероятнее всего, не сможете ввести код сопряжения из уведомления.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku требуется доступ к локальной сети. Он управляется сетевым разрешением.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Некоторые системы (та же MIUI) не разрешают приложениям доступ к сети, когда они не на экране, даже если те в основе задействуют службу переднего плана. Пожалуйста, добавьте Shizuku в исключения алгоритмов оптимизации заряда батареи на таких системах.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Уведомление от Shizuku поможет завершить процедуру сопряжения.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">Процедура сопряжения подразумевает взаимодействие с уведомлением от Shizuku. Для продолжения выдайте Shizuku разрешение на показ уведомлений.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Перейдите в «Параметры разработчика» – «Отладка по Wi-Fi». Нажмите на «Сопряжение устройства с помощью кода сопряжения» и увидите шестизначный код.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Сопряжение Shizuku с вашим устройством</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Возможно, что производитель вашего устройства ограничивает доступ к adb.&lt;p>Решение для вашей системы может быть описано &lt;b>&lt;a href=\"%1$s\">здесь&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Доступ к adb ограничен</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* требуется Shizuku, запущенный с root правами</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Заполнить автоматически</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Свернуть нижний экран</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Развернуть нижний экран</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Развернуть наполовину</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Двойное нажатие на маркер перемещения</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Маркер перемещения</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Не удается подключиться к службе отладки по Wi-Fi.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Введено символов: %1$d из %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Превышено ограничение на количество символов (%1$d из %2$d)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Очистить текстовое поле</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100135">Темная тема</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100139">Выключить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013a">Включить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Неправильный ввод</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Всплывающее окно</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Параметры разработчика</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Ожидание службы отладки по Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Пожалуйста, включите пункт «Отладка по Wi-Fi» в меню «Для разработчиков». «Отладка по Wi-Fi» автоматически отключается при изменении сети. 
+ 
+Внимание: не отключайте пункт «Для разработчиков» или «Отладка по USB», иначе Shizuku остановит работу."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Попробуй выключить и снова включить \"Отладка по Wi-Fi\", если поиск продолжается.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Порт – это целое число в диапазоне от 1 до 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Поиск службы соединения</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Пожалуйста, для подключения выполните следующие шаги: «Для разработчиков» – «Отладка по Wi-Fi» – «Подключиться к устройству, используя код». 
+ 
+После начала процесса вы сможете ввести код подключения."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Код сопряжения</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Сопряжение с устройством</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Порт</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Не удается запустить браузер</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Изначальная версия Shizuku устарела с марта 2019 года. Кроме того, она не работает на новых системах Android.&lt;p>Пожалуйста, попросите разработчика &lt;b>%1$s&lt;/b> внести поправки.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s не поддерживает актуальную версию Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Открыть Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> имеет поддержку актуального Shizuku, но запрашивает его устаревшую версию. Возможно это происходит оттого, что Shizuku не запущен, пожалуйста, перепроверьте в приложении Shizuku.&lt;p>Изначальная версия Shizuku признана устаревшей ещё в марте 2019 года.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s запрашивает устаревшую версию Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Служба Shizuku будет остановлена.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Отладка по Wi-Fi не включена. 
+Внимание: на системах старше Android 11 для включения этой отладки необходимо соединение с компьютером."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Ошибка: недопустимое значение</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Ошибка</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Показать раскрывающееся меню</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016b">По умолчанию (как в системе)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Разрешить всегда</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Запретить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Просмотр команды</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Читать справку</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Для устройств без root прав потребуется обращаться к adb для запуска Shizuku (не обойтись без соединения с компьютером). Этот процесс нужно повторять каждый раз, когда устройство перезагружается. Пожалуйста, <b><a href="%1$s">прочтите справку</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Отправить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Скопировать</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Есть и другие способы; сначала убедитесь, что сперва прочли справку.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Производитель вашего устройства ограничил права ADB, приложения использующие Shizuku будут работать не корректно. 
+ 
+Обычно эти ограничения можно снять в настройках для разработчиков. Пожалуйста, прочитай раздел помощи, чтобы узнать как это сделать. 
+ 
+Возможно Вам понадобится перезапустить Shizuku для применения изменений."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Нужен дополнительный шаг</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Запуск через соединение с ПК</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Приложения, которые запросили или задекларировали использование Shizuku будут отображаться здесь.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Управление приложениями</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Нажмите для управления списком допущенных приложений</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Перезапустить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Запустить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Запуск (для устройств с root правами)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s запущен</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s не запущен</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Версия %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Запуск команд через Shizuku прямиком из любимых приложений-терминалов</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Применение Shizuku в эмуляторах терминала</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">На Android 11 или выше Вы можете включить отладку по Wi-Fi без дополнительного ПО, без подключения к компьютеру. Пожалуйста, сперва просмотрите инструкцию</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">"Для отладки по Wi-Fi в Android до 11 версии  потребуется соединения с компьютером."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Запуск через отладку по Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Значок диалогового окна</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">Выполняется</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Отмечено частично</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Вкладка</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Выберите AM (до полудня) или PM (после полудня)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Флажок установлен.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Флажки установлены частично.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Флажок не установлен.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Удалить \"%1$s\"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Перейти к следующему месяцу</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Перейти к предыдущему месяцу</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Отмена</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">ОК</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Перейти к текущему году: %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Перейти к %1$d году</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Сохранить</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Перейти в режим выбора дней</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Нажмите, чтобы перейти к Календарю</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Перейти в режим ввода текста</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Нажмите, чтобы выбрать год</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Не выбрано</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Не указано</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Не удалось выполнить сопряжение</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Введите код подключения</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Повторить попытку</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Ожидание службы сопряжения</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Служба найдена</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Прекратить поиск</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Теперь можете запустить службу Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Сопряжение выполнено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Выполняется сопряжение</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Сопряжение с отладкой по Wi-Fi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Настройки уведомлений</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Неверный код сопряжения.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Показать пароль</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Разрешить приложению использовать Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">доступ Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Разрешить <b>%1$s</b> следующее: %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">Посредством %1$s из любого приложения-терминала можно подключаться и взаимодействовать с shell, запущенной Shizuku. &lt;p>Нажмите здесь для просмотра инструкции по работе с %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Выбрано</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Черная тема</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Глубокий черный цвет фона при работе темной темы</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Язык</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Автозапуск (с root правами)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">На устройствах с root правами Shizuku может автоматически запускаться после загрузки системы</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Запуск при включении устройства</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Палитра цветов из системы</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Внешний вид</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Боковая панель</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Оповещение</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Не удалось запустить службу. Root права не выданы или они недоступны на устройстве.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Запуск</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Пусто</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Отключено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Включено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">>999</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Переключатель</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Вкладка</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">Процентов: %1$d.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Экспорт файлов</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Сначала экспортируйте файлы в любое место на свое усмотрение. Там появятся два файла: %1$s и %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Если в выбранной папке уже есть файлы с такими же именами, они будут удалены. 
+ 
+Для работы функции экспорта используется SAF (Storage Access Framework). Сообщается, что на MIUI сломаны механизмы SAF, поэтому там может понадобиться вручную извлечь файл из .apk Shizuku или скачать его с GitHub."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Затем откройте и отредактируйте %1$s любым текстовым редактором.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">К примеру: если вы захотите использовать Shizuku внутри %1$s, нужно заменить %2$s на %3$s (%4$s – это имя пакета эмулятора терминала %1$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">И последнее: переместите файлы туда, куда сможет обращаться ваше приложение-терминал, и отныне станет возможным запускать команды через Shizuku посредством %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Небольшой совет: выдайте %1$s права на выполнение и пропишите в %2$s, чтобы обращаться к %1$s напрямую.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+было скопировано в буфер обмена."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">&lt;b>%s&lt;/b> было скопировано в буфер обмена.</string>
+</resources>

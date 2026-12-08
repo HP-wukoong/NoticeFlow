@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">رفتن به بالا</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">تمام</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">خاموش</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">روشن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">‎Alt+‎</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">‎Ctrl+‎</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">حذف</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">‎Function+‎</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">‎Meta+‎</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">‎Shift+‎</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">فاصله</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">‎Sym+‎</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">منو+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">جستجو…‏</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">پاک کردن پُرسمان</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">جستجو</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">ارسال پُرسمان</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">جستجوی گفتاری</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">کوچک کردن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">درباره</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">توقف Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"قادر به تولید کلید برای اشکال زدایی بی‌سیم نیست.
+این ممکن است به این دلیل باشد که ساز و برگ KeyStore این دستگاه خراب است."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">لطفاً ابتدا مرحله مرتبط کردن را طی کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">مرتبط کردن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">لطفاً ابتدا وارد حالت تقسیم صفحه (چند پنجره) شوید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">دستگاه نیاز دارد گفتگوی جفت‌سازی همیشه قابل مشاهده باشد، استفاده از حالت تقسیم صفحه تنها راهی است که به این برنامه و گفتگوی دستگاه اجازه می‌دهد همزمان قابل مشاهده باشند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">برای تکمیل مرتبط سازی، رمز شش رقمی را در اعلان وارد کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">به Shizuku برگردید و Shizuku را راه‌اندازی کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">لطفاً توجه داشته باشید، قسمت سمت راست گزینه \"اشکال زدایی بی‌سیم\" قابل لمس است، با ضربه زدن روی آن صفحه جدیدی باز می شود. فقط روشن کردن دکمه سمت چپ کافی نیست.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">کاربران MIUI ممکن است نیاز داشته باشند که در تنظیمات دستگاه، سبک اعلان را به \"اندروید\" از \"اعلان ها\" - \"سایه اعلان\" تغییر دهند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">در غیر این صورت، ممکن است نتوانید رمز مرتبط سازی را از اعلان وارد کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">برنامه Shizuku نیاز به دسترسی به شبکه محلی دارد. زیرا توسط مجوز شبکه مدیریت می شود.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">برخی از دستگاه ها (مانند MIUI) به برنامه‌ها اجازه دسترسی به شبکه را زمانی که قابل مشاهده نیستند، نمی‌دهند، حتی اگر برنامه از خدمات پیش‌زمینه به‌عنوان استاندارد استفاده کند. لطفاً ویژگی‌های بهینه‌سازی باتری را برای Shizuku در چنین دستگاه‌هایی غیرفعال کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">یک اعلان از Shizuku به شما امکان می دهد مرتبط کردن را تکمیل کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">فرآیند مرتبط شدن به شما نیاز دارد که با اعلان Shizuku تعامل داشته باشید. لطفاً به Shizuku اجازه دهید تا اعلان‌ها را ارسال کند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">وارد \"گزینه‌های توسعه دهنده\" - \"اشکال‌زدایی بی‌سیم\" شوید. روی \"مرتبط کردن دستگاه با رمز مرتبط‌سازی\" ضربه بزنید، یک رمز شش رقمی خواهید دید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">برنامه Shizuku را با دستگاه خود مرتبط کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">این احتمال وجود دارد که سازنده دستگاه شما مجوز adb را محدود کند.&lt;p>ممکن است راه حلی برای دستگاه شما در &lt;b>&lt;a href=\"%1$s\">این سند&lt;/a>&lt;/b> وجود داشته باشد.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">مجوز adb محدود است</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* نیاز دارد که Shizuku با امتیازات ریشه اجرا شود</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100098">Shizuku NEXT</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">تکمیل خودکار</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">جمع کردن برگ زیرین</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">ازهم بازکردن برگ زیرین</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">گسترده کردن تا نیمه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">روی دستگیره کشاندن دوضربه زده شد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">دستگیره کشاندن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">نمی توان به خدمات اشکال زدایی بی‌سیم متصل شد.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">نویسه‌های واردشده %1$d از %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">محدودیت نویسه از حد مجاز %1$d از %2$d بیشتر شده است</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">پاک کردن نوشتار</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">ورودی نامعتبر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">پنجره بالاپر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">گزینه های توسعه دهنده</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">جستجوی خدمات اشکال زدایی بی‌سیم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"لطفاً \"اشکال‌زدایی بی‌سیم\" را در \"گزینه‌های توسعه دهنده\" فعال کنید. وقتی شبکه تغییر می‌کند، \"اشکال‌زدایی بی‌سیم\" به‌طور خودکار غیرفعال می‌شود.
+
+توجه داشته باشید، \"گزینه‌های توسعه دهنده\" یا \"اشکال‌زدایی USB\" را غیرفعال نکنید، در غیر این صورت Shizuku متوقف خواهد شد."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">لطفاً در صورتی که به جستجو ادامه داد \"اشکال‌زدایی بی‌سیم\" را غیرفعال و فعال کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">درگاه یک عدد صحیح از ۱ تا ۶۵۵۳۵ است.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">جستجوی خدمات مرتبط کردن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"لطفاً مرتبط کردن را با مراحل زیر شروع کنید: \"گزینه‌های توسعه دهنده\" - \"اشکال‌زدایی بی‌سیم\" - \"مرتبط کردن دستگاه با استفاده از رمز مرتبط سازی\".
+
+پس از شروع فرآیند جفت‌سازی، می‌توانید رمز جفت‌سازی را وارد کنید."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">رمز مرتبط کردن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">مرتبط کردن با دستگاه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">درگاه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">نمی توان مرورگر را راه اندازی کرد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">شیزوکوی قدیمی از مارس ۲۰۱۹ منسوخ شده است. همچنین، Shizuku قدیمی در دستگاه‌های اندروید جدید کار نمی‌کند.&lt;p>لطفاً از توسعه‌دهنده &lt;b>%1$s&lt;/b> بخواهید که به‌روزرسانی کند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s از شیزوکوی جدید پشتیبانی نمی کند</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">باز کردن Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> پشتیبانی نسخه جدید شیزوکو دارد، اما شیزوکو قدیمی را درخواست می‌کند. این ممکن است به این دلیل باشد که Shizuku در حال اجرا نیست، لطفاً در برنامه Shizuku بررسی کنید.&lt;p>Shizuku قدیمی از مارس ۲۰۱۹ منسوخ شده است.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s در حال درخواست Shizuku قدیمی است</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">خدمات Shizuku متوقف خواهد شد.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"اشکال‌زدایی بی‌سیم فعال نیست.
+توجه داشته باشید، قبل از اندروید ۱۱، برای فعال کردن اشکال‌زدایی بی‌سیم، اتصال به رایانه ضروری است."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">خطا: نامعتبر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">خطا</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">نمایش منوی کرکره‌ای</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">همیشه اجازه داده شود</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">رد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">مشاهده دستور</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">خواندن راهنما</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">برای دستگاه‌های بدون دسترسی ریشه (روت)، باید از adb برای راه‌اندازی Shizuku استفاده کنید (نیاز به اتصال به رایانه دارد). این فرآیند باید هر بار که دستگاه راه اندازی مجدد می شود تکرار شود. لطفاً &lt;b>&lt;a href=\"%1$s\">راهنما را بخوانید&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">ارسال</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">رونوشت</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* ملاحظات دیگری نیز وجود دارد، لطفاً تأیید کنید که ابتدا راهنما را خوانده اید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"سازنده دستگاه شما مجوزهای adb را محدود کرده است و برنامه هایی که از Shizuku استفاده می کنند به درستی کار نمی کنند.
+
+معمولاً با تنظیم برخی از گزینه‌ها در \"گزینه‌های توسعه دهنده\" می‌توان این محدودیت را برطرف کرد. لطفاً راهنما را برای جزئیات نحوه انجام این کار بخوانید.
+
+شاید لازم باشد Shizuku را مجدداً راه اندازی کنید تا عملیات اجرایی شود."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">شما باید یک قدم اضافی بردارید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">با اتصال به رایانه شروع کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">برنامه‌هایی که Shizuku را درخواست کرده یا اعلام کرده‌اند در اینجا نشان داده می‌شوند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">مدیریت برنامه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">برای مدیریت برنامه های مجاز ضربه بزنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">راه‌اندازی مجدد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">راه‌اندازی</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">راه‌اندازی (برای دستگاه‌هایی با دسترسی ریشه)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s در حال اجرا است</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s در حال اجرا نیست</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">نسخه %2$s، %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">دستورات را از طریق Shizuku در برنامه های پایانه که دوست دارید اجرا کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">از Shizuku در برنامه های پایانه استفاده کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">در اندروید ۱۱ یا بالاتر، می‌توانید اشکال‌زدایی بی‌سیم را فعال کنید و Shizuku را مستقیماً از دستگاه خود بدون اتصال به رایانه شروع کنید.&lt;p>لطفاً ابتدا راهنمای گام به گام را مطالعه کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">قبل از اندروید ۱۱، برای فعال کردن اشکال‌زدایی بی‌سیم، اتصال به رایانه لازم است.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">از طریق اشکال زدایی بی‌سیم شروع کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">نماد کادر گفتگو</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">درحال انجام</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">برخی موارد علامت‌گذاری شده است</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">برگه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">انتخاب .ق.ظ. یا ب.ظ.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">ق.ظ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">ب.ظ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">دارای علامت</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">برخی موارد علامت دارند</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">بدون علامت</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">برداشتن %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">تغییر به ماه بعدی</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">تغییر به ماه قبلی</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">لغو</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">تأیید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">پیمایش به سال فعلی %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">رفتن به سال %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">ذخیره</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">رفتن به روش ورودی تقویم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">برای رفتن به نمای «تقویم» ضربه بزنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">رفتن به حالت ورودی نوشتاری</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">برای رفتن به نمای سال ضربه بزنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">انتخاب‌نشده</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">تنظیم نشده</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">مرتبط سازی انجام نشد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">وارد کردن رمز مرتبط سازی</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">سعی مجدد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">جستجوی خدمات مرتبط سازی</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">خدمات مرتبط سازی پیدا شد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">توقف جستجو</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">اکنون می توانید خدمات Shizuku را راه اندازی کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">مرتبط سازی با موفقیت انجام شد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">مرتبط سازی در حال انجام است</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">مرتبط سازی اشکال‌زدایی بی‌سیم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">گزینه های اعلان</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">رمز مرتبط کردن اشتباه است.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">نمایش گذرواژه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">به برنامه اجازه دهید از Shizuku استفاده کند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029f">@string/APKTOOL_DUMMYVAL_0x7f1002a1</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a0">Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">دسترسی Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">اجازه &lt;b>%1$s&lt;/b> برای %2$s؟</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">با %1$s، در هر برنامه پایانه‌ای، می‌توانید به پوسته‌ای که Shizuku اجرا می‌کند متصل شوید و با آن تعامل داشته باشید. &lt;p>درباره استفاده دقیق %1$s، برای مشاهده سند ضربه بزنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">انتخاب شد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">طرح زمینه شب سیاه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">اگر حالت شب فعال است از طرح زمینه سیاه خالص استفاده کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">زبان</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">شروع هنگام راه‌اندازی دستگاه (دسترسی ریشه)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">برای دستگاه های روت شده، Shizuku می تواند به طور خودکار در هنگام راه‌اندازی دستگاه شروع شود</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">شروع به کار</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">از رنگ طرح زمینه دستگاه استفاده کنید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">ظاهر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">برگ کناری</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">هشدار</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">نمی‌توان خدمات را راه‌اندازی کرد زیرا مجوز ریشه داده نشده است یا این دستگاه روت نشده است.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">شروع کننده</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fa">در حال راه‌اندازی پوسته ریشه…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">خالی</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">خاموش</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">روشن</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s، %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">کلید</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">برگه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d درصد.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">صادرات پرونده ها</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">ابتدا پرونده ها را به هر جایی که می خواهید صادر کنید. دو پرونده %1$s و %2$s پیدا خواهید کرد.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"اگر پرونده هایی با همین نام در پوشه انتخاب شده وجود داشته باشد، حذف خواهند شد.
+
+تابع صادرات از SAF (چارچوب دسترسی ذخیره سازی) استفاده می کند. گزارش شده است که MIUI عملکردهای SAF را خراب می کند. اگر از MIUI استفاده می کنید، ممکن است مجبور شوید پرونده را از apk شیزوکو استخراج کنید یا از GitHub بارگیری کنید."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">سپس، از هر ویرایشگر متنی برای باز کردن و ویرایش %1$s استفاده کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">برای مثال، اگر می‌خواهید از Shizuku در %1$s استفاده کنید، باید %2$s را با %3$s جایگزین کنید (%4$s نام بسته %1$s است).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">در نهایت، پرونده ها را به جایی منتقل کنید که برنامه پایانه شما می تواند به آن دسترسی داشته باشد، می توانید از %1$s برای اجرای دستورات از طریق Shizuku استفاده کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">چند نکته: به %1$s اجازه اجرا بدهید و آن را به %2$s اضافه کنید، می‌توانید مستقیماً از %1$s استفاده کنید.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s
+در بریده‌دان رونوشت شده است."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">&lt;b>%s&lt;/b> در بریده‌دان رونوشت شده است.</string>
+</resources>

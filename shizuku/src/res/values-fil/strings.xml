@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Tungkol</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Ihinto ang Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Hindi makagawa ng susi para sa wireless na pag-debug. 
+Maaaring sira ang mekanismo ng KeyStore ng device na ito."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Sundin muna ang mga hakbang sa pagpapares.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Pumunta muna sa split-screen (multi-window) mode.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Kailangan ng sistemang laging makita ang diyalogo ng pagpapares, kaya split-screen mode lang ang paraan para makita ang app na ito at ang diyalogo ng sistema nang sabay.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Ilagay ang code sa notipikasyon para makumpleto ang pagpapares.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Bumalik sa Shizuku at simulan ang Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Tandaan, ang kaliwang bahagi ng \"Wireless na pag-debug\" ay napipindot, nagbubukas ito ng bagong pahina. Mali kung pipindutin mo lang ang switch sa kanan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">Maaaring kailangan ng mga gumagamit ng MIUI na gawing \"Android\" ang estilo ng notipikasyon sa \"Notification\" - \"Notification shade\" sa system settings.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">Kung hindi mo ito gagawin, maaaring hindi mo mailalagay ang code ng pagpapares sa notipikasyon.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Kailangang ma-access ng Shizuku ang lokal na network. Kinokontrol ito ng pahintulot sa network.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Sa ilang sistema (tulad ng MIUI), hindi maa-access ng mga app ang network kapag hindi sila nakikita, kahit gumagamit ang app ng pangkaraniwang foreground na serbisyo. Patayin ang pag-optimize ng baterya para sa Shizuku sa mga sistemang iyon.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Tutulungan ka ng isang notipikasyon mula sa Shizuku na tapusin ang pagpapares.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">Kailangan mong makisalamuha sa isang notipikasyon mula sa Shizuku para makumpleto ang proseso sa pagpapares. Mangyaring payagan ang Shizuku na magpadala ng mga notipikasyon.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Pumunta sa \"Mga opsyon ng developer\" - \"Wireless na pag-debug\". Pindutin ang \"Pinapares ang device gamit ang code ng pagpapares\", may anim-na-numerong code kang makikita.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Ipares ang Shizuku sa device mo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Posibleng nilimitahan ng gumawa ng device mo ang kakayahan ng adb.&lt;p>Maaaring may solusyon para sa sistema mo sa &lt;b>&lt;a href=\"%1$s\">dokumentong ito&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Limitado ang pahintulot ng adb</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* kailangang patakbuhin ang Shizuku gamit ang root</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Hindi makakonekta sa serbisyo ng wireless na pag-debug.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Mga opsyon ng developer</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Hinahanap ang serbisyo ng wireless na pag-debug</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Buksan ang \"Wireless na pag-debug\" sa \"Mga opsyon ng developer\". Awtomatikong namamatay ang \"Wireless na pag-debug\" kapag may nagbago sa network. 
+ 
+Tandaan, huwag patayin ang \"Mga opsyon ng developer\" o \"Pag-debug ng USB\", mahihinto ang Shizuku."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Mangyaring patayin at buksan ulit ang \"Wireless na pag-debug\" kung sige lang ito sa paghahanap.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Ang port ay isang integer mula 1 hanggang 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Hinahanap ang serbisyo ng pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Mangyaring simulan ang pagpapares, pumunta sa: \"Mga opsyon ng developer\" - \"Wireless na pag-debug\" - \"Pinapares ang device gamit ang code ng pagpapares\". 
+ 
+Mailalagay mo ang code ng pagpapares pagkatapos magsimula ang proseso ng pagpapares."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Code ng pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Makipagpares sa device</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Hindi mabuksan ang browser</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Inihinto na ang suporta sa makalumang Shizuku (API v10-). Hindi na rin gagana ang makalumang Shizuku sa mga mas bagong bersyon ng Android.&lt;p>Mangyaring ipaalam sa may-akda ng &lt;b>%1$s&lt;/b> na kailangan na nitong mag-update.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">Hindi sinusuportahan ng %1$s ang makabagong Shizuku (API v11+)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Buksan ang Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">Suportado ng &lt;b>%1$s&lt;/b> ang makabagong Shizuku, pero humihiling ito nang makalumang Shizuku. Pakitingnan sa Shizuku app kung tumatakbo ba nang maayos ang Shizuku dahil baka ito ay dahil nagkakaproblema ang Shizuku.&lt;p>Hindi na suportado ang makalumang Shizuku simula Marso 2019.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">Humihiling ng makalumang Shizuku ang %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Ihihinto ang serbisyo ng Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Hindi nakabukas ang wireless na pag-debug. 
+Tandaan, kailangang kumonekta sa kompyuter para mabuksan ang wireless na pag-debug sa Android 10 pababa."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Laging payagan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Tanggihan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Tingnan ang command</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Sumangguni sa gabay</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Kailangan mong gumamit ng adb para masimulan ang Shizuku kung walang root ang device mo (kailangang kumonekta sa kompyuter). Dapat ulitin ito tuwing nare-restart ang device mo. Mangyaring <b><a href="%1$s">sumangguni sa gabay</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Ipadala</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopyahin</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* May iba pang mga dapat ikonsidera, siguraduhin munang nabasa mo na ang gabay.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Pinaghigpitan ng gumawa ng device mo ang kakayahan ng adb, kaya hindi gagana nang maayos ang mga app na gumagamit ng Shizuku. 
+ 
+Kadalasan, pwedeng matanggal ang mga paghihigpit na ito sa pamamagitan ng ilang mga pagbabago sa \"Mga opsyon ng developer\". Mangyaring sumangguni sa gabay para sa higit pang detalye kung paano ito gagawin. 
+ 
+Maaaring kailanganin mong isara at buksan ulit ang Shizuku para umepekto ang opersayon."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">May mga karagdagang hakbang kang dapat gawin</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Magsimula sa pamamagitan ng pagkonekta sa kompyuter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Lalabas dito ang mga app na hiniling o idineklara ang Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Pamamahala sa aplikasyon</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Pindutin para pamahalaan ang mga awtorisadong app</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Simulan muli</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Simulan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Simulan (para sa mga device na may root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">Tumatakbo ang %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">Hindi tumatakbo ang %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Bersyon %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Magpatakbo ng mga utos papuntang Shizuku gamit ang terminal app mo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Gamitin ang Shizuku sa mga terminal app</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Pwede mong buksan ang Wireless na pag-debug at simulan ang Shizuku direkta sa iyong device nang hindi kumokonekta sa kompyuter sa Android 11 pataas.&lt;p>Mangyaring sumangguni muna sa gabay.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Kailangang kumonekta sa kompyuter para mabuksan ang Wireless na pag-debug sa Android 10 pababa.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Simulan gamit ang Wireless na pag-debug</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Nagkaproblema sa pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Ilagay ang code ng pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Subukan ulit</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Naghahanap ng serbisyo sa pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Nakahanap ng serbisyo sa pagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Ihinto ang paghahanap</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Masisimulan mo na ngayon ang serbisyo ng Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Matagumpay na nakapagpares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Kasalukuyang nagpapares</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Pagpapares ng wireless na pag-debug</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Mga opsyon sa notipikasyon</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Mali ang code ng pagpapares.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Payagan ang app na gamitin ang Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">ma-access ang Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Payagan ang <b>%1$s</b> na %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">Gamit ang %1$s, makakakonekta ka sa shell ng Shizuku gamit ang anumang terminal app. &lt;p>Pindutin para makita ang detalyadong impormasyon tungkol sa %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Itim na panggabing tema</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Gamitin ang purong itim na tema kung nakabukas ang panggabing mode</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Wika</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Buksan pagka-boot (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Pwede itakdang tumakbo agad pagka-boot ang Shizuku sa mga naka-root na device</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Pagbukas</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Gamitin ang kulay ng tema ng sistema</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Hitsura</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Hindi masimulan ang serbisyo sapagkat walang pahintulot sa root o hindi na-root ang device na ito.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Panimula</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">I-export ang mga file</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Una, i-export ang mga file saan mo man gusto. May dalawa kang file na makikita, %1$s at %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Mabubura ang mga file na may parehong pangalan sa folder na pipiliin mo. 
+ 
+Ginagamit ang SAF (Storage Access Framework) para ma-export ang file. Naiulat na hindi gumagana nang maayos ang SAF sa MIUI. Kung nasa MIUI ka, baka kailangan mong i-extract ang file mula sa apk ng Shizuku o i-download ito mula sa GitHub."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Tapos, guamit ng anumang editor ng teksto para buksan at baguhin ang %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">Halimbawa, kung gusto mong gamitin ang Shizuku sa %1$s, dapat palitan mo ang %2$s ng %3$s (ang package name ng %1$s ay %4$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">At, ilipat ang mga file sa kung saan ito pwedeng ma-access ng terminal app mo, magagamit mo ang %1$s para magpaandar ng mga utos papuntang Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Tip: bigyan ng pahintulot na ma-execute ang %1$s at idagdag ito sa %2$s, pwede mong direktang magamit ang %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"Nakopya sa clipboard ang 
+%s"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">Nakopya ang <b>%s</b> sa clipboard.</string>
+</resources>

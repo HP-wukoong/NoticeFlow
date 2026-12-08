@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">前に戻る</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">完了</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">OFF</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">ON</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">Delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">Enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">Space</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">検索…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">検索キーワードを削除</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">検索</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">検索キーワードを送信</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">音声検索</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">折りたたむ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">このアプリについて</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Shizukuを停止する</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"ワイヤレスデバッグ用のキーを生成できません。 
+これは、お使いのデバイスのキーストアの仕組みが壊れているためと思われます。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">まずはペアリングの手順を行ってください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">ペアリング</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">最初に分割画面（マルチウィンドウ）モードに入ってください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">システムではペアリングダイアログが常に表示されている必要があり、このアプリとシステムダイアログを同時に表示させるには、分割画面を使用するしかありません。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">通知にコードを入力してペアリングします。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Shizukuに戻り、スタートします。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">なお、「ワイヤレスデバッグ」オプションの左側はクリック可能で、タップすると新しいページが表示されます。右側のスイッチだけをオンにするのは誤りです。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">MIUIユーザーはシステムの設定から「通知」→「通知のシェード」から通知スタイルを「Android」に変更する必要がある場合があります。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">場合によっては、通知からペアリングコードを入力できないことがあります。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizukuはローカルネットワークにアクセスする必要があります。ネットワーク権限で管理されています。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">一部のシステム（MIUIなど）では、アプリが標準でフォアグラウンドサービスを使用していても、アプリが表示されていないときはネットワークにアクセスすることを許可しないようになっています。そのようなシステムでは、Shizukuのバッテリー最適化機能を無効にしてください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Shizukuからの通知でペアリングが完了します。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">ペアリング手順はShizukuからの通知を操作する必要があります。Shizukuからの通知を許可してください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">「開発者向けオプション」>「ワイヤレスデバック」を選択し、「ペア設定コードによるデバイスのペア設定」をタップすると、6桁のコードが表示されます。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">お使いのデバイスとShizukuをペアリングする</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">端末の製造元がadbの権限を制限している可能性が高いです。&lt;p> &lt;b>&lt;a href=\"%1$s\">このドキュメント&lt;/a>&lt;/b>の中に、あなたのシステムに合った解決策があるかもしれません。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">adbの権限が制限されています</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* root権限でShizukuを実行する必要があります</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">自動入力</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">ボトムシートを閉じる</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">ボトムシートを開く</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">下半分を展開</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">ドラッグ ハンドルをダブルタップしました</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">ドラッグ ハンドル</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">ワイヤレスデバッグサービスに接続することができません。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">入力済み文字数: %1$d/%2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">文字数制限を超えています（%1$d/%2$d 文字）</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">テキストを消去</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100135">暗いテーマ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">入力値が無効です</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">ポップアップウィンドウ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">開発者向けオプション</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">ワイヤレスデバッグサービスの検索</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"「開発者向けオプション」で「ワイヤレスデバッグ」を有効にしてください。ネットワークが変更されると、「ワイヤレスデバッグ」は自動的に無効になります。 
+ 
+注意:「開発者向けオプション」や「USBデバッグ」を無効にしないでください。無効にすると、Shizukuが停止してしまいます。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">検索され続ける場合は、「ワイヤレスデバッグ」の無効化と有効化をしてみてください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">ポートは1から65535までの整数です。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">ペアリングサービスの検索</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"以下の手順でペアリングを開始してください。「開発者向けオプション」＞「ワイヤレスデバッグ」＞「ペア設定コードによるデバイスのペアの設定」を選択します。 
+ 
+ペアリング処理が開始されると、ペアリングコードの入力が可能になります。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">ペアリングコード</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">デバイスとのペアリング</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">ポート</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">ブラウザが起動することができません</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">古いバージョンのShizukuは2019年3月より非推奨となりました。また、古いバージョンのShizukuは新しいAndroidシステムでは動作しません。&lt;p>&lt;b>%1$s&lt;/b>の開発者にアップデートを依頼してください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s は最新の Shizuku をサポートしていません</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Shizukuを開く</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b>は最新のShizukuをサポートしていますが、古いバージョンのShizukuを要求しています。これは、Shizukuが実行されていない可能性があります。Shizukuアプリで確認してください。&lt;p>古いバージョンのShizukuは2019年3月から非推奨となっています。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s は古いバージョンのShizukuを要求しています</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Shizukuのサービスを停止します。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"ワイヤレスデバッグが有効になっていません。 
+なお、Android 11以前のバージョンでは、ワイヤレスデバッグを有効化するためには、コンピューターの接続が必要です。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">エラー: 無効</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">エラー</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">プルダウン メニューを表示</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">常に許可</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">許可しない</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">コマンドを表示する</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">ヘルプ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">root権限を持たないデバイスの場合、adbを使ってShizukuを起動する必要があります（コンピュータへの接続が必要）。この作業は、端末を再起動するたびに繰り返す必要があります。<b><a href="%1$s">詳しくはヘルプをお読みください</a></b>。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">送信</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">コピー</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* 他にもいくつか注意点がありますので、まずはヘルプを読んで確認してください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"お使いの端末製造元は adb 権限を制限しており､ Shizuku を使用するアプリは正しく動作しません。 
+ 
+通常､ この制限は「開発者向けオプション」のいくつかの項目を調整することで解除できます。これを行う方法の詳細については､ ヘルプをお読みください。 
+ 
+操作を有効にするために､ Shizukuを再起動する必要がある場合があります。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">もう一段階行う必要がある</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">コンピュータに接続して開始する</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Shizukuを権限をリクエストしたアプリはここに表示されます。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">アプリケーション管理</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">タップで許可されたアプリを管理</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">再起動</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">開始</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">開始(Root化された端末の場合のみ)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s は実行中</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s は停止中</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Version %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Shizukuを介して、好きなターミナルアプリでコマンドを実行する</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">ターミナルアプリで「Shizuku」を利用する</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Android 11以上ではワイヤレスデバッグを有効にして、コンピュータに接続することなくデバイスから直接Shizukuを起動できます。&lt;p>詳しくはガイドをご覧ください。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Android 11以前では、ワイヤレスデバッグを有効にするためにパソコンとの接続が必要です。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">ワイヤレスデバッグで開始</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">ダイアログ アイコン</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">処理しています</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">一部 ON</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">タブ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">午前または午後を選択</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">オン</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">一部オン</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">オフ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">%1$s を削除します</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">翌月に変更</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">前月に変更</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">キャンセル</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">OK</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">現在の年（%1$d）に移動</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">%1$d 年に移動</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">保存</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">カレンダー入力モードに切り替え</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">タップするとカレンダー表示に切り替わります</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">テキスト入力モードに切り替え</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">タップすると年表示に切り替わります</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">未選択</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">未設定</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">ペアリングに失敗しました</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">ペアリングコードを入力</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">再試行</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">ペアリングサービスを探しています</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">ペアリングサービスを見つけました</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">探すことを停止しています</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Shizukuサービスをスタートさせられます。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">ペアリングしました</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">ペアリング中</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">ワイヤレスデバックペアリング</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">通知オプション</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">ペアリングコードが間違っています。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">パスワードを表示</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">アプリでShizukuの使用を許可します。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">Shizukuにアクセスする</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">&lt;b>%1$s&lt;/b> に「%2$s」を許可しますか？</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">%1$sを使えば、任意のターミナルアプリで、Shizukuが実行するシェルに接続し、対話することができます。&lt;p>詳しい使い方については、%1$sをタップするとドキュメントが表示されます。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">選択済み</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Black night テーマ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">ナイトモードが有効な場合、黒色のテーマを使用します</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">言語</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">起動時にスタート（要root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">root化された端末では、起動時に自動的にShizukuを起動できます</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">スタートアップ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">システムテーマカラー</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">外観</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">サイドシート</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">アラート</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">root権限が付与されていないか、端末がroot化されていないため、サービスを開始できません。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">起動</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">なし</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">OFF</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">ON</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s、%2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">切り替える</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">タブ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$dパーセント。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">ファイルのエクスポート</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">まず、ファイルを任意の場所にエクスポートします。%1$sと%2$sの2つのファイルがあります。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"選択したフォルダー内に同名のファイルがある場合は、そのファイルは削除されます。 
+ 
+エクスポート機能には、SAF（Storage Access Framework）が使用されています。MIUIではSAFの機能が壊れることが報告されています。MIUIをお使いの方は、Shizukuのapkからファイルを抽出するか、GitHubからダウンロードする必要があるかもしれません。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">その後、任意のテキストエディタで%1$sを開いて編集します。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">例えば、%1$sでShizukuを使いたい場合は、%2$sを%3$sに置き換えてください（%4$sは%1$sのパッケージ名です）。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">最後に、ファイルをターミナルアプリがアクセスできる場所に移動させると、%1$sを使ってShizukuでコマンドを実行できるようになります。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">ヒント: %1$s に実行権限を与え、それを %2$s に追加すると、%1$s を直接使用できるようになります。</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+はクリップボードにコピーされました。"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">&lt;b>%s&lt;/b> はクリップボードにコピーされました。</string>
+</resources>

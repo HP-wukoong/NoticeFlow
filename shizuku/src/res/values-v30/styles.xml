@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f110019" parent="@style/APKTOOL_DUMMYVAL_0x7f1100cc" />
+    <style name="APKTOOL_DUMMYVAL_0x7f11001a" parent="@style/APKTOOL_DUMMYVAL_0x7f1100cd" />
+    <style name="APKTOOL_DUMMYVAL_0x7f1100cc" parent="@style/APKTOOL_DUMMYVAL_0x7f1100ca">
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f1100cd" parent="@style/APKTOOL_DUMMYVAL_0x7f1100cb">
+        <item name="android:enforceStatusBarContrast">false</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+</resources>

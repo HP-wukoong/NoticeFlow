@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Acerca de</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Ingrese primero al modo de pantalla dividida (ventanas múltiples).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">El sistema requiere que el cuadro de diálogo de emparejamiento esté siempre visible, el uso del modo de pantalla dividida es la única forma de permitir que esta aplicación y el cuadro de diálogo del sistema estén visibles al mismo tiempo.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Opciones de desarrollador</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Buscando servicio de depuración inalámbrica</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">El puerto es un número entero comprendido entre 1 y 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Puerto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Abrir Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Ver comando</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Ver ayuda</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Para dispositivos sin root, usted necesita ADB para ejecutar Shizuku (requiere una conexión a un ordenador). Este proceso se debe repetir cada vez que el dispositivo sea reiniciando. &lt;b>&lt;a href=\"%1$s\">obtener más ayuda&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Enviar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Copiar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Esto tiene otras consideraciones, por favor confirme que ha leído la información de ayuda primero.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Empiece por conectarse a su computador</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s está activo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s no está activo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Versión %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Iniciar desde depuración inalámbrica</string>
+</resources>

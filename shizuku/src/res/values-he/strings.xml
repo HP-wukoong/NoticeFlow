@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">הצג פקודה</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">קראו את דפי העזרה</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">"עבור מכשירים ללא גישת שורש, עליך להשתמש ב-adb כדי להתחיל את Shizuku (נדרש חיבור למחשב).  עליך לחזור על תהליך זה בכל פעם שמכשירך יופעל מחדש. בבקשה "<b> <a href="%1$s">קראו את דפי העזרה</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">שלח</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">העתק</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* יש עדין שיקולים אחרים, בבקשה תאשר שקראת את העזרה לפני.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">התחל באמצעות חיבור למחשב</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s פועל</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s לא רץ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">גירסה %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">באנדרואיד 11 ומעלה, אתם יכולים להפעיל ניפוי באגים אלחוטי ולהתחיל את Shizuku ישירות מהמכשיר שלכם, ללא חיבור למחשב. קודם כל, הביטו בבקשה במדריך.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">התחל עם ניפוי באגים אלחוטי</string>
+</resources>

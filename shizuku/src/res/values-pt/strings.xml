@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Navegar para cima</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Concluído</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">DESATIVADO</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">ATIVADO</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">espaço</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Pesquisar…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Limpar consulta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Pesquisar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Enviar consulta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Pesquisa por voz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Recolher</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Sobre</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Parar Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Não é possível gerar a chave para depuração sem fio. 
+Isso pode ser porque o mecanismo KeyStore deste dispositivo está quebrado."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Por favor, passe primeiro pela etapa de emparelhamento.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Emparelhamento</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Por favor, entre primeiro no modo de tela dividida (várias janelas).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">O sistema requer a caixa de diálogo de emparelhamento sempre visível, usando o modo de tela dividida é a única maneira de deixar este aplicativo e a caixa de diálogo do sistema visíveis ao mesmo tempo.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Digite o código na notificação para concluir o emparelhamento.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Volte ao Shizuku e inicie o Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Observe que a parte esquerda da opção \"Depuração sem fio\" é clicável, tocar nela abrirá uma nova página. Apenas ligar o interruptor à direita está incorreto.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">Os usuários do MIUI podem precisar mudar o estilo de notificação para \"Android\" de \"Notificação\" - \"Sombra de notificação\" nas configurações do sistema.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">Caso contrário, talvez você não consiga inserir o código de pareamento da notificação.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku precisa acessar a rede local. É controlado pela permissão de rede.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Alguns sistemas (como o MIUI) não permitem que aplicativos acessem a rede quando não estiverem visíveis, mesmo que o aplicativo use o serviço em primeiro plano como padrão. Desative os recursos de otimização de bateria para Shizuku sistemas.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Uma notificação de Shizuku ajudará você a concluir o emparelhamento.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">O processo de emparelhamento precisa que você interaja com uma notificação de Shizuku. Por favor, permita que Shizuku mostre notificações.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Digite \"Opções do desenvolvedor\" - \"Depuração sem fio\". Toque em \"Emparelhar dispositivo com código de emparelhamento\", você verá um código de seis dígitos.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Emparelhe Shizuku com seu dispositivo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">É altamente possível que o fabricante do seu dispositivo limite a permissão do adb.&lt;p>Pode haver uma solução para o seu sistema &lt;b>&lt;a href=\"%1$s\">neste documento&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">A permissão do adb é limitada</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* requer que o Shizuku seja executado com root</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Preenchimento automático</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Não é possível conectar ao serviço de depuração sem fio.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Entrada inválida</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Janela pop-up</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Opções do desenvolvedor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Procurando serviço de depuração sem fio</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Ative \"Depuração sem fio\" em \"Opções do desenvolvedor\". A \"depuração sem fio\" é desabilitada automaticamente quando a rede muda. 
+ 
+Observe que não desative \"Opções do desenvolvedor\" ou \"Depuração USB\" ou Shizuku será parado."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Por favor, tente desabilitar e habilitar \"Depuração sem fio\" se continuar procurando.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Porta é um número inteiro que varia de 1 a 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Procurando serviço de pareamento</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Inicie o emparelhamento seguindo as seguintes etapas: \"Opções do desenvolvedor\" - \"Depuração sem fio\" - \"Emparelhando o dispositivo usando o código de emparelhamento\". 
+ 
+Após o início do processo de emparelhamento, você poderá inserir o código de emparelhamento."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Código de pareamento</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Emparelhar com dispositivo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Porta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Não é possível iniciar o navegador</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">O Shizuku legado está obsoleto desde março de 2019. Além disso, o Shizuku legado não funciona em sistemas Android mais recentes.&lt;p>Peça ao desenvolvedor de &lt;b>%1$s&lt;/b> para atualizar.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s não é compatível com Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Abrir Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> tem suporte moderno para Shizuku, mas está solicitando Shizuku legado. Isso pode acontecer porque o Shizuku não está em execução. Verifique no aplicativo Shizuku.&lt;p>O uso do Shizuku legado foi suspenso desde março de 2019.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s está solicitando Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">O serviço de Shizuku será interrompido.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"A depuração sem fio não está habilitada. 
+Observe que, antes do Android 11, para habilitar a depuração sem fio, a conexão com o computador é obrigatória."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Permitir o tempo todo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Negar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Ver o comando</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Leia a ajuda</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Para dispositivos sem root, você precisa usar o adb para iniciar o Shizuku (requer conexão com o computador). Esse processo precisa ser repetido toda vez que o dispositivo for reiniciado. Por favor, <b><a href="%1$s">leia o Ajuda</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Mandar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Copiar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Existem algumas outras considerações, por favor confirme que você leu a ajuda primeiro.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"O fabricante do dispositivo restringiu as permissões adb e os aplicativos que usam Shizuku não funcionarão corretamente. 
+ 
+Normalmente, essa limitação pode ser contornada habilitando algumas opções em \"Opções do desenvolvedor\". Leia a ajuda para obter detalhes sobre como fazer isso. 
+ 
+Pode ser necessário reiniciar o Shizuku para que a operação entre em vigor."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Você precisa dar um passo extra</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Comece conectando-se a um computador</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Os aplicativos que solicitaram ou declararem Shizuku serão exibidos aqui.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Gerenciamento de aplicativos</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Toque para gerenciar aplicativos autorizados</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Reiniciar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Iniciar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Iniciar (para dispositivos com root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s está em execução</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s não está em execução</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Versão %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Execute comandos através do Shizuku em aplicativos de terminal que você queira</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Use Shizuku em aplicativos de terminal</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">No Android 11 ou superior, você pode ativar a depuração sem fio e iniciar o Shizuku diretamente do seu dispositivo, sem conectar a um computador.&lt;p>Veja o guia passo a passo primeiro.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Antes do Android 11, é necessário conectar-se a um computador para ativar a depuração sem fio.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Iniciar via depuração sem fio</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">Em andamento</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Parcialmente selecionada</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Não selecionado</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Não definido</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Pareamento falhou</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Digite o código de pareamento</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Repetir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Procurando serviço de pareamento</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Serviço de emparelhamento encontrado</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Parar pesquisa</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Você pode iniciar o serviço Shizuku agora.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Pareamento bem sucedido</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Emparelhamento em progresso</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Emparelhamento de depuração sem fio</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Opções de notificação</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">O código de emparelhamento está errado.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Permita que o aplicativo use o Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">Acessar Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Permitir <b>%1$s</b> a %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">Com %1$s, em qualquer aplicativo de terminal, você pode se conectar e interagir com o shell executado pelo Shizuku. &lt;p>Sobre o uso detalhado %1$s, toque para visualizar o documento.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Selecionado</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Tema escuro</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Use o tema preto puro se o modo noturno estiver ativado</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Idioma</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Iniciar na inicialização (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Para dispositivos com root, o Shizuku pode iniciar automaticamente na inicialização</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Comece</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Use o tema do sistema</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Aparência</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Alerta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Não é possível iniciar o serviço porque a permissão de root não foi concedida ou este dispositivo não está enraizado.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Iniciante</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Vazio</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Desativado</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Ativado</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Chave</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Guia</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d%%</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Exportar arquivos</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Primeiro, exporte os arquivos para onde quiser. Você encontrará dois arquivos, %1$s e %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Se houver arquivos com o mesmo nome na pasta selecionada, eles serão excluídos. 
+ 
+A função de exportação usa SAF (Storage Access Framework). É relatado que o MIUI quebra as funções do SAF. Se você estiver usando o MIUI, talvez seja necessário extrair o arquivo do Shizuku em apk para download no Github."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Em seguida, use qualquer editor de texto para abrir e editar %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">Por exemplo, se você quiser usar Shizuku em %1$s, você deve substituir %2$s por %3$s (%4$s é o nome do pacote de %1$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">Finalmente, mova os arquivos para algum lugar onde seu aplicativo de terminal possa acessar, você poderá usar %1$s para executar comandos através do Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Algumas dicas: conceda permissão de execução para %1$s e adicione-a a %2$s, você poderá usar %1$s diretamente.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+foi copiado para a área de transferência."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c"><b>%s</b> foi copiado para a área de transferência.</string>
+</resources>

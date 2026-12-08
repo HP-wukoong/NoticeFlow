@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider android:description="@string/APKTOOL_DUMMYVAL_0x7f10032f" android:minWidth="110.0dip" android:minHeight="110.0dip" android:updatePeriodMillis="1800000" android:initialLayout="@layout/APKTOOL_DUMMYVAL_0x7f0c008d" android:configure="moe.shizuku.manager.widget.WidgetConfigActivity" android:resizeMode="horizontal|vertical" android:minResizeWidth="110.0dip" android:minResizeHeight="110.0dip" android:widgetCategory="home_screen" android:widgetFeatures="reconfigurable" android:previewLayout="@layout/APKTOOL_DUMMYVAL_0x7f0c008d" android:targetCellWidth="4" android:targetCellHeight="2"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

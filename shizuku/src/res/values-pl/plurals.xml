@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f0f0000">
+        <item quantity="other">Aktualizowano aplikacje: %d</item>
+        <item quantity="one">Autoryzowano aplikację %d</item>
+        <item quantity="few">Autoryzowano aplikacje: %d</item>
+        <item quantity="many">Aktualizowano aplikacje: %d</item>
+    </plurals>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f110053" parent="@style/APKTOOL_DUMMYVAL_0x7f1100c1" />
+    <style name="APKTOOL_DUMMYVAL_0x7f11005a" parent="@style/APKTOOL_DUMMYVAL_0x7f1100c2" />
+    <style name="APKTOOL_DUMMYVAL_0x7f11010e" parent="@style/APKTOOL_DUMMYVAL_0x7f1100c3" />
+    <style name="APKTOOL_DUMMYVAL_0x7f110390" parent="@android:style/Widget">
+        <item name="android:background">?APKTOOL_DUMMYVAL_0x7f040112</item>
+        <item name="android:stateListAnimator">@animator/APKTOOL_DUMMYVAL_0x7f020000</item>
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f1100c1" parent="@style/APKTOOL_DUMMYVAL_0x7f1100bb">
+        <item name="APKTOOL_DUMMYVAL_0x7f0400f8">?android:colorError</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f1100c2" parent="@style/APKTOOL_DUMMYVAL_0x7f1100bc">
+        <item name="APKTOOL_DUMMYVAL_0x7f0400f8">?android:colorError</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f1100c3" parent="@style/APKTOOL_DUMMYVAL_0x7f1100d5">
+        <item name="android:touchscreenBlocksFocus">true</item>
+        <item name="android:keyboardNavigationCluster">true</item>
+    </style>
+</resources>

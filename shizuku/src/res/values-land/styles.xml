@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f110398" parent="@style/APKTOOL_DUMMYVAL_0x7f110110">
+        <item name="APKTOOL_DUMMYVAL_0x7f04049e">APKTOOL_DUMMYVAL_0x7f090065</item>
+        <item name="APKTOOL_DUMMYVAL_0x7f0404ab">APKTOOL_DUMMYVAL_0x7f0900bc</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f110491" parent="@style/APKTOOL_DUMMYVAL_0x7f110389">
+        <item name="android:textAppearance">?APKTOOL_DUMMYVAL_0x7f0404ce</item>
+        <item name="android:textColor">?APKTOOL_DUMMYVAL_0x7f040100</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:layout_gravity">start|center|top</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">@integer/APKTOOL_DUMMYVAL_0x7f0a0034</item>
+    </style>
+    <style name="APKTOOL_DUMMYVAL_0x7f110494" parent="@style/APKTOOL_DUMMYVAL_0x7f110128">
+        <item name="android:layout_gravity">start|bottom|center</item>
+    </style>
+</resources>

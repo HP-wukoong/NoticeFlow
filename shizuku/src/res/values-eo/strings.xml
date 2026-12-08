@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Programistaj opcioj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Vidi komandon</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Legi helpon</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Sendi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopii</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Konektu al komputilo por komenci</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Komenci</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s estas funkcianta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s ne estas funkcianta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Versio %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Nigra nokta etoso</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Lingvo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Aspekto</string>
+</resources>

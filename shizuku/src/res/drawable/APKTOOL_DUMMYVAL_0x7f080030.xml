@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:id="@id/APKTOOL_DUMMYVAL_0x7f09006d" android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080084" />
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0901e8" android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080086" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080087" android:toId="@id/APKTOOL_DUMMYVAL_0x7f09006d" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f0901e8" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080085" android:toId="@id/APKTOOL_DUMMYVAL_0x7f0901e8" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f09006d" />
+</animated-selector>

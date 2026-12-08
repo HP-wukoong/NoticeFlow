@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">위로 이동</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">완료</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">사용 중지</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">사용</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">Delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">Enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">스페이스바</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">검색...</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">검색어 삭제</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">검색</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">검색어 보내기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">음성 검색</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">접기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">정보</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Shizuku 중지</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"무선 디버깅을 위한 키를 생성할 수 없습니다. 
+기기의 KeyStore 메커니즘 손상이 원인일 수 있습니다."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">페어링 단계를 먼저 진행하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">페어링</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">먼저 화면 분할 (멀티 윈도우) 모드로 진입하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">시스템에서 페어링 대화 상자를 항상 표시하도록 해야합니다. 화면 분할을 사용하는 것이 앱과 시스템 대화 상자를 동시에 표시할 수 있는 유일한 방법입니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">알림에 코드를 입력하면 페어링이 완료됩니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Shizuku로 돌아가서 Shizuku를 시작하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">\"무선 디버깅\" 옵션의 왼쪽 부분을 클릭할 수 있으며, 탭하면 새 페이지가 열립니다. 오른쪽의 스위치를 켜는 것만으로는 올바르지 않습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">MIUI 사용자는 시스템 설정의 \"알림\" - \"알림 창\"에서 알림 스타일을 \"Android\"로 전환해야 합니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">그렇지 않으면 알림에서 페어링 코드를 입력하지 못할 수 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku는 로컬 네트워크에 액세스해야 합니다. 네트워크 권한에 의해 제어됩니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">일부 시스템(예: MIUI)은 앱이 포그라운드 서비스를 표준으로 사용하더라도 앱이 보이지 않을 때 네트워크에 액세스하는 것을 허용하지 않습니다. 이러한 시스템에서 Shizuku의 배터리 최적화 기능을 비활성화하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Shizuku의 알림이 페어링을 완료하는 데 도움이 될 수도 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">페어링 프로세스에서는 Shizuku의 알림과 상호 작용해야 합니다. Shizuku가 알림을 게시하도록 허용하십시오.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">\"개발자 옵션\" - \"무선 디버깅\"을 선택합니다. \"페어링 코드로 장치 페어링\"을 탭하면 6자리 코드가 표시됩니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">기기와 Shizuku 페어링</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">기기 제조사에서 ADB의 권한을 제한하고 있을 가능성이 높습니다.&lt;p>&lt;b>&lt;a href=\"%1$s\">이 문서&lt;/a>&lt;/b>에 시스템에 대한 해결 방안이 있을 수 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">ADB의 권한이 제한됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* 루트 권한으로 실행된 Shizuku 필요</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">자동 완성</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">하단 시트 접기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">하단 시트 펼치기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">반만 펼치기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">두 번 탭한 드래그 핸들</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">드래그 핸들</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">무선 디버깅 서비스에 연결할 수 없습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">입력된 글자 %1$d/%2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">글자 수 제한이 초과되었습니다(%1$d/%2$d).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">텍스트 삭제</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100135">어두운 테마</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100139">항상 꺼짐</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013a">항상 켜짐</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">입력이 잘못됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">팝업 창</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">개발자 옵션</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">무선 디버깅 서비스 검색 중</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"\"개발자 옵션\"에서 \"무선 디버깅\"을 사용으로 설정하세요. \"무선 디버깅\"은 네트워크가 변경될 때 자동으로 사용 안 함으로 변경됩니다. 
+ 
+\"개발자 옵션\"이나 \"USB 디버깅\"을 사용 안 함으로 하면 Shizuku가 중지됩니다."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">\"무선 디버깅\"이 검색중으로 유지된다면 비활성화했다가 다시 활성화해 보세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">포트 번호는 1에서 65535 사이의 정수입니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">페어링 서비스 검색 중</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"\"개발자 옵션\" - \"무선 디버깅\" - \"페어링 코드로 기기 페어링\" 순으로 페어링을 시작해주세요. 
+ 
+페어링이 시작되면, 페어링 코드를 입력할 수 있습니다."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">페어링 코드</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">기기와 페어링</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">포트 번호</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">브라우저를 실행할 수 없음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">구형 Shizuku는 2019년 3월에 지원이 중단되었습니다. 또한, 구형 Shizuku는 새로운 안드로이드 시스템에서 동작하지 않습니다.&lt;p>&lt;b>%1$s&lt;/b> 개발자에게 업데이트를 문의하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s는 최신 Shizuku를 지원하지 않음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Shizuku 열기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b>가 최신 Shizuku를 지원하지만, 구형 Shizuku를 요청하고 있습니다. Shizuku가 실행 중이지 않아서 발생할 수 있으니 Shizuku 앱에서 확인하세요.&lt;p>구형 Shizuku는 2019년 3월 부터 지원이 중단되었습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s가 구형 Shizuku를 요청하고 있음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Shizuku 서비스가 중지됩니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"무선 디버깅을 사용하고 있지 않습니다. 
+안드로이드 11 이전은 무선 디버깅을 사용하기 위해서 컴퓨터 연결을 필수로 해야 합니다."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">오류: 잘못됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">오류</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">드롭다운 메뉴 표시</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016b">시스템 설정</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">항상 허용</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">거부</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">명령어 보기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">도움말 읽기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">루링 없이 Shizuku를 시작하기 위해 adb가 필요합니다. (컴퓨터 연결 필수) 이 작업은 다시 시작 시 마다 필요로 합니다. 자세한 정보는 <b><a href="%1$s">도움말</a></b>을 확인하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">보내기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">복사</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* 몇 가지 다른 참고 사항이 있으므로, 도움말을 먼저 확인하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"디바이스 제조업체에서 ADB 권한을 제한하여 Shizuku를 사용하는 앱이 제대로 작동하지 않습니다. 
+ 
+일반적으로 '개발자 옵션'에서 일부 옵션을 조정하여 이 제한을 해제할 수 있습니다. 자세한 방법은 도움말을 참조하세요. 
+ 
+작업을 적용하려면 Shizuku를 다시 시작해야 할 수도 있습니다."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">추가 단계를 진행해야 합니다</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">컴퓨터에 연결하여 시작</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Shizuku에 요청 또는 선언한 앱들이 여기에 표시됩니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">어플리케이션 관리</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">탭하여 인증된 앱 관리</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">재시작</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">시작</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">시작 (루팅된 기기용)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s가 실행 중입니다</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s가 실행 중이 아닙니다</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">%1$s, 버전 %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">좋아하는 터미널 앱에서 Shizuku를 통해 명령 실행</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">터미널에서 Shizuku 사용</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Android 11 또는 그 이상 버전에서는 컴퓨터에 연결하지 않아도 무선 디버깅을 활성화하하여 기기에서 직접 Shizuku를 시작할 수 있습니다.&lt;p>단계별 가이드를 먼저 확인하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Android 11 이전에서는 무선 디버깅을 활성화하기 위해 컴퓨터에 연결해야 합니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">무선 디버깅으로 시작</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">대화상자 아이콘</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">진행 중</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">일부 선택됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">탭</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">오전 또는 오후를 선택하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">오전</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">오후</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">선택됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">일부 선택됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">선택되지 않음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">%1$s 삭제</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">다음 달로 변경</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">이전 달로 변경</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">취소</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">확인</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">현재 연도(%1$d)로 이동</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">%1$d년으로 이동</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">저장</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">캘린더 입력 모드로 전환</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">탭하여 캘린더 뷰로 전환</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">텍스트 입력 모드로 전환</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">탭하여 연도 뷰로 전환</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">선택되지 않음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">설정되지 않음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">페어링 실패</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">페어링 코드 입력</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">재시도</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">페어링 서비스 검색중</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">페어링 서비스를 찾았습니다</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">검색 중지</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">지금 Shizuku 서비스를 시작할 수 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">페어링 성공</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">페어링 진행 중</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">무선 디버깅 페어링</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">알림 옵션</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">페어링 코드가 올바르지 않습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">비밀번호 표시</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">앱이 Shizuku를 사용하도록 허용합니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">Shizuku에 접근</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2"><b>%1$s</b>을(를) %2$s에 허용하시겠습니까?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">%1$s를 사용하면 모든 터미널 앱에서 Shizuku가 실행하는 셸에 연결하고 상호 작용할 수 있습니다. &lt;p>자세한 사용법 %1$s에 대해 문서를 보려면 탭하세요.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">선택됨</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">검은 테마</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">어두운 테마가 사용될 때 검은 테마를 사용</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">언어</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">부팅 시 시작 (루팅)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">루팅된 기기의 경우, Shizuku는 부팅 시 자동으로 시작할 수 있습니다</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">시작</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">시스템 테마 색상 사용</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">화면</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">사이드 시트</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">주의</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">루트 권한이 부여되지 않았거나 이 기기가 루팅되지 않아서 서비스를 시작할 수 없습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">실행기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">비어 있음</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">사용 안함</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">사용</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">스위치</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">탭</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d퍼센트</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">파일 내보내기</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">먼저 원하는 곳으로 파일을 내보냅니다. %1$s 및 %2$s의 두 파일을 찾을 수 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"선택한 폴더에 같은 이름의 파일이 있으면 삭제됩니다. 
+ 
+내보내기 기능은 SAF(Storage Access Framework)를 사용합니다. MIUI가 SAF의 기능을 중단시키는 것으로 보고되었습니다. MIUI를 사용하는 경우 Shizuku의 apk에서 파일을 추출하거나 GitHub에서 다운로드해야 할 수 있습니다."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">그런 다음 텍스트 편집기를 사용하여 %1$s을 열고 편집하십시오.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">예를 들어, %1$s에서 Shizuku를 사용하려면 %2$s를 %3$s로 바꿔야 합니다(%4$s는 %1$s의 패키지 이름입니다).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">마지막으로 터미널 앱이 액세스할 수 있는 위치로 파일을 이동하면 %1$s를 사용하여 Shizuku를 통해 명령을 실행할 수 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">몇 가지 팁: %1$s에 실행 권한을 부여하고 %2$s에 추가하면 %1$s를 직접 사용할 수 있습니다.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+클립보드로 복사됨."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">&lt;b>%s&lt;/b>가 클립보드로 복사되었습니다.</string>
+</resources>

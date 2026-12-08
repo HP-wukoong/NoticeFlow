@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f110059" parent="@style/APKTOOL_DUMMYVAL_0x7f110057" />
+    <style name="APKTOOL_DUMMYVAL_0x7f110060" parent="@style/APKTOOL_DUMMYVAL_0x7f11005e" />
+    <style name="APKTOOL_DUMMYVAL_0x7f110075" parent="@style/APKTOOL_DUMMYVAL_0x7f110073" />
+    <style name="APKTOOL_DUMMYVAL_0x7f11007f" parent="@style/APKTOOL_DUMMYVAL_0x7f11007d" />
+</resources>

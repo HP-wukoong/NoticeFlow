@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="APKTOOL_DUMMYVAL_0x7f110154" parent="@style/APKTOOL_DUMMYVAL_0x7f11015f" />
+    <style name="APKTOOL_DUMMYVAL_0x7f110155" parent="@style/APKTOOL_DUMMYVAL_0x7f110160" />
+    <style name="APKTOOL_DUMMYVAL_0x7f11015f" parent="@android:style/Theme.Material.NoActionBar" />
+    <style name="APKTOOL_DUMMYVAL_0x7f110160" parent="@android:style/Theme.Material.Light.NoActionBar" />
+</resources>

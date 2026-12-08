@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Przejdź wyżej</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Gotowe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">WYŁ.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">WŁ.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">Delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">Enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Funkcyjny+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">spacja</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Szukaj…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Wyczyść zapytanie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Szukaj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Wyślij zapytanie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Wyszukiwanie głosowe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Zwiń</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">O aplikacji</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Zatrzymaj Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Nie można wygenerować klucza debugowania bezprzewodowego. 
+Może to być spowodowane tym, że mechanizm KeyStore urządzenia jest zepsuty."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Najpierw przejdż przez krok parowania.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Parowanie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Proszę, uruchom najpierw tryb podzielonego ekranu.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">System wymaga ciągle otwartego okna parowania, używanie trybu podzielonego ekranu jest jedyną opcją aby korzystać z aplikacji i okna parowania w jednej chwili.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Wprowadź kod parowania w okienku powiadomienia aby ukończyć parowanie.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Wróć do aplikacji Shizuku i uruchom Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Należy pamiętać, że lewą część opcji „Debugowanie sieci bezprzewodowej” można kliknąć, dotknięcie jej spowoduje otwarcie nowej strony. Jedynie włączenie przełącznika po prawej stronie jest nieprawidłowe.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">Użytkownicy MIUI mogą potrzebować zmiany stylu powiadomień na \"Android\". Zmiana ta jest możliwa w menu ustawień systemu \"Powiadomienia\" - \"Styl powiadomień\".</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">W przeciwnym razie wprowadzenie kodu parowania z powiadomienia może nie być możliwe.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku potrzebuje dostęp do sieci lokalnej. Jest kontrolowany przez pozwolenie sieciowe.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Niektóre systemy (takie jak MIUI) nie zezwalają aplikacjom na dostęp do sieci, gdy nie są one widoczne, nawet jeśli aplikacja standardowo korzysta z usługi pierwszego planu. Proszę wyłączyć funkcje optymalizacji baterii dla Shizuku w takich systemach.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Powiadomienie od Shizuku pomoże w dokończeniu parowania.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">Proces parowania wymaga twojej interakcji z powiadomieniem od Shizuku. Zezwol Shizuku na wyświetlanie powiadomień.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Wejdź w menu \"Opcje programistyczne\" - \"Debugowanie bezprzewodowe\". Tapnij \"Sparuj urządzenie przy pomocy kodu parowania\" i zobaczysz 6-cio cyfrowy kod parowania.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Sparuj Shizuku ze swoim urządzeniem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Jest duże prawdopodobieństwo, że producent urządzenia ogranicza możliwości ADB.&lt;p>Może być rozwiązanie dla twojego systemu w &lt;b> &lt;a href=\"%1$s\">tym dokumencie&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Uprawnienia adb są ograniczone</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* wymaga by Shizuku działało z rootem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Autouzupełnianie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Zwiń planszę dolną</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Rozwiń planszę dolną</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Rozwiń do połowy</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Dwukrotnie kliknięto uchwyt do przeciągania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Uchwyt do przeciągania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Nie można połączyć usługi bezprzewodowego debugowania.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">%1$d z %2$d znaków</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Przekroczono limit znaków (%1$d z %2$d)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Wyczyść tekst</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Nieprawidłowe dane wejściowe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Wyskakujące okienko</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Opcje developerskie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Szukanie usługi bezprzewodowego debugowania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Proszę włączyć \"Debugowanie bezprzewodowe\" w \"Ustawieniach developerskich\". Debugowanie bezprzewodowe jest automatycznie wyłączane gdy przełączasz się między sieciami. 
+ 
+NIE wyłączaj \"Ustawień developerskich\" lub \" Debugowania USB\" ponieważ jest wymagane do prawidłowego działania Shizuku."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Proszę spróbować wyłączyć i włączyć ponownie \"Debugowanie bezprzewodowe\" jeśli nadal szuka.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Port to liczba całkowita z zakresu od 1 do 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Szukanie usługi parowania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Proszę rozpocznij parowanie podejmując następujące czynności: \"Opcje dla programistów\" - \"Bezprzewodowe debugowanie\" - \"Sparuj urządzenie używając kodu parowania\". 
+ 
+Po rozpoczęciu procesu parowania będziesz w stanie wpisać kod parowania."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Kod parowania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Sparuj z urządzeniem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Nie można uruchomić przeglądarki</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Stare Shizuku utraciło wsparcie w marcu 2019 roku. Oraz stare Shizuku nie działa na nowszych wersjach Androida.&lt;p>Poproś developera &lt;b>%1$s&lt;/b> o aktualizację.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s nie wspiera nowego Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Otwórz Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> ma wsparcie dla nowego Shizuku, ale żąda starego Shizuku. Może to być spowodowane tym, że Shizuku nie działa. Prosimy o sprawdzenie w aplikacji.&lt;p>Stare Shizuku nie jest wspierane od marca 2019.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s żąda starego Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Usługa Shizuku zostanie zatrzymana.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Debugowanie bezprzewodowe jest wyłączone. 
+Przed Android 11 żeby włączyć debugowanie bezprzewodowe musisz mieć polączenie z komputerem."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Błąd: nieprawidłowe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Błąd</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Pokaż menu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Zawsze zezwalaj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Odmów</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Zobacz komendę</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Przeczytaj pomoc</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Dla urządzeń bez roota musisz użyć adb aby uruchomić Shizuku (wymaga podłączenia do komputera). Ten proces musi być powtarzany za każdym razem kiedy urządzenie jest uruchamiane ponownie. <b><a href="%1$s">Przeczytaj o tym artykuł</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Wyślij</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopiuj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>*Jest jeszcze kilka innych kwestii. Potwierdź, że najpierw przeczytałeś pomoc.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Producent Twojego urządzenia ograniczył uprawnienia adb, a aplikacje korzystające z Shizuku nie będą działać poprawnie. 
+ 
+Zwykle to ograniczenie można znieść, dostosowując niektóre opcje w „Opcjach programisty”. Przeczytaj pomoc, aby dowiedzieć się, jak to zrobić. 
+ 
+Może być konieczne ponowne uruchomienie Shizuku, aby operacja zaczęła obowiązywać."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Musisz zrobić dodatkowy krok</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Uruchom poprzez podłączenie do komputera</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Tutaj pojawią się aplikacje, które zażądały lub zadeklarowały Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Zarządzanie aplikacjami</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Kliknij aby zarządzać autoryzowanymi aplikacjami</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Restart</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Start</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Start (dla urządzeń zrootowanych)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s działa</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s nie działa</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Wersja %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Uruchamiaj komendy przez Shizuku w aplikacjach terminala jakie lubisz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Używaj Shizuku w aplikacjach terminala</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Od systemu Android w wersji 11 możesz używać debugowania za pomocą sieci Wifi i za pomocą tego uruchamiać Shizuku bezpośrednio z urządzenia, bez potrzeby podłączania do komputera.&lt;p>Przejrzyj instrukcje krok po kroku żeby dowiedzieć się jak to skonfigurować.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Dla systemów Android w wersji 10 i starszej wymagane jest podłączenie do komputera w celu uruchomienia debugowania za pomocą sieci Wifi.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Uruchom przez debugowanie bezprzewodowe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Ikona okna</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">W toku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Częściowo zaznaczone</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Karta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Wybierz: przed południem czy po południu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Zaznaczono</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Częściowo zaznaczono</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Nie zaznaczono</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Usuń: (%1$s)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Zmień na następny miesiąc</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Zmień na poprzedni miesiąc</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Anuluj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">OK</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Przejdź do bieżącego roku %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Przejdź do roku %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Zapisz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Włącz kalendarzowy tryb wprowadzania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Kliknij, aby przełączyć się na widok kalendarza</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Włącz tekstowy tryb wprowadzania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Kliknij, aby przełączyć się na widok roku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Nie wybrano</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Nie ustawiono</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Parowanie nie powiodło się</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Wprowadź kod parowania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Ponów</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Wyszukiwanie usługi parowania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Znaleziono usługę parowania</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Przestań szukać</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Możesz teraz wystartować usługę Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Parowanie przebiegło pomyślnie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Parowanie w trakcie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Parowanie debugowania bezprzewodowego</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Ustawienia powiadomień</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Kod parowania jest błędny.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Pokaż hasło</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Pozwól aplikacji używać Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">Dostęp Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Zezwolić aplikacji <b>%1$s</b> na %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">Z %1$s, w każdej aplikacji terminala, będziesz mógł połączyć się i wykonywać interakcje z shellem działającym w Shizuku.&lt;p>O szczegółowym użyciu %1$s, dotknij by pokazać dokument.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Wybrano</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Motyw ciemny</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Użyj czysto-czarnego motywu gdy tryb nnocny jest włączony</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Język</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Uruchom przy starcie systemu (tylko dla urządzeń z rootem)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">W urządzeniach zrootowanych, Shizuku może się uruchamiać automatycznie</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Rozruch</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Użyj systemowego motywu kolorystycznego</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Wygląd</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Arkusz boczny</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Alert</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Nie można uruchomić usługi ponieważ nie przyznano uprawnień root lub urządzenie nie jest zrootowane.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Uruchamiacz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Puste</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Wyłączono</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Włączono</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Przełącznik</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Karta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d procent.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Eksportuj pliki</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Po pierwsze, Wyeksportuj pliki gdzie chcesz. Znajdziesz tam dwa pliki, %1$s i %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Jeśli są tam pliki o takich samych nazwach, zostaną one usunięte. 
+ 
+Funkcja eksportowania używa SAF (Storage Access Framework). Wiemy, że MIUI psuje funkcje SAF. Jeśli używasz MIUI, lepiej będzie, gdy wypakujesz pliki z pliku APK Shizuku, lub pobierzesz je z GitHuba."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Wtedy, użyj edytora tekstu, by otworzyć i wyedytować %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">Na przykład, jeśli chcesz używać Shizuku w %1$s, musisz podmienić %2$s na %3$s (%4$s jest nazwą pakietu %1$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">Na koniec, przenieś pliki gdzieś, gdzie aplikacja terminala może się dostać, będziesz mógł użyć %1$s by uruchamiać komendy przez Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Wskazówka: nadaj pozwolenie uruchamiania %1$s i dodaj do %2$s, mędziesz móg używać %1$s bezpośrednio.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+został skopiowany do schowka."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c"><b>%s</b> został skopiowany do schowka.</string>
+</resources>

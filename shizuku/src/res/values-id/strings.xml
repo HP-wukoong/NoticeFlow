@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Tentang</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Hentikan Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Gagal membuat kunci untuk debug nirkabel. 
+Hal ini bisa terjadi karena mekanisme KeyStore pada perangkat ini mengalami kerusakan."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Harap lakukan penyambungan terlebih dahulu.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Sambungkan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Harap pindah ke mode layar pisah (split-screen) terlebih dahulu.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Sistem mengharuskan dialog penyambungan untuk selalu terlihat, hal ini hanya bisa diakali dengan mode layar pisah (split-screen) untuk membuat Shizuku dan dialog sistem muncul secara bersamaan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Masukkan kode pada notifikasi untuk menyelesaikan penyambungan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Kembali ke Shizuku dan mulai Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Harap dicatat, bagian kiri dari opsi \"Debug nirkabel \" dapat diklik, mengetuknya akan membuka halaman baru. Hanya menyalakan sakelar di sebelah kanan yang salah.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">Pengguna MIUI mungkin perlu mengubah gaya pemberitahuan ke \"Android\" dari \"Pemberitahuan\" - \"Bayangan pemberitahuan\" di pengaturan sistem.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">Jika tidak, Anda mungkin tidak dapat memasukan kode penyandingan dari notifikasi.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku membutuhkan akses ke jaringan lokal. Itu dikontrol oleh izin jaringan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Beberapa sistem (seperti MIUI) melarang aplikasi untuk mengakses jaringan ketika tidak terlihat, bahkan jika aplikasi berjalan dilatar depan. Tolong matikan fitur optimisasi baterai untuk Shizuku pada sistem tersebut.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Notifikasi dari Shizuku akan membantu Anda untuk menyelesaikan pemasangan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">Proses penyambungan membutuhkan Anda untuk berinteraksi dengan notifikasi dari Shizuku. Mohon izinkan Shizuku untuk mengirim pemberitahuan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Masuk \"Opsi developer\" - \"Debug nirkabel\". Sentuh \"Sambungkan perangkat dengan kode penghubung\", Anda akan melihat enam digit kode.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Pasangkan Shizuku dengan perangkat Anda</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Kemungkinan besar merk perangkat Anda membatasi perizinan adb.&lt;p>Solusi untuk perangkat Anda mungkin ada pada &lt;b>&lt;a href=\"%1$s\">dokumentasi ini&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Izin adb terbatas</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* Shizuku harus dijalankan dengan root</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Gagal menyambungkan ke layanan debug nirkabel.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Pilihan pengembang</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Mencari layanan debug nirkabel</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Harap aktifkan \"Debug Nirkabel (Wireless Debugging)\" pada \"Pilihan Pengembang (Developer Option)\". Opsi \"Debug Nirkabel\" akan nonaktif otomatis saat koneksi berubah. 
+ 
+Sebagai catatan, jangan nonaktifkan \"Pilihan Pengembang\" atau \"Debug USB\", karena Shizuku akan terhenti."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Coba untuk matikan dan hidupkan kembali \"Debug nirkabel\" jika terus mencari.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Port adalah integer antara 1 sampai 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Mencari layanan penyambung</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Harap mulai penyambungan melalui langkah berikut: \"Pilihan Pengembang\" – \"Debug Nirkabel\" – \"Sambungkan perangkat dengan kode penghubung\". 
+ 
+Setelah penyambungan dimulai, Anda akan diminta untuk memasukkan kode penghubung."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Kode penghubung</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Sambungkan dengan perangkat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Tidak bisa membuka browser</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Shizuku Kuno sudah dihentikan sejak Maret 2019. Selain itu, Shizuku kuno tidak bisa bekerja pada sistem Android yang lebih baru.&lt;p>Coba minta kepada pengembang dari &lt;b>%1$s&lt;/b> untuk memperbarui aplikasinya.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s tidak mendukung Shizuku modern</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Buka Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> memiliki dukungan Shizuku modern, namun meminta akses Shizuku kuno. Hal ini bisa terjadi karena Shizuku tidak aktif, harap periksa di aplikasi Shizuku. &lt;p>Shizuku Kuno sudah dihentikan sejak Maret 2019.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s meminta akses Shizuku kuno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Layanan Shizuku akan berhenti.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Debug nirkabel belum diaktifkan. 
+Sebagai catatan, Anda harus terhubung ke komputer untuk mengaktifkan debug nirkabel pada perangkat sebelum Android 11."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Selalu izinkan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Tolak</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Lihat perintah</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Baca dokumentasi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Untuk perangkat tanpa akses root, Anda harus menggunakan adb untuk memulai Shizuku (perlu terhubung dengan komputer). Proses ini harus diulang setiap kali perangkat di-restart. Harap <b><a href="%1$s">baca dokumentasi</a></b> untuk info lebih lanjut.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Kirim ke...</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Salin</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Terdapat beberapa pertimbangan tambahan, harap pastikan bahwa Anda telah membaca dokumentasi.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Produsen perangkat Anda telah membatasi izin adb dan aplikasi yang menggunakan Shizuku tidak akan berfungsi dengan baik. 
+ 
+Biasanya, batasan ini dapat dihilangkan dengan menyesuaikan beberapa opsi di \"Opsi pengembang\". Silakan baca bantuan untuk detail tentang cara melakukan ini. 
+ 
+Anda mungkin perlu memulai ulang Shizuku agar operasi dapat diterapkan."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Anda perlu mengambil langkah ekstra</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Mulai dengan menghubungkan ke komputer</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Aplikasi yang telah meminta atau mendeklarasikan Shizuku akan ditampilkan di sini.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Manajemen Aplikasi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Ketuk untuk mengatur aplikasi terdaftar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Mulai ulang</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Mulai</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Mulai (untuk perangkat dengan root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s aktif</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s tidak berjalan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Versi %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Jalankan perintah melalui Shizuku pada aplikasi terminal yang Anda gunakan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Gunakan Shizuku pada aplikasi terminal</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Pada Android 11 atau yang lebih baru, Anda dapat mengaktifkan debug Nirkabel dan memulai Shizuku langsung dari perangkat Anda, tanpa menyambungkan ke komputer.&lt;p>Silakan lihat panduan langkah demi langkah terlebih dahulu.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Sebelum Android 11, koneksi ke komputer diperlukan untuk mengaktifkan debug Nirkabel.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Mulai melalui Debug Nirkabel</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Penyambungan gagal</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Masukkan kode penyambungan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Ulangi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Mencari layanan penyambungan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Layanan penyambungan ditemukan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Berhenti mencari</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Anda dapat memulai layanan Shizuku sekarang.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Penyambungan berhasil</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Penyambungan dalam proses</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Pemasangan debug nirkabel</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Pengaturan notifikasi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Kode penghubung tidak sesuai.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Izinkan aplikasi menggunakan Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">mengakses Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Izinkan <b>%1$s</b> untuk %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">Dengan %1$s, di aplikasi terminal mana pun, Anda dapat terhubung dan berinteraksi dengan shell yang dijalankan oleh Shizuku. &lt;p>Tentang detail penggunaan %1$s, ketuk untuk melihat dokumen.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Tema hitam gelap</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Gunakan tema hitam gelap jika mode malam diaktifkan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Bahasa</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Mulai saat boot (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Untuk perangkat root, Shizuku bisa mulai otomatis saat boot</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Pemulaian</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Gunakan tema warna sistem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Penampilan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Layanan tidak bisa dimulai karena aplikasi tidak mendapat izin root atau perangkat tidak memiliki akses root.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Pemulaian</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Ekspor file</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Pertama, Ekspor file ke tempat mana pun yang Anda mau. Anda akan mendapatkan dua file, yaitu %1$s dan %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Jika ada file bernama sama pada folder tersebut, maka file tersebut akan ditimpa. 
+ 
+Fungsi ekspor ini menggunakan SAF (Storage Access Framework). Beberapa orang melaporkan bahwa MIUI mengacaukan fungsi SAF. Jadi jika Anda memakai MIUI, mungkin Anda harus mengekstrak file ini dari apk Shizuku atau mengunduhnya dari GitHub."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Lalu, gunakan penyunting teks apa pun untuk membuka dan mengubah %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">Sebagai contoh, jika Anda mau menggunakan Shizuku di %1$s, Anda harus menimpa %2$s dengan %3$s (%4$s adalah nama paket dari %1$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">Terakhir, pindahkan file ke tempat yang bisa diakses oleh aplikasi terminal yang Anda gunakan, Anda akan bisa menggunakan %1$s untuk menjalan perintah melalui Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Tips tambahan: berikan izin eksekusi pada %1$s dan tambahkan pada %2$s, Anda akan bisa menggunakan %1$s secara langsung.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+telah disalin ke papan klip."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c"><b>%s</b> telah disalin ke papan klip.</string>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070290">4.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070292">18.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070293">40.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070294">2.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070296">2.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070297">40.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f070298">20.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f0702a3">128.0dip</dimen>
+    <dimen name="APKTOOL_DUMMYVAL_0x7f0702a5">4.0dip</dimen>
+</resources>

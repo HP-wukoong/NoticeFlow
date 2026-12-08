@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f0f0000">
+        <item quantity="other">已授權 %d 個應用程式</item>
+    </plurals>
+</resources>

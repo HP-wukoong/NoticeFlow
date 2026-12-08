@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Yukarı git</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Bitti</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">KAPAT</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">AÇ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">sil</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Üst Karakter+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">boşluk</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menü+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Ara…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Sorguyu temizle</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Ara</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Sorguyu gönder</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Sesli arama</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Daralt</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Hakkında</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Shizuku’yu durdur</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Kablosuz hata ayıklama için anahtar üretilemiyor. 
+Bunun nedeni, bu aygıtın KeyStore mekanizmasının bozuk olması olabilir."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Lütfen önce eşleştirme adımını uygulayın.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Eşleştiriliyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Lütfen önce bölünmüş ekran (çoklu pencere) moduna girin.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Sistem, eşleştirme iletişim kutusunun her zaman görünür olmasını zorunda kılıyor; bölünmüş ekran modunu kullanmak, bu uygulamanın ve sistem iletişim kutusunun aynı anda görünür olmasını sağlamanın tek yoludur.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Eşleştirmeyi tamamlamak için kodu bildirime girin.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">"Shizuku'ya geri dönün ve Shizuku'yu başlatın."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Lütfen, \"Kablosuz hata ayıklama\" seçeneğinin sol kısmının tıklanabilir olduğunu, dokunulduğunda yeni bir sayfa açılacağını unutmayın. Yalnızca sağdaki düğmeyi açmak yanlıştır.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">MIUI kullanıcılarının sistem ayarlarında \"Bildirim\" - \"Bildirim gölgesi\"nden bildirim stilini \"Android\" olarak değiştirmeleri gerekebilir.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">Aksi takdirde, bildirimden eşleştirme kodunu giremeyebilirsiniz.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku’nun yerel ağa erişmesi gerekiyor. Ağ izni tarafından kontrol edilir.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Bazı sistemler (MIUI gibi), uygulama standart olarak ön plan hizmetini kullansa bile, arka planda çalıştıklarında ağa erişmesine izin vermez. Lütfen bu tür sistemlerde Shizuku için pil optimizasyon özelliklerini devre dışı bırakın.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Shizuku’dan bir bildirim eşleştirmeyi tamamlamanıza yardım edecek.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">"Eşleştirme işlemi, Shizuku'dan gelen bir bildirimle etkileşim kurmanızı gerektirir. Lütfen Shizuku'nun bildirim göndermesine izin verin."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">\"Geliştirici Seçenekleri\" - \"Kablosuz hata ayıklama\" girin. \"Cihazı eşleştirme kodu ile eşleştir\"e dokunun, altı haneli bir kod göreceksiniz.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Shizuku’yu cihazınızla eşleştirin</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Cihaz üreticinizin adb iznini sınırlaması son derece olasıdır. &lt;p>Bu belgede&lt;b>&lt;a href=\"%1$s\">sisteminiz için bir çözüm olabilir&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">ADB’nin izni sınırlıdır</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* Shizuku’nun root ile çalıştırılması gerekli</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Otomatik doldurma</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Alt sayfayı daralt</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Alt sayfayı genişlet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Yarım genişlet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Sürükleme tutamacına iki kez dokunuldu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Sürükleme tutamacı</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Kablosuz hata ayıklama hizmeti bağlanamıyor.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Girilen karakter: %1$d / %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Karakter sınırı aşıldı %1$d / %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Metni temizle</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Geçersiz giriş</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Pop-up Pencere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Geliştirici seçenekleri</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Kablosuz hata ayıklama hizmeti aranıyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Lütfen \"Geliştirici seçenekleri\"nde \"Kablosuz hata ayıklama\"yı etkinleştirin. Ağ değiştiğinde \"kablosuz hata ayıklama\" otomatik olarak devre dışı bırakılır. 
+ 
+Not, \"Geliştirici seçenekleri\" veya \"USB hata ayıklama\" devre dışı bırakmayın, Shizuku durdurulur."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Eğer sürekli arıyorsa lütfen \"Wireless Debugging\" ayarını kapatıp açmayı deneyin.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Port 1 ile 65535 arasında değişen bir tamsayıdır.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Eşleştirme servisi aranıyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Lütfen aşağıdaki adımları izleyerek eşleştirme işlemine başlayın: \"Geliştirici Seçenekleri\" - \"Kablosuz hata ayıklama\" - \"Cihazı eşleme kodu kullanarak eşleştir\". 
+ 
+Eşleştirme işlemi başladıktan sonra eşleştirme kodunu girebilirsiniz."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Eşleşme kodu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Cihazla eşleş</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Tarayıcı başlatılamıyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Eski Shizuku, Mart 2019’dan beri kullanımdan kaldırılmıştır. Ayrıca, eski Shizuku yeni Android sistemlerinde çalışmaz. &lt;p>Lütfen&lt;b>%1$s&lt;/b> geliştiricisinden güncelleme yapmasını isteyin.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s, yeni Shizuku’yu desteklemiyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Shizuku’yu aç</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> yeni Shizuku desteğine sahip ama eski Shizuku talep ediyor. Bu Shizuku çalışmadığı zaman meydana gelir, lütfen Shizuku uygulamasını kontrol edin.&lt;p>Eski Shizuku uygulaması Mart 2019’da kullanımdan kaldırılmıştır.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s, mevcut Shizuku gerektiriyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Shizuku hizmeti durdurulacak.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Kablosuz hata ayıklama etkin değil. 
+Not, Android 11’den önce kablosuz hata ayıklamayı etkinleştirmek için bilgisayar bağlantısının şart olduğunu unutmayın."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Hata: geçersiz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Hata</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Açılır menüyü göster</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Her zaman izin ver</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Reddet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Komutu görüntüle</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Yardımı oku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Rootsuz cihazlar için Shizuku’yu başlatmak için adb kullanmanız gerekir (bilgisayar bağlantısı gerektirir). Bu işlemin cihaz her yeniden başlatıldığında tekrarlanması gerekir. Lütfen <b><a href="%1$s">yardımı okuyun</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Gönder</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopyala</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Başka hususlar da var, lütfen önce yardımı okuduğunuzu onaylayın.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Cihaz üreticiniz adb izinlerini kısıtladığı için Shizuku kullanan uygulamalar düzgün çalışmayacaktır.  
+  
+Genellikle, bu kısıtlama \"Geliştirici seçenekleri\"ndeki bazı ayarlar değiştirilerek kaldırılabilir. Bunun nasıl yapılacağına ilişkin ayrıntılar için lütfen yardımı okuyun.  
+  
+İşlemin etkili olabilmesi için Shizuku yeniden başlatılmalı."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Fazladan bi adım daha yapmanız gerekiyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Bilgisayara bağlanarak başlatın</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Shizuku iznine ihtiyaç duyan uygulamalar burada gösterilir.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Uygulama yönetimi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Yetkilendirilmiş uygulamaları yönetmek için dokunun</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Yeniden başlat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Başlat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Başlat (rootlu cihazlar için)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s çalışıyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s çalışmıyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Sürüm %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Sevdiğiniz terminal uygulamalarında Shizuku aracılığıyla komutları çalıştırın</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Shizuku’yu terminal uygulamalarında kullanın</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">"Android 11 ve üzeri sürümlerde, Kablosuz hata ayıklama ve Shizuku'yu cihazınızdan bir bilgisayara bağlanmadan direkt aktif edebilirsiniz.&lt;p>Lütfen öncelikle adım adım kılavuz'u inceleyin."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Android 11 ve önceki sürümlerde, Kablosuz hata ayıklama’yı aktif etmek için bir bilgisayara bağlanmak gereklidir.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Kablosuz hata ayıklama ile başlat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">İletişim kutusu simgesi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">Devam ediyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Kısmi olarak kontrol edildi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Sekme</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">"ÖÖ veya ÖS'yi seçin"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">İşaretlendi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Kısmi olarak işaretlendi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">İşaretlenmedi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">%1$s içeriğini kaldır</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Sonraki aya değiştir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Önceki aya değiştir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">İptal</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">Tamam</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Geçerli yıla (%1$d) git</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">%1$d yılına git</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Kaydet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Takvim giriş moduna geç</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Takvim görünümüne geçmek için dokunun</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Metin giriş moduna geç</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Yıl görünümüne geçmek için dokunun</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Seçili değil</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Ayarlanmadı</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Eşleştirme başarısız</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Eşleştirme kodunu girin</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Yeniden dene</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Eşleştirme hizmeti aranıyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Eşleştirme hizmeti bulundu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Aramayı durdur</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Shizuku hizmetini şimdi başlatabilirsiniz.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Eşleştirme başarılı</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Eşleştirme devam ediyor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Kablosuz hata ayıklama eşleştirmesi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Bildirim seçenekleri</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Eşleme kodu yanlış.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Şifreyi göster</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Uygulamanın Shizuku’yu kullanmasına izin verin.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">Shizuku’ya erişim</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2"><b>%1$s</b> uygulamasına %2$s için izin verilsin mi?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">"%1$s ile herhangi bir terminal uygulamasında Shizuku'nun shell run'larına bağlanabilir ve bunlarla etkileşim kurabilirsiniz. &lt;p>%1$s ayrıntılı kullanımı hakkında, belgeyi görüntülemek için dokunun."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Seçili</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Siyah gece teması</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Gece modu etkinse saf siyah temasını kullanın</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Dil</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Sistem açılışında başlat (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Rootlu cihazlar için, Shizuku sistem açılışı sırasında otomatik olarak başlayabilir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Başlangıç</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Sistem tema rengini kullan</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Görünüm</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Yan Sayfa</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Uyarı</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Root izni verilmediği veya bu aygıtın rootlu olmadığı için hizmet başlatılamıyor.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Başlatıcı</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Boş</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Kapalı</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Açık</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Anahtar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Sekme</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">Yüzde %1$d.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Dosyaları dışa aktar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">İlk olarak, dosyaları istediğiniz yere dışa aktarın. İki dosya bulacaksınız, %1$s ve %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Seçilen klasörde aynı ada sahip dosyalar varsa bunlar silinecektir. 
+ 
+Dışa aktarma işlevi SAF’yi (Depolama Erişim Çerçevesi) kullanır. MIUI’ın SAF işlevlerini bozduğu bildirildi. MIUI kullanıyorsanız, dosyayı Shizuku’nun apk’sinden çıkarmanız veya GitHub’dan indirmeniz gerekebilir."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Ardından, %1$s’i açıp düzenlemek için herhangi bir metin düzenleyiciyi kullanın.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">"Örneğin, Shizuku'yu %1$s içinde kullanmak istiyorsanız, %2$s'yi %3$s ile değiştirmelisiniz (%4$s, %1$s paketinin adıdır)."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">Son olarak, dosyaları terminal uygulamanızın erişebileceği bir yere taşıyın, Shizuku aracılığıyla komutları çalıştırmak için %1$s kullanabileceksiniz.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Bazı ipuçları: %1$s’e yürütme izni verin ve %2$s’a ekleyin, %1$s’i doğrudan kullanabileceksiniz.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+panoya kopyalanmıştır."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c"><b>%s</b> panoya kopyalandı.</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textfield.TextInputLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:APKTOOL_DUMMYVAL_0x7f0401c9="@null" app:APKTOOL_DUMMYVAL_0x7f04023a="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textfield.TextInputEditText android:layout_width="@dimen/APKTOOL_DUMMYVAL_0x7f070240" android:layout_height="@dimen/APKTOOL_DUMMYVAL_0x7f07023e" android:textCursorDrawable="@drawable/APKTOOL_DUMMYVAL_0x7f0800fa" />
+    <TextView android:id="@id/APKTOOL_DUMMYVAL_0x7f0900ff" android:focusable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</com.google.android.material.textfield.TextInputLayout>

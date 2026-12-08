@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Pomik navzgor</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Končano</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">IZKLOP</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">VKLOP</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Fn +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">preslednica</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Meni +</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Iskanje …</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Izbris poizvedbe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Iskanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Pošiljanje poizvedbe</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Glasovno iskanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Strnitev</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">O</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Ustavi Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Seznanjanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Samodejno izpolnjevanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Strnitev razdelka na dnu zaslona</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Razširitev razdelka na dnu zaslona</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Razširjanje na pol višine</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Dvakrat dotaknjena ročica za vlečenje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Ročica za vlečenje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Povezava z storitvijo za brezžično razhroščevanje se ne more vzpostaviti.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Število vnesenih znakov je %1$d od %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Omejitev števila znakov je presegla %1$d od %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Izbris besedila</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Neveljaven vnos</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Pojavno okno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Iskanje storitve za Brezžično razhroščevanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Prosimo omogočite \"Brezžično razhroščevanje\" v \"Nastavitvah za razvijalce\". \"Brezžično razhroščevanje\" je avtomatsko onemogočeno, ko se spremeni omrežje. 
+ 
+Pozor! Ne onemogočajte \"Nastavitev za razvijalce\" ali \"USB razhroščevanja\", drugače bo Shizuku ustavljen."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Vrata so število v obsegu od 1 do 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Iskanje storitve za seznanjanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Prosimo, začnite z seznanitvijo po teh korakih: \"Nastavitve za razvijalce\" - \"Seznanjanje naprave z seznantitveno kodo\". 
+ 
+Ko se proces seznanjanja začne, boste lahko vnesli kodo za seznanitev."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Koda za seznanitev</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Seznani z napravo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Vrata</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Storitev Shizuku bo bila ustavljena.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Brezžično razhroščevanje ni omogočeno. 
+Pozor! Pred Androidom 11, je za omogočanje brezžičnega razhroščevanja potreben računalnik."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Napaka: Neveljavno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Napaka</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Prikaz spustnega menija</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Pokaži ukaz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Preberite pomoč</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Za naprave brez root-a, potrebujete adb, da zaženete Shizuku (potrebna je računalniška povezava). Ta proces je potrebno ponoviti vsakič, ko se naprava ponovno zažene. Prosimo <b><a href="%1$s">preberite pomoč</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Pošlji</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopiraj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Obstaja nekaj premislekov. Prosimo, potrdite, da ste najprej prebrali pomoč.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Začni z povezovanjem na računalnik</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s teče</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s ne teče</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Verzija %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Na Androidu 11 ali več, lahko vklopite Brezžično razhroščevanje in začnete Shizuku direktno iz vaše naprave, brez povezovanja na računalnik.&lt;p>Prosimo, najprej poglejte vodnik po korakih.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Pred Androidom 11, je povezava z računalnikom potrebna, da omogočite Brezžično razhroščevanje.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Začni preko Brezžičnega razhroščevanja</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Ikona pogovornega okna</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">Poteka</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Delno potrjeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Zavihek</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Izberite dopoldanski ali popoldanski čas.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">dop.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">pop.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Potrjeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Delno potrjeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Nepotrjeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Odstranite %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Spremeni na naslednji mesec</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Spremeni na prejšnji mesec</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Prekliči</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">V redu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Pomik na trenutno leto %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Pomik na leto %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Shrani</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Preklop na način vnosa v koledar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Dotaknite se za preklop na pogled koledarja</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Preklop na način vnosa besedila</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Dotaknite se za preklop na pogled leta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Ni izbrano</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Ni nastavljeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Vnesite seznantitveno kodo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Iskanje storitve za seznanjanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Storitev za seznanjanje najdena</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Ustavi iskanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Seznanitev uspešna</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Seznanitev v teku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Seznanjanje brezžičnega razhroščevanja</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Koda za seznanitev je napačna.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Prikaz gesla</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Izbrano</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Zaženi na zagonu (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Za naprave z rootom, se lahko Shizuku zažene avtomatsko na zagonu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Uporabi sistemsko barvo teme</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Stranski list</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Opozorilo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Prazno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Izklopljeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Vklopljeno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Stikalo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Zavihek</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d odstotkov</string>
+</resources>

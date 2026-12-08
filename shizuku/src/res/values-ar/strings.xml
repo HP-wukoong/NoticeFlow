@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">التنقل إلى أعلى</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">تم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">إيقاف</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">مفعّلة</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">حذف</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">فضاء</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">القائمة+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">بحث…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">محو طلب البحث</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">البحث</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">إرسال طلب البحث</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">بحث صوتي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">تصغير</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">حول</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">إيقاف Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"تعذر إنشاء مفتاح لتصحيح الأخطاء اللاسلكية. 
+قد يكون هذا بسبب تعطل آلية KeyStore لهذا الجهاز."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">يرجى المرور بخطوة الاقتران أولاً.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">الاقتران</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">الرجاء إدخال وضع تقسيم الشاشة (متعدد النوافذ) أولاً.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">يتطلب النظام أن يكون مربع حوار الاقتران مرئيًا دائمًا ، واستخدام وضع تقسيم الشاشة هو الطريقة الوحيدة للسماح لهذا التطبيق ومربع حوار النظام بالظهور في نفس الوقت.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">أدخل الرمز في إشعار Shizuku المرسل لإكمال الاقتران.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">إرجع إلى Shizuku وقم بتشغيل Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">يرجى ملاحظة أن الجزء الأيسر من خيار \"التصحيح اللاسلكي\" قابل للنقر عليه ، وسيؤدي النقر عليه إلى فتح صفحة جديدة. تفعيل \"التصحيح اللاسلكي\" من المفتاح الأيمن قد يكون غير صحيح.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">قد يحتاج مستخدمو MIUI إلى تبديل نمط الإعلام إلى \"Android\" من \"Notification\" - \"Notification Shade\" في إعدادات النظام.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">بخلاف ذلك ، قد لا تتمكن من إدخال رمز الاقتران من الإشعار.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">يحتاج Shizuku للوصول إلى الشبكة المحلية. يتم التحكم بها عن طريق إذن الشبكة.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">بعض الأنظمة (مثل MIUI) لا تسمح للتطبيقات بالوصول إلى الشبكة عندما لا تكون مرئية ، حتى إذا كان التطبيق يستخدم الخدمة الأمامية كمعيار. يرجى تعطيل ميزات تحسين البطارية لـShizuku على هذه الأنظمة.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">سيساعدك إشعار من Shizuku على إكمال الاقتران.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">تحتاج عملية الاقتران إلى التفاعل مع إشعار من Shizuku. يرجى السماح لشيزوكو بنشر الإخطارات.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">أدخل \"خيارات المطور\" - \"التصحيح اللاسلكي\". انقر على \"إقران الجهاز برمز الإقران\" ، وسترى رمزًا مكونًا من ستة أرقام.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">قم بإقران Shizuku بجهازك</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">من المحتمل جدًا أن تحدد الشركة المصنعة للجهاز إذن adb. &lt;p> قد يكون هناك حل لنظامك في &lt;b>&lt;a href=\"%1$s\">هذا المستند&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">إذن الADB محدود</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* يطلب Shizuku الجذر (الروت) للعمل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">الملء التلقائي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">تصغير البطاقة السفلية</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">توسيع البطاقة السفلية</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">توسيع البطاقة السفلية</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">تم النقر مرّتين على مقبض السحب.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">مقبض السحب</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">لا يمكن الاتصال بخدمة تصحيح الأخطاء اللاسلكية.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">تمّ إدخال %1$d حرف من إجمالي %2$d.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">تجاوز عدد الأحرف المسموح به %1$d من %2$d.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">محو النص</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">إدخال غير صالح</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">نافذة منبثقة</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">خيارات للمطور</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">البحث عن خدمة التصحيح اللاسلكي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"يرجى تمكين \"التصحيح اللاسلكي\" في \"خيارات المطور\". \"تصحيح لاسلكي\" يتم تعطيلها عندما تتغير الشبكة تلقائيا. 
+ 
+ ملاحظة، لا تعطل \"خيارات المطور\" أو \"تصحيح USB\"، أو سيتم إيقاف شيزوكو"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">يرجى محاولة تعطيل \"التصحيح اللاسلكي\" وتمكينه إذا استمر في البحث.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">المنفذ هو عدد صحيح يتراوح من 1 إلى 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">جاري البحث على جهاز للإتصال</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"يرجى بدء الاقتران بالخطوات التالية: \"خيارات المطور\" - \"التصحيح اللاسلكي\" - \"إقران الجهاز باستخدام رمز الاقتران\". 
+ 
+بعد بدء عملية الاقتران ، ستتمكن من إدخال رمز الاقتران."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">كود الاقتران</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">إقران مع الجهاز</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">المنفذ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">لا يمكن بدء المتصفح</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">تم إهمال Legacy Shizuku منذ آذار (مارس) 2019. أيضًا ، لا يعمل Shizuku القديم على أنظمة Android الأحدث. &lt;p> يُرجى مطالبة مطور &lt;b> %1$s &lt;/b> بالتحديث.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s لا يدعم النسخة الحديثة من Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">افتح Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">يحتوي &lt;b> %1$s &lt;/b> على دعم Shizuku الحديث ، لكنه يتطلب شيزوكو القديم. قد يكون هذا بسبب عدم تشغيل Shizuku ، يرجى التحقق في تطبيق Shizuku. &lt;p> تم إيقاف Legacy Shizuku منذ آذار (مارس) 2019.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">يطلب %1$s تطبيق Shizuku القديم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">سيتم إيقاف خدمة Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"التصحيح اللاسلكي غير ممكّن. 
+ملاحظة ، قبل Android 11 ، لتمكين التصحيح اللاسلكي ، يجب أن يكون الاتصال بالكمبيوتر أمرًا ضروريًا."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">خطأ: غير صالح</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">خطأ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">عرض القائمة المنسدلة</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016b">أتبع النظام</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">السماح في كل وقت</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">منع</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">عرض الأمر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">اقرأ التعليمات</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">بالنسبة للأجهزة التي لا تحتوي على الجذر (Root) ، تحتاج إلى استخدام adb لبدء Shizuku (يتطلب اتصال الكمبيوتر). يجب تكرار هذه العملية في كل مرة يتم فيها إعادة تشغيل الجهاز. يرجى <b><a href="%1$s"> قراءة التعليمات </a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">إرسال</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">نسخ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* هناك بعض الاعتبارات الأخرى، يرجى تأكيد أنك قرأت التعليمات أولا.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"قامت الشركة المصنعة لجهازك بتقييد أذونات adb ولن تعمل التطبيقات التي تستخدم Shizuku بشكل صحيح. 
+ 
+عادة ، يمكن رفع هذا القيد عن طريق تعديل بعض الخيارات في \"خيارات المطور\". يرجى قراءة التعليمات للحصول على تفاصيل حول كيفية القيام بذلك. 
+ 
+قد تحتاج إلى إعادة تشغيل Shizuku حتى تدخل العملية حيز التنفيذ."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">أنت بحاجة إلى اتخاذ خطوة إضافية</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">ابدأ بالاتصال بجهاز كمبيوتر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">ستظهر هنا التطبيقات التي تتطلب Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">الإدارة التطبيقية</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">انقر لإدارة التطبيقات المصرح بها</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">إعادة البدء بالتشغيل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">البدء بالتشغيل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">ابدأ (للأجهزة المجذرة)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s يعمل بنجاح</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s لا يعمل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">الإصدار %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">قم بتشغيل الأوامر من خلال Shizuku في تطبيقات المحطة التي تريدها</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">استخدم Shizuku في تطبيقات المحطة</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">على أندرويد 11 وما فوق ، يمكنك تفعيل التصحيح اللاسلكي وبدء Shizuku مباشرة من جهازك ، دون الاحتياج إتصال بالكمبيوتر.&lt;p>يرجى الإطلاع أولاً على التعليمات المفصلة خطوة بخطوة.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">على الأجهزة الأقدم من إصدار الأندرويد 11 ، يلزم الاتصال بجهاز كمبيوتر لتمكين المعالجة/التصحيح اللاسلكي.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">البدء باستخدام التصحيح اللاسلكي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">رمز مربع الحوار</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">قيد التقدم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">تم وضع علامة في المربّع بشكل جزئي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">علامة تبويب</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">يُرجى اختيار صباحًا أو مساءً.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">صباحًا</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">مساءً</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">تم وضع علامة في المربّع</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">يجوز أنه تم وضع علامة في المربّع</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">لم يتم وضع علامة في المربّع</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">إزالة %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">التغيير إلى الشهر التالي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">التغيير إلى الشهر السابق</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">إلغاء</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">حسنًا</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">الانتقال إلى السنة الحالية %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">التنقل إلى العام %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">حفظ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">التبديل إلى وضع \"الإدخال في التقويم\"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">يمكنك النقر للتبديل إلى عرض \"تقويم Google\".</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">التبديل إلى وضع \"إدخال النص\"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">يمكنك النقر للتبديل إلى عرض السنة.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">غير محدّد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">لم يتمّ تحديد قيمة.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">فشل الاقتران</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">أدخل رمز الاقتران</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">أعد المحاولة</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">البحث عن خدمة الاقتران</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">تم العثور على خدمة الاقتران</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">توقف عن البحث</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">يمكنك بدء خدمة Shizuku الآن.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">تم الاقتران بنجاح</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">الاقتران قيد التقدم</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">اقتران التصحيح/العلاج اللاسلكي</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">إعداد الإشعارات</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">رمز الاقتران خاطئ.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">عرض كلمة المرور</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">اسمح للتطبيق باستخدام Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">الوصول إلى Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">هل تريد السماح لـ <b>%1$s</b> بـ %2$s؟</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">باستخدام %1$s ، في أي تطبيق طرفي ، يمكنك الاتصال والتفاعل مع عمليات تشغيل shell بواسطة Shizuku. &lt;p> حول الاستخدام التفصيلي %1$s ، انقر لعرض المستند.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">محدّد</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">وضع السواد النقيّ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">استخدم سمة السواد النقيّ إذ الوضع الليلي الذي بالجهاز مفعل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">اللغة</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">ابدأ عند التشغيل من حالة القفل (تحتاج جذر/روت)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">بالنسبة للأجهزة المجذرة (تستخدم الروت) ، يمكن لـShizuku البدء تلقائيًا عند التشغيل من حالة القفل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">بدء</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">استخدم لون سمة النظام</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">المظهر</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">ورقة جانبية</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">تنبيه</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">لا يمكن بدء الخدمة لأنه لم يتم منح إذن الجذر (الروت) أو قد يكون هذا الجهاز ليس مزوّدًا بحق الوصول إلى الجذر (الروت).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">مفتاح التشغيل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">حقل فارغ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">غير مفعَّل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">مفعَّل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s، %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">تبديل</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">علامة تبويب</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d في المئة.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">تصدير الملفات</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">أولاً ، قم بتصدير الملفات إلى أي مكان تريده. ستجد ملفين, %1$s و %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"إذا كانت هناك ملفات بنفس الاسم في المجلد المحدد ، فسيتم حذفها. 
+ 
+تستخدم وظيفة التصدير SAF (إطار عمل الوصول إلى التخزين). يُذكر أن MIUI قد يخرب وظائف SAF. إذا كنت من تستخدمي MIUI ، فقد تضطر إلى استخراج الملف من APK Shizuku أو تنزيله من GitHub."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">بعد ذلك ، استخدم أي محرر نصوص لفتح %1$s وقم بتعديله.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">على سبيل المثال ، إذا كنت تريد استخدام Shizuku في %1$s ، فيجب استبدال %2$s بـ %3$s (%4$s هو اسم الحزمة %1$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">أخيرًا ، انقل الملفات إلى مكان يمكن لتطبيقك الطرفي الوصول إليه ، وستتمكن من استخدام %1$s لتشغيل الأوامر من خلال Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">بعض النصائح: امنح إذن التنفيذ لـ %1$s وأضفه إلى%2$s ، ستتمكن من استخدام %1$s مباشرةً.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+ تم نسخه إلى الحافظة."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">تم نسخ <b>%s</b> إلى الحافظة.</string>
+</resources>

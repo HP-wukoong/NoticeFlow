@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f0f0000">
+        <item quantity="other">Авторизовано %d програм</item>
+        <item quantity="one">Авторизовано %d програму</item>
+        <item quantity="few">Авторизовано %d програми</item>
+        <item quantity="many">Авторизовано %d програм</item>
+    </plurals>
+</resources>

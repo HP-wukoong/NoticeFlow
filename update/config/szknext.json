@@ -1,0 +1,11 @@
+{
+  "latestVersion": "2.1.1_VN",
+  "version": "2.1.1_VN",
+  "name": "Shizuku NEXT",
+  "describe": "Việt hóa + Chế độ ngân hàng",
+  "way": true,
+  "force": false,
+  "downloadUrl": "https://github.com/HP-wukoong/noticeflow/releases/download/shizuku-v2.1.1/ShizukuNEXT-2.1.1-VN.apk",
+  "versionType": "release",
+  "versionCode": 20101
+}

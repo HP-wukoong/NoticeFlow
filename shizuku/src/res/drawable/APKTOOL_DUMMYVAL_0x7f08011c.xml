@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-selector android:height="@dimen/APKTOOL_DUMMYVAL_0x7f070315" android:width="@dimen/APKTOOL_DUMMYVAL_0x7f070315"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:state_pressed="true" android:id="@id/APKTOOL_DUMMYVAL_0x7f09015f" android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080120" />
+    <item android:state_checked="true" android:id="@id/APKTOOL_DUMMYVAL_0x7f09006d" android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f08011d" />
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f090202" android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f08011d" app:APKTOOL_DUMMYVAL_0x7f040474="true" />
+    <item android:id="@id/APKTOOL_DUMMYVAL_0x7f0901e8" android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080123" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080121" android:toId="@id/APKTOOL_DUMMYVAL_0x7f09006d" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f09015f" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080121" android:toId="@id/APKTOOL_DUMMYVAL_0x7f090202" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f09015f" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080122" android:toId="@id/APKTOOL_DUMMYVAL_0x7f0901e8" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f09015f" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f08011e" android:toId="@id/APKTOOL_DUMMYVAL_0x7f09015f" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f09006d" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f08011f" android:toId="@id/APKTOOL_DUMMYVAL_0x7f0901e8" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f09006d" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f08011e" android:toId="@id/APKTOOL_DUMMYVAL_0x7f09015f" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f090202" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080125" android:toId="@id/APKTOOL_DUMMYVAL_0x7f09015f" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f0901e8" />
+    <transition android:drawable="@drawable/APKTOOL_DUMMYVAL_0x7f080124" android:toId="@id/APKTOOL_DUMMYVAL_0x7f09006d" android:fromId="@id/APKTOOL_DUMMYVAL_0x7f0901e8" />
+</animated-selector>

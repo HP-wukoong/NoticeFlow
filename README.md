@@ -3,6 +3,14 @@
 Bản Việt hóa + sửa lỗi pin của app 实况通知 / NoticeFlow 3.12.0 (tác giả gốc: SparkWeiyang).
 Chủ dự án bản Việt hóa: **Nguyễn Hồ Hoài Phúc** (HP-wukoong).
 
+## Shizuku NEXT (Việt hóa) – `shizuku/`
+Bản Việt hóa của Shizuku NEXT 2.1.0 (cùng tác giả Spark), ký cùng khóa với 实况通知, tắt gửi thống kê.
+Thêm ô cài đặt nhanh **Chế độ ngân hàng** (`shizuku/src/smali/vn/hp/`):
+- Bật: ghi `development_settings_enabled=0`, `adb_enabled=0`, `adb_wifi_enabled=0` → app ngân hàng không thấy chế độ nhà phát triển. Shizuku sẽ dừng.
+- Tắt: bật lại cả 3 → mở Shizuku NEXT bấm Khởi động (hoặc để tự kích hoạt).
+- Khi đang bật, chức năng "tự bật gỡ lỗi USB/không dây" của Shizuku NEXT bị chặn.
+Phiên bản: `shizuku/version.txt`. Build: `./build.sh shizuku`. Dựng lại từ APK gốc: giải mã bằng apktool rồi `python3 tools/patch_shizuku.py <thư mục>`.
+
 ## Cập nhật nhanh
 1. Sửa file trong `src/` (dự án apktool: `smali/`, `res/`, `AndroidManifest.xml`).
 2. Tăng số trong `version.txt` (ví dụ `3.2.1` → `3.2.2`) và thêm mục `## 3.2.2` vào `CHANGELOG.md`.

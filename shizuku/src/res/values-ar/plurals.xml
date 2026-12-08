@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f0f0000">
+        <item quantity="other">تطبيقات %d معتمدة</item>
+        <item quantity="zero">تطبيق %d معتمد</item>
+        <item quantity="one">تطبيقات %d معتمدة</item>
+        <item quantity="two">تطبيقات %d معتمدة</item>
+        <item quantity="few">تطبيقات %d معتمدة</item>
+        <item quantity="many">تطبيقات %d معتمدة</item>
+    </plurals>
+</resources>

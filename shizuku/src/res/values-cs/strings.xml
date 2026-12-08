@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Přejít nahoru</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Hotovo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">VYP</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">ZAP</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Fn+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">mezerník</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Vyhledat…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Smazat dotaz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Hledat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Odeslat dotaz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Hlasové vyhledávání</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Sbalit</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">O Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Zastavit Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Nelze vygenerovat klíč pro bezdrátové ladění. 
+Může to být proto, že je narušen mechanismus úložiště klíčů tohoto zařízení."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Nejprve projděte krok párování.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Párování</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Nejprve prosím přejděte do režimu rozdělené obrazovky (více oken).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Systém vyžaduje, aby bylo dialogové okno párování vždy viditelné, použití režimu rozdělené obrazovky je jediný způsob, jak nechat tuto aplikaci a systémový dialog viditelný současně.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Zadejte ten kód do oznámení aby jste dokončili párování.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Běžte zpátky do Shizuku a spusťte Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Prosím pamatujte, levá strana možnosti \"Bezdrátové ladění\" se dá rozkliknout, což otevře novou stranu. Pouhé přepnutí přepínače napravo je nesprávné.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">Uživatelé MIUI možná budou muset přepnout styl oznámení na \"Android\" z \"Oznámení\" - \"Lišta Oznámení\" v nastavení systému.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">Jinak, možná nebudete moct zadat párovací kód do oznámení.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku potřebuje přístup k lokální síti, který je spravován oprávněním k síti.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Některé systémy (například MIUI) nepovolují aplikacím přístup k síti když nejsou viditelné, i když používají služby na popředí. Prosím zakažte optimalizace baterie na takových systémech.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Notifikace od Shizuku vám pomůže dokončit párování.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">Proces párování vyžaduje interakci s oznámením od Shizuku. Prosím povolte Shizuku posílat oznámení.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Otevřete \"Vývojářská Nastavení\" - \"Bezdrátové ladění\". Klikněte na \"Spárovat zařízení s párovacím kódem\", uvidíte šesti-místný kód.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Spárovat Shizuku s vaším zařízením</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Je vysoce možné, že výrobce vašeho zařízení omezuje oprávnění adb. &lt;p> V &lt;b> &lt;a href=\"%1$s\"> tomto dokumentu &lt;/a> &lt;/b> může být pro váš systém řešení.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Oprávnění adb je omezené</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* vyžaduje spustit Shizuku s rootem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Automatické vyplňování</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Sbalit spodní tabulku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Rozbalit spodní tabulku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Rozbalit napůl</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Dvakrát jste klepli na úchyt pro přetažení</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Úchyt pro přetažení</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Nelze se připojit k bezdrátové ladicí službě.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Zadané znaky: %1$d z %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Byl překročen povolený počet znaků (%1$d z %2$d)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Vymazat text</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Neplatný údaj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Vyskakovací okno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Developer options</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Hledání služby bezdrátového ladění</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Povolte „Bezdrátové ladění“ v „Možnosti pro vývojáře“. „Bezdrátové ladění“ je při změně sítě automaticky deaktivováno. 
+ 
+Nezapínejte „Možnosti pro vývojáře“ nebo „Ladění USB“, jinak bude Shizuku zastaven."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Prosím zkuste zakázat a znovu povolit \"Bezdrátové ladění\" pokud nepřestává hledat.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Port je číslo od 1 do 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Hledání zařízení pro párování</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Začněte párovat podle následujících kroků: „Možnosti pro vývojáře“ - „Bezdrátové ladění“ - „Párování zařízení pomocí párovacího kódu“. 
+ 
+Po zahájení procesu párování budete moci zadat párovací kód."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Kód pro párování</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Párovat se zařízením</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Prohlížeč nelze spustit</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Podpora starší verze Shizuku je od března 2019. Starší verze Shizuku také nefunguje na novějších systémech Android. &lt;p> O aktualizaci požádejte vývojáře &lt;b>%1$s &lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s nepodporuje moderní Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Otevřít Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s &lt;/b> má podporu pro moderní Shizuku, ale vyžaduje starší Shizuku. Mohlo by to být proto, že Shizuku není spuštěno, zkontrolujte aplikaci Shizuku. &lt;p> Podpora staršího Shizuku je od března 2019 ukončena.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s vyžaduje starší Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Služba Shizuku bude zastavena.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Bezdrátové ladění není povoleno. 
+Před povolením systému Android 11 je pro povolení bezdrátového ladění nutné připojení k počítači."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Chyba: neplatné</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Chyba</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Zobrazit rozbalovací nabídku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Povolit vždy</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Zakázat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Zobrazit příkaz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Přečíst nápovědu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">U zařízení bez root musíte ke spuštění Shizuku použít adb (vyžaduje připojení k počítači). Tento proces je třeba opakovat při každém restartu zařízení. Přečtěte si prosím &lt;b> &lt;a href=\"%1$s\"> nápovědu &lt;/a> &lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Odeslat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopírovat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Existuje několik dalších úvah, nejprve si prosím přečtěte nápovědu.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Výrobce vašeho zařízení omezil přístup k adb a aplikace používající Shizuku by kvůli tomu nefungovaly správně. 
+ 
+Toto omezení může většinou být zakázáno pouze změněním některých možností ve \"Vývojářských Nastaveních\". Prosím přečtěte si stránku podpory pro informace jak toto udělat. 
+ 
+Možná budete muset restartovat Shizuku pro tuto operaci aby měla efekt."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Je třeba udělat jeden krok navíc</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Spustit připojením k počítači</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Správa aplikací</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Klepnutím můžete spravovat autorizované aplikace</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Restartovat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Spustit</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Start (pro rootovaná zařízení)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s běží</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s neběží</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Verze %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Spouštějte příkazy přes Shizuku v terminálových aplikacích které máte rádi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Použít Shizuku v terminálových aplikacích</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Na verzi Android 11 nebo vyšší můžete povolit Bezdrátové ladění a spustit Shizuku přímo z vašeho zařízení, bez připojení k počítači. Přečtěte si prosím prvně návod krok-za-krokem před spuštěním.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Před Androidem 11, připojení k počítači je vyžadováno k povolení Bezdrátového Ladění.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Spustit pomocí WiFi debuging</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Ikona dialogového okna</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">Probíhá</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Částečně zaškrtnuto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Karta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Vyberte AM nebo PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Zaškrtnuto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Částečně zaškrtnuto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Nezaškrtnuto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Odstranit položku %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Přejít na další měsíc</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Přejít na předchozí měsíc</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Zrušit</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">OK</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Přejít na aktuální rok %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Přejít na rok %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Uložit</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Přepnout na režim zadávání do kalendáře</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Klepnutím přepnete na zobrazení kalendáře</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Přepnout na režim zadávání textu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Klepnutím přepnete na zobrazení jednotlivých let</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Nevybráno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Nenastaveno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Párování selhalo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Vložte párovací kód</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Zkusit znovu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Hledání párovací služby</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">Párovací služba nalezena</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Přestaňte hledat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Nyní můžete spustit službu Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Párování bylo úspěšné</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Párování probíhá</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Párování bezdrátového ladění</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Nastavení oznámení</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Chybný kód pro párování.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Zobrazit heslo</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">povolí aplikaci používat systémová rozhraní API s vyššími oprávněními (Shizuku).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029f">přístup k Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">přístup k Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Povolit aplikaci &lt;/b>%1$s&lt;/b> %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Vybráno</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Motiv černé noci</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Pokud je povolen noční režim, použijte motiv čistě černé barvy</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Jazyk</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Spustit při spuštění (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">U rootovaných zařízení je Shizuku schopen automaticky spustit při spuštění</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Spuštění</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Použít systémovou barvu motivu</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Vzhled</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Postranní list</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Upozornění</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Službu nelze spustit, protože není uděleno oprávnění k rootu nebo toto zařízení není rootováno.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Spouštěč</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Prázdné</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Vypnuto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Zapnuto</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Přepnout</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Karta</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d procent.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Exportovat soubory</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Prvně, Exportujte soubory kamkoliv chcete. Najdete dva soubory, %1$s a %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Pokir jsou be vybrané složce soubory se stejným jménem budou smazány. 
+ 
+Funkce exportu používá SAF (Storage Access Framework - \"Rámcový přístup k úložišti\"). Je nahlašováno že MIUI rozbíjí funkce SAF. Pokud používáte MIUI, možná budete muset extraktovat ty soubory z apk Shizuku nebo je stáhnout z GitHubu."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Pak, použijte jakýkoliv textový editor k otevření a upravení %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">Jako příklad, pokud chcete použít Shizuku v %1$su, musíte změnit %2$s na %3$s (%4$s je jméno balíčku %1$su).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">Nakonec, přesuňte ty soubory někam kde k nim vaše terminálová aplikace může přistupovat a budete moci používat %1$s aby jste pouštěli příkazy přes Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+byl zkopírován do schránky."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">&lt;b>%s&lt;/b> byl zkopírován do schránky.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="@dimen/APKTOOL_DUMMYVAL_0x7f070315" android:width="@dimen/APKTOOL_DUMMYVAL_0x7f070315" android:viewportWidth="@integer/APKTOOL_DUMMYVAL_0x7f0a003e" android:viewportHeight="@integer/APKTOOL_DUMMYVAL_0x7f0a003e"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:name="@string/APKTOOL_DUMMYVAL_0x7f10026c" android:pivotX="@integer/APKTOOL_DUMMYVAL_0x7f0a003d" android:pivotY="@integer/APKTOOL_DUMMYVAL_0x7f0a003d">
+        <path android:name="@string/APKTOOL_DUMMYVAL_0x7f10026f" android:fillColor="#ffffffff" android:pathData="@string/APKTOOL_DUMMYVAL_0x7f100271" />
+    </group>
+</vector>

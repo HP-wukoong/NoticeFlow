@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Идите нагоре</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Готово</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">ИСКЉУЧЕНО</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">УКЉУЧЕНО</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">тастер за размак</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Претражите…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Обришите упит</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Претражите</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Пошаљите упит</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Гласовна претрага</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Скупи</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Neuspešno generisanje ključa za bežično otklanjanje grešaka. 
+Ovo je možda iz razloga što je mehanizam skladišta ključeva ovog uređaja neispravan."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Molim Vas, najpre prođite kroz korake za uparivanje uređaja.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Molim Vas, najpre izaberite režim podeljenog ekrana, odnosno režim više prozora.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">Notifikacija iz Shizuku aplikacije će Vam pomoći da dovršite uparivanje.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Otvorite sekciju \"Razvojne opcije programera\" - \"Bežično otklanjanje grešaka\". Dodirnite \"Uparivanje uređaja pomoću kóda za uparivanje\" i pojaviće Vam se 6-cifreni kód.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Uparite Shizuku sa Vašim uređajem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Аутоматско попуњавање</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Скупите доњу табелу</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Проширите доњу табелу</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Проширите до пола</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Идентификатор за превлачење је двапут додирнут</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Ручица за превлачење</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Nemoguće je povezivanje sa uslugom bežičnog otklanjanje grešaka.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Унети знакови: %1$d од %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Прекорачено је ограничење броја знакова: %1$d од %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Обриши текст</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Унос је неважећи</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Искачући прозор</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Razvojne opcije programera</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Traženje servisa Bežično otklanjanje grešaka</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Molimo Vas omogućite rad režima \"Bežično otklanjanje  grešaka\" u sekciji \"Opcije programera\". Režim  \"Bežično otklanjanje grešaka\" se automatski onemogućava pri svakoj promeni mrežne konekcije..
+
+
+
+Primetićete, onemogućavanjem sekcije \"Opcije programera\" ili režima \"USB otklanjanje grešaka\", proces rada aplikacije Shizuku se prekida."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Traženje uređaja za uparivanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Molim Vas, započnite proces uparivanja prateći sledeće korake: \"Razvojne opcije programera\" - \"Bežično otklanjanje grešaka\" - \"Uparivanje  uređaja pomoću kóda za uparivanje\".
+
+
+
+Nakon uspešno izvršenog početka procesa uparivanja, moći ćete da unesete kód za uparivanje."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Kód za uparivanje</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Upari sa uređajem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Bežično otklanjanje grešaka nije omogućeno. 
+Primedba: Pre Android-a 11, omogućavanje bežičnog otklanjanja grešaka bilo je uslovljeno postojanjem konekcije sa računarom."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Грешка: неважеће</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Грешка</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Прикажи падајући мени</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Pregled komande</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Pročitajte pomoć</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Za uređaje koji nisu root-ovani, potrebno je izvršiti adb komandu radi pokretanja Shizuku aplikacije (zahteva konekciju sa računarom). Ovaj proces je neophodno svaki put ponoviti nakon restarta uređaja. Molim Vas <b><a href="%1$s">pročitajte pomoć </a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Pošalji</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Kopiraj</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Pokreni uz pomoć konekcije preko računara</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s se izvršava</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s se ne izvršava</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Verzija %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">"Za Android verziju softvera 11 i više, možete omogućavanjem rada režima Bežičnog otklanjanja grešaka pokrenuti Shizuku aplikaciju direktno sa Vašeg  telefona, zaobilazeći konekciju sa računarom.&lt;p> Molimo Vas, najpre pogledajte vodič Korak-po-korak."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">"Pre Android verzije softvera 11, konekcija sa računarom bila je neophodna  u cilju omogućavanja rada režima Bežično otklanjanja grešaka."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Pokreni preko Bežičnog otklanjanja grešaka</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Икона дијалога</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">У току</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Делимично означено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Картица</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Изаберите пре подне или по подне</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Означено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Делимично означено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Није означено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Уклоните %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Пређите на следећи месец</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Пређите на претходни месец</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Откажи</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">Потврди</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Идите на актуелну годину %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Идите на годину %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Сачувај</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Пређите на режим уноса у Календару</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Додирните да бисте прешли на приказ календара</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Пређите на режим уноса текста</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Додирните да бисте прешли на приказ године</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Није изабрано</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Није подешено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Opcije obaveštenja</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Kód za uparivanje je pogrešan.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Прикажи лозинку</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Изабрано</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Бочна табела</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Обавештење</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Празно</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Искључено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Укључено</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Прекидач</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Картица</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d посто.</string>
+</resources>

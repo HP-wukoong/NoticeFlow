@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Navigați în sus</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Gata</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">DEZACTIVAT</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">ACTIVAT</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">space</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Meniu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Căutați…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Ștergeți interogarea</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Căutați</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Trimiteți interogarea</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Căutare vocală</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Restrângeți</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Despre</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Oprire Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Nu se poate genera cheia pentru depanarea wireless. 
+Acest lucru se poate datora faptului că mecanismul KeyStore al acestui dispozitiv este defect."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Parcurge mai întâi procesul de asociere.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Asociere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Intră mai întâi în modul ecran divizat (ferestre multiple).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Sistemul necesită dialogul de asociere întotdeauna vizibil, utilizarea modului ecran divizat este singura modalitate de a lăsa această aplicație și dialogul de sistem vizibile în același timp.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005d">Introdu codul în notificare pentru a finaliza asocierea.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005e">Înapoi la Shizuku și pornește Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005f">Reține că partea din stânga a opțiunii \"Depanare fără fir\" este click-abilă, apăsarea acesteia va deschide o pagina nouă. Este incorect să pornești doar comutatorul din dreapta.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100060">Este posibil ca utilizatorii MIUI să fie nevoiți să schimbe stilul de notificare la „Android” în „Notificări” - „Panou de notificare” în setările sistemului.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100061">În caz contrar, este posibil să nu poți introduce codul de asociere din notificare.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100062">Shizuku trebuie să acceseze rețeaua locală. Este controlat de permisiunea de rețea.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100063">Unele sisteme (cum ar fi MIUI) nu permit aplicațiilor să acceseze rețeaua atunci când nu sunt vizibile, chiar dacă aplicația folosește serviciul din prim-plan ca standard. Dezactivarea funcțiilor de optimizare a bateriei pentru Shizuku pe astfel de sisteme este necesară.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100064">O notificare de la Shizuku te va ajuta să finalizezi asocierea.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100065">Procesul de asociere necesită să interacționarea cu o notificare de la Shizuku. Permite lui Shizuku să afișeze notificări.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100066">Accesează „Opțiuni dezvoltator” - „Depanare wireless”. Atinge „Asociere dispozitiv cu codul de asociere”, vei vedea un cod din șase cifre.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100067">Asociază Shizuku cu acest dispozitiv</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Este foarte posibil ca producătorul dispozitivului să limiteze permisiunea adb.&lt;p>Este posibil să existe o soluție pentru acest sistem în &lt;b>&lt;a href=\"%1$s\">acest document&lt;/a>&lt;/b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Permisiunea adb este limitată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* necesită Shizuku să rulează cu root</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Completare automată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Restrângeți foaia din partea de jos</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Extindeți foaia din partea de jos</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Extinde pe ecran complet</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Ghidaj de tragere atins de două ori</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Ghidaj de tragere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Nu se poate conecta la serviciul de depanare wireless.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Caractere introduse: %1$d din %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Limita de caractere a depășit %1$d din %2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Ștergeți textul</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Intrare nevalidă</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Fereastră pop-up</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Opțiuni dezvoltator</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Se caută serviciul de depanare fără fir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Activează „Depanare wireless” în „Opțiuni dezvoltator”. „Depanarea wireless” se dezactivează automat când se schimbă rețeaua. 
+ 
+Reține, nu dezactiva „Opțiuni dezvoltator” sau „Depanare USB”, altfel Shizuku va fi oprit."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014e">Încearcă să dezactivezi și să activezi „Depanare fără fir” dacă caută în continuare.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Portul este un număr întreg cuprins între 1 și 65535.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Se caută serviciul de asociere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Începe asocierea prin următorii pași: „Opțiuni dezvoltator” - „Depanare wireless” - „Asocierea dispozitivului folosind codul de asociere”. 
+ 
+După începerea procesului de asociere, vei putea introduce codul de asociere."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Cod de asociere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Asociază cu dispozitivul</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Port</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Nu se poate porni browser-ul</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Vechea versiune Shizuku a fost retrasă din martie 2019. De asemenea, vechea versiune Shizuku nu funcționează pe sisteme Android mai noi.&lt;p>Cere dezvoltatorului &lt;b>%1$s&lt;/b> să actualizeze.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s nu suportă Shizuku modern</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Deschide Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b> are suport Shizuku modern, dar solicită Shizuku vechi. Acest lucru se poate datora faptului că Shizuku nu rulează, verifică în aplicația Shizuku.&lt;p>Versiunea veche a Shizuku a fost retrasă din martie 2019.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s solicită Shizuku vechi</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Serviciul Shizuku va fi oprit.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Depanarea wireless nu este activată. 
+Reține că înainte de Android 11, pentru a activa depanarea wireless, conexiunea la computer este o necesitate."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Eroare: nevalidă</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Eroare</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Afișați meniul drop-down</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Permite tot timpul</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Refuz</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Vizualizare comandă</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Citește ajutorul</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Pentru dispozitivele fără root, trebuie să utilizezi adb pentru a porni Shizuku (necesită conexiune la computer). Acest proces trebuie repetat de fiecare dată când dispozitivul este repornit. <b><a href="%1$s">Citește ajutorul</a></b>.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Trimitere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Copiere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Există și alte considerații, mai întâi confirmă că ai citit ajutorul.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100178">"Producătorul dispozitivului are permisiuni adb limitate, iar aplicațiile care folosesc Shizuku nu vor funcționa corect. 
+ 
+De obicei, această limitare poate fi ridicată prin ajustarea unor opțiuni din „Opțiuni pentru dezvoltatori”. Citește ajutorul pentru detalii despre cum să faci acest lucru. 
+ 
+Poate fi necesar să repornești Shizuku pentru ca operațiunea să intre în vigoare."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100179">Trebuie să faci un pas suplimentar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Începe prin a te conecta la un computer</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017b">Aplicațiile care au solicitat sau au declarat Shizuku se vor afișa aici.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Gestionare aplicație</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Atinge pentru a gestiona aplicațiile autorizate</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Repornire</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Pornire</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Pornire (pentru dispozitive root-ate)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s rulează</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s nu rulează</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Versiune %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100194">Rulează comenzi prin Shizuku în aplicațiile terminale care îți plac</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100195">Utilizează Shizuku în aplicații terminale</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100196">Pe Android 11 sau o versiune ulterioară, poți activa depanarea wireless și poți porni Shizuku direct de pe dispozitiv, fără a te conecta la un computer.&lt;p>Mai întâi consultă ghidul pas cu pas.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100197">Înainte de Android 11, este necesară conectarea la un computer pentru a activa depanarea fără fir.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Pornește prin depanare fără fir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Pictogramă de dialog</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">În curs</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Bifată parțial</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Filă</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Selectați ora</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">a.m.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">p.m.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Bifată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Bifată parțial</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Nebifată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Eliminați %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Treceți la luna următoare</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Treceți la luna anterioară</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Anulați</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">OK</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Navigați la anul actual %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Navigați la anul %1$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Salvați</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Comutați la modul introducere în calendar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Atingeți pentru a comuta la afișarea Calendar</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Comutați la modul de introducere a textului</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Atingeți pentru a comuta la afișarea An</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Neselectat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Nesetată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100287">Asocierea eșuată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100288">Introdu codul de asociere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100289">Încearcă din nou</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028a">Se caută serviciul de asociere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028b">S-a găsit serviciul de asociere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028c">Oprire căutare</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028d">Poți porni serviciul Shizuku acum.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028e">Asociere reușită</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10028f">Asociere în curs</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100290">Asociere prin depanare fără fir</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100294">Opțiuni de notificare</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Codul de asociere este greșit.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Afișați parola</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Permite aplicației să folosească Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">accesare Shizuku</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Permiți <b>%1$s</b> să %2$s?</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a7">Cu %1$s, în orice aplicație de terminal, vei putea conecta și interacționa cu shell-urile rulate de Shizuku. &lt;p>Despre utilizarea detaliată %1$s, atinge pentru a vizualiza documentul.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Selectat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Tema de noapte întunecată</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Folosește tema negru pur dacă modul noapte este activat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Limba</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Start la pornire (root)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Pentru dispozitivele root-ate, Shizuku poate porni automat la pornire</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Lansare</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ef">Utilizează culoarea temei de sistem</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Aspect</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Foaie laterală</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Alertă</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Nu se poate porni serviciul deoarece permisiunea root nu este acordată sau acest dispozitiv nu este root-at.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Începător</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Gol</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Dezactivat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Activat</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Comută</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Filă</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d %%.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100303">Export fișiere</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100305">Mai întâi exportă fișierele oriunde dorești. Vei găsi două fișiere, %1$s și %2$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100306">"Dacă există fișiere cu același nume în dosarul selectat, acestea vor fi șterse. 
+ 
+Funcția de export folosește SAF (Storage Access Framework). A fost raportat că MIUI întrerupe funcțiile SAF. Dacă utilizezi MIUI, poate fi necesar să extragi fișierul din apk-ul lui Shizuku sau să-l descarci de pe GitHub."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100307">Apoi, utilizează orice editor de text pentru a deschide și edita %1$s.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100308">De exemplu, dacă vrei să folosești Shizuku în %1$s, ar trebui să înlocuiești %2$s cu %3$s (%4$s este numele pachetului al %1$s).</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100309">În cele din urmă, mută fișierele într-un loc unde aplicația de terminal le poate accesa, vei putea folosi %1$s pentru a rula comenzi prin Shizuku.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030a">Câteva sfaturi: acordă permisiunea de execuție pentru %1$s și adaugă la %2$s, vei putea folosi %1$s direct.</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s 
+a fost copiat în clipboard."</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c"><b>%s</b> a fost copiat în clipboard.</string>
+</resources>

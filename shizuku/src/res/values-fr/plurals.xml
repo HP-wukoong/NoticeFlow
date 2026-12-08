@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="APKTOOL_DUMMYVAL_0x7f0f0000">
+        <item quantity="other">%d applications autorisées</item>
+        <item quantity="one">%d application autorisée</item>
+    </plurals>
+</resources>

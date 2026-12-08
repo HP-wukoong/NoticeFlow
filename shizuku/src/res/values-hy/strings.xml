@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="APKTOOL_DUMMYVAL_0x7f100001">Անցնել վերև</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100003">Պատրաստ է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100006">ԱՆՋԱՏԵԼ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100007">ՄԻԱՑՆԵԼ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100008">Alt+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100009">Ctrl+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000a">Delete</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000b">Enter</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000c">Function+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000d">Meta+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000e">Shift+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10000f">բացատ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100010">Sym+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100011">Menu+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100012">Որոնում…</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100013">Ջնջել հարցումը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100015">Որոնել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100016">Ուղարկել հարցումը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100017">Ձայնային որոնում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10001a">Ծալել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100036">Ծրագրի մասին</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100037">Անջատել Shizuku-ն</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100058">"Չստացվեց բանակի ստանալ անլար կարգաբերման համար։ 
+Հնարավոր է, որ այս սարքի KeyStore մեխանիզմը փչացել է։"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100059">Խնդրում ենք սկզբում կատարել զուգելու քայլերը։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005a">Զուգավորում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005b">Սկզբում միացրեք էկրանի կիսման ռեժիմը։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10005c">Համակարգին անհրաժեշտ է որ զուգման պատուհանը միշտ երևա։ Էկրանի կիսման ռեժիմը միակ միջոցն է որ այս ծրագիրը և զուգման պատուհանը միաժամանակ երևան։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100095">Շատ հնարավոր է, որ Ձեր սարքի արտադրողը սահմանափակել է adb-ի թույլտվությունները։ &lt;p>Հնարավոր լուծումները գտեք &lt;b>&lt;a href=\"%1$s\">այստեղ&lt;/a>&lt;/b>։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100096">Adb-ի թույլտվությունները սահմանափակված են</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100097">* Shizuku-ն root թույլտվություն պետք է ունենա</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000ac">Ինքնալրացում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c1">Ծալել ներքևի էկրանը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c2">Ծավալել ներքևի էկրանը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c3">Ծավալել կիսով չափ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c4">Կրկնակի հպում տեղափոխման նշիչին</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000c5">Տեղափոխման նշիչ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d2">Հնարավոր չէ կպնել անլար կարգաբերման ծառայությանը։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d3">Մուտքագրված նիշեր՝ %1$d/%2$d</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d4">Նիշերի առավելագույն քանակը գերազանցվել է (%1$d/%2$d)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1000d6">Ջնջել տեքստը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013b">Սխալ ներածում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013c">Ելնող պատուհան</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10013d">Ծրագրավորողի կարգավորումներ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014c">Որոնվում է անլար կարգաբերման ծառայությունը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014d">"Խնդրում ենք միացնել «Անլար կարգաբերում»-ը «Ծրագրավորողի կարգավորումներ»-ի մեջ։ «Անլար կարգաբերում»-ը ավտոմատացված ձևով անջատվում է ցանցի փոփոխման ժամանակ։ 
+ 
+Չանջատեք «Ծրագրավորողի կարգավորումներ»-ը կամ «USB-ով կարգաբերում»-ը, թե չէ Shizuku-ն կանջատվի։"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10014f">Պոռտը թիվ է 1-ի և 65535-ի միջև։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100150">Որոնվում է զուգելու ծառայությունը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100151">"Սկսեք զուգելը հետևյալ քայլերով. «Ծրագրավորողի կարգավորումներ» - «Անլար կարգաբերում» - «Զուգել սարքը զուգվելու կոդով»։ 
+ 
+Զուգվելու պրոցեսի սկսվելուց հետո դուք կկարողանաք ներմուծել զուգվելու կոդը։"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100152">Զուգելու կոդ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100153">Զուգել սարքի հետ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100154">Պոռտ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100155">Չհաջողվեց միացնել ինտերնետի ծրագիրը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100156">Հին Shizuku-ն համարվում է հնացած 2019-ի մարտից։ Հին Shizuku-ն չի աշխատում նոր Android-ի փոփոխակներում։&lt;p>Դիմեք &lt;b>%1$s&lt;/b>-ի ծրագրավորողին և ասեք, որ ծրագիրը թարմացնի։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100157">%1$s-ը չի ընդունում այժմյան Shizuku-ն</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100158">Բացել Shizuku-ն</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100159">&lt;b>%1$s&lt;/b>-ն օժտված է նոր Shizuku-ից օգտվելու հատկությունից, բայց այն փորձում է օգտվել հին Shizuku-ից։ Հնարավոր է, որ Shizuku-ն միացված չէ, ստուգեք Shizuku ծրագիրը։&lt;p>Հին Shizuku-ն համարվում է հնացած 2019-ի մարտից։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015a">%1$s-ն առաջարկում է օգտվել հին Shizuku-ից</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015b">Shizuku-ի ծառայությունը կանջատվի։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015c">"Անլար կարգաբերումը միացված չէ։ 
+Android 11-ից առաջ անլար կարգաբերման համար անհրաժեշտ է համակարգչային կապ։"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015e">Սխալ՝ անվավեր է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10015f">Սխալ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100161">Ցույց տալ իջնող ընտրացանկը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016d">Միշտ թույլատրել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10016e">Մերժել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100172">Տեսնել հրահանգը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100173">Կարդալ օգնությունը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100174">Առանց «root» թույլտվություն ունեցող սարքերի օգտատերերը պետք է օգտագործեն adb, որպեսզի միացնեն Shizuku-ն (անհրաժեշտ է համակարգչային կապ)։ Այս գործողությունը պետք է կրկնել ամեն անգամ սարքի վերաբեռնելուց հետո։ Խնդրում ենք &lt;b>&lt;a href=\"%1$s\">կարդալ օգնությունը&lt;/a>&lt;/b>։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100175">Ուղարկել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100176">Պատճենել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100177">&lt;font face=monospace>%1$s&lt;/font>&lt;br>&lt;br>* Գոյություն ունեն ուրիշ դիտողություններ։ Սկզբում հաստատեք, որ կարդացել եք օգնությունը։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017a">Միացնել համակարգչի օգնությամբ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017c">Ծրագրերի տիրապետում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10017d">Սեղմեք, որպեսզի վավերացված ծրագրերը տիրապետելու համար</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100188">Վերաբեռնել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100189">Միացնել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10018c">Միացնել (root արած սարքերի համար)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100191">%1$s-ը միացված է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100192">%1$s-ը միացված չէ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100193">Փոփոխակ %2$s, %1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100198">Միացնել Անլար կարգաբերման օգնությամբ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100199">Երկխոսության պատուհանի պատկերակ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019a">Ընթացքում է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10019b">Մասնակի նշված</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1001a9">Ներդիր</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10021b">Ընտրել AM կամ PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100229">AM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10022d">PM</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100241">Նշված է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100242">Մասնակի է նշված</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100243">Նշված չէ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100244">Հեռացնել (%1$s)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100247">Անցնել հաջորդ ամիս</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100248">Անցնել նախորդ ամիս</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024c">Չեղարկել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10024d">Եղավ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100251">%1$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100257">Անցնել ընթացիկ տարվան (%1$d)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100258">Անցնել %1$d թվական</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10025f">Պահել</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100268">Անցնել օրացույցի մուտքագրման ռեժիմ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100269">Հպեք՝ Օրացույցի դիտակերպին անցնելու համար</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026a">Անցնել տեքստի մուտքագրման ռեժիմին</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10026b">Հպեք՝ տարվա դիտակերպին անցնելու համար</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100285">Ընտրված չէ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100286">Կարգավորված չէ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100298">Զուգելու կոդը սխալ է։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100299">Ցուցադրել գաղտնաբառը</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029e">Թողնել ծրագրին օգտվել ավելի բարձր արտոնություններով համակարգային API-ներից։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10029f">օգտվել Shizuku-ից</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a1">օգտվել Shizuku-ից</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002a2">Թույլատրե՞լ <b>%1$s</b> հավելվածին %2$s:</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ac">Ընտրված է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002b9">Սև գիշերի տեսք</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ba">Օգտագործել սև տեսքը եթե գիշերային ռեժիմը միացված է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002d8">Լեզու</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e6">Միանալ սարքի հետ (root-ով)</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e7">Root թույլտվություն ունեցող սարքերում Shizuku-ն ավտոմատացված ձևով կարող է միանալ սարքի հետ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002e8">Միացում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f0">Տեսք</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f1">Կողային վահանակ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f3">Ծանուցում</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f8">Չհաջողվեց բեռնել ծառայությունը քանի որ root թույլտվությունը մերժված է կամ սարքը root չունի։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002f9">Սկսնակ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fb">Դատարկ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fc">Անջատված է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fd">Միացված է</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002fe">999+</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f1002ff">%1$s, %2$s</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100300">Փոխանջատիչ</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100301">Ներդիր</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f100302">%1$d տոկոս։</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030b">"%s-ն 
+պատճենվել է կցատարում։"</string>
+    <string name="APKTOOL_DUMMYVAL_0x7f10030c">&lt;b>%s&lt;/b>-ն պատճենվել է կցատարում։</string>
+</resources>

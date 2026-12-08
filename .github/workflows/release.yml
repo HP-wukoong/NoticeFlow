@@ -3,7 +3,7 @@ name: Build & Release
 on:
   push:
     branches: [main]
-    paths: ['src/**', 'version.txt', 'CHANGELOG.md', 'build.sh', '.github/workflows/release.yml']
+    paths: ['src/**', 'version.txt', 'shizuku/**', 'CHANGELOG.md', 'build.sh', '.github/workflows/release.yml']
   workflow_dispatch:
 
 permissions:
@@ -27,7 +27,9 @@ jobs:
       - name: Build APK
         env:
           KS_PASS: ${{ secrets.KS_PASS || 'hp123456' }}
-        run: ./build.sh
+        run: |
+          ./build.sh
+          ./build.sh shizuku
 
       - name: Enable KVM
         run: |
@@ -42,14 +44,27 @@ jobs:
           arch: x86_64
           disable-animations: true
           script: |
-            adb install -r -g dist/*.apk
+            for a in dist/*.apk; do adb install -r -g "$a"; done
             adb logcat -c
             adb shell am start -W -n com.spark.noticeflow/.MainActivity || true
-            sleep 25
+            sleep 20
+            adb shell monkey -p moe.shizuku.privileged.api -c android.intent.category.LAUNCHER 1 || true
+            sleep 20
             adb logcat -d -b crash > crash.txt || true
             cat crash.txt
             if grep -q 'FATAL EXCEPTION' crash.txt; then echo "::error::App crash khi mở"; exit 1; fi
-            adb shell pidof com.spark.noticeflow || { echo "::error::App không chạy"; exit 1; }
+            adb shell pidof com.spark.noticeflow || { echo "::error::实况通知 không chạy"; exit 1; }
+            adb shell pidof moe.shizuku.privileged.api || { echo "::error::Shizuku NEXT không chạy"; exit 1; }
+
+      - name: Release Shizuku NEXT (nếu phiên bản mới)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SV=$(tr -d ' \r\n' < shizuku/version.txt)
+          if ! gh release view "shizuku-v$SV" >/dev/null 2>&1; then
+            gh release create "shizuku-v$SV" "dist/ShizukuNEXT-$SV-VN.apk" --title "Shizuku NEXT $SV (Việt hóa + Chế độ ngân hàng)" \
+              --notes "Shizuku NEXT Việt hóa, ký cùng khóa với 实况通知. Thêm ô cài đặt nhanh **Chế độ ngân hàng**: tắt Tùy chọn nhà phát triển + gỡ lỗi USB/không dây để app ngân hàng chạy; bấm lại để bật lại. Đã tắt gửi thống kê." --latest=false
+          fi
 
       - name: Read version & changelog
         id: v
@@ -67,7 +82,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: NoticeFlow-${{ steps.v.outputs.ver }}
-          path: dist/*.apk
+          path: dist/
 
       - name: Create GitHub Release
         if: steps.v.outputs.exists == '0'

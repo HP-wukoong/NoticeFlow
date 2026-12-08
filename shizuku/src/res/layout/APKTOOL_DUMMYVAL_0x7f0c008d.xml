@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/APKTOOL_DUMMYVAL_0x7f0901fc" android:background="@drawable/APKTOOL_DUMMYVAL_0x7f080145" android:padding="8.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/APKTOOL_DUMMYVAL_0x7f0901fe" android:background="@drawable/APKTOOL_DUMMYVAL_0x7f080144" android:padding="12.0dip" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.1">
+        <ImageView android:id="@id/APKTOOL_DUMMYVAL_0x7f0901fb" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/APKTOOL_DUMMYVAL_0x7f0800bc" android:contentDescription="@null" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06059f" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f090200" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="6.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f100335" android:maxLines="1" />
+        <TextView android:textSize="9.0sp" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06059e" android:ellipsize="end" android:id="@id/APKTOOL_DUMMYVAL_0x7f0901ff" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/APKTOOL_DUMMYVAL_0x7f100330" android:maxLines="1" />
+        <TextView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f06059d" android:id="@id/APKTOOL_DUMMYVAL_0x7f0901fd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/APKTOOL_DUMMYVAL_0x7f100333" android:maxLines="1" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0" android:layout_marginStart="6.0dip">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f060597" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0901f9" android:background="@drawable/APKTOOL_DUMMYVAL_0x7f080143" android:layout_width="fill_parent" android:layout_height="0.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f100325" android:layout_weight="1.0" />
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/APKTOOL_DUMMYVAL_0x7f060597" android:gravity="center" android:id="@id/APKTOOL_DUMMYVAL_0x7f0901fa" android:background="@drawable/APKTOOL_DUMMYVAL_0x7f080143" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="6.0dip" android:text="@string/APKTOOL_DUMMYVAL_0x7f100326" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>
