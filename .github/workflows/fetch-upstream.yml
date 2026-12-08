@@ -1,4 +1,4 @@
-name: Fetch upstream APK
+name: Fetch upstream info
 
 on:
   workflow_dispatch:
@@ -7,25 +7,17 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     steps:
-      - name: List & download SparkWeiyang/LiveUpdate releases
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Đọc danh mục tải của tác giả
         run: |
           mkdir up && cd up
-          curl -fsSL -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/repos/SparkWeiyang/LiveUpdate/releases?per_page=30" > rel.json || true
-          python3 - <<'PY'
-          import json
-          try: r=json.load(open('rel.json'))
-          except Exception as e: print('no json',e); r=[]
-          if isinstance(r,dict): print(r); r=[]
-          for x in r: print('REL',x['tag_name'],x.get('published_at'),[(a['name'],a['size']) for a in x['assets']])
-          urls=[a['browser_download_url'] for x in r for a in x['assets'] if a['name'].endswith('.apk') and '3.2.0' in (x['tag_name']+a['name'])]
-          open('urls.txt','w').write('\n'.join(urls))
-          PY
-          cat urls.txt
-          while read -r u; do [ -n "$u" ] && curl -fsSL -O "$u"; done < urls.txt
-          ls -la; sha256sum *.apk || true
+          for u in "https://skcts.top/noticeflow-api/v1/apps" "https://skcts.top/noticeflow-api/v1/update/config/noticeflow" \
+                   "https://skcts.top/noticeflow-api/v1/updates?app=noticeflow" "https://skcts.top/download/" \
+                   "https://skcts.top/noticeflow-api/v1/update/config/stable"; do
+            f=$(echo "$u" | sed 's#[^A-Za-z0-9]#_#g' | tail -c 60)
+            echo "===== $u"; curl -fsSL -m 30 -A "Mozilla/5.0" "$u" -o "$f.txt" && head -c 6000 "$f.txt"; echo
+          done
+          echo "===== links"; cat *.txt | grep -oiE 'https?://[^"<> ]+' | sort -u | grep -iE 'apk|vivo|companion|linemanth|blue|蓝岛|download|pan\.|139\.com|lanzou|123pan|github' | head -80
       - uses: actions/upload-artifact@v4
         with:
-          name: upstream
+          name: upstream-info
           path: up/
