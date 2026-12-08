@@ -48,15 +48,16 @@ jobs:
           script: |
             for a in dist/*.apk; do adb install -r -g "$a"; done
             adb logcat -c
-            adb shell am start -W -n com.spark.noticeflow/.MainActivity || true
+            timeout 120 adb shell am start -W -n com.spark.noticeflow/.MainActivity || true
             sleep 20
-            adb shell monkey -p moe.shizuku.privileged.api -c android.intent.category.LAUNCHER 1 || true
+            SZ=$(timeout 30 adb shell cmd package resolve-activity --brief -c android.intent.category.LAUNCHER moe.shizuku.privileged.api | tail -1 | tr -d '\r'); echo "Shizuku launcher: $SZ"
+            timeout 90 adb shell am start -n "$SZ" || true
             sleep 20
-            adb logcat -d -b crash > crash.txt || true
+            timeout 30 adb logcat -d -b crash > crash.txt || true
             cat crash.txt
             if grep -q 'FATAL EXCEPTION' crash.txt; then echo "::error::App crash khi mở"; exit 1; fi
-            adb shell pidof com.spark.noticeflow || { echo "::error::实况通知 không chạy"; exit 1; }
-            adb shell pidof moe.shizuku.privileged.api || { echo "::error::Shizuku NEXT không chạy"; exit 1; }
+            timeout 20 adb shell pidof com.spark.noticeflow || { echo "::error::实况通知 không chạy"; exit 1; }
+            timeout 20 adb shell pidof moe.shizuku.privileged.api || { echo "::error::Shizuku NEXT không chạy"; exit 1; }
 
       - name: Release Shizuku NEXT (nếu phiên bản mới)
         env:
