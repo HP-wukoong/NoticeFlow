@@ -1,35 +1,51 @@
 .class public final LN/a;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public i:LM0/K;
+.field public final a:Lr/z;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lr/z<",
+            "LO/b;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public synthetic j:Ljava/lang/Object;
+.field public final b:Lr/z;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lr/z<",
+            "LE3/l<",
+            "LO/b;",
+            "Ljava/lang/Boolean;",
+            ">;>;"
+        }
+    .end annotation
+.end field
 
-.field public k:I
 
+# direct methods
+.method public constructor <init>()V
+    .locals 2
 
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LN/a;->j:Ljava/lang/Object;
+    new-instance v0, Lr/z;
 
-    iget p1, p0, LN/a;->k:I
+    const/4 v1, 0x0
 
-    const/high16 v0, -0x80000000
+    invoke-direct {v0, v1}, Lr/z;-><init>(Ljava/lang/Object;)V
 
-    or-int/2addr p1, v0
+    iput-object v0, p0, LN/a;->a:Lr/z;
 
-    iput p1, p0, LN/a;->k:I
+    new-instance v0, Lr/z;
 
-    const/4 p1, 0x0
+    invoke-direct {v0, v1}, Lr/z;-><init>(Ljava/lang/Object;)V
 
-    invoke-static {p1, p0}, La/a;->h(LM0/K;Lx3/a;)Ljava/lang/Object;
+    iput-object v0, p0, LN/a;->b:Lr/z;
 
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

@@ -1,151 +1,90 @@
 .class public final Ln1/a;
-.super Landroid/text/style/CharacterStyle;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements Landroid/text/style/UpdateAppearance;
 
 
 # instance fields
-.field public final i:LC0/f;
+.field public final a:F
 
 
 # direct methods
-.method public constructor <init>(LC0/f;)V
+.method public synthetic constructor <init>(F)V
     .locals 0
 
-    invoke-direct {p0}, Landroid/text/style/CharacterStyle;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Ln1/a;->i:LC0/f;
+    iput p1, p0, Ln1/a;->a:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
-    if-eqz p1, :cond_9
+    instance-of v0, p1, Ln1/a;
 
-    sget-object v0, LC0/h;->a:LC0/h;
+    if-nez v0, :cond_0
 
-    iget-object p0, p0, Ln1/a;->i:LC0/f;
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    sget-object p0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
-
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
-
-    return-void
+    goto :goto_0
 
     :cond_0
-    instance-of v0, p0, LC0/i;
+    check-cast p1, Ln1/a;
 
-    if-eqz v0, :cond_8
+    iget p1, p1, Ln1/a;->a:F
 
-    sget-object v0, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
+    iget p0, p0, Ln1/a;->a:F
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
+    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
 
-    check-cast p0, LC0/i;
+    move-result p0
 
-    iget v0, p0, LC0/i;->a:F
-
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStrokeWidth(F)V
-
-    iget v0, p0, LC0/i;->b:F
-
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStrokeMiter(F)V
-
-    iget v0, p0, LC0/i;->d:I
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
-
-    if-nez v0, :cond_1
-
-    sget-object v0, Landroid/graphics/Paint$Join;->MITER:Landroid/graphics/Paint$Join;
-
-    goto :goto_0
-
-    :cond_1
-    if-ne v0, v2, :cond_2
-
-    sget-object v0, Landroid/graphics/Paint$Join;->ROUND:Landroid/graphics/Paint$Join;
-
-    goto :goto_0
-
-    :cond_2
-    if-ne v0, v1, :cond_3
-
-    sget-object v0, Landroid/graphics/Paint$Join;->BEVEL:Landroid/graphics/Paint$Join;
-
-    goto :goto_0
-
-    :cond_3
-    sget-object v0, Landroid/graphics/Paint$Join;->MITER:Landroid/graphics/Paint$Join;
+    if-eqz p0, :cond_1
 
     :goto_0
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStrokeJoin(Landroid/graphics/Paint$Join;)V
-
-    iget v0, p0, LC0/i;->c:I
-
-    if-nez v0, :cond_4
-
-    sget-object v0, Landroid/graphics/Paint$Cap;->BUTT:Landroid/graphics/Paint$Cap;
-
-    goto :goto_1
-
-    :cond_4
-    if-ne v0, v2, :cond_5
-
-    sget-object v0, Landroid/graphics/Paint$Cap;->ROUND:Landroid/graphics/Paint$Cap;
-
-    goto :goto_1
-
-    :cond_5
-    if-ne v0, v1, :cond_6
-
-    sget-object v0, Landroid/graphics/Paint$Cap;->SQUARE:Landroid/graphics/Paint$Cap;
-
-    goto :goto_1
-
-    :cond_6
-    sget-object v0, Landroid/graphics/Paint$Cap;->BUTT:Landroid/graphics/Paint$Cap;
-
-    :goto_1
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setStrokeCap(Landroid/graphics/Paint$Cap;)V
-
-    iget-object p0, p0, LC0/i;->e:LA0/j;
-
-    if-eqz p0, :cond_7
-
-    iget-object p0, p0, LA0/j;->a:Landroid/graphics/DashPathEffect;
-
-    goto :goto_2
-
-    :cond_7
     const/4 p0, 0x0
 
-    :goto_2
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setPathEffect(Landroid/graphics/PathEffect;)Landroid/graphics/PathEffect;
+    return p0
 
-    return-void
+    :cond_1
+    const/4 p0, 0x1
 
-    :cond_8
-    new-instance p0, LO3/t;
+    return p0
+.end method
 
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+.method public final hashCode()I
+    .locals 0
 
-    throw p0
+    iget p0, p0, Ln1/a;->a:F
 
-    :cond_9
-    return-void
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "BaselineShift(multiplier="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget p0, p0, Ln1/a;->a:F
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

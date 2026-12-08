@@ -1,108 +1,106 @@
 .class public final Lt/V;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements Lt/j;
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lt/M;",
+        "Ljava/lang/Float;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:Lt/j;
+.field public final synthetic e:Lt/i0;
 
-.field public final b:J
+.field public final synthetic f:Lt/k0;
 
 
 # direct methods
-.method public constructor <init>(Lt/y;J)V
+.method public constructor <init>(Lt/i0;Lt/k0;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt/V;->e:Lt/i0;
 
-    iput-object p1, p0, Lt/V;->a:Lt/j;
+    iput-object p2, p0, Lt/V;->f:Lt/k0;
 
-    iput-wide p2, p0, Lt/V;->b:J
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lt/p0;)Lt/q0;
-    .locals 3
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-    iget-object v0, p0, Lt/V;->a:Lt/j;
+    check-cast p1, Lt/M;
 
-    invoke-interface {v0, p1}, Lt/j;->a(Lt/p0;)Lt/q0;
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
 
-    move-result-object p1
+    move-result p1
 
-    new-instance v0, Lt/W;
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    iget-wide v1, p0, Lt/V;->b:J
+    if-eqz p1, :cond_1
 
-    invoke-direct {v0, p1, v1, v2}, Lt/W;-><init>(Lt/q0;J)V
+    const/4 v1, 0x1
 
-    return-object v0
-.end method
+    if-eq p1, v1, :cond_2
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 6
+    const/4 v1, 0x2
 
-    instance-of v0, p1, Lt/V;
+    if-ne p1, v1, :cond_0
 
-    const/4 v1, 0x0
+    iget-object p0, p0, Lt/V;->f:Lt/k0;
 
-    if-nez v0, :cond_0
+    invoke-virtual {p0}, Lt/k0;->a()Lt/z0;
 
-    return v1
+    move-result-object p0
+
+    iget-object p0, p0, Lt/z0;->d:Lt/r0;
+
+    if-eqz p0, :cond_2
+
+    iget v0, p0, Lt/r0;->a:F
+
+    goto :goto_0
 
     :cond_0
-    check-cast p1, Lt/V;
+    new-instance p0, Lp3/j;
 
-    iget-wide v2, p1, Lt/V;->b:J
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
-    iget-wide v4, p0, Lt/V;->b:J
-
-    cmp-long v0, v2, v4
-
-    if-nez v0, :cond_1
-
-    iget-object p1, p1, Lt/V;->a:Lt/j;
-
-    iget-object p0, p0, Lt/V;->a:Lt/j;
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    const/4 p0, 0x1
-
-    return p0
+    throw p0
 
     :cond_1
-    return v1
-.end method
+    iget-object p0, p0, Lt/V;->e:Lt/i0;
 
-.method public final hashCode()I
-    .locals 3
+    invoke-virtual {p0}, Lt/i0;->a()Lt/z0;
 
-    iget-object v0, p0, Lt/V;->a:Lt/j;
+    move-result-object p0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+    iget-object p0, p0, Lt/z0;->d:Lt/r0;
 
-    move-result v0
+    if-eqz p0, :cond_2
 
-    mul-int/lit8 v0, v0, 0x1f
+    iget v0, p0, Lt/r0;->a:F
 
-    iget-wide v1, p0, Lt/V;->b:J
+    :cond_2
+    :goto_0
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+    move-result-object p0
 
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    return p0
+    return-object p0
 .end method

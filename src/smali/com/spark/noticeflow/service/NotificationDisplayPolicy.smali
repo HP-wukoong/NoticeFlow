@@ -289,7 +289,7 @@
 
     iget-object v3, p1, Lcom/spark/noticeflow/service/NotificationDisplayPolicy;->autoDismissMillis:Ljava/lang/Long;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -389,31 +389,31 @@
 
     iget v2, p0, Lcom/spark/noticeflow/service/NotificationDisplayPolicy;->marqueeThreshold:I
 
-    invoke-static {v2, v0, v1}, Lt/G;->a(III)I
+    invoke-static {v2, v0, v1}, LC/d;->b(III)I
 
     move-result v0
 
     iget-boolean v2, p0, Lcom/spark/noticeflow/service/NotificationDisplayPolicy;->openEnabled:Z
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    invoke-static {v0, v1, v2}, Lt/y0;->a(IIZ)I
 
     move-result v0
 
     iget-boolean v2, p0, Lcom/spark/noticeflow/service/NotificationDisplayPolicy;->smallWindowEnabled:Z
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    invoke-static {v0, v1, v2}, Lt/y0;->a(IIZ)I
 
     move-result v0
 
     iget-boolean v2, p0, Lcom/spark/noticeflow/service/NotificationDisplayPolicy;->openInSmallWindowByDefault:Z
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    invoke-static {v0, v1, v2}, Lt/y0;->a(IIZ)I
 
     move-result v0
 
     iget-boolean v2, p0, Lcom/spark/noticeflow/service/NotificationDisplayPolicy;->showSmallWindowAction:Z
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    invoke-static {v0, v1, v2}, Lt/y0;->a(IIZ)I
 
     move-result v0
 

@@ -2,30 +2,54 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LL3/g;
 
-# static fields
-.field public static final a:Lq3/m;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LL3/g<",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:[Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>([Ljava/lang/Object;)V
+    .locals 0
 
-    new-instance v0, Lq3/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, Lq3/m;->a:Lq3/m;
+    iput-object p1, p0, Lq3/m;->a:[Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
+.method public final iterator()Ljava/util/Iterator;
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
 
-    const-string p0, "kotlin.Unit"
+    iget-object p0, p0, Lq3/m;->a:[Ljava/lang/Object;
+
+    invoke-static {p0}, Lkotlin/jvm/internal/c;->b([Ljava/lang/Object;)Lkotlin/jvm/internal/b;
+
+    move-result-object p0
 
     return-object p0
 .end method

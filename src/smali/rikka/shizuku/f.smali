@@ -7,20 +7,16 @@
 
 
 # instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Ljava/lang/Object;
+.field public final synthetic d:Lrikka/shizuku/Shizuku$OnBinderDeadListener;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public synthetic constructor <init>(Lrikka/shizuku/Shizuku$OnBinderDeadListener;)V
     .locals 0
 
-    iput p1, p0, Lrikka/shizuku/f;->i:I
-
-    iput-object p2, p0, Lrikka/shizuku/f;->j:Ljava/lang/Object;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lrikka/shizuku/f;->d:Lrikka/shizuku/Shizuku$OnBinderDeadListener;
 
     return-void
 .end method
@@ -28,39 +24,11 @@
 
 # virtual methods
 .method public final run()V
-    .locals 1
+    .locals 0
 
-    iget v0, p0, Lrikka/shizuku/f;->i:I
-
-    iget-object p0, p0, Lrikka/shizuku/f;->j:Ljava/lang/Object;
-
-    packed-switch v0, :pswitch_data_0
-
-    check-cast p0, Lrikka/shizuku/Shizuku$OnBinderDeadListener;
+    iget-object p0, p0, Lrikka/shizuku/f;->d:Lrikka/shizuku/Shizuku$OnBinderDeadListener;
 
     invoke-interface {p0}, Lrikka/shizuku/Shizuku$OnBinderDeadListener;->onBinderDead()V
 
     return-void
-
-    :pswitch_0
-    check-cast p0, Lrikka/shizuku/Shizuku$OnBinderReceivedListener;
-
-    invoke-interface {p0}, Lrikka/shizuku/Shizuku$OnBinderReceivedListener;->onBinderReceived()V
-
-    return-void
-
-    :pswitch_1
-    check-cast p0, Lrikka/shizuku/ShizukuServiceConnection;
-
-    invoke-static {p0}, Lrikka/shizuku/ShizukuServiceConnection;->a(Lrikka/shizuku/ShizukuServiceConnection;)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

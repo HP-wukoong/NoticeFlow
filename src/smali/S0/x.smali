@@ -1,163 +1,78 @@
-.class public final LS0/x;
-.super LS0/Q;
+.class public final synthetic LS0/x;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic C:LS0/y;
+.field public final synthetic d:LS0/y;
 
 
 # direct methods
-.method public constructor <init>(LS0/y;)V
+.method public synthetic constructor <init>(LS0/y;)V
     .locals 0
 
-    iput-object p1, p0, LS0/x;->C:LS0/y;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p1}, LS0/Q;-><init>(LS0/j0;)V
+    iput-object p1, p0, LS0/x;->d:LS0/y;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final R0(LQ0/a;)I
-    .locals 1
-
-    invoke-static {p0, p1}, LS0/l;->c(LS0/P;LQ0/a;)I
-
-    move-result v0
-
-    iget-object p0, p0, LS0/Q;->B:Lq/A;
-
-    invoke-virtual {p0, v0, p1}, Lq/A;->g(ILjava/lang/Object;)V
-
-    return v0
-.end method
-
-.method public final e(J)LQ0/d0;
+.method public final run()V
     .locals 2
 
-    invoke-virtual {p0, p1, p2}, LQ0/d0;->L0(J)V
+    iget-object p0, p0, LS0/x;->d:LS0/y;
 
-    new-instance v0, Lp1/a;
+    const-string v0, "measureAndLayout"
 
-    invoke-direct {v0, p1, p2}, Lp1/a;-><init>(J)V
+    invoke-static {v0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
 
-    iget-object v0, p0, LS0/x;->C:LS0/y;
+    :try_start_0
+    iget-object v0, p0, LS0/y;->g:LS0/q;
 
-    iget-object v1, v0, LS0/y;->Z:LS0/w;
+    const/4 v1, 0x1
 
-    iget-object v0, v0, LS0/j0;->x:LS0/j0;
+    invoke-virtual {v0, v1}, LS0/q;->a(Z)V
 
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    sget-object v0, Lp3/C;->a:Lp3/C;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    invoke-virtual {v0}, LS0/j0;->s1()LS0/Q;
+    invoke-static {}, Landroid/os/Trace;->endSection()V
 
-    move-result-object v0
+    const-string v0, "checkForSemanticsChanges"
 
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    invoke-static {v0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
 
-    invoke-interface {v1, p0, v0, p1, p2}, LS0/w;->e(LQ0/S;LQ0/O;J)LQ0/Q;
+    :try_start_1
+    invoke-virtual {p0}, LS0/y;->i()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    move-result-object p1
+    invoke-static {}, Landroid/os/Trace;->endSection()V
 
-    invoke-static {p0, p1}, LS0/Q;->j1(LS0/Q;LQ0/Q;)V
+    const/4 v0, 0x0
 
-    return-object p0
-.end method
+    iput-boolean v0, p0, LS0/y;->L:Z
 
-.method public final f(I)I
-    .locals 2
+    return-void
 
-    iget-object v0, p0, LS0/x;->C:LS0/y;
+    :catchall_0
+    move-exception p0
 
-    iget-object v1, v0, LS0/y;->Z:LS0/w;
+    invoke-static {}, Landroid/os/Trace;->endSection()V
 
-    iget-object v0, v0, LS0/j0;->x:LS0/j0;
+    throw p0
 
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    :catchall_1
+    move-exception p0
 
-    invoke-virtual {v0}, LS0/j0;->s1()LS0/Q;
+    invoke-static {}, Landroid/os/Trace;->endSection()V
 
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-interface {v1, p0, v0, p1}, LS0/w;->v0(LS0/P;LQ0/O;I)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final f0(I)I
-    .locals 2
-
-    iget-object v0, p0, LS0/x;->C:LS0/y;
-
-    iget-object v1, v0, LS0/y;->Z:LS0/w;
-
-    iget-object v0, v0, LS0/j0;->x:LS0/j0;
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v0}, LS0/j0;->s1()LS0/Q;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-interface {v1, p0, v0, p1}, LS0/w;->N(LS0/P;LQ0/O;I)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final r0(I)I
-    .locals 2
-
-    iget-object v0, p0, LS0/x;->C:LS0/y;
-
-    iget-object v1, v0, LS0/y;->Z:LS0/w;
-
-    iget-object v0, v0, LS0/j0;->x:LS0/j0;
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v0}, LS0/j0;->s1()LS0/Q;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-interface {v1, p0, v0, p1}, LS0/w;->A0(LS0/P;LQ0/O;I)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final v0(I)I
-    .locals 2
-
-    iget-object v0, p0, LS0/x;->C:LS0/y;
-
-    iget-object v1, v0, LS0/y;->Z:LS0/w;
-
-    iget-object v0, v0, LS0/j0;->x:LS0/j0;
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v0}, LS0/j0;->s1()LS0/Q;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-interface {v1, p0, v0, p1}, LS0/w;->y(LS0/P;LQ0/O;I)I
-
-    move-result p0
-
-    return p0
+    throw p0
 .end method

@@ -1,39 +1,106 @@
 .class public final Lg1/k;
-.super Landroid/text/style/CharacterStyle;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public final a:Z
-
-.field public final b:Z
+.field public final a:I
 
 
 # direct methods
-.method public constructor <init>(ZZ)V
+.method public synthetic constructor <init>(I)V
     .locals 0
 
-    invoke-direct {p0}, Landroid/text/style/CharacterStyle;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean p1, p0, Lg1/k;->a:Z
-
-    iput-boolean p2, p0, Lg1/k;->b:Z
+    iput p1, p0, Lg1/k;->a:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
-    iget-boolean v0, p0, Lg1/k;->a:Z
+    instance-of v0, p1, Lg1/k;
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+    if-nez v0, :cond_0
 
-    iget-boolean p0, p0, Lg1/k;->b:Z
+    goto :goto_0
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setStrikeThruText(Z)V
+    :cond_0
+    check-cast p1, Lg1/k;
 
-    return-void
+    iget p1, p1, Lg1/k;->a:I
+
+    iget p0, p0, Lg1/k;->a:I
+
+    if-eq p0, p1, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget p0, p0, Lg1/k;->a:I
+
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    iget p0, p0, Lg1/k;->a:I
+
+    if-nez p0, :cond_0
+
+    const-string p0, "None"
+
+    return-object p0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne p0, v0, :cond_1
+
+    const-string p0, "Weight"
+
+    return-object p0
+
+    :cond_1
+    const/4 v0, 0x2
+
+    if-ne p0, v0, :cond_2
+
+    const-string p0, "Style"
+
+    return-object p0
+
+    :cond_2
+    const v0, 0xffff
+
+    if-ne p0, v0, :cond_3
+
+    const-string p0, "All"
+
+    return-object p0
+
+    :cond_3
+    const-string p0, "Invalid"
+
+    return-object p0
 .end method

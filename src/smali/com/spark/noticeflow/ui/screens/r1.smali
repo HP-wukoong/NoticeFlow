@@ -3,70 +3,62 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/f;
+.implements LE3/a;
 
 
 # instance fields
-.field public final synthetic i:F
+.field public final synthetic d:Landroid/content/Context;
 
-.field public final synthetic j:Lcom/spark/noticeflow/ui/screens/UpdateInfo;
+.field public final synthetic e:LP3/C;
 
-.field public final synthetic k:La0/Q;
+.field public final synthetic f:Lb0/C0;
 
-.field public final synthetic l:Landroid/content/Context;
+.field public final synthetic g:Lb0/C0;
 
-.field public final synthetic m:LE3/a;
+.field public final synthetic h:Lb0/C0;
+
+.field public final synthetic i:Lb0/C0;
 
 
 # direct methods
-.method public synthetic constructor <init>(FLcom/spark/noticeflow/ui/screens/UpdateInfo;La0/Q;Landroid/content/Context;LE3/a;)V
+.method public synthetic constructor <init>(LP3/C;Lb0/C0;Lb0/C0;Landroid/content/Context;Lb0/C0;Lb0/C0;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lcom/spark/noticeflow/ui/screens/r1;->i:F
+    iput-object p4, p0, Lcom/spark/noticeflow/ui/screens/r1;->d:Landroid/content/Context;
 
-    iput-object p2, p0, Lcom/spark/noticeflow/ui/screens/r1;->j:Lcom/spark/noticeflow/ui/screens/UpdateInfo;
+    iput-object p1, p0, Lcom/spark/noticeflow/ui/screens/r1;->e:LP3/C;
 
-    iput-object p3, p0, Lcom/spark/noticeflow/ui/screens/r1;->k:La0/Q;
+    iput-object p2, p0, Lcom/spark/noticeflow/ui/screens/r1;->f:Lb0/C0;
 
-    iput-object p4, p0, Lcom/spark/noticeflow/ui/screens/r1;->l:Landroid/content/Context;
+    iput-object p3, p0, Lcom/spark/noticeflow/ui/screens/r1;->g:Lb0/C0;
 
-    iput-object p5, p0, Lcom/spark/noticeflow/ui/screens/r1;->m:LE3/a;
+    iput-object p5, p0, Lcom/spark/noticeflow/ui/screens/r1;->h:Lb0/C0;
+
+    iput-object p6, p0, Lcom/spark/noticeflow/ui/screens/r1;->i:Lb0/C0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+.method public final invoke()Ljava/lang/Object;
+    .locals 6
 
-    move-object v5, p1
+    iget-object v4, p0, Lcom/spark/noticeflow/ui/screens/r1;->h:Lb0/C0;
 
-    check-cast v5, LB/z;
+    iget-object v5, p0, Lcom/spark/noticeflow/ui/screens/r1;->i:Lb0/C0;
 
-    move-object v6, p2
+    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/r1;->e:LP3/C;
 
-    check-cast v6, Ld0/k;
+    iget-object v1, p0, Lcom/spark/noticeflow/ui/screens/r1;->f:Lb0/C0;
 
-    check-cast p3, Ljava/lang/Integer;
+    iget-object v2, p0, Lcom/spark/noticeflow/ui/screens/r1;->g:Lb0/C0;
 
-    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+    iget-object v3, p0, Lcom/spark/noticeflow/ui/screens/r1;->d:Landroid/content/Context;
 
-    move-result v7
-
-    iget v0, p0, Lcom/spark/noticeflow/ui/screens/r1;->i:F
-
-    iget-object v1, p0, Lcom/spark/noticeflow/ui/screens/r1;->j:Lcom/spark/noticeflow/ui/screens/UpdateInfo;
-
-    iget-object v2, p0, Lcom/spark/noticeflow/ui/screens/r1;->k:La0/Q;
-
-    iget-object v3, p0, Lcom/spark/noticeflow/ui/screens/r1;->l:Landroid/content/Context;
-
-    iget-object v4, p0, Lcom/spark/noticeflow/ui/screens/r1;->m:LE3/a;
-
-    invoke-static/range {v0 .. v7}, Lcom/spark/noticeflow/ui/screens/UpdateSupportKt;->e(FLcom/spark/noticeflow/ui/screens/UpdateInfo;La0/Q;Landroid/content/Context;LE3/a;LB/z;Ld0/k;I)Lq3/m;
+    invoke-static/range {v0 .. v5}, Lcom/spark/noticeflow/ui/screens/FeaturesScreenKt;->h(LP3/C;Lb0/C0;Lb0/C0;Landroid/content/Context;Lb0/C0;Lb0/C0;)Lp3/C;
 
     move-result-object p0
 

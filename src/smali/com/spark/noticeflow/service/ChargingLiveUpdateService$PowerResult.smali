@@ -34,7 +34,7 @@
 
     const-string v0, "display"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -174,7 +174,7 @@
 
     const-string p0, "display"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
 
@@ -220,7 +220,7 @@
 
     iget-object v3, p1, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->display:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 

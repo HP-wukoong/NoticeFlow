@@ -82,19 +82,9 @@ jobs:
         if: steps.v.outputs.exists == '0'
         run: |
           VER=${{ steps.v.outputs.ver }}
-          python3 - "$VER" <<'PY'
-          import json,sys
-          ver=sys.argv[1]
-          notes=open('notes.md',encoding='utf8').read().strip()
-          cfg={"latestVersion":ver,"describe":notes,"way":True,"force":False,
-               "downloadUrl":f"https://github.com/HP-wukoong/noticeflow/releases/download/v{ver}-Release/{ver}-Release.apk"}
-          for ch in ("stable","pengpai"):
-              json.dump(cfg,open(f"update/config/{ch}.json","w",encoding="utf8"),ensure_ascii=False,indent=2)
-          import shutil
-          for ch in ("stable","pengpai"): shutil.copy("CHANGELOG.md",f"update/changelog/{ch}.md")
-          PY
+          python3 tools/write_update_files.py "$VER"
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add update/
+          git add update/ CHANGELOG.md
           git diff --cached --quiet || git commit -m "update: config $VER [skip ci]"
           git push

@@ -1,19 +1,34 @@
-.class public final Ls0/j;
+.class public interface abstract Ls0/j;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lu3/g$a;
 
-# instance fields
-.field public final a:I
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Ls0/j$a;
+    }
+.end annotation
 
 
-# direct methods
-.method public constructor <init>(I)V
+# virtual methods
+.method public abstract E()F
+.end method
+
+.method public getKey()Lu3/g$b;
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lu3/g$b<",
+            "*>;"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object p0, Ls0/j$a;->d:Ls0/j$a;
 
-    iput p1, p0, Ls0/j;->a:I
-
-    return-void
+    return-object p0
 .end method

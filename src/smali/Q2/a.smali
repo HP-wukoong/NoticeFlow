@@ -1,669 +1,96 @@
-.class public final LQ2/a;
-.super LG3/a;
+.class public final synthetic LQ2/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# instance fields
-.field public final synthetic d:I
-
-.field public final e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
-    .locals 0
-
-    iput p2, p0, LQ2/a;->d:I
-
-    iput-object p1, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+# interfaces
+.implements LE3/p;
 
 
 # virtual methods
-.method public final B()I
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 21
 
-    iget v0, p0, LQ2/a;->d:I
+    move-object/from16 v0, p1
 
-    packed-switch v0, :pswitch_data_0
+    check-cast v0, Lb0/n;
 
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+    move-object/from16 v1, p2
 
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
+    check-cast v1, Ljava/lang/Integer;
 
-    return p0
+    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
-    :pswitch_0
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+    move-result v1
 
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
+    and-int/lit8 v2, v1, 0x3
 
-    return p0
+    const/4 v3, 0x2
 
-    nop
+    const/4 v4, 0x1
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    if-eq v2, v3, :cond_0
 
-.method public final C()I
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p0}, LQ2/a;->y()I
-
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
-
-    neg-int p0, p0
-
-    return p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final D(Landroid/view/View;)I
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p1
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    sub-int/2addr p1, p0
-
-    return p1
-
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
-
-    move-result p1
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    add-int/2addr p1, p0
-
-    return p1
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final F(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
-    .locals 0
-
-    iget p0, p0, LQ2/a;->d:I
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
-
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p0
-
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final H()I
-    .locals 0
-
-    iget p0, p0, LQ2/a;->d:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const/4 p0, 0x0
-
-    return p0
-
-    :pswitch_0
-    const/4 p0, 0x1
-
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final I(F)Z
-    .locals 0
-
-    iget p0, p0, LQ2/a;->d:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const/4 p0, 0x0
-
-    cmpg-float p0, p1, p0
-
-    if-gez p0, :cond_0
-
-    const/4 p0, 0x1
+    move v2, v4
 
     goto :goto_0
 
     :cond_0
-    const/4 p0, 0x0
+    const/4 v2, 0x0
 
     :goto_0
-    return p0
+    and-int/2addr v1, v4
 
-    :pswitch_0
-    const/4 p0, 0x0
+    invoke-interface {v0, v1, v2}, Lb0/n;->C(IZ)Z
 
-    cmpl-float p0, p1, p0
+    move-result v1
 
-    if-lez p0, :cond_1
+    if-eqz v1, :cond_1
 
-    const/4 p0, 0x1
+    const/16 v19, 0x0
+
+    const v20, 0x3fffe
+
+    move-object/from16 v17, v0
+
+    const-string v0, "Ch\u00ednh s\u00e1ch quy\u1ec1n ri\u00eang t\u01b0 & Th\u1ecfa thu\u1eadn ng\u01b0\u1eddi d\u00f9ng"
+
+    const/4 v1, 0x0
+
+    const-wide/16 v2, 0x0
+
+    const-wide/16 v4, 0x0
+
+    const/4 v6, 0x0
+
+    const-wide/16 v7, 0x0
+
+    const/4 v9, 0x0
+
+    const-wide/16 v10, 0x0
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v18, 0x6
+
+    invoke-static/range {v0 .. v20}, LY/l2;->b(Ljava/lang/String;Ls0/h;JJLg1/l;JLn1/h;JIZIILc1/K0;Lb0/n;III)V
 
     goto :goto_1
 
     :cond_1
-    const/4 p0, 0x0
+    move-object/from16 v17, v0
+
+    invoke-interface/range {v17 .. v17}, Lb0/n;->g()V
 
     :goto_1
-    return p0
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final K(Landroid/view/View;)Z
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p1
-
-    iget-object v0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    invoke-virtual {p0}, LQ2/a;->y()I
-
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    div-int/lit8 p0, p0, 0x2
-
-    if-le p1, p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
-
-    move-result p1
-
-    invoke-virtual {p0}, LQ2/a;->y()I
-
-    move-result v0
-
-    invoke-virtual {p0}, LQ2/a;->z()I
-
-    move-result p0
-
-    sub-int/2addr v0, p0
-
-    div-int/lit8 v0, v0, 0x2
-
-    if-ge p1, v0, :cond_1
-
-    const/4 p0, 0x1
-
-    goto :goto_1
-
-    :cond_1
-    const/4 p0, 0x0
-
-    :goto_1
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final L(FF)Z
-    .locals 0
-
-    iget p0, p0, LQ2/a;->d:I
-
-    packed-switch p0, :pswitch_data_0
-
-    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
-
-    move-result p2
-
-    cmpl-float p0, p0, p2
-
-    if-lez p0, :cond_0
-
-    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    const/16 p1, 0x1f4
-
-    int-to-float p1, p1
-
-    cmpl-float p0, p0, p1
-
-    if-lez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-
-    :pswitch_0
-    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
-
-    move-result p2
-
-    cmpl-float p0, p0, p2
-
-    if-lez p0, :cond_1
-
-    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    const/16 p1, 0x1f4
-
-    int-to-float p1, p1
-
-    cmpl-float p0, p0, p1
-
-    if-lez p0, :cond_1
-
-    const/4 p0, 0x1
-
-    goto :goto_1
-
-    :cond_1
-    const/4 p0, 0x0
-
-    :goto_1
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final d0(Landroid/view/View;F)Z
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getRight()I
-
-    move-result p1
-
-    int-to-float p1, p1
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->k:F
-
-    mul-float/2addr p2, v0
-
-    add-float/2addr p2, p1
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
-
-    move-result p1
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/high16 p0, 0x3f000000    # 0.5f
-
-    cmpl-float p0, p1, p0
-
-    if-lez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    :goto_0
-    return p0
-
-    :pswitch_0
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p1
-
-    int-to-float p1, p1
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->k:F
-
-    mul-float/2addr p2, v0
-
-    add-float/2addr p2, p1
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
-
-    move-result p1
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/high16 p0, 0x3f000000    # 0.5f
-
-    cmpl-float p0, p1, p0
-
-    if-lez p0, :cond_1
-
-    const/4 p0, 0x1
-
-    goto :goto_1
-
-    :cond_1
-    const/4 p0, 0x0
-
-    :goto_1
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final f0(Landroid/view/ViewGroup$MarginLayoutParams;II)V
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    if-gt p2, p0, :cond_0
-
-    sub-int/2addr p0, p2
-
-    iput p0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    :cond_0
-    return-void
-
-    :pswitch_0
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    if-gt p2, p0, :cond_1
-
-    iput p3, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    :cond_1
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final i(Landroid/view/ViewGroup$MarginLayoutParams;)I
-    .locals 0
-
-    iget p0, p0, LQ2/a;->d:I
-
-    packed-switch p0, :pswitch_data_0
-
-    iget p0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    return p0
-
-    :pswitch_0
-    iget p0, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final j(I)F
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    int-to-float v0, v0
-
-    invoke-virtual {p0}, LQ2/a;->y()I
-
-    move-result p0
-
-    int-to-float p0, p0
-
-    sub-float p0, v0, p0
-
-    int-to-float p1, p1
-
-    sub-float/2addr v0, p1
-
-    div-float/2addr v0, p0
-
-    return v0
-
-    :pswitch_0
-    invoke-virtual {p0}, LQ2/a;->z()I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    invoke-virtual {p0}, LQ2/a;->y()I
-
-    move-result p0
-
-    int-to-float p0, p0
-
-    sub-float/2addr p0, v0
-
-    int-to-float p1, p1
-
-    sub-float/2addr p1, v0
-
-    div-float/2addr p1, p0
-
-    return p1
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final y()I
-    .locals 2
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    iget v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
-
-    sub-int/2addr v0, v1
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    sub-int/2addr v0, p0
-
-    const/4 p0, 0x0
-
-    invoke-static {p0, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->n:I
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    add-int/2addr v0, p0
-
-    const/4 p0, 0x0
-
-    invoke-static {p0, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result p0
-
-    return p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final z()I
-    .locals 1
-
-    iget v0, p0, LQ2/a;->d:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    return p0
-
-    :pswitch_0
-    iget-object p0, p0, LQ2/a;->e:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iget v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
-
-    neg-int v0, v0
-
-    iget p0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    sub-int/2addr v0, p0
-
-    return v0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

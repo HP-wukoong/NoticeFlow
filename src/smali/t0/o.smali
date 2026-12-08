@@ -2,33 +2,26 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lt0/q;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lt0/o$a;
+    }
+.end annotation
 
 
-# virtual methods
-.method public a(LE3/e;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+# static fields
+.field public static final a:Lt0/o$a;
 
-    invoke-interface {p1, p2, p0}, LE3/e;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-    return-object p0
-.end method
+    sget-object v0, Lt0/o$a;->a:Lt0/o$a;
 
-.method public b(LE3/c;)Z
-    .locals 0
+    sput-object v0, Lt0/o;->a:Lt0/o$a;
 
-    invoke-interface {p1, p0}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Boolean;
-
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result p0
-
-    return p0
+    return-void
 .end method

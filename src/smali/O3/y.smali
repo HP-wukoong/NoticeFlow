@@ -1,8 +1,0 @@
-.class public interface abstract LO3/y;
-.super Ljava/lang/Object;
-.source "SourceFile"
-
-
-# virtual methods
-.method public abstract i()Lv3/h;
-.end method

@@ -1,81 +1,94 @@
 .class public final Ls1/p;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/a;
 
-# static fields
-.field public static final a:Ls1/p;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/a<",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:Ls1/M;
+
+.field public final synthetic f:LE3/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/a<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final synthetic g:Ls1/T;
+
+.field public final synthetic h:Ljava/lang/String;
+
+.field public final synthetic i:Lo1/n;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Ls1/M;LE3/a;Ls1/T;Ljava/lang/String;Lo1/n;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ls1/M;",
+            "LE3/a<",
+            "Lp3/C;",
+            ">;",
+            "Ls1/T;",
+            "Ljava/lang/String;",
+            "Lo1/n;",
+            ")V"
+        }
+    .end annotation
 
-    new-instance v0, Ls1/p;
+    iput-object p1, p0, Ls1/p;->e:Ls1/M;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Ls1/p;->f:LE3/a;
 
-    sput-object v0, Ls1/p;->a:Ls1/p;
+    iput-object p3, p0, Ls1/p;->g:Ls1/T;
+
+    iput-object p4, p0, Ls1/p;->h:Ljava/lang/String;
+
+    iput-object p5, p0, Ls1/p;->i:Lo1/n;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/view/Window;)I
-    .locals 1
+.method public final invoke()Ljava/lang/Object;
+    .locals 4
 
-    invoke-virtual {p1}, Landroid/view/Window;->getWindowManager()Landroid/view/WindowManager;
+    iget-object v0, p0, Ls1/p;->h:Ljava/lang/String;
 
-    move-result-object p0
+    iget-object v1, p0, Ls1/p;->i:Lo1/n;
 
-    invoke-interface {p0}, Landroid/view/WindowManager;->getCurrentWindowMetrics()Landroid/view/WindowMetrics;
+    iget-object v2, p0, Ls1/p;->e:Ls1/M;
 
-    move-result-object p0
+    iget-object v3, p0, Ls1/p;->f:LE3/a;
 
-    invoke-virtual {p0}, Landroid/view/WindowMetrics;->getWindowInsets()Landroid/view/WindowInsets;
+    iget-object p0, p0, Ls1/p;->g:Ls1/T;
 
-    move-result-object p1
+    invoke-virtual {v2, v3, p0, v0, v1}, Ls1/M;->o(LE3/a;Ls1/T;Ljava/lang/String;Lo1/n;)V
 
-    invoke-static {}, Landroid/view/WindowInsets$Type;->systemBars()I
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    move-result v0
-
-    invoke-virtual {p1, v0}, Landroid/view/WindowInsets;->getInsets(I)Landroid/graphics/Insets;
-
-    move-result-object p1
-
-    iget v0, p1, Landroid/graphics/Insets;->top:I
-
-    iget p1, p1, Landroid/graphics/Insets;->bottom:I
-
-    add-int/2addr v0, p1
-
-    invoke-virtual {p0}, Landroid/view/WindowMetrics;->getBounds()Landroid/graphics/Rect;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Landroid/graphics/Rect;->height()I
-
-    move-result p0
-
-    sub-int/2addr p0, v0
-
-    return p0
-.end method
-
-.method public final b(Landroid/view/WindowManager$LayoutParams;I)V
-    .locals 0
-
-    invoke-virtual {p1, p2}, Landroid/view/WindowManager$LayoutParams;->setFitInsetsSides(I)V
-
-    return-void
-.end method
-
-.method public final c(Landroid/view/WindowManager$LayoutParams;I)V
-    .locals 0
-
-    invoke-virtual {p1, p2}, Landroid/view/WindowManager$LayoutParams;->setFitInsetsTypes(I)V
-
-    return-void
+    return-object p0
 .end method

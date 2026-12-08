@@ -1,75 +1,78 @@
-.class public final enum Lv0/a;
-.super Ljava/lang/Enum;
+.class public final Lv0/a;
+.super LR0/T;
 .source "SourceFile"
 
 
-# static fields
-.field public static final enum i:Lv0/a;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LR0/T<",
+        "Lv0/f;",
+        ">;"
+    }
+.end annotation
 
-.field public static final enum j:Lv0/a;
 
-.field public static final synthetic k:[Lv0/a;
+# instance fields
+.field public final synthetic d:Lv0/b;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Lv0/b;)V
+    .locals 0
 
-    new-instance v0, Lv0/a;
+    iput-object p1, p0, Lv0/a;->d:Lv0/b;
 
-    const-string v1, "SHOW_ORIGINAL"
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, Lv0/a;->i:Lv0/a;
-
-    new-instance v1, Lv0/a;
-
-    const-string v2, "SHOW_TRANSLATED"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, Lv0/a;->j:Lv0/a;
-
-    filled-new-array {v0, v1}, [Lv0/a;
-
-    move-result-object v0
-
-    sput-object v0, Lv0/a;->k:[Lv0/a;
-
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    invoke-direct {p0}, LR0/T;-><init>()V
 
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lv0/a;
-    .locals 1
 
-    const-class v0, Lv0/a;
+# virtual methods
+.method public final a()Ls0/h$c;
+    .locals 0
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget-object p0, p0, Lv0/a;->d:Lv0/b;
 
-    move-result-object p0
-
-    check-cast p0, Lv0/a;
+    iget-object p0, p0, Lv0/b;->a:Lv0/f;
 
     return-object p0
 .end method
 
-.method public static values()[Lv0/a;
-    .locals 1
+.method public final bridge synthetic d(Ls0/h$c;)V
+    .locals 0
 
-    sget-object v0, Lv0/a;->k:[Lv0/a;
+    check-cast p1, Lv0/f;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    return-void
+.end method
 
-    move-result-object v0
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
 
-    check-cast v0, [Lv0/a;
+    if-ne p1, p0, :cond_0
 
-    return-object v0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Lv0/a;->d:Lv0/b;
+
+    iget-object p0, p0, Lv0/b;->a:Lv0/f;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    return p0
 .end method

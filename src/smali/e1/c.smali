@@ -1,21 +1,17 @@
-.class public abstract Le1/c;
+.class public interface abstract Le1/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Landroid/text/Layout$Alignment;
+# virtual methods
+.method public abstract a(I)I
+.end method
 
+.method public abstract b(I)I
+.end method
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public abstract c(I)I
+.end method
 
-    sget-object v0, Landroid/text/Layout$Alignment;->ALIGN_NORMAL:Landroid/text/Layout$Alignment;
-
-    sput-object v0, Le1/c;->a:Landroid/text/Layout$Alignment;
-
-    sget-object v0, Landroid/text/TextDirectionHeuristics;->FIRSTSTRONG_LTR:Landroid/text/TextDirectionHeuristic;
-
-    return-void
+.method public abstract d(I)I
 .end method

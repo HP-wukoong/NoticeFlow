@@ -1,79 +1,117 @@
 .class public final Lc/z;
-.super Ljava/lang/Object;
+.super Lc/y;
 .source "SourceFile"
-
-# interfaces
-.implements Landroidx/lifecycle/s;
-.implements Ljava/lang/AutoCloseable;
-
-
-# instance fields
-.field public final synthetic i:Lc/v;
-
-.field public final synthetic j:Landroidx/lifecycle/p;
-
-
-# direct methods
-.method public constructor <init>(Lc/v;Lc/A;Landroidx/lifecycle/p;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lc/z;->i:Lc/v;
-
-    iput-object p3, p0, Lc/z;->j:Landroidx/lifecycle/p;
-
-    return-void
-.end method
 
 
 # virtual methods
-.method public final b(Landroidx/lifecycle/u;Landroidx/lifecycle/n;)V
-    .locals 1
+.method public a(Lc/I;Lc/I;Landroid/view/Window;Landroid/view/View;ZZ)V
+    .locals 7
 
-    sget-object p1, Landroidx/lifecycle/n;->ON_START:Landroidx/lifecycle/n;
+    const-string p0, "statusBarStyle"
 
-    iget-object v0, p0, Lc/z;->i:Lc/v;
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    if-ne p2, p1, :cond_0
+    const-string p0, "navigationBarStyle"
 
-    const/4 p1, 0x1
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, Lc/v;->g(Z)V
+    const-string p0, "window"
 
-    goto :goto_0
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p0, "view"
+
+    invoke-static {p4, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    invoke-static {p3, p0}, LG1/y;->a(Landroid/view/Window;Z)V
+
+    invoke-virtual {p3}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+
+    move-result-object p1
+
+    iget p2, p1, Landroid/view/WindowManager$LayoutParams;->flags:I
+
+    and-int/lit16 p2, p2, 0x100
+
+    const/4 v0, 0x1
+
+    if-nez p2, :cond_0
+
+    iget p2, p1, Landroid/view/WindowManager$LayoutParams;->width:I
+
+    const/4 v1, -0x2
+
+    if-ne p2, v1, :cond_0
+
+    iget p1, p1, Landroid/view/WindowManager$LayoutParams;->height:I
+
+    if-eq p1, v1, :cond_1
 
     :cond_0
-    sget-object p1, Landroidx/lifecycle/n;->ON_STOP:Landroidx/lifecycle/n;
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
 
-    if-ne p2, p1, :cond_1
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
 
-    const/4 p1, 0x0
+    move-object p1, p4
 
-    invoke-virtual {v0, p1}, Lc/v;->g(Z)V
+    check-cast p1, Landroid/view/ViewGroup;
+
+    new-instance p2, LJ1/e;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    new-instance v2, LJ1/a;
+
+    const/4 v3, 0x2
+
+    invoke-direct {v2, v3, p0}, LJ1/a;-><init>(II)V
+
+    new-instance v3, LJ1/a;
+
+    invoke-direct {v3, v0, p0}, LJ1/a;-><init>(II)V
+
+    new-instance v4, LJ1/a;
+
+    const/4 v5, 0x4
+
+    invoke-direct {v4, v5, p0}, LJ1/a;-><init>(II)V
+
+    new-instance v5, LJ1/a;
+
+    const/16 v6, 0x8
+
+    invoke-direct {v5, v6, p0}, LJ1/a;-><init>(II)V
+
+    filled-new-array {v2, v3, v4, v5}, [LJ1/a;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lq3/o;->g([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object p0
+
+    invoke-direct {p2, v1, p0}, LJ1/e;-><init>(Landroid/content/Context;Ljava/util/List;)V
+
+    invoke-virtual {p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     :cond_1
-    :goto_0
-    sget-object p1, Landroidx/lifecycle/n;->ON_DESTROY:Landroidx/lifecycle/n;
+    invoke-virtual {p3, v0}, Landroid/view/Window;->setNavigationBarContrastEnforced(Z)V
 
-    if-ne p2, p1, :cond_2
+    new-instance p0, LG1/C;
 
-    invoke-virtual {v0}, Lh2/e;->e()V
+    invoke-direct {p0, p3, p4}, LG1/C;-><init>(Landroid/view/Window;Landroid/view/View;)V
 
-    iget-object p1, p0, Lc/z;->j:Landroidx/lifecycle/p;
+    xor-int/lit8 p1, p5, 0x1
 
-    invoke-virtual {p1, p0}, Landroidx/lifecycle/p;->b(Landroidx/lifecycle/t;)V
+    invoke-virtual {p0, p1}, LG1/C;->b(Z)V
 
-    :cond_2
-    return-void
-.end method
+    xor-int/lit8 p1, p6, 0x1
 
-.method public final close()V
-    .locals 1
-
-    iget-object v0, p0, Lc/z;->j:Landroidx/lifecycle/p;
-
-    invoke-virtual {v0, p0}, Landroidx/lifecycle/p;->b(Landroidx/lifecycle/t;)V
+    invoke-virtual {p0, p1}, LG1/C;->a(Z)V
 
     return-void
 .end method

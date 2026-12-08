@@ -1,297 +1,81 @@
-.class public final Lk1/b;
+.class public final synthetic Lk1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/Collection;
-.implements LF3/a;
-
-
-# static fields
-.field public static final k:Lk1/b;
+.implements LE3/r;
 
 
 # instance fields
-.field public final i:Ljava/util/List;
-
-.field public final j:I
+.field public final synthetic d:Lk1/c;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    new-instance v0, Lk1/b;
-
-    sget-object v1, Lr3/s;->i:Lr3/s;
-
-    invoke-direct {v0, v1}, Lk1/b;-><init>(Ljava/util/List;)V
-
-    sput-object v0, Lk1/b;->k:Lk1/b;
-
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/util/List;)V
+.method public synthetic constructor <init>(Lk1/c;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-interface {p1}, Ljava/util/List;->size()I
-
-    move-result p1
-
-    iput p1, p0, Lk1/b;->j:I
+    iput-object p1, p0, Lk1/b;->d:Lk1/c;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic add(Ljava/lang/Object;)Z
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string p1, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final addAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string p1, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final clear()V
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
+    check-cast p1, Lg1/e;
 
-    const-string v0, "Operation is not supported for read-only collection"
+    check-cast p2, Lg1/l;
 
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    check-cast p3, Lg1/j;
 
-    throw p0
-.end method
+    check-cast p4, Lg1/k;
 
-.method public final contains(Ljava/lang/Object;)Z
-    .locals 1
+    iget-object p0, p0, Lk1/b;->d:Lk1/c;
 
-    instance-of v0, p1, Lk1/a;
+    iget-object v0, p0, Lk1/c;->e:Lg1/e$a;
 
-    if-nez v0, :cond_0
+    iget p3, p3, Lg1/j;->a:I
 
-    const/4 p0, 0x0
+    iget p4, p4, Lg1/k;->a:I
 
-    return p0
+    invoke-interface {v0, p1, p2, p3, p4}, Lg1/e$a;->a(Lg1/e;Lg1/l;II)Lg1/u;
+
+    move-result-object p1
+
+    instance-of p2, p1, Lg1/u$a;
+
+    const-string p3, "null cannot be cast to non-null type android.graphics.Typeface"
+
+    if-nez p2, :cond_0
+
+    new-instance p2, Lb0/n1;
+
+    iget-object p4, p0, Lk1/c;->j:Lb0/n1;
+
+    invoke-direct {p2, p1, p4}, Lb0/n1;-><init>(Lb0/M1;Lb0/n1;)V
+
+    iput-object p2, p0, Lk1/c;->j:Lb0/n1;
+
+    iget-object p0, p2, Lb0/n1;->a:Ljava/lang/Object;
+
+    invoke-static {p0, p3}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p0, Landroid/graphics/Typeface;
+
+    return-object p0
 
     :cond_0
-    check-cast p1, Lk1/a;
+    check-cast p1, Lg1/u$a;
 
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
+    iget-object p0, p1, Lg1/u$a;->d:Ljava/lang/Object;
 
-    invoke-interface {p0, p1}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
+    invoke-static {p0, p3}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result p0
-
-    return p0
-.end method
-
-.method public final containsAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-interface {p0, p1}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    const/4 v0, 0x1
-
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, Lk1/b;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    check-cast p1, Lk1/b;
-
-    iget-object p1, p1, Lk1/b;->i:Ljava/util/List;
-
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_2
-
-    return v2
-
-    :cond_2
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final isEmpty()Z
-    .locals 0
-
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-interface {p0}, Ljava/util/List;->isEmpty()Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final iterator()Ljava/util/Iterator;
-    .locals 0
-
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final remove(Ljava/lang/Object;)Z
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string p1, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final removeAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string p1, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final removeIf(Ljava/util/function/Predicate;)Z
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string p1, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final retainAll(Ljava/util/Collection;)Z
-    .locals 0
-
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string p1, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final size()I
-    .locals 0
-
-    iget p0, p0, Lk1/b;->j:I
-
-    return p0
-.end method
-
-.method public final toArray()[Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    invoke-static {p0}, Lkotlin/jvm/internal/l;->b(Ljava/util/Collection;)[Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-    .locals 0
-
-    .line 2
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/l;->c(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "LocaleList(localeList="
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object p0, p0, Lk1/b;->i:Ljava/util/List;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x29
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    check-cast p0, Landroid/graphics/Typeface;
 
     return-object p0
 .end method

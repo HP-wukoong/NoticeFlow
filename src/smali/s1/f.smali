@@ -1,40 +1,38 @@
 .class public final Ls1/f;
-.super Lkotlin/jvm/internal/n;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/l;
 
 
-# instance fields
-.field public final synthetic j:Ls1/y;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "LZ0/J;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
-.field public final synthetic k:LE3/a;
 
-.field public final synthetic l:Ls1/B;
-
-.field public final synthetic m:Ljava/lang/String;
-
-.field public final synthetic n:Lp1/m;
+# static fields
+.field public static final e:Ls1/f;
 
 
 # direct methods
-.method public constructor <init>(Ls1/y;LE3/a;Ls1/B;Ljava/lang/String;Lp1/m;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    iput-object p1, p0, Ls1/f;->j:Ls1/y;
+    new-instance v0, Ls1/f;
 
-    iput-object p2, p0, Ls1/f;->k:LE3/a;
+    const/4 v1, 0x1
 
-    iput-object p3, p0, Ls1/f;->l:Ls1/B;
+    invoke-direct {v0, v1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
-    iput-object p4, p0, Ls1/f;->m:Ljava/lang/String;
-
-    iput-object p5, p0, Ls1/f;->n:Lp1/m;
-
-    const/4 p1, 0x1
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    sput-object v0, Ls1/f;->e:Ls1/f;
 
     return-void
 .end method
@@ -42,33 +40,17 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+    .locals 1
 
-    check-cast p1, Ld0/z;
+    check-cast p1, LZ0/J;
 
-    iget-object p1, p0, Ls1/f;->j:Ls1/y;
+    sget-object p0, LZ0/G;->a:[LK3/h;
 
-    iget-object v0, p1, Ls1/y;->x:Landroid/view/WindowManager;
+    sget-object p0, LZ0/C;->y:LZ0/I;
 
-    iget-object v1, p1, Ls1/y;->y:Landroid/view/WindowManager$LayoutParams;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
-    invoke-interface {v0, p1, v1}, Landroid/view/ViewManager;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-interface {p1, p0, v0}, LZ0/J;->a(LZ0/I;Ljava/lang/Object;)V
 
-    iget-object v0, p0, Ls1/f;->m:Ljava/lang/String;
-
-    iget-object v1, p0, Ls1/f;->n:Lp1/m;
-
-    iget-object v2, p0, Ls1/f;->k:LE3/a;
-
-    iget-object p0, p0, Ls1/f;->l:Ls1/B;
-
-    invoke-virtual {p1, v2, p0, v0, v1}, Ls1/y;->o(LE3/a;Ls1/B;Ljava/lang/String;Lp1/m;)V
-
-    new-instance p0, LE/B;
-
-    const/16 v0, 0xb
-
-    invoke-direct {p0, v0, p1}, LE/B;-><init>(ILjava/lang/Object;)V
-
-    return-object p0
+    return-object v0
 .end method

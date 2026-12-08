@@ -1,13 +1,42 @@
 .class public final Lh1/c;
-.super Lh1/q;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 0
+# direct methods
+.method public static final a(Ly0/c;FF)Z
+    .locals 2
 
-    const-string p0, "FontFamily.Default"
+    iget v0, p0, Ly0/c;->a:F
 
-    return-object p0
+    iget v1, p0, Ly0/c;->c:F
+
+    cmpg-float v1, p1, v1
+
+    if-gtz v1, :cond_0
+
+    cmpg-float p1, v0, p1
+
+    if-gtz p1, :cond_0
+
+    iget p1, p0, Ly0/c;->b:F
+
+    iget p0, p0, Ly0/c;->d:F
+
+    cmpg-float p0, p2, p0
+
+    if-gtz p0, :cond_0
+
+    cmpg-float p0, p1, p2
+
+    if-gtz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
 .end method

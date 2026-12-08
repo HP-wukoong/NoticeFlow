@@ -1,25 +1,27 @@
-.class public final Lx1/b;
+.class public interface abstract Lx1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public a:I
+# virtual methods
+.method public abstract addOnConfigurationChangedListener(LF1/a;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LF1/a<",
+            "Landroid/content/res/Configuration;",
+            ">;)V"
+        }
+    .end annotation
+.end method
 
-.field public b:I
-
-.field public c:I
-
-.field public d:I
-
-.field public e:I
-
-.field public f:I
-
-.field public g:I
-
-.field public h:Z
-
-.field public i:Z
-
-.field public j:Z
+.method public abstract removeOnConfigurationChangedListener(LF1/a;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LF1/a<",
+            "Landroid/content/res/Configuration;",
+            ">;)V"
+        }
+    .end annotation
+.end method

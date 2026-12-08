@@ -3,369 +3,357 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public a:I
+# static fields
+.field public static final a:[[F
 
-.field public b:I
+.field public static final b:[[F
 
-.field public c:F
+.field public static final c:[F
 
-.field public d:Ljava/lang/String;
-
-.field public e:Z
-
-.field public f:I
+.field public static final d:[[F
 
 
 # direct methods
-.method public constructor <init>(Ly1/b;Ljava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x3
 
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-array v1, v0, [F
 
-    iget p1, p1, Ly1/b;->a:I
+    fill-array-data v1, :array_0
 
-    iput p1, p0, Ly1/b;->a:I
+    new-array v2, v0, [F
 
-    invoke-virtual {p0, p2}, Ly1/b;->b(Ljava/lang/Object;)V
+    fill-array-data v2, :array_1
+
+    new-array v3, v0, [F
+
+    fill-array-data v3, :array_2
+
+    filled-new-array {v1, v2, v3}, [[F
+
+    move-result-object v1
+
+    sput-object v1, Ly1/b;->a:[[F
+
+    new-array v1, v0, [F
+
+    fill-array-data v1, :array_3
+
+    new-array v2, v0, [F
+
+    fill-array-data v2, :array_4
+
+    new-array v3, v0, [F
+
+    fill-array-data v3, :array_5
+
+    filled-new-array {v1, v2, v3}, [[F
+
+    move-result-object v1
+
+    sput-object v1, Ly1/b;->b:[[F
+
+    new-array v1, v0, [F
+
+    fill-array-data v1, :array_6
+
+    sput-object v1, Ly1/b;->c:[F
+
+    new-array v1, v0, [F
+
+    fill-array-data v1, :array_7
+
+    new-array v2, v0, [F
+
+    fill-array-data v2, :array_8
+
+    new-array v0, v0, [F
+
+    fill-array-data v0, :array_9
+
+    filled-new-array {v1, v2, v0}, [[F
+
+    move-result-object v0
+
+    sput-object v0, Ly1/b;->d:[[F
 
     return-void
+
+    :array_0
+    .array-data 4
+        0x3ecd759f
+        0x3f2671bd
+        -0x42ad373b    # -0.051461f
+    .end array-data
+
+    :array_1
+    .array-data 4
+        -0x417fdcdf
+        0x3f9a2a3d
+        0x3d3bd167
+    .end array-data
+
+    :array_2
+    .array-data 4
+        -0x44f7c02b    # -0.002079f
+        0x3d4881e4
+        0x3f740022
+    .end array-data
+
+    :array_3
+    .array-data 4
+        0x3fee583d
+        -0x407e8f35
+        0x3e18c46b
+    .end array-data
+
+    :array_4
+    .array-data 4
+        0x3ec669e1
+        0x3f1f172e
+        -0x43ecf866
+    .end array-data
+
+    :array_5
+    .array-data 4
+        -0x437e39f7
+        -0x42f43b81
+        0x3f86653c
+    .end array-data
+
+    :array_6
+    .array-data 4
+        0x42be1810
+        0x42c80000    # 100.0f
+        0x42d9c419
+    .end array-data
+
+    :array_7
+    .array-data 4
+        0x3ed31e17
+        0x3eb71a0d
+        0x3e38d7b9
+    .end array-data
+
+    :array_8
+    .array-data 4
+        0x3e59b3d0    # 0.2126f
+        0x3f371759    # 0.7152f
+        0x3d93dd98    # 0.0722f
+    .end array-data
+
+    :array_9
+    .array-data 4
+        0x3c9e47ef
+        0x3df40c29
+        0x3f7349cc
+    .end array-data
 .end method
 
-.method public static a(Landroid/content/Context;Landroid/content/res/XmlResourceParser;Ljava/util/HashMap;)V
-    .locals 13
+.method public static a(F)I
+    .locals 15
 
-    invoke-static {p1}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    move-result-object p1
+    cmpg-float v0, p0, v0
 
-    sget-object v0, Ly1/q;->c:[I
+    if-gez v0, :cond_0
 
-    invoke-virtual {p0, p1, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+    const/high16 p0, -0x1000000
 
-    move-result-object p1
+    return p0
 
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->getIndexCount()I
+    :cond_0
+    const/high16 v0, 0x42c60000    # 99.0f
 
-    move-result v0
+    cmpl-float v0, p0, v0
 
-    const/4 v1, 0x0
+    if-lez v0, :cond_1
 
-    const/4 v2, 0x0
+    const/4 p0, -0x1
 
-    move v4, v1
+    return p0
 
-    move v5, v4
+    :cond_1
+    const/high16 v0, 0x41800000    # 16.0f
 
-    move-object v3, v2
+    add-float v1, p0, v0
+
+    const/high16 v2, 0x42e80000    # 116.0f
+
+    div-float/2addr v1, v2
+
+    const/high16 v3, 0x41000000    # 8.0f
+
+    cmpl-float v3, p0, v3
+
+    const v4, 0x4461d2f7
+
+    if-lez v3, :cond_2
+
+    mul-float p0, v1, v1
+
+    mul-float/2addr p0, v1
+
+    goto :goto_0
+
+    :cond_2
+    div-float/2addr p0, v4
 
     :goto_0
-    if-ge v4, v0, :cond_9
+    mul-float v3, v1, v1
 
-    invoke-virtual {p1, v4}, Landroid/content/res/TypedArray;->getIndex(I)I
+    mul-float/2addr v3, v1
 
-    move-result v6
+    const v5, 0x3c111aa7
+
+    cmpl-float v5, v3, v5
+
+    const/4 v6, 0x0
 
     const/4 v7, 0x1
 
-    if-nez v6, :cond_0
+    if-lez v5, :cond_3
 
-    invoke-virtual {p1, v6}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_8
-
-    invoke-virtual {v2}, Ljava/lang/String;->length()I
-
-    move-result v6
-
-    if-lez v6, :cond_8
-
-    new-instance v6, Ljava/lang/StringBuilder;
-
-    invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v2, v1}, Ljava/lang/String;->charAt(I)C
-
-    move-result v8
-
-    invoke-static {v8}, Ljava/lang/Character;->toUpperCase(C)C
-
-    move-result v8
-
-    invoke-virtual {v6, v8}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v2, v7}, Ljava/lang/String;->substring(I)Ljava/lang/String;
-
-    move-result-object v2
-
-    invoke-virtual {v6, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v2
-
-    goto/16 :goto_3
-
-    :cond_0
-    const/4 v8, 0x6
-
-    if-ne v6, v7, :cond_1
-
-    invoke-virtual {p1, v6, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v3
-
-    move v5, v8
-
-    goto/16 :goto_3
-
-    :cond_1
-    const/4 v9, 0x3
-
-    if-ne v6, v9, :cond_2
-
-    invoke-virtual {p1, v6, v1}, Landroid/content/res/TypedArray;->getColor(II)I
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    :goto_1
-    move v5, v9
-
-    goto :goto_3
-
-    :cond_2
-    const/4 v9, 0x4
-
-    const/4 v10, 0x2
-
-    if-ne v6, v10, :cond_3
-
-    invoke-virtual {p1, v6, v1}, Landroid/content/res/TypedArray;->getColor(II)I
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
+    move v5, v7
 
     goto :goto_1
 
     :cond_3
-    const/4 v11, 0x0
+    move v5, v6
 
-    const/4 v12, 0x7
+    :goto_1
+    if-eqz v5, :cond_4
 
-    if-ne v6, v12, :cond_4
-
-    invoke-virtual {p1, v6, v11}, Landroid/content/res/TypedArray;->getDimension(IF)F
-
-    move-result v3
-
-    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
-
-    move-result-object v5
-
-    invoke-virtual {v5}, Landroid/content/res/Resources;->getDisplayMetrics()Landroid/util/DisplayMetrics;
-
-    move-result-object v5
-
-    invoke-static {v7, v3, v5}, Landroid/util/TypedValue;->applyDimension(IFLandroid/util/DisplayMetrics;)F
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v3
-
-    :goto_2
-    move v5, v12
-
-    goto :goto_3
-
-    :cond_4
-    if-ne v6, v9, :cond_5
-
-    invoke-virtual {p1, v6, v11}, Landroid/content/res/TypedArray;->getDimension(IF)F
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v3
+    move v8, v3
 
     goto :goto_2
 
+    :cond_4
+    mul-float v8, v1, v2
+
+    sub-float/2addr v8, v0
+
+    div-float/2addr v8, v4
+
+    :goto_2
+    if-eqz v5, :cond_5
+
+    goto :goto_3
+
     :cond_5
-    const/4 v9, 0x5
+    mul-float/2addr v1, v2
 
-    if-ne v6, v9, :cond_6
+    sub-float/2addr v1, v0
 
-    const/high16 v3, 0x7fc00000    # Float.NaN
+    div-float v3, v1, v4
 
-    invoke-virtual {p1, v6, v3}, Landroid/content/res/TypedArray;->getFloat(IF)F
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v3
-
-    move v5, v10
-
-    goto :goto_3
-
-    :cond_6
-    if-ne v6, v8, :cond_7
-
-    const/4 v3, -0x1
-
-    invoke-virtual {p1, v6, v3}, Landroid/content/res/TypedArray;->getInteger(II)I
-
-    move-result v3
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v3
-
-    move v5, v7
-
-    goto :goto_3
-
-    :cond_7
-    const/16 v7, 0x8
-
-    if-ne v6, v7, :cond_8
-
-    invoke-virtual {p1, v6}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
-
-    move-result-object v3
-
-    goto :goto_1
-
-    :cond_8
     :goto_3
-    add-int/lit8 v4, v4, 0x1
+    sget-object v0, Ly1/b;->c:[F
 
-    goto/16 :goto_0
+    aget v1, v0, v6
 
-    :cond_9
-    if-eqz v2, :cond_a
+    mul-float/2addr v8, v1
 
-    if-eqz v3, :cond_a
+    float-to-double v9, v8
 
-    new-instance p0, Ly1/b;
+    aget v1, v0, v7
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    mul-float/2addr p0, v1
 
-    iput v5, p0, Ly1/b;->a:I
+    float-to-double v11, p0
 
-    invoke-virtual {p0, v3}, Ly1/b;->b(Ljava/lang/Object;)V
+    const/4 p0, 0x2
 
-    invoke-virtual {p2, v2, p0}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    aget p0, v0, p0
 
-    :cond_a
-    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+    mul-float/2addr v3, p0
 
-    return-void
+    float-to-double v13, v3
+
+    invoke-static/range {v9 .. v14}, Lz1/a;->b(DDD)I
+
+    move-result p0
+
+    return p0
 .end method
 
+.method public static b(I)F
+    .locals 6
 
-# virtual methods
-.method public final b(Ljava/lang/Object;)V
-    .locals 1
+    int-to-float p0, p0
 
-    iget v0, p0, Ly1/b;->a:I
+    const/high16 v0, 0x437f0000    # 255.0f
 
-    invoke-static {v0}, Lv1/h;->a(I)I
+    div-float/2addr p0, v0
 
-    move-result v0
+    const v0, 0x3d25aee6    # 0.04045f
 
-    packed-switch v0, :pswitch_data_0
+    cmpg-float v0, p0, v0
 
-    return-void
+    const/high16 v1, 0x42c80000    # 100.0f
 
-    :pswitch_0
-    check-cast p1, Ljava/lang/Float;
+    if-gtz v0, :cond_0
 
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    const v0, 0x414eb852    # 12.92f
 
-    move-result p1
+    div-float/2addr p0, v0
 
-    iput p1, p0, Ly1/b;->c:F
+    :goto_0
+    mul-float/2addr p0, v1
 
-    return-void
+    return p0
 
-    :pswitch_1
-    check-cast p1, Ljava/lang/Boolean;
+    :cond_0
+    const v0, 0x3d6147ae    # 0.055f
 
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    add-float/2addr p0, v0
 
-    move-result p1
+    const v0, 0x3f870a3d    # 1.055f
 
-    iput-boolean p1, p0, Ly1/b;->e:Z
+    div-float/2addr p0, v0
 
-    return-void
+    float-to-double v2, p0
 
-    :pswitch_2
-    check-cast p1, Ljava/lang/String;
+    const-wide v4, 0x4003333340000000L    # 2.4000000953674316
 
-    iput-object p1, p0, Ly1/b;->d:Ljava/lang/String;
+    invoke-static {v2, v3, v4, v5}, Ljava/lang/Math;->pow(DD)D
 
-    return-void
+    move-result-wide v2
 
-    :pswitch_3
-    check-cast p1, Ljava/lang/Integer;
+    double-to-float p0, v2
 
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    goto :goto_0
+.end method
 
-    move-result p1
+.method public static c()F
+    .locals 4
 
-    iput p1, p0, Ly1/b;->f:I
+    const/high16 v0, 0x42480000    # 50.0f
 
-    return-void
+    float-to-double v0, v0
 
-    :pswitch_4
-    check-cast p1, Ljava/lang/Float;
+    const-wide/high16 v2, 0x4030000000000000L    # 16.0
 
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    add-double/2addr v0, v2
 
-    move-result p1
+    const-wide/high16 v2, 0x405d000000000000L    # 116.0
 
-    iput p1, p0, Ly1/b;->c:F
+    div-double/2addr v0, v2
 
-    return-void
+    const-wide/high16 v2, 0x4008000000000000L    # 3.0
 
-    :pswitch_5
-    check-cast p1, Ljava/lang/Integer;
+    invoke-static {v0, v1, v2, v3}, Ljava/lang/Math;->pow(DD)D
 
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    move-result-wide v0
 
-    move-result p1
+    double-to-float v0, v0
 
-    iput p1, p0, Ly1/b;->b:I
+    const/high16 v1, 0x42c80000    # 100.0f
 
-    return-void
+    mul-float/2addr v0, v1
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return v0
 .end method

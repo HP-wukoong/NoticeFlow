@@ -3,58 +3,74 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements LE3/p;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:Z
 
-.field public final synthetic j:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+.field public final synthetic e:LE3/a;
+
+.field public final synthetic f:Ljava/util/List;
+
+.field public final synthetic g:J
+
+.field public final synthetic h:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;I)V
+.method public synthetic constructor <init>(ZLE3/a;Ljava/util/List;JI)V
     .locals 0
 
-    iput p2, p0, Lh3/b;->i:I
-
-    iput-object p1, p0, Lh3/b;->j:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lh3/b;->d:Z
+
+    iput-object p2, p0, Lh3/b;->e:LE3/a;
+
+    iput-object p3, p0, Lh3/b;->f:Ljava/util/List;
+
+    iput-wide p4, p0, Lh3/b;->g:J
+
+    iput p6, p0, Lh3/b;->h:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
 
-    iget v0, p0, Lh3/b;->i:I
+    move-object v6, p1
 
-    iget-object p0, p0, Lh3/b;->j:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+    check-cast v6, Lb0/n;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Ljava/lang/Integer;
 
-    sget v0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->b:I
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget v0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->u:I
+    iget p1, p0, Lh3/b;->h:I
 
-    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->a()V
+    or-int/lit8 p1, p1, 0x1
 
-    return-void
+    invoke-static {p1}, LU3/i;->b(I)I
 
-    :pswitch_0
-    sget v0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->u:I
+    move-result v7
 
-    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->b()V
+    iget-boolean v0, p0, Lh3/b;->d:Z
 
-    return-void
+    iget-object v1, p0, Lh3/b;->e:LE3/a;
 
-    nop
+    iget-object v2, p0, Lh3/b;->f:Ljava/util/List;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    sget-object v3, Ls0/h$a;->d:Ls0/h$a;
+
+    iget-wide v4, p0, Lh3/b;->g:J
+
+    invoke-static/range {v0 .. v7}, Lh3/h;->a(ZLE3/a;Ljava/util/List;Ls0/h;JLb0/n;I)V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

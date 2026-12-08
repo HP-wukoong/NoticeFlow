@@ -1,3756 +1,567 @@
-.class public abstract LA0/G;
+.class public final LA0/G;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static a:LA0/V;
+# instance fields
+.field public final a:D
 
-.field public static final b:LA0/T;
+.field public final b:D
+
+.field public final c:D
+
+.field public final d:D
+
+.field public final e:D
+
+.field public final f:D
+
+.field public final g:D
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(DDDDD)V
+    .locals 15
 
-    new-instance v0, LA0/T;
+    const-wide/16 v11, 0x0
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, LA0/G;->b:LA0/T;
-
-    return-void
-.end method
-
-.method public static final A(I)Landroid/graphics/Shader$TileMode;
-    .locals 1
-
-    if-nez p0, :cond_0
-
-    sget-object p0, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
-
-    return-object p0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne p0, v0, :cond_1
-
-    sget-object p0, Landroid/graphics/Shader$TileMode;->REPEAT:Landroid/graphics/Shader$TileMode;
-
-    return-object p0
-
-    :cond_1
-    const/4 v0, 0x2
-
-    if-ne p0, v0, :cond_2
-
-    sget-object p0, Landroid/graphics/Shader$TileMode;->MIRROR:Landroid/graphics/Shader$TileMode;
-
-    return-object p0
-
-    :cond_2
-    const/4 v0, 0x3
-
-    if-ne p0, v0, :cond_3
-
-    sget-object p0, Landroid/graphics/Shader$TileMode;->DECAL:Landroid/graphics/Shader$TileMode;
-
-    return-object p0
-
-    :cond_3
-    sget-object p0, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
-
-    return-object p0
-.end method
-
-.method public static final B(J)I
-    .locals 1
-
-    sget-object v0, LB0/d;->a:[F
-
-    sget-object v0, LB0/d;->e:LB0/q;
-
-    invoke-static {p0, p1, v0}, LA0/w;->a(JLB0/c;)J
-
-    move-result-wide p0
-
-    const/16 v0, 0x20
-
-    ushr-long/2addr p0, v0
-
-    long-to-int p0, p0
-
-    return p0
-.end method
-
-.method public static final C(I)Landroid/graphics/Bitmap$Config;
-    .locals 1
-
-    if-nez p0, :cond_0
-
-    sget-object p0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    return-object p0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne p0, v0, :cond_1
-
-    sget-object p0, Landroid/graphics/Bitmap$Config;->ALPHA_8:Landroid/graphics/Bitmap$Config;
-
-    return-object p0
-
-    :cond_1
-    const/4 v0, 0x2
-
-    if-ne p0, v0, :cond_2
-
-    sget-object p0, Landroid/graphics/Bitmap$Config;->RGB_565:Landroid/graphics/Bitmap$Config;
-
-    return-object p0
-
-    :cond_2
-    const/4 v0, 0x3
-
-    if-ne p0, v0, :cond_3
-
-    sget-object p0, Landroid/graphics/Bitmap$Config;->RGBA_F16:Landroid/graphics/Bitmap$Config;
-
-    return-object p0
-
-    :cond_3
-    const/4 v0, 0x4
-
-    if-ne p0, v0, :cond_4
-
-    sget-object p0, Landroid/graphics/Bitmap$Config;->HARDWARE:Landroid/graphics/Bitmap$Config;
-
-    return-object p0
-
-    :cond_4
-    sget-object p0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
-
-    return-object p0
-.end method
-
-.method public static final D(Landroid/graphics/RectF;)Lz0/c;
-    .locals 4
-
-    new-instance v0, Lz0/c;
-
-    iget v1, p0, Landroid/graphics/RectF;->left:F
-
-    iget v2, p0, Landroid/graphics/RectF;->top:F
-
-    iget v3, p0, Landroid/graphics/RectF;->right:F
-
-    iget p0, p0, Landroid/graphics/RectF;->bottom:F
-
-    invoke-direct {v0, v1, v2, v3, p0}, Lz0/c;-><init>(FFFF)V
-
-    return-object v0
-.end method
-
-.method public static E(I)Ljava/lang/String;
-    .locals 1
-
-    if-nez p0, :cond_0
-
-    const-string p0, "Clear"
-
-    return-object p0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne p0, v0, :cond_1
-
-    const-string p0, "Src"
-
-    return-object p0
-
-    :cond_1
-    const/4 v0, 0x2
-
-    if-ne p0, v0, :cond_2
-
-    const-string p0, "Dst"
-
-    return-object p0
-
-    :cond_2
-    const/4 v0, 0x3
-
-    if-ne p0, v0, :cond_3
-
-    const-string p0, "SrcOver"
-
-    return-object p0
-
-    :cond_3
-    const/4 v0, 0x4
-
-    if-ne p0, v0, :cond_4
-
-    const-string p0, "DstOver"
-
-    return-object p0
-
-    :cond_4
-    const/4 v0, 0x5
-
-    if-ne p0, v0, :cond_5
-
-    const-string p0, "SrcIn"
-
-    return-object p0
-
-    :cond_5
-    const/4 v0, 0x6
-
-    if-ne p0, v0, :cond_6
-
-    const-string p0, "DstIn"
-
-    return-object p0
-
-    :cond_6
-    const/4 v0, 0x7
-
-    if-ne p0, v0, :cond_7
-
-    const-string p0, "SrcOut"
-
-    return-object p0
-
-    :cond_7
-    const/16 v0, 0x8
-
-    if-ne p0, v0, :cond_8
-
-    const-string p0, "DstOut"
-
-    return-object p0
-
-    :cond_8
-    const/16 v0, 0x9
-
-    if-ne p0, v0, :cond_9
-
-    const-string p0, "SrcAtop"
-
-    return-object p0
-
-    :cond_9
-    const/16 v0, 0xa
-
-    if-ne p0, v0, :cond_a
-
-    const-string p0, "DstAtop"
-
-    return-object p0
-
-    :cond_a
-    const/16 v0, 0xb
-
-    if-ne p0, v0, :cond_b
-
-    const-string p0, "Xor"
-
-    return-object p0
-
-    :cond_b
-    const/16 v0, 0xc
-
-    if-ne p0, v0, :cond_c
-
-    const-string p0, "Plus"
-
-    return-object p0
-
-    :cond_c
-    const/16 v0, 0xd
-
-    if-ne p0, v0, :cond_d
-
-    const-string p0, "Modulate"
-
-    return-object p0
-
-    :cond_d
-    const/16 v0, 0xe
-
-    if-ne p0, v0, :cond_e
-
-    const-string p0, "Screen"
-
-    return-object p0
-
-    :cond_e
-    const/16 v0, 0xf
-
-    if-ne p0, v0, :cond_f
-
-    const-string p0, "Overlay"
-
-    return-object p0
-
-    :cond_f
-    const/16 v0, 0x10
-
-    if-ne p0, v0, :cond_10
-
-    const-string p0, "Darken"
-
-    return-object p0
-
-    :cond_10
-    const/16 v0, 0x11
-
-    if-ne p0, v0, :cond_11
-
-    const-string p0, "Lighten"
-
-    return-object p0
-
-    :cond_11
-    const/16 v0, 0x12
-
-    if-ne p0, v0, :cond_12
-
-    const-string p0, "ColorDodge"
-
-    return-object p0
-
-    :cond_12
-    const/16 v0, 0x13
-
-    if-ne p0, v0, :cond_13
-
-    const-string p0, "ColorBurn"
-
-    return-object p0
-
-    :cond_13
-    const/16 v0, 0x14
-
-    if-ne p0, v0, :cond_14
-
-    const-string p0, "HardLight"
-
-    return-object p0
-
-    :cond_14
-    const/16 v0, 0x15
-
-    if-ne p0, v0, :cond_15
-
-    const-string p0, "Softlight"
-
-    return-object p0
-
-    :cond_15
-    const/16 v0, 0x16
-
-    if-ne p0, v0, :cond_16
-
-    const-string p0, "Difference"
-
-    return-object p0
-
-    :cond_16
-    const/16 v0, 0x17
-
-    if-ne p0, v0, :cond_17
-
-    const-string p0, "Exclusion"
-
-    return-object p0
-
-    :cond_17
-    const/16 v0, 0x18
-
-    if-ne p0, v0, :cond_18
-
-    const-string p0, "Multiply"
-
-    return-object p0
-
-    :cond_18
-    const/16 v0, 0x19
-
-    if-ne p0, v0, :cond_19
-
-    const-string p0, "Hue"
-
-    return-object p0
-
-    :cond_19
-    const/16 v0, 0x1a
-
-    if-ne p0, v0, :cond_1a
-
-    const-string p0, "Saturation"
-
-    return-object p0
-
-    :cond_1a
-    const/16 v0, 0x1b
-
-    if-ne p0, v0, :cond_1b
-
-    const-string p0, "Color"
-
-    return-object p0
-
-    :cond_1b
-    const/16 v0, 0x1c
-
-    if-ne p0, v0, :cond_1c
-
-    const-string p0, "Luminosity"
-
-    return-object p0
-
-    :cond_1c
-    const-string p0, "Unknown"
-
-    return-object p0
-.end method
-
-.method public static F(I)Ljava/lang/String;
-    .locals 1
-
-    if-nez p0, :cond_0
-
-    const-string p0, "Clamp"
-
-    return-object p0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne p0, v0, :cond_1
-
-    const-string p0, "Repeated"
-
-    return-object p0
-
-    :cond_1
-    const/4 v0, 0x2
-
-    if-ne p0, v0, :cond_2
-
-    const-string p0, "Mirror"
-
-    return-object p0
-
-    :cond_2
-    const/4 v0, 0x3
-
-    if-ne p0, v0, :cond_3
-
-    const-string p0, "Decal"
-
-    return-object p0
-
-    :cond_3
-    const-string p0, "Unknown"
-
-    return-object p0
-.end method
-
-.method public static final G(F[FI)I
-    .locals 3
-
-    const/4 v0, 0x0
-
-    cmpg-float v1, p0, v0
-
-    if-gez v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    move v0, p0
-
-    :goto_0
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    cmpl-float v2, v0, v1
-
-    if-lez v2, :cond_1
-
-    move v0, v1
-
-    :cond_1
-    sub-float p0, v0, p0
-
-    invoke-static {p0}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    const v1, 0x358cedba    # 1.05E-6f
-
-    cmpl-float p0, p0, v1
-
-    if-lez p0, :cond_2
-
-    const/high16 v0, 0x7fc00000    # Float.NaN
-
-    :cond_2
-    aput v0, p1, p2
-
-    invoke-static {v0}, Ljava/lang/Float;->isNaN(F)Z
-
-    move-result p0
-
-    xor-int/lit8 p0, p0, 0x1
-
-    return p0
-.end method
-
-.method public static final a(LA0/f;)LA0/a;
-    .locals 2
-
-    sget-object v0, LA0/b;->a:Landroid/graphics/Canvas;
-
-    new-instance v0, LA0/a;
-
-    invoke-direct {v0}, LA0/a;-><init>()V
-
-    new-instance v1, Landroid/graphics/Canvas;
-
-    invoke-static {p0}, LA0/G;->j(LA0/J;)Landroid/graphics/Bitmap;
-
-    move-result-object p0
-
-    invoke-direct {v1, p0}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
-
-    iput-object v1, v0, LA0/a;->a:Landroid/graphics/Canvas;
-
-    return-object v0
-.end method
-
-.method public static final b(FFFFLB0/c;)J
-    .locals 21
-
-    move-object/from16 v0, p4
-
-    invoke-virtual {v0}, LB0/c;->c()Z
-
-    move-result v1
-
-    const/16 v2, 0x10
-
-    const/16 v3, 0x20
-
-    const/high16 v4, 0x3f000000    # 0.5f
-
-    const/high16 v5, 0x3f800000    # 1.0f
-
-    const/4 v6, 0x0
-
-    if-eqz v1, :cond_8
-
-    cmpg-float v0, p3, v6
-
-    if-gez v0, :cond_0
-
-    move v0, v6
-
-    goto :goto_0
-
-    :cond_0
-    move/from16 v0, p3
-
-    :goto_0
-    cmpl-float v1, v0, v5
-
-    if-lez v1, :cond_1
-
-    move v0, v5
-
-    :cond_1
-    const/high16 v1, 0x437f0000    # 255.0f
-
-    mul-float/2addr v0, v1
-
-    add-float/2addr v0, v4
-
-    float-to-int v0, v0
-
-    shl-int/lit8 v0, v0, 0x18
-
-    cmpg-float v7, p0, v6
-
-    if-gez v7, :cond_2
-
-    move v7, v6
-
-    goto :goto_1
-
-    :cond_2
-    move/from16 v7, p0
-
-    :goto_1
-    cmpl-float v8, v7, v5
-
-    if-lez v8, :cond_3
-
-    move v7, v5
-
-    :cond_3
-    mul-float/2addr v7, v1
-
-    add-float/2addr v7, v4
-
-    float-to-int v7, v7
-
-    shl-int/lit8 v2, v7, 0x10
-
-    or-int/2addr v0, v2
-
-    cmpg-float v2, p1, v6
-
-    if-gez v2, :cond_4
-
-    move v2, v6
-
-    goto :goto_2
-
-    :cond_4
-    move/from16 v2, p1
-
-    :goto_2
-    cmpl-float v7, v2, v5
-
-    if-lez v7, :cond_5
-
-    move v2, v5
-
-    :cond_5
-    mul-float/2addr v2, v1
-
-    add-float/2addr v2, v4
-
-    float-to-int v2, v2
-
-    shl-int/lit8 v2, v2, 0x8
-
-    or-int/2addr v0, v2
-
-    cmpg-float v2, p2, v6
-
-    if-gez v2, :cond_6
-
-    goto :goto_3
-
-    :cond_6
-    move/from16 v6, p2
-
-    :goto_3
-    cmpl-float v2, v6, v5
-
-    if-lez v2, :cond_7
-
-    goto :goto_4
-
-    :cond_7
-    move v5, v6
-
-    :goto_4
-    mul-float/2addr v5, v1
-
-    add-float/2addr v5, v4
-
-    float-to-int v1, v5
-
-    or-int/2addr v0, v1
-
-    int-to-long v0, v0
-
-    shl-long/2addr v0, v3
-
-    sget v2, LA0/w;->i:I
-
-    return-wide v0
-
-    :cond_8
-    iget-wide v7, v0, LB0/c;->b:J
-
-    sget v1, LB0/b;->e:I
-
-    shr-long/2addr v7, v3
-
-    long-to-int v1, v7
-
-    const/4 v7, 0x3
-
-    if-ne v1, v7, :cond_9
-
-    goto :goto_5
-
-    :cond_9
-    const-string v1, "Color only works with ColorSpaces with 3 components"
-
-    invoke-static {v1}, LA0/L;->a(Ljava/lang/String;)V
-
-    :goto_5
-    iget v1, v0, LB0/c;->c:I
-
-    const/4 v7, -0x1
-
-    if-eq v1, v7, :cond_a
-
-    goto :goto_6
-
-    :cond_a
-    const-string v7, "Unknown color space, please use a color space in ColorSpaces"
-
-    invoke-static {v7}, LA0/L;->a(Ljava/lang/String;)V
-
-    :goto_6
-    const/4 v7, 0x0
-
-    invoke-virtual {v0, v7}, LB0/c;->b(I)F
-
-    move-result v8
-
-    invoke-virtual {v0, v7}, LB0/c;->a(I)F
-
-    move-result v9
-
-    cmpg-float v10, p0, v8
-
-    if-gez v10, :cond_b
-
-    goto :goto_7
-
-    :cond_b
-    move/from16 v8, p0
-
-    :goto_7
-    cmpl-float v10, v8, v9
-
-    if-lez v10, :cond_c
-
-    goto :goto_8
-
-    :cond_c
-    move v9, v8
-
-    :goto_8
-    invoke-static {v9}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v8
-
-    ushr-int/lit8 v9, v8, 0x1f
-
-    ushr-int/lit8 v10, v8, 0x17
-
-    const/16 v11, 0xff
-
-    and-int/2addr v10, v11
-
-    const v12, 0x7fffff
-
-    and-int v13, v8, v12
-
-    const/high16 v14, 0x800000
-
-    const/16 v15, -0xa
-
-    const/16 v16, 0x31
-
-    const/16 v17, 0x200
-
-    move/from16 v18, v2
-
-    const/16 v2, 0x1f
-
-    move/from16 v19, v3
-
-    const/4 v3, 0x1
-
-    if-ne v10, v11, :cond_e
-
-    if-eqz v13, :cond_d
-
-    move/from16 v8, v17
-
-    goto :goto_9
-
-    :cond_d
-    move v8, v7
-
-    :goto_9
-    move v10, v2
-
-    goto :goto_b
-
-    :cond_e
-    add-int/lit8 v10, v10, -0x70
-
-    if-lt v10, v2, :cond_f
-
-    move v8, v7
-
-    move/from16 v10, v16
-
-    goto :goto_b
-
-    :cond_f
-    if-gtz v10, :cond_12
-
-    if-lt v10, v15, :cond_11
-
-    or-int v8, v13, v14
-
-    rsub-int/lit8 v10, v10, 0x1
-
-    shr-int/2addr v8, v10
-
-    and-int/lit16 v10, v8, 0x1000
-
-    if-eqz v10, :cond_10
-
-    add-int/lit16 v8, v8, 0x2000
-
-    :cond_10
-    shr-int/lit8 v8, v8, 0xd
-
-    move v10, v7
-
-    goto :goto_b
-
-    :cond_11
-    move v8, v7
-
-    move v10, v8
-
-    goto :goto_b
-
-    :cond_12
-    shr-int/lit8 v13, v13, 0xd
-
-    and-int/lit16 v8, v8, 0x1000
-
-    if-eqz v8, :cond_13
-
-    shl-int/lit8 v8, v10, 0xa
-
-    or-int/2addr v8, v13
-
-    add-int/2addr v8, v3
-
-    shl-int/lit8 v9, v9, 0xf
-
-    or-int/2addr v8, v9
-
-    :goto_a
-    int-to-short v8, v8
-
-    goto :goto_c
-
-    :cond_13
-    move v8, v13
-
-    :goto_b
-    shl-int/lit8 v9, v9, 0xf
-
-    shl-int/lit8 v10, v10, 0xa
-
-    or-int/2addr v9, v10
-
-    or-int/2addr v8, v9
-
-    goto :goto_a
-
-    :goto_c
-    invoke-virtual {v0, v3}, LB0/c;->b(I)F
-
-    move-result v9
-
-    invoke-virtual {v0, v3}, LB0/c;->a(I)F
-
-    move-result v10
-
-    cmpg-float v13, p1, v9
-
-    if-gez v13, :cond_14
-
-    goto :goto_d
-
-    :cond_14
-    move/from16 v9, p1
-
-    :goto_d
-    cmpl-float v13, v9, v10
-
-    if-lez v13, :cond_15
-
-    goto :goto_e
-
-    :cond_15
-    move v10, v9
-
-    :goto_e
-    invoke-static {v10}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v9
-
-    ushr-int/lit8 v10, v9, 0x1f
-
-    ushr-int/lit8 v13, v9, 0x17
-
-    and-int/2addr v13, v11
-
-    and-int v20, v9, v12
-
-    if-ne v13, v11, :cond_17
-
-    if-eqz v20, :cond_16
-
-    move/from16 v9, v17
-
-    goto :goto_f
-
-    :cond_16
-    move v9, v7
-
-    :goto_f
-    move v13, v2
-
-    goto :goto_11
-
-    :cond_17
-    add-int/lit8 v13, v13, -0x70
-
-    if-lt v13, v2, :cond_18
-
-    move v9, v7
-
-    move/from16 v13, v16
-
-    goto :goto_11
-
-    :cond_18
-    if-gtz v13, :cond_1b
-
-    if-lt v13, v15, :cond_1a
-
-    or-int v9, v20, v14
-
-    rsub-int/lit8 v13, v13, 0x1
-
-    shr-int/2addr v9, v13
-
-    and-int/lit16 v13, v9, 0x1000
-
-    if-eqz v13, :cond_19
-
-    add-int/lit16 v9, v9, 0x2000
-
-    :cond_19
-    shr-int/lit8 v9, v9, 0xd
-
-    move v13, v7
-
-    goto :goto_11
-
-    :cond_1a
-    move v9, v7
-
-    move v13, v9
-
-    goto :goto_11
-
-    :cond_1b
-    shr-int/lit8 v20, v20, 0xd
-
-    and-int/lit16 v9, v9, 0x1000
-
-    if-eqz v9, :cond_1c
-
-    shl-int/lit8 v9, v13, 0xa
-
-    or-int v9, v9, v20
-
-    add-int/2addr v9, v3
-
-    shl-int/lit8 v10, v10, 0xf
-
-    or-int/2addr v9, v10
-
-    :goto_10
-    int-to-short v9, v9
-
-    goto :goto_12
-
-    :cond_1c
-    move/from16 v9, v20
-
-    :goto_11
-    shl-int/lit8 v10, v10, 0xf
-
-    shl-int/lit8 v13, v13, 0xa
-
-    or-int/2addr v10, v13
-
-    or-int/2addr v9, v10
-
-    goto :goto_10
-
-    :goto_12
-    const/4 v10, 0x2
-
-    invoke-virtual {v0, v10}, LB0/c;->b(I)F
-
-    move-result v13
-
-    invoke-virtual {v0, v10}, LB0/c;->a(I)F
-
-    move-result v0
-
-    cmpg-float v10, p2, v13
-
-    if-gez v10, :cond_1d
-
-    goto :goto_13
-
-    :cond_1d
-    move/from16 v13, p2
-
-    :goto_13
-    cmpl-float v10, v13, v0
-
-    if-lez v10, :cond_1e
-
-    goto :goto_14
-
-    :cond_1e
-    move v0, v13
-
-    :goto_14
-    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v0
-
-    ushr-int/lit8 v10, v0, 0x1f
-
-    ushr-int/lit8 v13, v0, 0x17
-
-    and-int/2addr v13, v11
-
-    and-int/2addr v12, v0
-
-    if-ne v13, v11, :cond_20
-
-    if-eqz v12, :cond_1f
-
-    move/from16 v7, v17
-
-    :cond_1f
-    move v0, v7
-
-    move v7, v2
-
-    goto :goto_16
-
-    :cond_20
-    add-int/lit8 v13, v13, -0x70
-
-    if-lt v13, v2, :cond_21
-
-    move v0, v7
-
-    move/from16 v7, v16
-
-    goto :goto_16
-
-    :cond_21
-    if-gtz v13, :cond_24
-
-    if-lt v13, v15, :cond_23
-
-    or-int v0, v12, v14
-
-    rsub-int/lit8 v2, v13, 0x1
-
-    shr-int/2addr v0, v2
-
-    and-int/lit16 v2, v0, 0x1000
-
-    if-eqz v2, :cond_22
-
-    add-int/lit16 v0, v0, 0x2000
-
-    :cond_22
-    shr-int/lit8 v0, v0, 0xd
-
-    goto :goto_16
-
-    :cond_23
-    move v0, v7
-
-    goto :goto_16
-
-    :cond_24
-    shr-int/lit8 v7, v12, 0xd
-
-    and-int/lit16 v0, v0, 0x1000
-
-    if-eqz v0, :cond_25
-
-    shl-int/lit8 v0, v13, 0xa
-
-    or-int/2addr v0, v7
-
-    add-int/2addr v0, v3
-
-    shl-int/lit8 v2, v10, 0xf
-
-    or-int/2addr v0, v2
-
-    :goto_15
-    int-to-short v0, v0
-
-    goto :goto_17
-
-    :cond_25
-    move v0, v7
-
-    move v7, v13
-
-    :goto_16
-    shl-int/lit8 v2, v10, 0xf
-
-    shl-int/lit8 v3, v7, 0xa
-
-    or-int/2addr v2, v3
-
-    or-int/2addr v0, v2
-
-    goto :goto_15
-
-    :goto_17
-    cmpg-float v2, p3, v6
-
-    if-gez v2, :cond_26
-
-    goto :goto_18
-
-    :cond_26
-    move/from16 v6, p3
-
-    :goto_18
-    cmpl-float v2, v6, v5
-
-    if-lez v2, :cond_27
-
-    goto :goto_19
-
-    :cond_27
-    move v5, v6
-
-    :goto_19
-    const v2, 0x447fc000    # 1023.0f
-
-    mul-float/2addr v5, v2
-
-    add-float/2addr v5, v4
-
-    float-to-int v2, v5
-
-    int-to-long v3, v8
-
-    const-wide/32 v5, 0xffff
-
-    and-long/2addr v3, v5
-
-    const/16 v7, 0x30
-
-    shl-long/2addr v3, v7
-
-    int-to-long v7, v9
-
-    and-long/2addr v7, v5
-
-    shl-long v7, v7, v19
-
-    or-long/2addr v3, v7
-
-    int-to-long v7, v0
-
-    and-long/2addr v5, v7
-
-    shl-long v5, v5, v18
-
-    or-long/2addr v3, v5
-
-    int-to-long v5, v2
-
-    const-wide/16 v7, 0x3ff
-
-    and-long/2addr v5, v7
-
-    const/4 v0, 0x6
-
-    shl-long/2addr v5, v0
-
-    or-long v2, v3, v5
-
-    int-to-long v0, v1
-
-    const-wide/16 v4, 0x3f
-
-    and-long/2addr v0, v4
-
-    or-long/2addr v0, v2
-
-    sget v2, LA0/w;->i:I
-
-    return-wide v0
-.end method
-
-.method public static final c(I)J
-    .locals 2
-
-    int-to-long v0, p0
-
-    const/16 p0, 0x20
-
-    shl-long/2addr v0, p0
-
-    sget p0, LA0/w;->i:I
-
-    return-wide v0
-.end method
-
-.method public static final d(J)J
-    .locals 1
-
-    const/16 v0, 0x20
-
-    shl-long/2addr p0, v0
-
-    sget v0, LA0/w;->i:I
-
-    return-wide p0
-.end method
-
-.method public static e(III)J
-    .locals 1
-
-    and-int/lit16 p0, p0, 0xff
-
-    shl-int/lit8 p0, p0, 0x10
-
-    const/high16 v0, -0x1000000
-
-    or-int/2addr p0, v0
-
-    and-int/lit16 p1, p1, 0xff
-
-    shl-int/lit8 p1, p1, 0x8
-
-    or-int/2addr p0, p1
-
-    and-int/lit16 p1, p2, 0xff
-
-    or-int/2addr p0, p1
-
-    invoke-static {p0}, LA0/G;->c(I)J
-
-    move-result-wide p0
-
-    return-wide p0
-.end method
-
-.method public static f(III)LA0/f;
-    .locals 25
-
-    sget-object v0, LB0/d;->e:LB0/q;
-
-    invoke-static/range {p2 .. p2}, LA0/G;->C(I)Landroid/graphics/Bitmap$Config;
-
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    invoke-static/range {p2 .. p2}, LA0/G;->C(I)Landroid/graphics/Bitmap$Config;
-
-    move-result-object v5
-
-    invoke-static {v0, v0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_0
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->SRGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    :goto_0
-    move-object v7, v0
-
-    goto/16 :goto_3
-
-    :cond_0
-    sget-object v2, LB0/d;->q:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->ACES:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_1
-    sget-object v2, LB0/d;->r:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_2
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->ACESCG:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_2
-    sget-object v2, LB0/d;->o:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_3
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->ADOBE_RGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_3
-    sget-object v2, LB0/d;->j:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_4
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->BT2020:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_4
-    sget-object v2, LB0/d;->i:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_5
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->BT709:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_5
-    sget-object v2, LB0/d;->t:LB0/k;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_6
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->CIE_LAB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_6
-    sget-object v2, LB0/d;->s:LB0/k;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_7
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->CIE_XYZ:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_7
-    sget-object v2, LB0/d;->k:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_8
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->DCI_P3:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto :goto_0
-
-    :cond_8
-    sget-object v2, LB0/d;->l:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_9
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->DISPLAY_P3:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_9
-    sget-object v2, LB0/d;->g:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_a
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->EXTENDED_SRGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_a
-    sget-object v2, LB0/d;->h:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_b
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->LINEAR_EXTENDED_SRGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_b
-    sget-object v2, LB0/d;->f:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_c
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->LINEAR_SRGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_c
-    sget-object v2, LB0/d;->m:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_d
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->NTSC_1953:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_d
-    sget-object v2, LB0/d;->p:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_e
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->PRO_PHOTO_RGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_e
-    sget-object v2, LB0/d;->n:LB0/q;
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v2
-
-    if-eqz v2, :cond_f
-
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->SMPTE_C:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :cond_f
-    const/16 v2, 0x22
-
-    const/4 v3, 0x0
-
-    if-lt v1, v2, :cond_12
-
-    sget-object v1, LB0/d;->v:LB0/q;
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_10
-
-    invoke-static {}, LA0/B;->e()Landroid/graphics/ColorSpace$Named;
-
-    move-result-object v1
-
-    invoke-static {v1}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v1
-
-    goto :goto_1
-
-    :cond_10
-    sget-object v1, LB0/d;->w:LB0/q;
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_11
-
-    invoke-static {}, LA0/B;->s()Landroid/graphics/ColorSpace$Named;
-
-    move-result-object v1
-
-    invoke-static {v1}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v1
-
-    goto :goto_1
-
-    :cond_11
-    move-object v1, v3
-
-    :goto_1
-    if-eqz v1, :cond_12
-
-    move-object v7, v1
-
-    goto/16 :goto_3
-
-    :cond_12
-    if-eqz v0, :cond_17
-
-    iget-object v7, v0, LB0/c;->a:Ljava/lang/String;
-
-    iget-object v1, v0, LB0/q;->d:LB0/s;
-
-    invoke-virtual {v1}, LB0/s;->a()[F
-
-    move-result-object v9
-
-    iget-object v1, v0, LB0/q;->g:LB0/r;
-
-    if-eqz v1, :cond_13
-
-    new-instance v10, Landroid/graphics/ColorSpace$Rgb$TransferParameters;
-
-    iget-wide v11, v1, LB0/r;->b:D
-
-    iget-wide v13, v1, LB0/r;->c:D
-
-    iget-wide v2, v1, LB0/r;->d:D
-
-    move-wide v15, v2
-
-    iget-wide v2, v1, LB0/r;->e:D
-
-    move-wide/from16 v17, v2
-
-    iget-wide v2, v1, LB0/r;->f:D
-
-    move-wide/from16 v19, v2
-
-    iget-wide v2, v1, LB0/r;->g:D
-
-    move-wide/from16 v21, v2
-
-    iget-wide v1, v1, LB0/r;->a:D
-
-    move-wide/from16 v23, v1
-
-    invoke-direct/range {v10 .. v24}, Landroid/graphics/ColorSpace$Rgb$TransferParameters;-><init>(DDDDDDD)V
-
-    move-object v3, v10
-
-    :cond_13
-    iget-object v1, v0, LB0/q;->i:[F
-
-    if-eqz v3, :cond_16
-
-    new-instance v2, Landroid/graphics/ColorSpace$Rgb;
-
-    iget-object v0, v0, LB0/q;->h:[F
-
-    invoke-direct {v2, v7, v0, v9, v3}, Landroid/graphics/ColorSpace$Rgb;-><init>(Ljava/lang/String;[F[FLandroid/graphics/ColorSpace$Rgb$TransferParameters;)V
-
-    const/4 v0, 0x0
-
-    aget v0, v1, v0
-
-    invoke-static {v0}, Ljava/lang/Float;->isNaN(F)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_14
-
-    goto :goto_2
-
-    :cond_14
-    invoke-virtual {v2}, Landroid/graphics/ColorSpace$Rgb;->getTransform()[F
-
-    move-result-object v0
-
-    invoke-static {v0, v1}, Ljava/util/Arrays;->equals([F[F)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_15
-
-    :goto_2
-    move-object v7, v2
-
-    goto :goto_3
-
-    :cond_15
-    new-instance v0, Landroid/graphics/ColorSpace$Rgb;
-
-    invoke-direct {v0, v7, v1, v3}, Landroid/graphics/ColorSpace$Rgb;-><init>(Ljava/lang/String;[FLandroid/graphics/ColorSpace$Rgb$TransferParameters;)V
-
-    goto/16 :goto_0
-
-    :cond_16
-    new-instance v6, Landroid/graphics/ColorSpace$Rgb;
-
-    iget-object v8, v0, LB0/q;->h:[F
-
-    iget-object v1, v0, LB0/q;->l:LB0/p;
-
-    new-instance v10, LA0/A;
-
-    const/4 v2, 0x0
-
-    invoke-direct {v10, v1, v2}, LA0/A;-><init>(LE3/c;I)V
-
-    iget-object v1, v0, LB0/q;->o:LB0/p;
-
-    new-instance v11, LA0/A;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v11, v1, v2}, LA0/A;-><init>(LE3/c;I)V
-
-    iget v12, v0, LB0/q;->e:F
-
-    iget v13, v0, LB0/q;->f:F
-
-    invoke-direct/range {v6 .. v13}, Landroid/graphics/ColorSpace$Rgb;-><init>(Ljava/lang/String;[F[FLjava/util/function/DoubleUnaryOperator;Ljava/util/function/DoubleUnaryOperator;FF)V
-
-    move-object v7, v6
-
-    goto :goto_3
-
-    :cond_17
-    sget-object v0, Landroid/graphics/ColorSpace$Named;->SRGB:Landroid/graphics/ColorSpace$Named;
-
-    invoke-static {v0}, Landroid/graphics/ColorSpace;->get(Landroid/graphics/ColorSpace$Named;)Landroid/graphics/ColorSpace;
-
-    move-result-object v0
-
-    goto/16 :goto_0
-
-    :goto_3
-    const/4 v2, 0x0
-
-    const/4 v6, 0x1
-
-    move/from16 v3, p0
-
-    move/from16 v4, p1
-
-    invoke-static/range {v2 .. v7}, Landroid/graphics/Bitmap;->createBitmap(Landroid/util/DisplayMetrics;IILandroid/graphics/Bitmap$Config;ZLandroid/graphics/ColorSpace;)Landroid/graphics/Bitmap;
-
-    move-result-object v0
-
-    new-instance v1, LA0/f;
-
-    invoke-direct {v1, v0}, LA0/f;-><init>(Landroid/graphics/Bitmap;)V
-
-    return-object v1
-.end method
-
-.method public static final g()LA0/g;
-    .locals 3
-
-    new-instance v0, LA0/g;
-
-    new-instance v1, Landroid/graphics/Paint;
-
-    const/4 v2, 0x7
-
-    invoke-direct {v1, v2}, Landroid/graphics/Paint;-><init>(I)V
-
-    invoke-direct {v0, v1}, LA0/g;-><init>(Landroid/graphics/Paint;)V
-
-    return-object v0
-.end method
-
-.method public static final h(FF)J
-    .locals 4
-
-    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result p0
-
-    int-to-long v0, p0
-
-    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result p0
-
-    int-to-long p0, p0
-
-    const/16 v2, 0x20
-
-    shl-long/2addr v0, v2
-
-    const-wide v2, 0xffffffffL
-
-    and-long/2addr p0, v2
-
-    or-long/2addr p0, v0
-
-    sget v0, LA0/c0;->c:I
-
-    return-wide p0
-.end method
-
-.method public static final i(FFFFLB0/c;)J
-    .locals 17
-
-    move/from16 v0, p3
-
-    invoke-virtual/range {p4 .. p4}, LB0/c;->c()Z
-
-    move-result v1
-
-    const/16 v2, 0x20
-
-    const/16 v3, 0x10
-
-    const/high16 v4, 0x3f000000    # 0.5f
-
-    if-eqz v1, :cond_0
-
-    const/high16 v1, 0x437f0000    # 255.0f
-
-    mul-float/2addr v0, v1
-
-    add-float/2addr v0, v4
-
-    float-to-int v0, v0
-
-    shl-int/lit8 v0, v0, 0x18
-
-    mul-float v5, p0, v1
-
-    add-float/2addr v5, v4
-
-    float-to-int v5, v5
-
-    shl-int/lit8 v3, v5, 0x10
-
-    or-int/2addr v0, v3
-
-    mul-float v3, p1, v1
-
-    add-float/2addr v3, v4
-
-    float-to-int v3, v3
-
-    shl-int/lit8 v3, v3, 0x8
-
-    or-int/2addr v0, v3
-
-    mul-float v1, v1, p2
-
-    add-float/2addr v1, v4
-
-    float-to-int v1, v1
-
-    or-int/2addr v0, v1
-
-    int-to-long v0, v0
-
-    shl-long/2addr v0, v2
-
-    sget v2, LA0/w;->i:I
-
-    return-wide v0
-
-    :cond_0
-    invoke-static/range {p0 .. p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v1
-
-    ushr-int/lit8 v5, v1, 0x1f
-
-    ushr-int/lit8 v6, v1, 0x17
-
-    const/16 v7, 0xff
-
-    and-int/2addr v6, v7
-
-    const v8, 0x7fffff
-
-    and-int v9, v1, v8
-
-    const/high16 v10, 0x800000
-
-    const/16 v11, -0xa
-
-    const/16 v12, 0x31
-
-    const/16 v13, 0x200
-
-    const/4 v14, 0x0
-
-    const/16 v15, 0x1f
-
-    if-ne v6, v7, :cond_2
-
-    if-eqz v9, :cond_1
-
-    move v1, v13
-
-    goto :goto_0
-
-    :cond_1
-    move v1, v14
-
-    :goto_0
-    move v6, v15
-
-    goto :goto_2
-
-    :cond_2
-    add-int/lit8 v6, v6, -0x70
-
-    if-lt v6, v15, :cond_3
-
-    move v6, v12
-
-    move v1, v14
-
-    goto :goto_2
-
-    :cond_3
-    if-gtz v6, :cond_6
-
-    if-lt v6, v11, :cond_5
-
-    or-int v1, v9, v10
-
-    rsub-int/lit8 v6, v6, 0x1
-
-    shr-int/2addr v1, v6
-
-    and-int/lit16 v6, v1, 0x1000
-
-    if-eqz v6, :cond_4
-
-    add-int/lit16 v1, v1, 0x2000
-
-    :cond_4
-    shr-int/lit8 v1, v1, 0xd
-
-    move v6, v14
-
-    goto :goto_2
-
-    :cond_5
-    move v1, v14
-
-    move v6, v1
-
-    goto :goto_2
-
-    :cond_6
-    shr-int/lit8 v9, v9, 0xd
-
-    and-int/lit16 v1, v1, 0x1000
-
-    if-eqz v1, :cond_7
-
-    shl-int/lit8 v1, v6, 0xa
-
-    or-int/2addr v1, v9
-
-    add-int/lit8 v1, v1, 0x1
-
-    shl-int/lit8 v5, v5, 0xf
-
-    or-int/2addr v1, v5
-
-    :goto_1
-    int-to-short v1, v1
-
-    goto :goto_3
-
-    :cond_7
-    move v1, v9
-
-    :goto_2
-    shl-int/lit8 v5, v5, 0xf
-
-    shl-int/lit8 v6, v6, 0xa
-
-    or-int/2addr v5, v6
-
-    or-int/2addr v1, v5
-
-    goto :goto_1
-
-    :goto_3
-    invoke-static/range {p1 .. p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v5
-
-    ushr-int/lit8 v6, v5, 0x1f
-
-    ushr-int/lit8 v9, v5, 0x17
-
-    and-int/2addr v9, v7
-
-    and-int v16, v5, v8
-
-    if-ne v9, v7, :cond_9
-
-    if-eqz v16, :cond_8
-
-    move v5, v13
-
-    goto :goto_4
-
-    :cond_8
-    move v5, v14
-
-    :goto_4
-    move v9, v15
-
-    goto :goto_6
-
-    :cond_9
-    add-int/lit8 v9, v9, -0x70
-
-    if-lt v9, v15, :cond_a
-
-    move v9, v12
-
-    move v5, v14
-
-    goto :goto_6
-
-    :cond_a
-    if-gtz v9, :cond_d
-
-    if-lt v9, v11, :cond_c
-
-    or-int v5, v16, v10
-
-    rsub-int/lit8 v9, v9, 0x1
-
-    shr-int/2addr v5, v9
-
-    and-int/lit16 v9, v5, 0x1000
-
-    if-eqz v9, :cond_b
-
-    add-int/lit16 v5, v5, 0x2000
-
-    :cond_b
-    shr-int/lit8 v5, v5, 0xd
-
-    move v9, v14
-
-    goto :goto_6
-
-    :cond_c
-    move v5, v14
-
-    move v9, v5
-
-    goto :goto_6
-
-    :cond_d
-    shr-int/lit8 v16, v16, 0xd
-
-    and-int/lit16 v5, v5, 0x1000
-
-    if-eqz v5, :cond_e
-
-    shl-int/lit8 v5, v9, 0xa
-
-    or-int v5, v5, v16
-
-    add-int/lit8 v5, v5, 0x1
-
-    shl-int/lit8 v6, v6, 0xf
-
-    or-int/2addr v5, v6
-
-    :goto_5
-    int-to-short v5, v5
-
-    goto :goto_7
-
-    :cond_e
-    move/from16 v5, v16
-
-    :goto_6
-    shl-int/lit8 v6, v6, 0xf
-
-    shl-int/lit8 v9, v9, 0xa
-
-    or-int/2addr v6, v9
-
-    or-int/2addr v5, v6
-
-    goto :goto_5
-
-    :goto_7
-    invoke-static/range {p2 .. p2}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v6
-
-    ushr-int/lit8 v9, v6, 0x1f
-
-    move/from16 v16, v2
-
-    ushr-int/lit8 v2, v6, 0x17
-
-    and-int/2addr v2, v7
-
-    and-int/2addr v8, v6
-
-    if-ne v2, v7, :cond_10
-
-    if-eqz v8, :cond_f
-
-    goto :goto_8
-
-    :cond_f
-    move v13, v14
-
-    :goto_8
-    move v14, v13
-
-    move v12, v15
-
-    goto :goto_a
-
-    :cond_10
-    add-int/lit8 v2, v2, -0x70
-
-    if-lt v2, v15, :cond_11
-
-    goto :goto_a
-
-    :cond_11
-    if-gtz v2, :cond_14
-
-    if-lt v2, v11, :cond_13
-
-    or-int v6, v8, v10
-
-    rsub-int/lit8 v2, v2, 0x1
-
-    shr-int v2, v6, v2
-
-    and-int/lit16 v6, v2, 0x1000
-
-    if-eqz v6, :cond_12
-
-    add-int/lit16 v2, v2, 0x2000
-
-    :cond_12
-    shr-int/lit8 v2, v2, 0xd
-
-    move v12, v14
-
-    move v14, v2
-
-    goto :goto_a
-
-    :cond_13
-    move v12, v14
-
-    goto :goto_a
-
-    :cond_14
-    shr-int/lit8 v14, v8, 0xd
-
-    and-int/lit16 v6, v6, 0x1000
-
-    if-eqz v6, :cond_15
-
-    shl-int/lit8 v2, v2, 0xa
-
-    or-int/2addr v2, v14
-
-    add-int/lit8 v2, v2, 0x1
-
-    shl-int/lit8 v6, v9, 0xf
-
-    or-int/2addr v2, v6
-
-    :goto_9
-    int-to-short v2, v2
-
-    goto :goto_b
-
-    :cond_15
-    move v12, v2
-
-    :goto_a
-    shl-int/lit8 v2, v9, 0xf
-
-    shl-int/lit8 v6, v12, 0xa
-
-    or-int/2addr v2, v6
-
-    or-int/2addr v2, v14
-
-    goto :goto_9
-
-    :goto_b
-    const/high16 v6, 0x3f800000    # 1.0f
-
-    invoke-static {v0, v6}, Ljava/lang/Math;->min(FF)F
-
-    move-result v0
-
-    const/4 v6, 0x0
-
-    invoke-static {v6, v0}, Ljava/lang/Math;->max(FF)F
-
-    move-result v0
-
-    const v6, 0x447fc000    # 1023.0f
-
-    mul-float/2addr v0, v6
-
-    add-float/2addr v0, v4
-
-    float-to-int v0, v0
-
-    move-object/from16 v4, p4
-
-    iget v4, v4, LB0/c;->c:I
-
-    int-to-long v6, v1
-
-    const-wide/32 v8, 0xffff
-
-    and-long/2addr v6, v8
-
-    const/16 v1, 0x30
-
-    shl-long/2addr v6, v1
-
-    int-to-long v10, v5
-
-    and-long/2addr v10, v8
-
-    shl-long v10, v10, v16
-
-    or-long v5, v6, v10
-
-    int-to-long v1, v2
-
-    and-long/2addr v1, v8
-
-    shl-long/2addr v1, v3
-
-    or-long/2addr v1, v5
-
-    int-to-long v5, v0
-
-    const-wide/16 v7, 0x3ff
-
-    and-long/2addr v5, v7
-
-    const/4 v0, 0x6
-
-    shl-long/2addr v5, v0
-
-    or-long v0, v1, v5
-
-    int-to-long v2, v4
-
-    const-wide/16 v4, 0x3f
-
-    and-long/2addr v2, v4
-
-    or-long/2addr v0, v2
-
-    sget v2, LA0/w;->i:I
-
-    return-wide v0
-.end method
-
-.method public static final j(LA0/J;)Landroid/graphics/Bitmap;
-    .locals 1
-
-    instance-of v0, p0, LA0/f;
-
-    if-eqz v0, :cond_0
-
-    check-cast p0, LA0/f;
-
-    iget-object p0, p0, LA0/f;->a:Landroid/graphics/Bitmap;
-
-    return-object p0
-
-    :cond_0
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string v0, "Unable to obtain android.graphics.Bitmap"
-
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public static final k(JJ)J
-    .locals 9
-
-    invoke-static {p2, p3}, LA0/w;->f(J)LB0/c;
-
-    move-result-object v0
-
-    invoke-static {p0, p1, v0}, LA0/w;->a(JLB0/c;)J
-
-    move-result-wide p0
-
-    invoke-static {p2, p3}, LA0/w;->d(J)F
-
-    move-result v0
-
-    invoke-static {p0, p1}, LA0/w;->d(J)F
-
-    move-result v1
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    sub-float/2addr v2, v1
-
-    mul-float v3, v0, v2
-
-    add-float/2addr v3, v1
-
-    invoke-static {p0, p1}, LA0/w;->h(J)F
-
-    move-result v4
-
-    invoke-static {p2, p3}, LA0/w;->h(J)F
-
-    move-result v5
-
-    const/4 v6, 0x0
-
-    cmpg-float v7, v3, v6
-
-    if-nez v7, :cond_0
-
-    move v5, v6
-
-    goto :goto_0
-
-    :cond_0
-    mul-float/2addr v4, v1
-
-    mul-float/2addr v5, v0
-
-    mul-float/2addr v5, v2
-
-    add-float/2addr v5, v4
-
-    div-float/2addr v5, v3
-
-    :goto_0
-    invoke-static {p0, p1}, LA0/w;->g(J)F
-
-    move-result v4
-
-    invoke-static {p2, p3}, LA0/w;->g(J)F
-
-    move-result v8
-
-    if-nez v7, :cond_1
-
-    move v8, v6
-
-    goto :goto_1
-
-    :cond_1
-    mul-float/2addr v4, v1
-
-    mul-float/2addr v8, v0
-
-    mul-float/2addr v8, v2
-
-    add-float/2addr v8, v4
-
-    div-float/2addr v8, v3
-
-    :goto_1
-    invoke-static {p0, p1}, LA0/w;->e(J)F
-
-    move-result p0
-
-    invoke-static {p2, p3}, LA0/w;->e(J)F
-
-    move-result p1
-
-    if-nez v7, :cond_2
-
-    goto :goto_2
-
-    :cond_2
-    mul-float/2addr p0, v1
-
-    mul-float/2addr p1, v0
-
-    mul-float/2addr p1, v2
-
-    add-float/2addr p1, p0
-
-    div-float v6, p1, v3
-
-    :goto_2
-    invoke-static {p2, p3}, LA0/w;->f(J)LB0/c;
-
-    move-result-object p0
-
-    invoke-static {v5, v8, v6, v3, p0}, LA0/G;->i(FFFFLB0/c;)J
-
-    move-result-wide p0
-
-    return-wide p0
-.end method
-
-.method public static final l(LA0/u;LA0/G;LA0/g;)V
-    .locals 13
-
-    instance-of v0, p1, LA0/P;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, LA0/P;
-
-    iget-object p1, p1, LA0/P;->c:Lz0/c;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget v1, p1, Lz0/c;->a:F
-
-    iget v2, p1, Lz0/c;->b:F
-
-    iget v3, p1, Lz0/c;->c:F
-
-    iget v4, p1, Lz0/c;->d:F
+    const-wide/16 v13, 0x0
 
     move-object v0, p0
 
-    move-object v5, p2
+    move-wide/from16 v1, p1
 
-    invoke-interface/range {v0 .. v5}, LA0/u;->b(FFFFLA0/g;)V
+    move-wide/from16 v3, p3
 
-    return-void
+    move-wide/from16 v5, p5
 
-    :cond_0
-    move-object v0, p0
+    move-wide/from16 v7, p7
 
-    move-object v5, p2
+    move-wide/from16 v9, p9
 
-    instance-of p0, p1, LA0/Q;
-
-    if-eqz p0, :cond_2
-
-    check-cast p1, LA0/Q;
-
-    iget-object p0, p1, LA0/Q;->c:Lz0/d;
-
-    iget-wide v1, p0, Lz0/d;->h:J
-
-    iget-object p1, p1, LA0/Q;->d:LA0/i;
-
-    if-eqz p1, :cond_1
-
-    invoke-interface {v0, p1, v5}, LA0/u;->o(LA0/i;LA0/g;)V
+    .line 33
+    invoke-direct/range {v0 .. v14}, LA0/G;-><init>(DDDDDDD)V
 
     return-void
-
-    :cond_1
-    iget v6, p0, Lz0/d;->a:F
-
-    iget v7, p0, Lz0/d;->b:F
-
-    iget v8, p0, Lz0/d;->c:F
-
-    iget v9, p0, Lz0/d;->d:F
-
-    const/16 p0, 0x20
-
-    shr-long p0, v1, p0
-
-    long-to-int p0, p0
-
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v10
-
-    const-wide p0, 0xffffffffL
-
-    and-long/2addr p0, v1
-
-    long-to-int p0, p0
-
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v11
-
-    move-object v12, v5
-
-    move-object v5, v0
-
-    invoke-interface/range {v5 .. v12}, LA0/u;->g(FFFFFFLA0/g;)V
-
-    return-void
-
-    :cond_2
-    instance-of p0, p1, LA0/O;
-
-    if-eqz p0, :cond_3
-
-    check-cast p1, LA0/O;
-
-    iget-object p0, p1, LA0/O;->c:LA0/i;
-
-    invoke-interface {v0, p0, v5}, LA0/u;->o(LA0/i;LA0/g;)V
-
-    return-void
-
-    :cond_3
-    new-instance p0, LO3/t;
-
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw p0
 .end method
 
-.method public static m(LC0/e;LA0/G;J)V
-    .locals 16
+.method public constructor <init>(DDDDDDD)V
+    .locals 0
 
-    move-object/from16 v0, p1
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    instance-of v1, v0, LA0/P;
+    .line 2
+    iput-wide p1, p0, LA0/G;->a:D
 
-    const-wide v2, 0xffffffffL
+    .line 3
+    iput-wide p3, p0, LA0/G;->b:D
 
-    const/16 v4, 0x20
+    .line 4
+    iput-wide p5, p0, LA0/G;->c:D
 
-    if-eqz v1, :cond_0
+    .line 5
+    iput-wide p7, p0, LA0/G;->d:D
 
-    check-cast v0, LA0/P;
+    .line 6
+    iput-wide p9, p0, LA0/G;->e:D
 
-    iget-object v0, v0, LA0/P;->c:Lz0/c;
+    .line 7
+    iput-wide p11, p0, LA0/G;->f:D
 
-    iget v1, v0, Lz0/c;->a:F
+    .line 8
+    iput-wide p13, p0, LA0/G;->g:D
 
-    iget v5, v0, Lz0/c;->b:F
+    .line 9
+    invoke-static {p3, p4}, Ljava/lang/Double;->isNaN(D)Z
 
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+    move-result p0
 
-    move-result v1
+    if-nez p0, :cond_c
 
-    int-to-long v6, v1
+    .line 10
+    invoke-static {p5, p6}, Ljava/lang/Double;->isNaN(D)Z
 
-    invoke-static {v5}, Ljava/lang/Float;->floatToRawIntBits(F)I
+    move-result p0
 
-    move-result v1
+    if-nez p0, :cond_c
 
-    int-to-long v8, v1
+    .line 11
+    invoke-static {p7, p8}, Ljava/lang/Double;->isNaN(D)Z
 
-    shl-long v4, v6, v4
+    move-result p0
 
-    and-long v1, v8, v2
+    if-nez p0, :cond_c
 
-    or-long v3, v4, v1
+    .line 12
+    invoke-static {p9, p10}, Ljava/lang/Double;->isNaN(D)Z
 
-    invoke-static {v0}, LA0/G;->w(Lz0/c;)J
+    move-result p0
 
-    move-result-wide v5
+    if-nez p0, :cond_c
 
-    const/high16 v7, 0x3f800000    # 1.0f
+    .line 13
+    invoke-static {p11, p12}, Ljava/lang/Double;->isNaN(D)Z
 
-    const/4 v8, 0x3
+    move-result p0
 
-    move-object/from16 v0, p0
+    if-nez p0, :cond_c
 
-    move-wide/from16 v1, p2
+    .line 14
+    invoke-static {p13, p14}, Ljava/lang/Double;->isNaN(D)Z
 
-    invoke-interface/range {v0 .. v8}, LC0/e;->D0(JJJFI)V
+    move-result p0
 
-    return-void
+    if-nez p0, :cond_c
 
-    :cond_0
-    move-object/from16 v1, p0
+    .line 15
+    invoke-static {p1, p2}, Ljava/lang/Double;->isNaN(D)Z
 
-    move-wide/from16 v5, p2
+    move-result p0
 
-    instance-of v7, v0, LA0/Q;
+    if-nez p0, :cond_c
 
-    sget-object v9, LC0/h;->a:LC0/h;
+    const-wide/high16 p5, -0x4000000000000000L    # -2.0
 
-    if-eqz v7, :cond_2
+    cmpg-double p0, p1, p5
 
-    check-cast v0, LA0/Q;
-
-    iget-object v7, v0, LA0/Q;->d:LA0/i;
-
-    if-eqz v7, :cond_1
-
-    invoke-interface {v1, v7, v5, v6, v9}, LC0/e;->m0(LA0/i;JLC0/f;)V
-
-    return-void
-
-    :cond_1
-    iget-object v0, v0, LA0/Q;->c:Lz0/d;
-
-    iget-wide v7, v0, Lz0/d;->h:J
-
-    shr-long/2addr v7, v4
-
-    long-to-int v7, v7
-
-    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v7
-
-    iget v8, v0, Lz0/d;->a:F
-
-    iget v10, v0, Lz0/d;->b:F
-
-    invoke-static {v8}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v8
-
-    int-to-long v11, v8
-
-    invoke-static {v10}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v8
-
-    int-to-long v13, v8
-
-    shl-long v10, v11, v4
-
-    and-long v12, v13, v2
-
-    or-long/2addr v10, v12
-
-    invoke-virtual {v0}, Lz0/d;->b()F
-
-    move-result v8
-
-    invoke-virtual {v0}, Lz0/d;->a()F
-
-    move-result v0
-
-    invoke-static {v8}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v8
-
-    int-to-long v12, v8
-
-    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v0
-
-    int-to-long v14, v0
-
-    shl-long/2addr v12, v4
-
-    and-long/2addr v14, v2
-
-    or-long/2addr v12, v14
-
-    invoke-static {v7}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v0
-
-    int-to-long v14, v0
-
-    invoke-static {v7}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v0
-
-    int-to-long v7, v0
-
-    shl-long/2addr v14, v4
-
-    and-long/2addr v2, v7
-
-    or-long v7, v14, v2
-
-    move-object v0, v1
-
-    move-wide v1, v5
-
-    move-wide v3, v10
-
-    move-wide v5, v12
-
-    invoke-interface/range {v0 .. v9}, LC0/e;->P0(JJJJLC0/f;)V
-
-    return-void
-
-    :cond_2
-    instance-of v2, v0, LA0/O;
-
-    if-eqz v2, :cond_3
-
-    check-cast v0, LA0/O;
-
-    iget-object v0, v0, LA0/O;->c:LA0/i;
-
-    invoke-interface {v1, v0, v5, v6, v9}, LC0/e;->m0(LA0/i;JLC0/f;)V
-
-    return-void
-
-    :cond_3
-    new-instance v0, LO3/t;
-
-    invoke-direct {v0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw v0
-.end method
-
-.method public static final o(LA0/g;)Landroid/graphics/Paint;
-    .locals 2
-
-    instance-of v0, p0, LA0/g;
-
-    if-nez v0, :cond_0
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "Extracting native reference is only supported from androidx.compose.ui.graphics.AndroidPaint instances but received "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v1
-
-    invoke-static {v1}, Lkotlin/jvm/internal/y;->a(Ljava/lang/Class;)Lkotlin/jvm/internal/f;
-
-    move-result-object v1
-
-    invoke-virtual {v1}, Lkotlin/jvm/internal/f;->b()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v0
-
-    invoke-static {v0}, LA0/L;->a(Ljava/lang/String;)V
-
-    :cond_0
-    iget-object p0, p0, LA0/g;->a:Landroid/graphics/Paint;
-
-    return-object p0
-.end method
-
-.method public static final p(Lt0/q;LE3/c;)Lt0/q;
-    .locals 1
-
-    new-instance v0, LA0/o;
-
-    invoke-direct {v0, p1}, LA0/o;-><init>(LE3/c;)V
-
-    invoke-interface {p0, v0}, Lt0/q;->c(Lt0/q;)Lt0/q;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static q(Lt0/q;FFFFLA0/Y;I)Lt0/q;
-    .locals 17
-
-    move/from16 v0, p6
-
-    and-int/lit8 v1, v0, 0x1
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    if-eqz v1, :cond_0
-
-    move v4, v2
+    if-nez p0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move/from16 v4, p1
+    const-wide/high16 p5, -0x3ff8000000000000L    # -3.0
 
-    :goto_0
-    and-int/lit8 v1, v0, 0x2
-
-    if-eqz v1, :cond_1
-
-    move v5, v2
-
-    goto :goto_1
-
-    :cond_1
-    move/from16 v5, p2
-
-    :goto_1
-    and-int/lit8 v1, v0, 0x4
-
-    if-eqz v1, :cond_2
-
-    move v6, v2
-
-    goto :goto_2
-
-    :cond_2
-    move/from16 v6, p3
-
-    :goto_2
-    and-int/lit8 v1, v0, 0x20
-
-    if-eqz v1, :cond_3
-
-    const/4 v1, 0x0
-
-    move v7, v1
-
-    goto :goto_3
-
-    :cond_3
-    move/from16 v7, p4
-
-    :goto_3
-    sget-wide v8, LA0/c0;->b:J
-
-    and-int/lit16 v0, v0, 0x800
-
-    if-eqz v0, :cond_4
-
-    sget-object v0, LA0/G;->b:LA0/T;
-
-    move-object v10, v0
-
-    goto :goto_4
-
-    :cond_4
-    move-object/from16 v10, p5
-
-    :goto_4
-    sget-wide v12, LA0/I;->a:J
-
-    new-instance v3, LA0/F;
-
-    const/4 v11, 0x0
-
-    const/16 v16, 0x0
-
-    move-wide v14, v12
-
-    invoke-direct/range {v3 .. v16}, LA0/F;-><init>(FFFFJLA0/Y;ZJJLA0/x;)V
-
-    move-object/from16 v0, p0
-
-    invoke-interface {v0, v3}, Lt0/q;->c(Lt0/q;)Lt0/q;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public static r(Lt0/q;FLA0/Y;LA0/n;I)Lt0/q;
-    .locals 18
-
-    move/from16 v0, p4
-
-    and-int/lit8 v1, v0, 0x1
-
-    const/4 v2, 0x0
-
-    const/high16 v3, 0x3f800000    # 1.0f
-
-    if-eqz v1, :cond_0
-
-    move v5, v3
-
-    goto :goto_0
-
-    :cond_0
-    move v5, v2
-
-    :goto_0
-    and-int/lit8 v1, v0, 0x2
-
-    if-eqz v1, :cond_1
-
-    move v6, v3
-
-    goto :goto_1
-
-    :cond_1
-    move v6, v2
-
-    :goto_1
-    and-int/lit8 v1, v0, 0x4
-
-    if-eqz v1, :cond_2
-
-    move v7, v3
-
-    goto :goto_2
-
-    :cond_2
-    move/from16 v7, p1
-
-    :goto_2
-    sget-wide v9, LA0/c0;->b:J
-
-    and-int/lit16 v1, v0, 0x800
-
-    if-eqz v1, :cond_3
-
-    sget-object v1, LA0/G;->b:LA0/T;
-
-    move-object v11, v1
-
-    goto :goto_3
-
-    :cond_3
-    move-object/from16 v11, p2
-
-    :goto_3
-    and-int/lit16 v1, v0, 0x1000
-
-    if-eqz v1, :cond_4
-
-    const/4 v1, 0x0
-
-    :goto_4
-    move v12, v1
-
-    goto :goto_5
-
-    :cond_4
-    const/4 v1, 0x1
-
-    goto :goto_4
-
-    :goto_5
-    sget-wide v13, LA0/I;->a:J
-
-    const/high16 v1, 0x40000
-
-    and-int/2addr v0, v1
-
-    if-eqz v0, :cond_5
-
-    const/4 v0, 0x0
-
-    move-object/from16 v17, v0
-
-    goto :goto_6
-
-    :cond_5
-    move-object/from16 v17, p3
-
-    :goto_6
-    new-instance v4, LA0/F;
-
-    const/4 v8, 0x0
-
-    move-wide v15, v13
-
-    invoke-direct/range {v4 .. v17}, LA0/F;-><init>(FFFFJLA0/Y;ZJJLA0/x;)V
-
-    move-object/from16 v0, p0
-
-    invoke-interface {v0, v4}, Lt0/q;->c(Lt0/q;)Lt0/q;
-
-    move-result-object v0
-
-    return-object v0
-.end method
-
-.method public static final s([F)Z
-    .locals 5
-
-    array-length v0, p0
-
-    const/16 v1, 0x10
-
-    const/4 v2, 0x0
-
-    if-ge v0, v1, :cond_0
-
-    return v2
-
-    :cond_0
-    aget v0, p0, v2
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    cmpg-float v0, v0, v1
-
-    if-nez v0, :cond_1
-
-    const/4 v0, 0x1
-
-    aget v3, p0, v0
-
-    const/4 v4, 0x0
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x2
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x3
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x4
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x5
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v1
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x6
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/4 v3, 0x7
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0x8
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0x9
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0xa
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v1
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0xb
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0xc
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0xd
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0xe
-
-    aget v3, p0, v3
-
-    cmpg-float v3, v3, v4
-
-    if-nez v3, :cond_1
-
-    const/16 v3, 0xf
-
-    aget p0, p0, v3
-
-    cmpg-float p0, p0, v1
+    cmpg-double p0, p1, p5
 
     if-nez p0, :cond_1
 
-    return v0
-
-    :cond_1
-    return v2
-.end method
-
-.method public static final t(LA0/X;LA0/X;F)LA0/X;
-    .locals 11
-
-    new-instance v0, LA0/X;
-
-    iget-wide v1, p0, LA0/X;->a:J
-
-    iget-wide v3, p1, LA0/X;->a:J
-
-    invoke-static {p2, v1, v2, v3, v4}, LA0/G;->u(FJJ)J
-
-    move-result-wide v2
-
-    iget-wide v4, p0, LA0/X;->b:J
-
-    iget-wide v6, p1, LA0/X;->b:J
-
-    const/16 v1, 0x20
-
-    shr-long v8, v4, v1
-
-    long-to-int v8, v8
-
-    invoke-static {v8}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v8
-
-    shr-long v9, v6, v1
-
-    long-to-int v9, v9
-
-    invoke-static {v9}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v9
-
-    invoke-static {v8, v9, p2}, Lj0/k;->O(FFF)F
-
-    move-result v8
-
-    const-wide v9, 0xffffffffL
-
-    and-long/2addr v4, v9
-
-    long-to-int v4, v4
-
-    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v4
-
-    and-long v5, v6, v9
-
-    long-to-int v5, v5
-
-    invoke-static {v5}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v5
-
-    invoke-static {v4, v5, p2}, Lj0/k;->O(FFF)F
-
-    move-result v4
-
-    invoke-static {v8}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v5
-
-    int-to-long v5, v5
-
-    invoke-static {v4}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v4
-
-    int-to-long v7, v4
-
-    shl-long v4, v5, v1
-
-    and-long v6, v7, v9
-
-    or-long/2addr v4, v6
-
-    iget p0, p0, LA0/X;->c:F
-
-    iget p1, p1, LA0/X;->c:F
-
-    invoke-static {p0, p1, p2}, Lj0/k;->O(FFF)F
-
-    move-result v1
-
-    invoke-direct/range {v0 .. v5}, LA0/X;-><init>(FJJ)V
-
-    return-object v0
-.end method
-
-.method public static final u(FJJ)J
-    .locals 9
-
-    sget-object v0, LB0/d;->x:LB0/l;
-
-    invoke-static {p1, p2, v0}, LA0/w;->a(JLB0/c;)J
-
-    move-result-wide p1
-
-    invoke-static {p3, p4, v0}, LA0/w;->a(JLB0/c;)J
-
-    move-result-wide v1
-
-    invoke-static {p1, p2}, LA0/w;->d(J)F
-
-    move-result v3
-
-    invoke-static {p1, p2}, LA0/w;->h(J)F
-
-    move-result v4
-
-    invoke-static {p1, p2}, LA0/w;->g(J)F
-
-    move-result v5
-
-    invoke-static {p1, p2}, LA0/w;->e(J)F
-
-    move-result p1
-
-    invoke-static {v1, v2}, LA0/w;->d(J)F
-
-    move-result p2
-
-    invoke-static {v1, v2}, LA0/w;->h(J)F
-
-    move-result v6
-
-    invoke-static {v1, v2}, LA0/w;->g(J)F
-
-    move-result v7
-
-    invoke-static {v1, v2}, LA0/w;->e(J)F
-
-    move-result v1
-
-    const/4 v2, 0x0
-
-    cmpg-float v8, p0, v2
-
-    if-gez v8, :cond_0
-
-    move p0, v2
-
-    :cond_0
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    cmpl-float v8, p0, v2
-
-    if-lez v8, :cond_1
-
-    move p0, v2
-
-    :cond_1
-    invoke-static {v4, v6, p0}, Lj0/k;->O(FFF)F
-
-    move-result v2
-
-    invoke-static {v5, v7, p0}, Lj0/k;->O(FFF)F
-
-    move-result v4
-
-    invoke-static {p1, v1, p0}, Lj0/k;->O(FFF)F
-
-    move-result p1
-
-    invoke-static {v3, p2, p0}, Lj0/k;->O(FFF)F
-
-    move-result p0
-
-    invoke-static {v2, v4, p1, p0, v0}, LA0/G;->i(FFFFLB0/c;)J
-
-    move-result-wide p0
-
-    invoke-static {p3, p4}, LA0/w;->f(J)LB0/c;
-
-    move-result-object p2
-
-    invoke-static {p0, p1, p2}, LA0/w;->a(JLB0/c;)J
-
-    move-result-wide p0
-
-    return-wide p0
-.end method
-
-.method public static final v(Landroid/graphics/Matrix;[F)V
-    .locals 21
-
-    const/4 v0, 0x0
-
-    aget v1, p1, v0
-
-    const/4 v2, 0x1
-
-    aget v3, p1, v2
-
-    const/4 v4, 0x2
-
-    aget v5, p1, v4
-
-    const/4 v6, 0x3
-
-    aget v7, p1, v6
-
-    const/4 v8, 0x4
-
-    aget v9, p1, v8
-
-    const/4 v10, 0x5
-
-    aget v11, p1, v10
-
-    const/4 v12, 0x6
-
-    aget v13, p1, v12
-
-    const/4 v14, 0x7
-
-    aget v15, p1, v14
-
-    const/16 v16, 0x8
-
-    aget v17, p1, v16
-
-    const/16 v18, 0xc
-
-    aget v18, p1, v18
-
-    const/16 v19, 0xd
-
-    aget v19, p1, v19
-
-    const/16 v20, 0xf
-
-    aget v20, p1, v20
-
-    aput v1, p1, v0
-
-    aput v9, p1, v2
-
-    aput v18, p1, v4
-
-    aput v3, p1, v6
-
-    aput v11, p1, v8
-
-    aput v19, p1, v10
-
-    aput v7, p1, v12
-
-    aput v15, p1, v14
-
-    aput v20, p1, v16
-
-    invoke-virtual/range {p0 .. p1}, Landroid/graphics/Matrix;->setValues([F)V
-
-    aput v1, p1, v0
-
-    aput v3, p1, v2
-
-    aput v5, p1, v4
-
-    aput v7, p1, v6
-
-    aput v9, p1, v8
-
-    aput v11, p1, v10
-
-    aput v13, p1, v12
-
-    aput v15, p1, v14
-
-    aput v17, p1, v16
-
+    :goto_0
     return-void
-.end method
-
-.method public static final w(Lz0/c;)J
-    .locals 6
-
-    iget v0, p0, Lz0/c;->c:F
-
-    iget v1, p0, Lz0/c;->a:F
-
-    sub-float/2addr v0, v1
-
-    iget v1, p0, Lz0/c;->d:F
-
-    iget p0, p0, Lz0/c;->b:F
-
-    sub-float/2addr v1, p0
-
-    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result p0
-
-    int-to-long v2, p0
-
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result p0
-
-    int-to-long v0, p0
-
-    const/16 p0, 0x20
-
-    shl-long/2addr v2, p0
-
-    const-wide v4, 0xffffffffL
-
-    and-long/2addr v0, v4
-
-    or-long/2addr v0, v2
-
-    return-wide v0
-.end method
-
-.method public static final x(I)Landroid/graphics/BlendMode;
-    .locals 1
-
-    if-nez p0, :cond_0
-
-    sget-object p0, Landroid/graphics/BlendMode;->CLEAR:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_0
-    const/4 v0, 0x1
-
-    if-ne p0, v0, :cond_1
-
-    sget-object p0, Landroid/graphics/BlendMode;->SRC:Landroid/graphics/BlendMode;
-
-    return-object p0
 
     :cond_1
-    const/4 v0, 0x2
+    const-wide/16 p5, 0x0
 
-    if-ne p0, v0, :cond_2
+    cmpl-double p0, p9, p5
 
-    sget-object p0, Landroid/graphics/BlendMode;->DST:Landroid/graphics/BlendMode;
+    if-ltz p0, :cond_b
 
-    return-object p0
+    const-wide/high16 p11, 0x3ff0000000000000L    # 1.0
 
+    cmpg-double p0, p9, p11
+
+    if-gtz p0, :cond_b
+
+    cmpg-double p0, p9, p5
+
+    if-nez p0, :cond_3
+
+    cmpg-double p0, p3, p5
+
+    if-eqz p0, :cond_2
+
+    cmpg-double p0, p1, p5
+
+    if-eqz p0, :cond_2
+
+    goto :goto_1
+
+    .line 16
     :cond_2
-    const/4 v0, 0x3
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_3
+    .line 17
+    const-string p1, "Parameter a or g is zero, the transfer function is constant"
 
-    sget-object p0, Landroid/graphics/BlendMode;->SRC_OVER:Landroid/graphics/BlendMode;
+    .line 18
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
+    throw p0
 
     :cond_3
-    const/4 v0, 0x4
+    :goto_1
+    cmpl-double p0, p9, p11
 
-    if-ne p0, v0, :cond_4
+    if-ltz p0, :cond_5
 
-    sget-object p0, Landroid/graphics/BlendMode;->DST_OVER:Landroid/graphics/BlendMode;
+    cmpg-double p0, p7, p5
 
-    return-object p0
+    if-eqz p0, :cond_4
 
+    goto :goto_2
+
+    .line 19
     :cond_4
-    const/4 v0, 0x5
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_5
+    .line 20
+    const-string p1, "Parameter c is zero, the transfer function is constant"
 
-    sget-object p0, Landroid/graphics/BlendMode;->SRC_IN:Landroid/graphics/BlendMode;
+    .line 21
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
+    throw p0
 
     :cond_5
-    const/4 v0, 0x6
+    :goto_2
+    cmpg-double p0, p3, p5
 
-    if-ne p0, v0, :cond_6
+    if-nez p0, :cond_6
 
-    sget-object p0, Landroid/graphics/BlendMode;->DST_IN:Landroid/graphics/BlendMode;
-
-    return-object p0
+    goto :goto_3
 
     :cond_6
-    const/4 v0, 0x7
+    cmpg-double p0, p1, p5
 
-    if-ne p0, v0, :cond_7
+    if-nez p0, :cond_8
 
-    sget-object p0, Landroid/graphics/BlendMode;->SRC_OUT:Landroid/graphics/BlendMode;
+    :goto_3
+    cmpg-double p0, p7, p5
 
-    return-object p0
+    if-eqz p0, :cond_7
 
+    goto :goto_4
+
+    .line 22
     :cond_7
-    const/16 v0, 0x8
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_8
+    .line 23
+    const-string p1, "Parameter a or g is zero, and c is zero, the transfer function is constant"
 
-    sget-object p0, Landroid/graphics/BlendMode;->DST_OUT:Landroid/graphics/BlendMode;
+    .line 24
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
+    throw p0
 
     :cond_8
-    const/16 v0, 0x9
+    :goto_4
+    cmpg-double p0, p7, p5
 
-    if-ne p0, v0, :cond_9
+    if-ltz p0, :cond_a
 
-    sget-object p0, Landroid/graphics/BlendMode;->SRC_ATOP:Landroid/graphics/BlendMode;
+    cmpg-double p0, p3, p5
 
-    return-object p0
+    if-ltz p0, :cond_9
 
+    cmpg-double p0, p1, p5
+
+    if-ltz p0, :cond_9
+
+    return-void
+
+    .line 25
     :cond_9
-    const/16 v0, 0xa
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_a
+    .line 26
+    const-string p1, "The transfer function must be positive or increasing"
 
-    sget-object p0, Landroid/graphics/BlendMode;->DST_ATOP:Landroid/graphics/BlendMode;
+    .line 27
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
+    throw p0
 
+    .line 28
     :cond_a
-    const/16 v0, 0xb
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_b
+    const-string p1, "The transfer function must be increasing"
 
-    sget-object p0, Landroid/graphics/BlendMode;->XOR:Landroid/graphics/BlendMode;
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
+    throw p0
 
+    .line 29
     :cond_b
-    const/16 v0, 0xc
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_c
+    .line 30
+    new-instance p1, Ljava/lang/StringBuilder;
 
-    sget-object p0, Landroid/graphics/BlendMode;->PLUS:Landroid/graphics/BlendMode;
+    const-string p2, "Parameter d must be in the range [0..1], was "
 
-    return-object p0
+    invoke-direct {p1, p2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    invoke-virtual {p1, p9, p10}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    .line 31
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    .line 32
     :cond_c
-    const/16 v0, 0xd
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_d
+    const-string p1, "Parameters cannot be NaN"
 
-    sget-object p0, Landroid/graphics/BlendMode;->MODULATE:Landroid/graphics/BlendMode;
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
-
-    :cond_d
-    const/16 v0, 0xe
-
-    if-ne p0, v0, :cond_e
-
-    sget-object p0, Landroid/graphics/BlendMode;->SCREEN:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_e
-    const/16 v0, 0xf
-
-    if-ne p0, v0, :cond_f
-
-    sget-object p0, Landroid/graphics/BlendMode;->OVERLAY:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_f
-    const/16 v0, 0x10
-
-    if-ne p0, v0, :cond_10
-
-    sget-object p0, Landroid/graphics/BlendMode;->DARKEN:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_10
-    const/16 v0, 0x11
-
-    if-ne p0, v0, :cond_11
-
-    sget-object p0, Landroid/graphics/BlendMode;->LIGHTEN:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_11
-    const/16 v0, 0x12
-
-    if-ne p0, v0, :cond_12
-
-    sget-object p0, Landroid/graphics/BlendMode;->COLOR_DODGE:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_12
-    const/16 v0, 0x13
-
-    if-ne p0, v0, :cond_13
-
-    sget-object p0, Landroid/graphics/BlendMode;->COLOR_BURN:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_13
-    const/16 v0, 0x14
-
-    if-ne p0, v0, :cond_14
-
-    sget-object p0, Landroid/graphics/BlendMode;->HARD_LIGHT:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_14
-    const/16 v0, 0x15
-
-    if-ne p0, v0, :cond_15
-
-    sget-object p0, Landroid/graphics/BlendMode;->SOFT_LIGHT:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_15
-    const/16 v0, 0x16
-
-    if-ne p0, v0, :cond_16
-
-    sget-object p0, Landroid/graphics/BlendMode;->DIFFERENCE:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_16
-    const/16 v0, 0x17
-
-    if-ne p0, v0, :cond_17
-
-    sget-object p0, Landroid/graphics/BlendMode;->EXCLUSION:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_17
-    const/16 v0, 0x18
-
-    if-ne p0, v0, :cond_18
-
-    sget-object p0, Landroid/graphics/BlendMode;->MULTIPLY:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_18
-    const/16 v0, 0x19
-
-    if-ne p0, v0, :cond_19
-
-    sget-object p0, Landroid/graphics/BlendMode;->HUE:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_19
-    const/16 v0, 0x1a
-
-    if-ne p0, v0, :cond_1a
-
-    sget-object p0, Landroid/graphics/BlendMode;->SATURATION:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_1a
-    const/16 v0, 0x1b
-
-    if-ne p0, v0, :cond_1b
-
-    sget-object p0, Landroid/graphics/BlendMode;->COLOR:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_1b
-    const/16 v0, 0x1c
-
-    if-ne p0, v0, :cond_1c
-
-    sget-object p0, Landroid/graphics/BlendMode;->LUMINOSITY:Landroid/graphics/BlendMode;
-
-    return-object p0
-
-    :cond_1c
-    sget-object p0, Landroid/graphics/BlendMode;->SRC_OVER:Landroid/graphics/BlendMode;
-
-    return-object p0
-.end method
-
-.method public static final y(Lp1/k;)Landroid/graphics/Rect;
-    .locals 4
-
-    new-instance v0, Landroid/graphics/Rect;
-
-    iget v1, p0, Lp1/k;->a:I
-
-    iget v2, p0, Lp1/k;->b:I
-
-    iget v3, p0, Lp1/k;->c:I
-
-    iget p0, p0, Lp1/k;->d:I
-
-    invoke-direct {v0, v1, v2, v3, p0}, Landroid/graphics/Rect;-><init>(IIII)V
-
-    return-object v0
-.end method
-
-.method public static final z(Lz0/c;)Landroid/graphics/RectF;
-    .locals 4
-
-    new-instance v0, Landroid/graphics/RectF;
-
-    iget v1, p0, Lz0/c;->a:F
-
-    iget v2, p0, Lz0/c;->b:F
-
-    iget v3, p0, Lz0/c;->c:F
-
-    iget p0, p0, Lz0/c;->d:F
-
-    invoke-direct {v0, v1, v2, v3, p0}, Landroid/graphics/RectF;-><init>(FFFF)V
-
-    return-object v0
+    throw p0
 .end method
 
 
 # virtual methods
-.method public abstract n()Lz0/c;
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, LA0/G;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, LA0/G;
+
+    iget-wide v3, p0, LA0/G;->a:D
+
+    iget-wide v5, p1, LA0/G;->a:D
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Double;->compare(DD)I
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-wide v3, p0, LA0/G;->b:D
+
+    iget-wide v5, p1, LA0/G;->b:D
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Double;->compare(DD)I
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    return v2
+
+    :cond_3
+    iget-wide v3, p0, LA0/G;->c:D
+
+    iget-wide v5, p1, LA0/G;->c:D
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Double;->compare(DD)I
+
+    move-result v1
+
+    if-eqz v1, :cond_4
+
+    return v2
+
+    :cond_4
+    iget-wide v3, p0, LA0/G;->d:D
+
+    iget-wide v5, p1, LA0/G;->d:D
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Double;->compare(DD)I
+
+    move-result v1
+
+    if-eqz v1, :cond_5
+
+    return v2
+
+    :cond_5
+    iget-wide v3, p0, LA0/G;->e:D
+
+    iget-wide v5, p1, LA0/G;->e:D
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Double;->compare(DD)I
+
+    move-result v1
+
+    if-eqz v1, :cond_6
+
+    return v2
+
+    :cond_6
+    iget-wide v3, p0, LA0/G;->f:D
+
+    iget-wide v5, p1, LA0/G;->f:D
+
+    invoke-static {v3, v4, v5, v6}, Ljava/lang/Double;->compare(DD)I
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    return v2
+
+    :cond_7
+    iget-wide v3, p0, LA0/G;->g:D
+
+    iget-wide p0, p1, LA0/G;->g:D
+
+    invoke-static {v3, v4, p0, p1}, Ljava/lang/Double;->compare(DD)I
+
+    move-result p0
+
+    if-eqz p0, :cond_8
+
+    return v2
+
+    :cond_8
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    iget-wide v0, p0, LA0/G;->a:D
+
+    invoke-static {v0, v1}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-wide v1, p0, LA0/G;->b:D
+
+    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v2, p0, LA0/G;->c:D
+
+    invoke-static {v2, v3}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result v0
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-wide v1, p0, LA0/G;->d:D
+
+    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v2, p0, LA0/G;->e:D
+
+    invoke-static {v2, v3}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result v0
+
+    add-int/2addr v0, v1
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-wide v1, p0, LA0/G;->f:D
+
+    invoke-static {v1, v2}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result v1
+
+    add-int/2addr v1, v0
+
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-wide v2, p0, LA0/G;->g:D
+
+    invoke-static {v2, v3}, Ljava/lang/Double;->hashCode(D)I
+
+    move-result p0
+
+    add-int/2addr p0, v1
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "TransferParameters(gamma="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v1, p0, LA0/G;->a:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v1, ", a="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LA0/G;->b:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v1, ", b="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LA0/G;->c:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v1, ", c="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LA0/G;->d:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v1, ", d="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LA0/G;->e:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v1, ", e="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LA0/G;->f:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const-string v1, ", f="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LA0/G;->g:D
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(D)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

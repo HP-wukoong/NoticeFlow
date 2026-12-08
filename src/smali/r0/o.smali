@@ -1,11 +1,19 @@
-.class public interface abstract Lr0/o;
+.class public final Lr0/o;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ld0/b0;
+
+# instance fields
+.field public final a:I
 
 
-# virtual methods
-.method public abstract d()Ld0/M0;
+# direct methods
+.method public constructor <init>(I)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lr0/o;->a:I
+
+    return-void
 .end method

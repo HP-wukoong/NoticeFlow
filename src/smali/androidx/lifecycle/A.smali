@@ -1,114 +1,100 @@
 .class public final Landroidx/lifecycle/A;
-.super Landroidx/lifecycle/h;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Landroidx/lifecycle/n;
+.implements Ljava/lang/AutoCloseable;
 
 
 # instance fields
-.field final synthetic this$0:Landroidx/lifecycle/B;
+.field public final d:Ljava/lang/String;
+
+.field public final e:Landroidx/lifecycle/y;
+
+.field public f:Z
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/B;)V
+.method public constructor <init>(Ljava/lang/String;Landroidx/lifecycle/y;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/lifecycle/A;->this$0:Landroidx/lifecycle/B;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroidx/lifecycle/A;->d:Ljava/lang/String;
+
+    iput-object p2, p0, Landroidx/lifecycle/A;->e:Landroidx/lifecycle/y;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    const-string p0, "activity"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    return-void
-.end method
-
-.method public onActivityPaused(Landroid/app/Activity;)V
-    .locals 2
-
-    const-string v0, "activity"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object p0, p0, Landroidx/lifecycle/A;->this$0:Landroidx/lifecycle/B;
-
-    iget p1, p0, Landroidx/lifecycle/B;->j:I
-
-    add-int/lit8 p1, p1, -0x1
-
-    iput p1, p0, Landroidx/lifecycle/B;->j:I
-
-    if-nez p1, :cond_0
-
-    iget-object p1, p0, Landroidx/lifecycle/B;->m:Landroid/os/Handler;
-
-    invoke-static {p1}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Landroidx/lifecycle/B;->o:LF2/b;
-
-    const-wide/16 v0, 0x2bc
-
-    invoke-virtual {p1, p0, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_0
-    return-void
-.end method
-
-.method public onActivityPreCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
-
-    const-string p2, "activity"
-
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance p2, Landroidx/lifecycle/A$a;
-
-    iget-object p0, p0, Landroidx/lifecycle/A;->this$0:Landroidx/lifecycle/B;
-
-    invoke-direct {p2, p0}, Landroidx/lifecycle/A$a;-><init>(Landroidx/lifecycle/B;)V
-
-    invoke-virtual {p1, p2}, Landroid/app/Activity;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
-
-    return-void
-.end method
-
-.method public onActivityStopped(Landroid/app/Activity;)V
+.method public final a(Landroidx/lifecycle/l;Lc2/b;)V
     .locals 1
 
-    const-string v0, "activity"
+    const-string v0, "registry"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Landroidx/lifecycle/A;->this$0:Landroidx/lifecycle/B;
+    const-string v0, "lifecycle"
 
-    iget p1, p0, Landroidx/lifecycle/B;->i:I
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    add-int/lit8 p1, p1, -0x1
+    iget-boolean v0, p0, Landroidx/lifecycle/A;->f:Z
 
-    iput p1, p0, Landroidx/lifecycle/B;->i:I
+    if-nez v0, :cond_0
 
-    if-nez p1, :cond_0
+    const/4 v0, 0x1
 
-    iget-boolean p1, p0, Landroidx/lifecycle/B;->k:Z
+    iput-boolean v0, p0, Landroidx/lifecycle/A;->f:Z
 
-    if-eqz p1, :cond_0
+    invoke-virtual {p1, p0}, Landroidx/lifecycle/l;->a(Landroidx/lifecycle/o;)V
 
-    iget-object p1, p0, Landroidx/lifecycle/B;->n:Landroidx/lifecycle/w;
+    iget-object p1, p0, Landroidx/lifecycle/A;->e:Landroidx/lifecycle/y;
 
-    sget-object v0, Landroidx/lifecycle/n;->ON_STOP:Landroidx/lifecycle/n;
+    iget-object p1, p1, Landroidx/lifecycle/y;->a:LV1/b;
 
-    invoke-virtual {p1, v0}, Landroidx/lifecycle/w;->e(Landroidx/lifecycle/n;)V
+    iget-object p1, p1, LV1/b;->e:LV1/a;
 
-    const/4 p1, 0x1
+    iget-object p0, p0, Landroidx/lifecycle/A;->d:Ljava/lang/String;
 
-    iput-boolean p1, p0, Landroidx/lifecycle/B;->l:Z
+    invoke-virtual {p2, p0, p1}, Lc2/b;->c(Ljava/lang/String;Lc2/b$b;)V
+
+    return-void
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "Already attached to lifecycleOwner"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final close()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final o(Landroidx/lifecycle/p;Landroidx/lifecycle/l$a;)V
+    .locals 1
+
+    sget-object v0, Landroidx/lifecycle/l$a;->ON_DESTROY:Landroidx/lifecycle/l$a;
+
+    if-ne p2, v0, :cond_0
+
+    const/4 p2, 0x0
+
+    iput-boolean p2, p0, Landroidx/lifecycle/A;->f:Z
+
+    invoke-interface {p1}, Landroidx/lifecycle/p;->getLifecycle()Landroidx/lifecycle/l;
+
+    move-result-object p1
+
+    invoke-virtual {p1, p0}, Landroidx/lifecycle/l;->d(Landroidx/lifecycle/o;)V
 
     :cond_0
     return-void

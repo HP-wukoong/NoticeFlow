@@ -1,23 +1,38 @@
-.class public abstract LA0/C;
+.class public final synthetic LA0/C;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LA0/o;
 
-# static fields
-.field public static final a:F
+
+# instance fields
+.field public final synthetic b:LA0/G;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(LA0/G;)V
+    .locals 0
 
-    const/high16 v0, 0x3f000000    # 0.5f
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v0
-
-    sput v0, LA0/C;->a:F
+    iput-object p1, p0, LA0/C;->b:LA0/G;
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final b(D)D
+    .locals 1
+
+    sget-object v0, LA0/k;->a:[F
+
+    iget-object p0, p0, LA0/C;->b:LA0/G;
+
+    invoke-static {p0, p1, p2}, LA0/k;->d(LA0/G;D)D
+
+    move-result-wide p0
+
+    return-wide p0
 .end method

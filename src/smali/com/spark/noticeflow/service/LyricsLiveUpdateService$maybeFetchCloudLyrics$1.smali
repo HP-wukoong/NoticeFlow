@@ -1,9 +1,9 @@
 .class final Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;
-.super Lx3/i;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/p;
 
 
 # annotations
@@ -18,12 +18,19 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lx3/i;",
-        "LE3/e;"
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
     }
 .end annotation
 
-.annotation runtime Lx3/e;
+.annotation runtime Lw3/e;
     c = "com.spark.noticeflow.service.LyricsLiveUpdateService$maybeFetchCloudLyrics$1"
     f = "LyricsLiveUpdateService.kt"
     l = {}
@@ -45,7 +52,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Lv3/c;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Lu3/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -54,8 +61,10 @@
             "Ljava/lang/String;",
             "Lcom/spark/noticeflow/service/LyricsLiveUpdateService;",
             "Ljava/lang/String;",
-            "Lv3/c;",
-            ")V"
+            "Lu3/e<",
+            "-",
+            "Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;",
+            ">;)V"
         }
     .end annotation
 
@@ -69,22 +78,22 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p5}, Lx3/i;-><init>(ILv3/c;)V
+    invoke-direct {p0, p1, p5}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
-.method public static synthetic e(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Ljava/util/List;)Lq3/m;
+.method public static synthetic h(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Ljava/util/List;)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->invokeSuspend$lambda$0(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Ljava/util/List;)Lq3/m;
+    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->invokeSuspend$lambda$0(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Ljava/util/List;)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final invokeSuspend$lambda$0(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Ljava/util/List;)Lq3/m;
+.method private static final invokeSuspend$lambda$0(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Ljava/util/List;)Lp3/C;
     .locals 9
 
     invoke-static {p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$getFetchingSongs$p(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;)Ljava/util/concurrent/ConcurrentHashMap$KeySetView;
@@ -115,9 +124,9 @@
 
     move-object v2, v1
 
-    check-cast v2, Lo3/s;
+    check-cast v2, Lk3/q;
 
-    iget-object v2, v2, Lo3/s;->b:Ljava/util/List;
+    iget-object v2, v2, Lk3/q;->b:Ljava/util/List;
 
     invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
 
@@ -145,35 +154,27 @@
 
     add-int/lit8 v1, v1, 0x1
 
-    check-cast v2, Lo3/s;
+    check-cast v2, Lk3/q;
 
     invoke-static {p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$getCloudLyricsByProvider$p(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v3
 
-    iget-object v4, v2, Lo3/s;->a:Ljava/lang/String;
+    iget-object v4, v2, Lk3/q;->a:Ljava/lang/String;
 
-    new-instance v5, Ljava/lang/StringBuilder;
+    const-string v5, "|"
 
-    invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string v4, "|"
-
-    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v4, v5, p1}, LS0/t0;->b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    iget-object v2, v2, Lo3/s;->b:Ljava/util/List;
+    iget-object v2, v2, Lk3/q;->b:Ljava/util/List;
 
     new-instance v5, Ljava/util/ArrayList;
 
-    invoke-static {v2}, Lr3/m;->m0(Ljava/lang/Iterable;)I
+    const/16 v6, 0xa
+
+    invoke-static {v2, v6}, Lq3/p;->l(Ljava/lang/Iterable;I)I
 
     move-result v6
 
@@ -194,19 +195,19 @@
 
     move-result-object v6
 
-    check-cast v6, Lo3/r;
+    check-cast v6, Lk3/p;
 
-    iget-wide v7, v6, Lo3/r;->a:J
+    iget-wide v7, v6, Lk3/p;->a:J
 
     invoke-static {v7, v8}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v7
 
-    iget-object v6, v6, Lo3/r;->b:Ljava/lang/String;
+    iget-object v6, v6, Lk3/p;->b:Ljava/lang/String;
 
-    new-instance v8, Lq3/f;
+    new-instance v8, Lp3/l;
 
-    invoke-direct {v8, v7, v6}, Lq3/f;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v8, v7, v6}, Lp3/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     invoke-virtual {v5, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -241,23 +242,23 @@
 
     move-result-object p2
 
-    invoke-static {p2, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p1
 
     if-eqz p1, :cond_5
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$getPreferences(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;)LX2/a;
+    invoke-static {p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$getPreferences(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object p1
 
-    invoke-virtual {p1}, LX2/a;->n()Z
+    invoke-virtual {p1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getLyricsEnabled()Z
 
     move-result p1
 
     if-eqz p1, :cond_5
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$getScope$p(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;)LO3/y;
+    invoke-static {p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$getScope$p(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;)LP3/C;
 
     move-result-object p1
 
@@ -265,29 +266,31 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p2, p0, v0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1$1$3;-><init>(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Lv3/c;)V
+    invoke-direct {p2, p0, v0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1$1$3;-><init>(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Lu3/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {p1, v0, p2, p0}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-static {p1, v0, p2, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
     :cond_5
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
     .locals 6
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lv3/c;",
-            ")",
-            "Lv3/c;"
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 
@@ -303,31 +306,33 @@
 
     move-object v5, p2
 
-    invoke-direct/range {v0 .. v5}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Lv3/c;)V
+    invoke-direct/range {v0 .. v5}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;Lu3/e;)V
 
     return-object v0
 .end method
 
-.method public final invoke(LO3/y;Lv3/c;)Ljava/lang/Object;
+.method public final invoke(LP3/C;Lu3/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LO3/y;",
-            "Lv3/c;",
-            ")",
+            "LP3/C;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
     move-result-object p0
 
     check-cast p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;
 
-    sget-object p1, Lq3/m;->a:Lq3/m;
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
     invoke-virtual {p0, p1}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -340,11 +345,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LO3/y;
+    check-cast p1, LP3/C;
 
-    check-cast p2, Lv3/c;
+    check-cast p2, Lu3/e;
 
-    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->invoke(LO3/y;Lv3/c;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->invoke(LP3/C;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -352,18 +357,18 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+    .locals 7
 
-    sget-object v0, Lw3/a;->i:Lw3/a;
+    sget-object v0, Lv3/a;->d:Lv3/a;
 
     iget v0, p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->label:I
 
     if-nez v0, :cond_1
 
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     :try_start_0
-    sget-object p1, Lo3/x;->a:Lo3/x;
+    sget-object p1, Lk3/s;->a:Lk3/s;
 
     iget-object v2, p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->$title:Ljava/lang/String;
 
@@ -375,7 +380,7 @@
 
     move-result-object p1
 
-    const/4 v7, 0x0
+    const/4 v6, 0x0
 
     if-eqz p1, :cond_0
 
@@ -388,40 +393,36 @@
     goto :goto_0
 
     :cond_0
-    move-object v4, v7
+    move-object v4, v6
 
     :goto_0
     iget-object p1, p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->this$0:Lcom/spark/noticeflow/service/LyricsLiveUpdateService;
 
     iget-object v0, p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$maybeFetchCloudLyrics$1;->$songKey:Ljava/lang/String;
 
-    new-instance v1, Lcom/spark/noticeflow/service/k;
+    new-instance v1, Lcom/spark/noticeflow/service/u;
 
-    const/4 v5, 0x0
-
-    invoke-direct {v1, p1, v0, v5}, Lcom/spark/noticeflow/service/k;-><init>(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v0}, Lcom/spark/noticeflow/service/u;-><init>(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Ljava/lang/String;)V
 
     const-string p1, "title"
 
-    invoke-static {v2, p1}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, p1}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p1, "artist"
 
-    invoke-static {v3, p1}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, p1}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sget-object p1, Lo3/x;->b:LT3/c;
+    sget-object p1, Lk3/s;->b:LU3/c;
 
-    new-instance v0, LJ/z;
+    new-instance v0, Lk3/t;
 
     const/4 v5, 0x0
 
-    const/4 v6, 0x5
-
-    invoke-direct/range {v0 .. v6}, LJ/z;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lv3/c;I)V
+    invoke-direct/range {v0 .. v5}, Lk3/t;-><init>(Lcom/spark/noticeflow/service/u;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lu3/e;)V
 
     const/4 v1, 0x3
 
-    invoke-static {p1, v7, v0, v1}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-static {p1, v6, v0, v1}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -439,7 +440,7 @@
     invoke-virtual {p1, p0}, Ljava/util/concurrent/ConcurrentHashMap$KeySetView;->remove(Ljava/lang/Object;)Z
 
     :goto_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 

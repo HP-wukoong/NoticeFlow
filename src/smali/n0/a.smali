@@ -1,29 +1,24 @@
 .class public final Ln0/a;
-.super Ljava/util/concurrent/atomic/AtomicInteger;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ln0/e;
 
-# virtual methods
-.method public final byteValue()B
-    .locals 0
 
-    invoke-super {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->intValue()I
+# static fields
+.field public static final a:Ln0/a;
 
-    move-result p0
 
-    int-to-byte p0, p0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-    return p0
-.end method
+    new-instance v0, Ln0/a;
 
-.method public final shortValue()S
-    .locals 0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-super {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->intValue()I
+    sput-object v0, Ln0/a;->a:Ln0/a;
 
-    move-result p0
-
-    int-to-short p0, p0
-
-    return p0
+    return-void
 .end method

@@ -1,39 +1,50 @@
 .class public final LR3/p;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LE3/l<",
+        "Ljava/lang/Throwable;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public i:Lx3/i;
+.field public final synthetic d:LP3/j;
 
-.field public j:Lkotlin/jvm/internal/x;
 
-.field public k:LR3/c;
+# direct methods
+.method public constructor <init>(LP3/j;)V
+    .locals 0
 
-.field public synthetic l:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public m:I
+    iput-object p1, p0, LR3/p;->d:LP3/j;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    iput-object p1, p0, LR3/p;->l:Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Throwable;
 
-    iget p1, p0, LR3/p;->m:I
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
-    const/high16 v0, -0x80000000
+    iget-object p0, p0, LR3/p;->d:LP3/j;
 
-    or-int/2addr p1, v0
+    invoke-virtual {p0, p1}, LP3/j;->resumeWith(Ljava/lang/Object;)V
 
-    iput p1, p0, LR3/p;->m:I
-
-    const/4 p1, 0x0
-
-    invoke-static {p1, p1, p0}, LR3/y;->g(LR3/e;LE3/e;Lx3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
+    return-object p1
 .end method

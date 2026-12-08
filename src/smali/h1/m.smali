@@ -3,37 +3,33 @@
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Lh1/m;
+# instance fields
+.field public a:I
 
+.field public b:[C
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.field public c:I
 
-    new-instance v0, Lh1/m;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, Lh1/m;->a:Lh1/m;
-
-    return-void
-.end method
+.field public d:I
 
 
 # virtual methods
-.method public final a(Landroid/content/Context;)I
+.method public final a()I
+    .locals 1
+
+    iget v0, p0, Lh1/m;->d:I
+
+    iget p0, p0, Lh1/m;->c:I
+
+    sub-int/2addr v0, p0
+
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
     .locals 0
 
-    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+    const-string p0, ""
 
-    move-result-object p0
-
-    invoke-virtual {p0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
-
-    move-result-object p0
-
-    iget p0, p0, Landroid/content/res/Configuration;->fontWeightAdjustment:I
-
-    return p0
+    return-object p0
 .end method

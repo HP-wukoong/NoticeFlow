@@ -1,25 +1,44 @@
-.class public interface abstract LE/F;
+.class public final synthetic LE/F;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
+
 
 # virtual methods
-.method public abstract a()I
-.end method
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-.method public abstract b(I)Ljava/lang/Object;
-.end method
+    check-cast p1, Ljava/util/List;
 
-.method public c(I)Ljava/lang/Object;
-    .locals 0
+    new-instance p0, LE/N;
 
-    const/4 p0, 0x0
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    invoke-direct {p0, v0, p1}, LE/N;-><init>(II)V
 
     return-object p0
-.end method
-
-.method public abstract d(Ljava/lang/Object;)I
-.end method
-
-.method public abstract e(ILjava/lang/Object;Ld0/k;I)V
 .end method

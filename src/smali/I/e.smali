@@ -1,43 +1,43 @@
-.class public abstract LI/e;
-.super Ljava/lang/Object;
+.class public final LI/e;
+.super Lw/J;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:LI/d;
+# instance fields
+.field public Q:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
-    new-instance v0, LI/c;
+    const/4 p0, 0x0
 
-    const/16 v1, 0x32
-
-    int-to-float v1, v1
-
-    invoke-direct {v0, v1}, LI/c;-><init>(F)V
-
-    new-instance v1, LI/d;
-
-    invoke-direct {v1, v0, v0, v0, v0}, LI/d;-><init>(LI/a;LI/a;LI/a;LI/a;)V
-
-    sput-object v1, LI/e;->a:LI/d;
-
-    return-void
+    throw p0
 .end method
 
-.method public static final a(F)LI/d;
-    .locals 1
 
-    new-instance v0, LI/b;
+# virtual methods
+.method public final m2(LZ0/J;)V
+    .locals 3
 
-    invoke-direct {v0, p0}, LI/b;-><init>(F)V
+    iget-boolean p0, p0, LI/e;->Q:Z
 
-    new-instance p0, LI/d;
+    sget-object v0, LZ0/G;->a:[LK3/h;
 
-    invoke-direct {p0, v0, v0, v0, v0}, LI/d;-><init>(LI/a;LI/a;LI/a;LI/a;)V
+    sget-object v0, LZ0/C;->J:LZ0/I;
 
-    return-object p0
+    sget-object v1, LZ0/G;->a:[LK3/h;
+
+    const/16 v2, 0x17
+
+    aget-object v1, v1, v2
+
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    invoke-interface {p1, v0, p0}, LZ0/J;->a(LZ0/I;Ljava/lang/Object;)V
+
+    return-void
 .end method

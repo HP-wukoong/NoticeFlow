@@ -1,48 +1,41 @@
-.class public final Lb0/x;
-.super Lt0/p;
+.class public interface abstract Lb0/x;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LS0/B0;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lb0/x$a;
+    }
+.end annotation
 
 
-# instance fields
-.field public w:LB/I0;
+# static fields
+.field public static final c:Lb0/x$a;
 
 
-# virtual methods
-.method public final g1()V
-    .locals 2
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-    new-instance v0, La0/f1;
+    sget-object v0, Lb0/x$a;->a:Lb0/x$a;
 
-    const/4 v1, 0x3
-
-    invoke-direct {v0, v1}, La0/f1;-><init>(I)V
-
-    sget-object v1, Lb0/L;->a:Lb0/L;
-
-    invoke-static {p0, v1, v0}, LS0/l;->z(LS0/h;Ljava/lang/Object;LE3/c;)V
+    sput-object v0, Lb0/x;->c:Lb0/x$a;
 
     return-void
 .end method
 
-.method public final r0(La1/z;)V
-    .locals 2
 
-    new-instance v0, LH/g;
-
-    const/4 v1, 0x2
-
-    invoke-direct {v0, p1, v1}, LH/g;-><init>(La1/z;I)V
-
-    sget-object p1, Lb0/L;->a:Lb0/L;
-
-    invoke-static {p0, p1, v0}, LS0/l;->z(LS0/h;Ljava/lang/Object;LE3/c;)V
-
-    iget-object p0, p0, Lb0/x;->w:LB/I0;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    return-void
+# virtual methods
+.method public abstract a(Lb0/Z0;)Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lb0/Z0;",
+            ")TT;"
+        }
+    .end annotation
 .end method

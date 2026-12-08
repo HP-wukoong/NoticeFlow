@@ -393,7 +393,9 @@
 .method public call(Ljava/lang/String;Ljava/lang/String;Landroid/os/Bundle;)Landroid/os/Bundle;
     .locals 2
 
-    sget-boolean p2, LX/a;->g:Z
+    invoke-static {}, Lrikka/sui/Sui;->isSui()Z
+
+    move-result p2
 
     if-eqz p2, :cond_0
 
@@ -493,17 +495,17 @@
 .end method
 
 .method public onCreate()Z
-    .locals 7
+    .locals 2
 
     sget-boolean v0, Lrikka/shizuku/ShizukuProvider;->enableSuiInitialization:Z
 
-    const/4 v1, 0x1
+    if-eqz v0, :cond_0
 
-    if-eqz v0, :cond_3
+    invoke-static {}, Lrikka/sui/Sui;->isSui()Z
 
-    sget-boolean v0, LX/a;->g:Z
+    move-result v0
 
-    if-nez v0, :cond_3
+    if-nez v0, :cond_0
 
     invoke-virtual {p0}, Landroid/content/ContentProvider;->getContext()Landroid/content/Context;
 
@@ -513,102 +515,19 @@
 
     move-result-object p0
 
-    const-string v0, "activity"
+    invoke-static {p0}, Lrikka/sui/Sui;->init(Ljava/lang/String;)Z
 
-    invoke-static {v0}, Lrikka/shizuku/SystemServiceHelper;->getSystemService(Ljava/lang/String;)Landroid/os/IBinder;
+    move-result p0
 
-    move-result-object v0
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    const/4 v2, 0x0
+    const-string v1, "Initialize Sui: "
 
-    const/4 v3, 0x0
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    if-nez v0, :cond_0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    goto :goto_1
-
-    :cond_0
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    move-result-object v4
-
-    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
-
-    move-result-object v5
-
-    :try_start_0
-    const-string v6, "android.app.IActivityManager"
-
-    invoke-virtual {v4, v6}, Landroid/os/Parcel;->writeInterfaceToken(Ljava/lang/String;)V
-
-    const/4 v6, 0x2
-
-    invoke-virtual {v4, v6}, Landroid/os/Parcel;->writeInt(I)V
-
-    const v6, 0x5f535549
-
-    invoke-interface {v0, v6, v4, v5, v2}, Landroid/os/IBinder;->transact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-
-    invoke-virtual {v5}, Landroid/os/Parcel;->readException()V
-
-    invoke-virtual {v5}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
-
-    move-result-object v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v4}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v5}, Landroid/os/Parcel;->recycle()V
-
-    move-object v3, v0
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    invoke-virtual {v4}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v5}, Landroid/os/Parcel;->recycle()V
-
-    goto :goto_1
-
-    :catchall_0
-    move-exception v0
-
-    :try_start_1
-    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    goto :goto_0
-
-    :goto_1
-    if-eqz v3, :cond_2
-
-    invoke-static {v3, p0}, Lrikka/shizuku/Shizuku;->onBinderReceived(Landroid/os/IBinder;Ljava/lang/String;)V
-
-    sput-boolean v1, LX/a;->g:Z
-
-    move v2, v1
-
-    goto :goto_2
-
-    :cond_2
-    sput-boolean v2, LX/a;->g:Z
-
-    :goto_2
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    const-string v0, "Initialize Sui: "
-
-    invoke-direct {p0, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -616,20 +535,10 @@
 
     invoke-static {v0, p0}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    goto :goto_3
+    :cond_0
+    const/4 p0, 0x1
 
-    :catchall_1
-    move-exception p0
-
-    invoke-virtual {v4}, Landroid/os/Parcel;->recycle()V
-
-    invoke-virtual {v5}, Landroid/os/Parcel;->recycle()V
-
-    throw p0
-
-    :cond_3
-    :goto_3
-    return v1
+    return p0
 .end method
 
 .method public final query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;

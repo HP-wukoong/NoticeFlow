@@ -1,289 +1,176 @@
 .class public final LT3/f;
-.super LO3/I;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements Lx3/d;
-.implements Lv3/c;
+.implements LE3/p;
 
 
-# static fields
-.field public static final synthetic p:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "LR3/s<",
+        "Ljava/lang/Object;",
+        ">;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "kotlinx.coroutines.flow.internal.ChannelFlow$collectToFun$1"
+    f = "ChannelFlow.kt"
+    l = {
+        0x38
+    }
+    m = "invokeSuspend"
+.end annotation
 
 
 # instance fields
-.field private volatile synthetic _reusableCancellableContinuation$volatile:Ljava/lang/Object;
+.field public d:I
 
-.field public final l:LO3/v;
+.field public synthetic e:Ljava/lang/Object;
 
-.field public final m:Lx3/c;
-
-.field public n:Ljava/lang/Object;
-
-.field public final o:Ljava/lang/Object;
+.field public final synthetic f:LT3/g;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LT3/g<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(LT3/g;Lu3/e;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LT3/g<",
+            "Ljava/lang/Object;",
+            ">;",
+            "Lu3/e<",
+            "-",
+            "LT3/f;",
+            ">;)V"
+        }
+    .end annotation
 
-    const-class v0, Ljava/lang/Object;
+    iput-object p1, p0, LT3/f;->f:LT3/g;
 
-    const-string v1, "_reusableCancellableContinuation$volatile"
+    const/4 p1, 0x2
 
-    const-class v2, LT3/f;
-
-    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    move-result-object v0
-
-    sput-object v0, LT3/f;->p:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    return-void
-.end method
-
-.method public constructor <init>(LO3/v;Lx3/c;)V
-    .locals 1
-
-    const/4 v0, -0x1
-
-    invoke-direct {p0, v0}, LO3/I;-><init>(I)V
-
-    iput-object p1, p0, LT3/f;->l:LO3/v;
-
-    iput-object p2, p0, LT3/f;->m:Lx3/c;
-
-    sget-object p1, LT3/a;->b:LT3/s;
-
-    iput-object p1, p0, LT3/f;->n:Ljava/lang/Object;
-
-    invoke-interface {p2}, Lv3/c;->getContext()Lv3/h;
-
-    move-result-object p1
-
-    invoke-static {p1}, LT3/a;->k(Lv3/h;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    iput-object p1, p0, LT3/f;->o:Ljava/lang/Object;
+    invoke-direct {p0, p1, p2}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()Lv3/c;
-    .locals 0
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
 
-    return-object p0
-.end method
+    new-instance v0, LT3/f;
 
-.method public final g()Ljava/lang/Object;
-    .locals 2
+    iget-object p0, p0, LT3/f;->f:LT3/g;
 
-    iget-object v0, p0, LT3/f;->n:Ljava/lang/Object;
+    invoke-direct {v0, p0, p2}, LT3/f;-><init>(LT3/g;Lu3/e;)V
 
-    sget-object v1, LT3/a;->b:LT3/s;
-
-    iput-object v1, p0, LT3/f;->n:Ljava/lang/Object;
+    iput-object p1, v0, LT3/f;->e:Ljava/lang/Object;
 
     return-object v0
 .end method
 
-.method public final getCallerFrame()Lx3/d;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    iget-object p0, p0, LT3/f;->m:Lx3/c;
+    check-cast p1, LR3/s;
 
-    return-object p0
-.end method
+    check-cast p2, Lu3/e;
 
-.method public final getContext()Lv3/h;
-    .locals 0
+    invoke-virtual {p0, p1, p2}, LT3/f;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
-    iget-object p0, p0, LT3/f;->m:Lx3/c;
+    move-result-object p0
 
-    invoke-interface {p0}, Lv3/c;->getContext()Lv3/h;
+    check-cast p0, LT3/f;
+
+    sget-object p1, Lp3/C;->a:Lp3/C;
+
+    invoke-virtual {p0, p1}, LT3/f;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final resumeWith(Ljava/lang/Object;)V
-    .locals 8
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
-    invoke-static {p1}, Lq3/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    sget-object v0, Lv3/a;->d:Lv3/a;
 
-    move-result-object v0
+    iget v1, p0, LT3/f;->d:I
 
-    const/4 v1, 0x0
+    const/4 v2, 0x1
 
-    if-nez v0, :cond_0
+    if-eqz v1, :cond_1
 
-    move-object v2, p1
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_0
-    new-instance v2, LO3/s;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-direct {v2, v0, v1}, LO3/s;-><init>(Ljava/lang/Throwable;Z)V
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
 
-    :goto_0
-    iget-object v0, p0, LT3/f;->m:Lx3/c;
-
-    invoke-interface {v0}, Lv3/c;->getContext()Lv3/h;
-
-    move-result-object v3
-
-    iget-object v4, p0, LT3/f;->l:LO3/v;
-
-    invoke-virtual {v4, v3}, LO3/v;->n(Lv3/h;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
-
-    iput-object v2, p0, LT3/f;->n:Ljava/lang/Object;
-
-    iput v1, p0, LO3/I;->k:I
-
-    invoke-interface {v0}, Lv3/c;->getContext()Lv3/h;
-
-    move-result-object p1
-
-    invoke-virtual {v4, p1, p0}, LO3/v;->i(Lv3/h;Ljava/lang/Runnable;)V
-
-    return-void
-
-    :cond_1
-    invoke-static {}, LO3/t0;->a()LO3/U;
-
-    move-result-object v3
-
-    iget-wide v4, v3, LO3/U;->k:J
-
-    const-wide v6, 0x100000000L
-
-    cmp-long v4, v4, v6
-
-    if-ltz v4, :cond_2
-
-    iput-object v2, p0, LT3/f;->n:Ljava/lang/Object;
-
-    iput v1, p0, LO3/I;->k:I
-
-    invoke-virtual {v3, p0}, LO3/U;->r(LO3/I;)V
-
-    return-void
-
-    :cond_2
-    const/4 v1, 0x1
-
-    invoke-virtual {v3, v1}, LO3/U;->x(Z)V
-
-    :try_start_0
-    invoke-interface {v0}, Lv3/c;->getContext()Lv3/h;
-
-    move-result-object v2
-
-    iget-object v4, p0, LT3/f;->o:Ljava/lang/Object;
-
-    invoke-static {v2, v4}, LT3/a;->l(Lv3/h;Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v4
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    :try_start_1
-    invoke-interface {v0, p1}, Lv3/c;->resumeWith(Ljava/lang/Object;)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    :try_start_2
-    invoke-static {v2, v4}, LT3/a;->g(Lv3/h;Ljava/lang/Object;)V
-
-    :cond_3
-    invoke-virtual {v3}, LO3/U;->z()Z
-
-    move-result p1
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    if-nez p1, :cond_3
-
-    :goto_1
-    invoke-virtual {v3, v1}, LO3/U;->q(Z)V
-
-    goto :goto_3
-
-    :catchall_0
-    move-exception p1
-
-    goto :goto_2
-
-    :catchall_1
-    move-exception p1
-
-    :try_start_3
-    invoke-static {v2, v4}, LT3/a;->g(Lv3/h;Ljava/lang/Object;)V
-
-    throw p1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    :goto_2
-    :try_start_4
-    invoke-virtual {p0, p1}, LO3/I;->f(Ljava/lang/Throwable;)V
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_2
-
-    goto :goto_1
-
-    :goto_3
-    return-void
-
-    :catchall_2
-    move-exception p0
-
-    invoke-virtual {v3, v1}, LO3/U;->q(Z)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     throw p0
-.end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    :cond_1
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object p1, p0, LT3/f;->e:Ljava/lang/Object;
 
-    const-string v1, "DispatchedContinuation["
+    check-cast p1, LR3/s;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput v2, p0, LT3/f;->d:I
 
-    iget-object v1, p0, LT3/f;->l:LO3/v;
+    iget-object v1, p0, LT3/f;->f:LT3/g;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object p0, p0, LT3/f;->m:Lx3/c;
-
-    invoke-static {p0}, LO3/A;->x(Lv3/c;)Ljava/lang/String;
+    invoke-virtual {v1, p1, p0}, LT3/g;->c(LR3/s;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-ne p0, v0, :cond_2
 
-    const/16 p0, 0x5d
+    return-object v0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    :cond_2
+    :goto_0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

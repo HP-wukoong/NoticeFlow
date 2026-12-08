@@ -3,82 +3,82 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/a;
 
 
 # instance fields
-.field public final synthetic i:J
+.field public final synthetic d:I
 
-.field public final synthetic j:LE3/a;
-
-.field public final synthetic k:Z
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(JLE3/a;Z)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
+    iput p1, p0, LU/i;->d:I
+
+    iput-object p2, p0, LU/i;->e:Ljava/lang/Object;
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-wide p1, p0, LU/i;->i:J
-
-    iput-object p3, p0, LU/i;->j:LE3/a;
-
-    iput-boolean p4, p0, LU/i;->k:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 5
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
 
-    check-cast p1, Lx0/d;
+    iget v0, p0, LU/i;->d:I
 
-    iget-object v0, p1, Lx0/d;->i:Lx0/b;
+    iget-object p0, p0, LU/i;->e:Ljava/lang/Object;
 
-    invoke-interface {v0}, Lx0/b;->a()J
+    packed-switch v0, :pswitch_data_0
 
-    move-result-wide v0
+    check-cast p0, LE3/l;
 
-    const/16 v2, 0x20
-
-    shr-long/2addr v0, v2
-
-    long-to-int v0, v0
-
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v0
-
-    const/high16 v1, 0x40000000    # 2.0f
-
-    div-float/2addr v0, v1
-
-    invoke-static {p1, v0}, La/a;->z(Lx0/d;F)LA0/J;
-
-    move-result-object v0
-
-    new-instance v1, LA0/n;
-
-    iget-wide v2, p0, LU/i;->i:J
-
-    const/4 v4, 0x5
-
-    invoke-direct {v1, v2, v3, v4}, LA0/n;-><init>(JI)V
-
-    new-instance v2, LU/a;
-
-    iget-object v3, p0, LU/i;->j:LE3/a;
-
-    iget-boolean p0, p0, LU/i;->k:Z
-
-    invoke-direct {v2, v3, p0, v0, v1}, LU/a;-><init>(LE3/a;ZLA0/J;LA0/n;)V
-
-    invoke-virtual {p1, v2}, Lx0/d;->b(LE3/c;)Lb2/d;
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->n4(LE3/l;)Lp3/C;
 
     move-result-object p0
 
     return-object p0
+
+    :pswitch_0
+    check-cast p0, LY2/j;
+
+    const v0, 0x3f99999a    # 1.2f
+
+    invoke-virtual {p0}, LY2/j;->a()F
+
+    move-result p0
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    invoke-static {v1, v0, p0}, Le4/C;->f(FFF)F
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    check-cast p0, LU/p;
+
+    iget-object p0, p0, LU/p;->y:LW/C0;
+
+    invoke-virtual {p0}, LW/C0;->f()V
+
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

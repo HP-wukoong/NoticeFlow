@@ -3,20 +3,28 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/appcompat/widget/ContentFrameLayout$a;
+    }
+.end annotation
+
+
 # instance fields
+.field public d:Landroid/util/TypedValue;
+
+.field public e:Landroid/util/TypedValue;
+
+.field public f:Landroid/util/TypedValue;
+
+.field public g:Landroid/util/TypedValue;
+
+.field public h:Landroid/util/TypedValue;
+
 .field public i:Landroid/util/TypedValue;
 
-.field public j:Landroid/util/TypedValue;
-
-.field public k:Landroid/util/TypedValue;
-
-.field public l:Landroid/util/TypedValue;
-
-.field public m:Landroid/util/TypedValue;
-
-.field public n:Landroid/util/TypedValue;
-
-.field public final o:Landroid/graphics/Rect;
+.field public final j:Landroid/graphics/Rect;
 
 
 # direct methods
@@ -31,7 +39,7 @@
 
     invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
 
-    iput-object p1, p0, Landroidx/appcompat/widget/ContentFrameLayout;->o:Landroid/graphics/Rect;
+    iput-object p1, p0, Landroidx/appcompat/widget/ContentFrameLayout;->j:Landroid/graphics/Rect;
 
     return-void
 .end method
@@ -41,7 +49,7 @@
 .method public getFixedHeightMajor()Landroid/util/TypedValue;
     .locals 1
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->m:Landroid/util/TypedValue;
+    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->h:Landroid/util/TypedValue;
 
     if-nez v0, :cond_0
 
@@ -49,72 +57,15 @@
 
     invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->m:Landroid/util/TypedValue;
+    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->h:Landroid/util/TypedValue;
 
     :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->m:Landroid/util/TypedValue;
+    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->h:Landroid/util/TypedValue;
 
     return-object p0
 .end method
 
 .method public getFixedHeightMinor()Landroid/util/TypedValue;
-    .locals 1
-
-    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->n:Landroid/util/TypedValue;
-
-    if-nez v0, :cond_0
-
-    new-instance v0, Landroid/util/TypedValue;
-
-    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
-
-    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->n:Landroid/util/TypedValue;
-
-    :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->n:Landroid/util/TypedValue;
-
-    return-object p0
-.end method
-
-.method public getFixedWidthMajor()Landroid/util/TypedValue;
-    .locals 1
-
-    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->k:Landroid/util/TypedValue;
-
-    if-nez v0, :cond_0
-
-    new-instance v0, Landroid/util/TypedValue;
-
-    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
-
-    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->k:Landroid/util/TypedValue;
-
-    :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->k:Landroid/util/TypedValue;
-
-    return-object p0
-.end method
-
-.method public getFixedWidthMinor()Landroid/util/TypedValue;
-    .locals 1
-
-    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->l:Landroid/util/TypedValue;
-
-    if-nez v0, :cond_0
-
-    new-instance v0, Landroid/util/TypedValue;
-
-    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
-
-    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->l:Landroid/util/TypedValue;
-
-    :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->l:Landroid/util/TypedValue;
-
-    return-object p0
-.end method
-
-.method public getMinWidthMajor()Landroid/util/TypedValue;
     .locals 1
 
     iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->i:Landroid/util/TypedValue;
@@ -133,10 +84,10 @@
     return-object p0
 .end method
 
-.method public getMinWidthMinor()Landroid/util/TypedValue;
+.method public getFixedWidthMajor()Landroid/util/TypedValue;
     .locals 1
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->j:Landroid/util/TypedValue;
+    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->f:Landroid/util/TypedValue;
 
     if-nez v0, :cond_0
 
@@ -144,10 +95,67 @@
 
     invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->j:Landroid/util/TypedValue;
+    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->f:Landroid/util/TypedValue;
 
     :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->j:Landroid/util/TypedValue;
+    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->f:Landroid/util/TypedValue;
+
+    return-object p0
+.end method
+
+.method public getFixedWidthMinor()Landroid/util/TypedValue;
+    .locals 1
+
+    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->g:Landroid/util/TypedValue;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/util/TypedValue;
+
+    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
+
+    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->g:Landroid/util/TypedValue;
+
+    :cond_0
+    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->g:Landroid/util/TypedValue;
+
+    return-object p0
+.end method
+
+.method public getMinWidthMajor()Landroid/util/TypedValue;
+    .locals 1
+
+    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->d:Landroid/util/TypedValue;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/util/TypedValue;
+
+    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
+
+    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->d:Landroid/util/TypedValue;
+
+    :cond_0
+    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->d:Landroid/util/TypedValue;
+
+    return-object p0
+.end method
+
+.method public getMinWidthMinor()Landroid/util/TypedValue;
+    .locals 1
+
+    iget-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->e:Landroid/util/TypedValue;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/util/TypedValue;
+
+    invoke-direct {v0}, Landroid/util/TypedValue;-><init>()V
+
+    iput-object v0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->e:Landroid/util/TypedValue;
+
+    :cond_0
+    iget-object p0, p0, Landroidx/appcompat/widget/ContentFrameLayout;->e:Landroid/util/TypedValue;
 
     return-object p0
 .end method
@@ -211,7 +219,7 @@
 
     move-result v6
 
-    iget-object v7, v0, Landroidx/appcompat/widget/ContentFrameLayout;->o:Landroid/graphics/Rect;
+    iget-object v7, v0, Landroidx/appcompat/widget/ContentFrameLayout;->j:Landroid/graphics/Rect;
 
     const/4 v8, 0x6
 
@@ -225,12 +233,12 @@
 
     if-eqz v2, :cond_1
 
-    iget-object v12, v0, Landroidx/appcompat/widget/ContentFrameLayout;->l:Landroid/util/TypedValue;
+    iget-object v12, v0, Landroidx/appcompat/widget/ContentFrameLayout;->g:Landroid/util/TypedValue;
 
     goto :goto_1
 
     :cond_1
-    iget-object v12, v0, Landroidx/appcompat/widget/ContentFrameLayout;->k:Landroid/util/TypedValue;
+    iget-object v12, v0, Landroidx/appcompat/widget/ContentFrameLayout;->f:Landroid/util/TypedValue;
 
     :goto_1
     if-eqz v12, :cond_4
@@ -305,12 +313,12 @@
 
     if-eqz v2, :cond_5
 
-    iget-object v6, v0, Landroidx/appcompat/widget/ContentFrameLayout;->m:Landroid/util/TypedValue;
+    iget-object v6, v0, Landroidx/appcompat/widget/ContentFrameLayout;->h:Landroid/util/TypedValue;
 
     goto :goto_5
 
     :cond_5
-    iget-object v6, v0, Landroidx/appcompat/widget/ContentFrameLayout;->n:Landroid/util/TypedValue;
+    iget-object v6, v0, Landroidx/appcompat/widget/ContentFrameLayout;->i:Landroid/util/TypedValue;
 
     :goto_5
     if-eqz v6, :cond_8
@@ -393,12 +401,12 @@
 
     if-eqz v2, :cond_9
 
-    iget-object v2, v0, Landroidx/appcompat/widget/ContentFrameLayout;->j:Landroid/util/TypedValue;
+    iget-object v2, v0, Landroidx/appcompat/widget/ContentFrameLayout;->e:Landroid/util/TypedValue;
 
     goto :goto_9
 
     :cond_9
-    iget-object v2, v0, Landroidx/appcompat/widget/ContentFrameLayout;->i:Landroid/util/TypedValue;
+    iget-object v2, v0, Landroidx/appcompat/widget/ContentFrameLayout;->d:Landroid/util/TypedValue;
 
     :goto_9
     if-eqz v2, :cond_d
@@ -468,7 +476,7 @@
     return-void
 .end method
 
-.method public setAttachListener(Ln/J;)V
+.method public setAttachListener(Landroidx/appcompat/widget/ContentFrameLayout$a;)V
     .locals 0
 
     return-void

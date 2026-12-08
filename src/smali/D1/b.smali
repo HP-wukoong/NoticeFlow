@@ -1,30 +1,45 @@
-.class public interface abstract LD1/b;
+.class public final LD1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/os/IInterface;
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final a:Ljava/lang/String;
+# instance fields
+.field public final synthetic d:Lz1/d$a;
+
+.field public final synthetic e:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Lz1/d$a;I)V
+    .locals 0
 
-    const/16 v0, 0x24
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/16 v1, 0x2e
+    iput-object p1, p0, LD1/b;->d:Lz1/d$a;
 
-    const-string v2, "androidx$core$app$unusedapprestrictions$IUnusedAppRestrictionsBackportCallback"
+    iput p2, p0, LD1/b;->e:I
 
-    invoke-virtual {v2, v0, v1}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
+    return-void
+.end method
 
-    move-result-object v0
 
-    sput-object v0, LD1/b;->a:Ljava/lang/String;
+# virtual methods
+.method public final run()V
+    .locals 1
 
+    iget-object v0, p0, LD1/b;->d:Lz1/d$a;
+
+    iget-object v0, v0, Lz1/d$a;->a:Ly1/f$c;
+
+    if-eqz v0, :cond_0
+
+    iget p0, p0, LD1/b;->e:I
+
+    invoke-virtual {v0, p0}, Ly1/f$c;->b(I)V
+
+    :cond_0
     return-void
 .end method

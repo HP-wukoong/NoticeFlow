@@ -1,27 +1,42 @@
-.class public abstract Ld/h;
+.class public final Ld/h;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LU1/g;
 
-# static fields
-.field public static final a:Ld0/t;
+
+# instance fields
+.field public final synthetic a:Ld/m;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(LU1/f;Ld/m;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Ld/h;->a:Ld/m;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
     .locals 2
 
-    new-instance v0, Ld/b;
+    iget-object p0, p0, Ld/h;->a:Ld/m;
 
-    const/4 v1, 0x2
+    iget-object v0, p0, Ld/m;->a:Le/b;
 
-    invoke-direct {v0, v1}, Ld/b;-><init>(I)V
+    const/4 v1, 0x0
 
-    new-instance v1, Ld0/t;
+    invoke-virtual {v0, v1}, Lc/B;->setEnabled(Z)V
 
-    invoke-direct {v1, v0}, Ld0/t;-><init>(LE3/a;)V
+    iget-object p0, p0, Ld/m;->b:Le/a;
 
-    sput-object v1, Ld/h;->a:Ld0/t;
+    invoke-virtual {p0, v1}, LY1/e;->f(Z)V
 
     return-void
 .end method

@@ -1,14 +1,14 @@
 .class final Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;
-.super Lx3/i;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/spark/noticeflow/service/CalendarLiveUpdateService;->publish(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    value = Lcom/spark/noticeflow/service/CalendarLiveUpdateService;->publish(Ljava/lang/String;Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,16 +18,23 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lx3/i;",
-        "LE3/e;"
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
     }
 .end annotation
 
-.annotation runtime Lx3/e;
+.annotation runtime Lw3/e;
     c = "com.spark.noticeflow.service.CalendarLiveUpdateService$publish$1"
     f = "CalendarLiveUpdateService.kt"
     l = {
-        0x58
+        0x74
     }
     m = "invokeSuspend"
     v = 0x2
@@ -35,8 +42,6 @@
 
 
 # instance fields
-.field final synthetic $critical:Ljava/lang/String;
-
 .field final synthetic $text:Ljava/lang/String;
 
 .field final synthetic $title:Ljava/lang/String;
@@ -47,7 +52,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/spark/noticeflow/service/CalendarLiveUpdateService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lv3/c;)V
+.method public constructor <init>(Lcom/spark/noticeflow/service/CalendarLiveUpdateService;Ljava/lang/String;Ljava/lang/String;Lu3/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
@@ -55,9 +60,10 @@
             "Lcom/spark/noticeflow/service/CalendarLiveUpdateService;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
-            "Ljava/lang/String;",
-            "Lv3/c;",
-            ")V"
+            "Lu3/e<",
+            "-",
+            "Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;",
+            ">;)V"
         }
     .end annotation
 
@@ -65,68 +71,66 @@
 
     iput-object p2, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$title:Ljava/lang/String;
 
-    iput-object p3, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$critical:Ljava/lang/String;
-
-    iput-object p4, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$text:Ljava/lang/String;
+    iput-object p3, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$text:Ljava/lang/String;
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p5}, Lx3/i;-><init>(ILv3/c;)V
+    invoke-direct {p0, p1, p4}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-    .locals 6
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lv3/c;",
-            ")",
-            "Lv3/c;"
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 
-    new-instance v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;
+    new-instance p1, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;
 
-    iget-object v1, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->this$0:Lcom/spark/noticeflow/service/CalendarLiveUpdateService;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->this$0:Lcom/spark/noticeflow/service/CalendarLiveUpdateService;
 
-    iget-object v2, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$title:Ljava/lang/String;
+    iget-object v1, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$title:Ljava/lang/String;
 
-    iget-object v3, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$critical:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$text:Ljava/lang/String;
 
-    iget-object v4, p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$text:Ljava/lang/String;
+    invoke-direct {p1, v0, v1, p0, p2}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;-><init>(Lcom/spark/noticeflow/service/CalendarLiveUpdateService;Ljava/lang/String;Ljava/lang/String;Lu3/e;)V
 
-    move-object v5, p2
-
-    invoke-direct/range {v0 .. v5}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;-><init>(Lcom/spark/noticeflow/service/CalendarLiveUpdateService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lv3/c;)V
-
-    return-object v0
+    return-object p1
 .end method
 
-.method public final invoke(LO3/y;Lv3/c;)Ljava/lang/Object;
+.method public final invoke(LP3/C;Lu3/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LO3/y;",
-            "Lv3/c;",
-            ")",
+            "LP3/C;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
     move-result-object p0
 
     check-cast p0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;
 
-    sget-object p1, Lq3/m;->a:Lq3/m;
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
     invoke-virtual {p0, p1}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -139,11 +143,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LO3/y;
+    check-cast p1, LP3/C;
 
-    check-cast p2, Lv3/c;
+    check-cast p2, Lu3/e;
 
-    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->invoke(LO3/y;Lv3/c;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->invoke(LP3/C;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -151,11 +155,11 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 32
+    .locals 44
 
     move-object/from16 v0, p0
 
-    sget-object v1, Lw3/a;->i:Lw3/a;
+    sget-object v1, Lv3/a;->d:Lv3/a;
 
     iget v2, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->label:I
 
@@ -165,7 +169,7 @@
 
     if-ne v2, v3, :cond_0
 
-    invoke-static/range {p1 .. p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     goto/16 :goto_0
 
@@ -179,25 +183,25 @@
     throw v0
 
     :cond_1
-    invoke-static/range {p1 .. p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    iget-object v2, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->this$0:Lcom/spark/noticeflow/service/CalendarLiveUpdateService;
+    sget-object v2, Lcom/spark/noticeflow/liveupdate/IslandRouter;->Companion:Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;
 
-    invoke-virtual {v2}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    iget-object v4, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->this$0:Lcom/spark/noticeflow/service/CalendarLiveUpdateService;
+
+    invoke-virtual {v4}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    const-string v5, "getApplicationContext(...)"
+
+    invoke-static {v4, v5}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v2, v4}, Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;->get(Landroid/content/Context;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object v2
 
-    const-string v4, "getApplicationContext(...)"
-
-    invoke-static {v2, v4}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    sget-object v4, Lg3/o;->q:LP2/e;
-
-    invoke-virtual {v4, v2}, LP2/e;->c(Landroid/content/Context;)Lg3/o;
-
-    move-result-object v2
-
-    new-instance v4, Lg3/d;
+    new-instance v4, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;
 
     iget-object v5, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->this$0:Lcom/spark/noticeflow/service/CalendarLiveUpdateService;
 
@@ -231,43 +235,39 @@
 
     move-result-object v6
 
-    sget-object v7, Lg3/h;->l:Lg3/h;
+    sget-object v7, Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;->INTERNAL:Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;
 
-    sget-object v8, Lg3/b;->i:Lg3/b;
+    sget-object v8, Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;->PUBLISH:Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;
 
-    new-instance v9, Lg3/a;
+    iget-object v9, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$title:Ljava/lang/String;
 
-    iget-object v10, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$title:Ljava/lang/String;
+    const/16 v10, 0x8
 
-    iget-object v11, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$critical:Ljava/lang/String;
+    invoke-static {v10, v9}, LM3/w;->f0(ILjava/lang/String;)Ljava/lang/String;
 
-    iget-object v12, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$text:Ljava/lang/String;
+    move-result-object v35
 
-    new-instance v13, Ljava/lang/StringBuilder;
+    iget-object v9, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->this$0:Lcom/spark/noticeflow/service/CalendarLiveUpdateService;
 
-    invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-static {v9}, Lcom/spark/noticeflow/service/CalendarLiveUpdateService;->access$getPreferences(Lcom/spark/noticeflow/service/CalendarLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-virtual {v13, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object v9
 
-    const-string v11, " \u00b7 "
+    invoke-virtual {v9}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCalendarShowDismissAction()Z
 
-    invoke-virtual {v13, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result v26
 
-    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    new-instance v9, Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;
 
-    invoke-virtual {v13}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object v12, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$title:Ljava/lang/String;
 
-    move-result-object v11
+    iget-object v13, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->$text:Ljava/lang/String;
 
-    const/16 v30, 0x0
+    const v42, 0x3f7fbff8
 
-    const v31, 0x7ffbf8
+    const/16 v43, 0x0
 
-    const-string v12, "\u0110\u1ea3o l\u1ecbch h\u1eb9n"
-
-    const/4 v13, 0x0
-
-    const/4 v14, 0x0
+    const-string v14, "\u0110\u1ea3o l\u1ecbch h\u1eb9n"
 
     const/4 v15, 0x0
 
@@ -279,7 +279,7 @@
 
     const/16 v19, 0x0
 
-    const/16 v20, 0x1
+    const/16 v20, 0x0
 
     const/16 v21, 0x0
 
@@ -291,23 +291,51 @@
 
     const/16 v25, 0x0
 
-    const/16 v26, 0x0
-
     const/16 v27, 0x0
 
     const/16 v28, 0x0
 
     const/16 v29, 0x0
 
-    invoke-direct/range {v9 .. v31}, Lg3/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;ZZILjava/lang/Long;ZLjava/lang/String;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Ljava/util/List;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Ljava/lang/String;Ljava/lang/Integer;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;I)V
+    const/16 v30, 0x0
 
-    const/16 v10, 0x20
+    const/16 v31, 0x0
 
-    invoke-direct/range {v4 .. v10}, Lg3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Lg3/h;Lg3/b;Lg3/a;I)V
+    const/16 v32, 0x0
+
+    const/16 v33, 0x0
+
+    const/16 v34, 0x0
+
+    const/16 v36, 0x0
+
+    const/16 v37, 0x0
+
+    const/16 v38, 0x0
+
+    const/16 v39, 0x0
+
+    const/16 v40, 0x0
+
+    const/16 v41, 0x0
+
+    move-object v11, v9
+
+    invoke-direct/range {v11 .. v43}, Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;ZZILjava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Long;ZLjava/lang/String;Ljava/lang/String;Landroid/app/PendingIntent;Ljava/lang/String;Landroid/app/PendingIntent;Ljava/util/List;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Ljava/lang/String;Ljava/lang/Integer;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;Ljava/lang/Long;ILkotlin/jvm/internal/h;)V
+
+    const/16 v13, 0x60
+
+    const/4 v14, 0x0
+
+    const-wide/16 v10, 0x0
+
+    const/4 v12, 0x0
+
+    invoke-direct/range {v4 .. v14}, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;JLjava/lang/String;ILkotlin/jvm/internal/h;)V
 
     iput v3, v0, Lcom/spark/noticeflow/service/CalendarLiveUpdateService$publish$1;->label:I
 
-    invoke-virtual {v2, v4, v0}, Lg3/o;->q(Lg3/d;Lv3/c;)Ljava/lang/Object;
+    invoke-virtual {v2, v4, v0}, Lcom/spark/noticeflow/liveupdate/IslandRouter;->submit(Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;Lu3/e;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -317,7 +345,7 @@
 
     :cond_2
     :goto_0
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
     return-object v0
 .end method

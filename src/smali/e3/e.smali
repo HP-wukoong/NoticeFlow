@@ -1,169 +1,138 @@
-.class public final synthetic Le3/e;
+.class public final Le3/e;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/f;
 
-
-# instance fields
-.field public final synthetic i:F
-
-.field public final synthetic j:Z
-
-.field public final synthetic k:I
-
-.field public final synthetic l:LO3/y;
-
-.field public final synthetic m:Lt/c;
+# static fields
+.field public static a:LE0/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(FZILO3/y;Lt/c;)V
-    .locals 0
+.method public static final a()LE0/d;
+    .locals 12
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Le3/e;->a:LE0/d;
 
-    iput p1, p0, Le3/e;->i:F
+    if-eqz v0, :cond_0
 
-    iput-boolean p2, p0, Le3/e;->j:Z
-
-    iput p3, p0, Le3/e;->k:I
-
-    iput-object p4, p0, Le3/e;->l:LO3/y;
-
-    iput-object p5, p0, Le3/e;->m:Lt/c;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-
-    check-cast p1, Lf3/h;
-
-    check-cast p2, Lp1/l;
-
-    check-cast p3, Lz0/b;
-
-    const-string p2, "$this$DampedDragAnimation"
-
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object p2, p1, Lf3/h;->j:Lt/c;
-
-    iget-object p2, p2, Lt/c;->e:Ld0/k0;
-
-    invoke-virtual {p2}, Ld0/k0;->getValue()Ljava/lang/Object;
-
-    move-result-object p2
-
-    check-cast p2, Ljava/lang/Number;
-
-    invoke-virtual {p2}, Ljava/lang/Number;->floatValue()F
-
-    move-result p2
-
-    iget-wide v0, p3, Lz0/b;->a:J
-
-    const/16 v2, 0x20
-
-    shr-long/2addr v0, v2
-
-    long-to-int v0, v0
-
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v0
-
-    iget v1, p0, Le3/e;->i:F
-
-    div-float/2addr v0, v1
-
-    iget-boolean v1, p0, Le3/e;->j:Z
-
-    if-eqz v1, :cond_0
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    const/high16 v1, -0x40800000    # -1.0f
+    new-instance v1, LE0/d$a;
 
-    :goto_0
-    mul-float/2addr v0, v1
+    const/4 v9, 0x0
 
-    add-float/2addr v0, p2
+    const/16 v11, 0x60
 
-    iget p2, p0, Le3/e;->k:I
+    const-string v2, "Filled.Widgets"
 
-    add-int/lit8 p2, p2, -0x1
+    const/high16 v3, 0x41c00000    # 24.0f
 
-    int-to-float p2, p2
+    const/high16 v4, 0x41c00000    # 24.0f
 
-    const/4 v1, 0x0
+    const/high16 v5, 0x41c00000    # 24.0f
 
-    cmpg-float v2, v0, v1
+    const/high16 v6, 0x41c00000    # 24.0f
 
-    if-gez v2, :cond_1
+    const-wide/16 v7, 0x0
 
-    move v0, v1
+    const/4 v10, 0x0
 
-    :cond_1
-    cmpl-float v1, v0, p2
+    invoke-direct/range {v1 .. v11}, LE0/d$a;-><init>(Ljava/lang/String;FFFFJIZI)V
 
-    if-lez v1, :cond_2
+    sget v0, LE0/m;->a:I
 
-    goto :goto_1
+    new-instance v0, Lz0/f0;
 
-    :cond_2
-    move p2, v0
+    sget-wide v2, Lz0/x;->b:J
 
-    :goto_1
-    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-direct {v0, v2, v3}, Lz0/f0;-><init>(J)V
 
-    move-result-object p2
+    new-instance v2, LE0/e;
 
-    iget-object v0, p1, Lf3/h;->b:LJ3/a;
+    invoke-direct {v2}, LE0/e;-><init>()V
 
-    invoke-static {p2, v0}, La/a;->w(Ljava/lang/Float;LJ3/a;)Ljava/lang/Comparable;
+    const/high16 v3, 0x41500000    # 13.0f
 
-    move-result-object p2
+    invoke-virtual {v2, v3, v3}, LE0/e;->h(FF)V
 
-    check-cast p2, Ljava/lang/Number;
+    const/high16 v4, 0x41000000    # 8.0f
 
-    invoke-virtual {p2}, Ljava/lang/Number;->floatValue()F
+    invoke-virtual {v2, v4}, LE0/e;->m(F)V
 
-    move-result p2
+    invoke-virtual {v2, v4}, LE0/e;->e(F)V
 
-    iget-object v0, p1, Lf3/h;->a:LO3/y;
+    const/high16 v5, -0x3f000000    # -8.0f
 
-    new-instance v1, Lf3/g;
+    invoke-virtual {v2, v5}, LE0/e;->m(F)V
 
-    const/4 v2, 0x0
+    invoke-virtual {v2, v5}, LE0/e;->e(F)V
 
-    invoke-direct {v1, p1, p2, v2}, Lf3/g;-><init>(Lf3/h;FLv3/c;)V
+    invoke-virtual {v2}, LE0/e;->a()V
 
-    const/4 p1, 0x3
+    const/high16 v6, 0x41a80000    # 21.0f
 
-    invoke-static {v0, v2, v1, p1}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    const/high16 v7, 0x40400000    # 3.0f
 
-    new-instance p2, LF/f;
+    invoke-virtual {v2, v7, v6}, LE0/e;->h(FF)V
 
-    const/16 v0, 0x15
+    invoke-virtual {v2, v4}, LE0/e;->e(F)V
 
-    iget-object v1, p0, Le3/e;->m:Lt/c;
+    invoke-virtual {v2, v5}, LE0/e;->m(F)V
 
-    invoke-direct {p2, v1, p3, v2, v0}, LF/f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lv3/c;I)V
+    invoke-virtual {v2, v7, v3}, LE0/e;->f(FF)V
 
-    iget-object p0, p0, Le3/e;->l:LO3/y;
+    invoke-virtual {v2, v4}, LE0/e;->m(F)V
 
-    invoke-static {p0, v2, p2, p1}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-virtual {v2}, LE0/e;->a()V
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    invoke-virtual {v2, v7, v7}, LE0/e;->h(FF)V
 
-    return-object p0
+    invoke-virtual {v2, v4}, LE0/e;->m(F)V
+
+    invoke-virtual {v2, v4}, LE0/e;->e(F)V
+
+    const/high16 v4, 0x41300000    # 11.0f
+
+    invoke-virtual {v2, v4, v7}, LE0/e;->f(FF)V
+
+    invoke-virtual {v2, v7, v7}, LE0/e;->f(FF)V
+
+    invoke-virtual {v2}, LE0/e;->a()V
+
+    const v5, 0x3fd851ec    # 1.69f
+
+    const v6, 0x418547ae    # 16.66f
+
+    invoke-virtual {v2, v6, v5}, LE0/e;->h(FF)V
+
+    const v5, 0x40eae148    # 7.34f
+
+    invoke-virtual {v2, v4, v5}, LE0/e;->f(FF)V
+
+    invoke-virtual {v2, v6, v3}, LE0/e;->f(FF)V
+
+    const v3, 0x40b51eb8    # 5.66f
+
+    const v4, -0x3f4ae148    # -5.66f
+
+    invoke-virtual {v2, v3, v4}, LE0/e;->g(FF)V
+
+    const v3, -0x3f4b3333    # -5.65f
+
+    invoke-virtual {v2, v4, v3}, LE0/e;->g(FF)V
+
+    invoke-virtual {v2}, LE0/e;->a()V
+
+    iget-object v2, v2, LE0/e;->a:Ljava/util/ArrayList;
+
+    invoke-static {v1, v2, v0}, LE0/d$a;->a(LE0/d$a;Ljava/util/ArrayList;Lz0/f0;)V
+
+    invoke-virtual {v1}, LE0/d$a;->b()LE0/d;
+
+    move-result-object v0
+
+    sput-object v0, Le3/e;->a:LE0/d;
+
+    return-object v0
 .end method

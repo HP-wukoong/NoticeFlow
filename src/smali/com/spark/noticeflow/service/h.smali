@@ -3,14 +3,34 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lrikka/shizuku/Shizuku$OnRequestPermissionResultListener;
+.implements LE3/a;
+
+
+# instance fields
+.field public final synthetic d:Landroid/content/Context;
+
+
+# direct methods
+.method public synthetic constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/spark/noticeflow/service/h;->d:Landroid/content/Context;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final onRequestPermissionResult(II)V
+.method public final invoke()Ljava/lang/Object;
     .locals 0
 
-    invoke-static {p1, p2}, Lcom/spark/noticeflow/service/KeepAliveShizukuManager;->a(II)V
+    iget-object p0, p0, Lcom/spark/noticeflow/service/h;->d:Landroid/content/Context;
 
-    return-void
+    invoke-static {p0}, Lcom/spark/noticeflow/service/KeepAliveScheduler;->d(Landroid/content/Context;)Lp3/C;
+
+    move-result-object p0
+
+    return-object p0
 .end method

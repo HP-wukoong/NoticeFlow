@@ -1,66 +1,46 @@
-.class public final LQ3/d;
-.super Lx3/c;
+.class public final synthetic LQ3/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
 
 
 # instance fields
-.field public synthetic i:Ljava/lang/Object;
+.field public final synthetic d:LQ3/f;
 
-.field public final synthetic j:LQ3/e;
-
-.field public k:I
+.field public final synthetic e:LQ3/e;
 
 
 # direct methods
-.method public constructor <init>(LQ3/e;Lx3/c;)V
+.method public synthetic constructor <init>(LQ3/f;LQ3/e;)V
     .locals 0
 
-    iput-object p1, p0, LQ3/d;->j:LQ3/e;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, LQ3/d;->d:LQ3/f;
+
+    iput-object p2, p0, LQ3/d;->e:LQ3/e;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    iput-object p1, p0, LQ3/d;->i:Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Throwable;
 
-    iget p1, p0, LQ3/d;->k:I
+    iget-object p1, p0, LQ3/d;->d:LQ3/f;
 
-    const/high16 v0, -0x80000000
+    iget-object p1, p1, LQ3/f;->f:Landroid/os/Handler;
 
-    or-int/2addr p1, v0
+    iget-object p0, p0, LQ3/d;->e:LQ3/e;
 
-    iput p1, p0, LQ3/d;->k:I
+    invoke-virtual {p1, p0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
-    const/4 v2, 0x0
-
-    const-wide/16 v3, 0x0
-
-    iget-object v0, p0, LQ3/d;->j:LQ3/e;
-
-    const/4 v1, 0x0
-
-    move-object v5, p0
-
-    invoke-virtual/range {v0 .. v5}, LQ3/e;->C(LQ3/m;IJLx3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    sget-object p1, Lw3/a;->i:Lw3/a;
-
-    if-ne p0, p1, :cond_0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
-
-    :cond_0
-    new-instance p1, LQ3/l;
-
-    invoke-direct {p1, p0}, LQ3/l;-><init>(Ljava/lang/Object;)V
-
-    return-object p1
 .end method

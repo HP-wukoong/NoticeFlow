@@ -3,362 +3,124 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements LE3/l;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:Ld/a;
+
+.field public final synthetic e:Lg/e;
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Lh/a;
+
+.field public final synthetic h:Lb0/C0;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(Ld/a;Lg/e;Ljava/lang/String;Lh/a;Lb0/C0;)V
     .locals 0
 
-    iput p1, p0, Ld/b;->i:I
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Ld/b;->d:Ld/a;
+
+    iput-object p2, p0, Ld/b;->e:Lg/e;
+
+    iput-object p3, p0, Ld/b;->f:Ljava/lang/String;
+
+    iput-object p4, p0, Ld/b;->g:Lh/a;
+
+    iput-object p5, p0, Ld/b;->h:Lb0/C0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 10
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
-    iget p0, p0, Ld/b;->i:I
+    check-cast p1, Lb0/K;
 
-    const/high16 v0, 0x3f800000    # 1.0f
+    new-instance p1, Ld/c;
 
-    const/4 v1, 0x0
+    iget-object v0, p0, Ld/b;->h:Lb0/C0;
 
-    const/4 v2, 0x0
+    invoke-direct {p1, v0}, Ld/c;-><init>(Lb0/C0;)V
 
-    packed-switch p0, :pswitch_data_0
+    iget-object v0, p0, Ld/b;->e:Lg/e;
 
-    sget-object p0, Ls0/g;->a:Ld0/R0;
+    iget-object v1, v0, Lg/e;->g:Landroid/os/Bundle;
 
-    return-object v2
+    const-string v2, "key"
 
-    :pswitch_0
-    sget-object p0, Ls0/e;->a:Ld0/R0;
+    iget-object v3, p0, Ld/b;->f:Ljava/lang/String;
 
-    return-object v2
+    invoke-static {v3, v2}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :pswitch_1
-    sget-object p0, Lq0/g;->a:Ld0/R0;
+    invoke-virtual {v0, v3}, Lg/e;->c(Ljava/lang/String;)V
 
-    return-object v2
+    iget-object v2, v0, Lg/e;->e:Ljava/util/LinkedHashMap;
 
-    :pswitch_2
-    new-instance p0, Lq0/d;
+    new-instance v4, Lg/e$a;
 
-    new-instance v0, Ljava/util/LinkedHashMap;
+    iget-object v5, p0, Ld/b;->g:Lh/a;
 
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+    invoke-direct {v4, v5, p1}, Lg/e$a;-><init>(Lh/a;Lg/b;)V
 
-    invoke-direct {p0, v0}, Lq0/d;-><init>(Ljava/util/Map;)V
+    invoke-interface {v2, v3, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    return-object p0
+    iget-object v2, v0, Lg/e;->f:Ljava/util/LinkedHashMap;
 
-    :pswitch_3
-    sget p0, Lp3/e;->a:F
+    invoke-interface {v2, v3}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
-    sget-wide v4, LA0/w;->h:J
+    move-result v4
 
-    new-instance p0, Lp3/u;
+    if-eqz v4, :cond_0
 
-    const-wide/16 v0, 0x10
+    invoke-virtual {v2, v3}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    cmp-long v0, v4, v0
+    move-result-object v4
 
-    if-eqz v0, :cond_0
+    invoke-interface {v2, v3}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-static {v4, v5}, LA0/w;->d(J)F
-
-    move-result v0
-
-    const v1, 0x3f333333    # 0.7f
-
-    mul-float/2addr v0, v1
-
-    invoke-static {v0, v4, v5}, LA0/w;->b(FJ)J
-
-    move-result-wide v0
-
-    goto :goto_0
+    invoke-interface {p1, v4}, Lg/b;->a(Ljava/lang/Object;)V
 
     :cond_0
-    move-wide v0, v4
+    invoke-static {v3, v1}, LC1/a;->a(Ljava/lang/String;Landroid/os/Bundle;)Ljava/lang/Object;
 
-    :goto_0
-    sget v3, Lp3/u;->e:I
+    move-result-object v2
 
-    invoke-direct {p0, v0, v1, v3, v2}, Lp3/u;-><init>(JILA0/s;)V
+    check-cast v2, Lg/a;
 
-    sget v7, Lp3/e;->a:F
+    if-eqz v2, :cond_1
 
-    new-instance v3, Lp3/s;
+    invoke-virtual {v1, v3}, Landroid/os/Bundle;->remove(Ljava/lang/String;)V
 
-    sget-object v9, Lp3/u;->d:Lp3/u;
+    iget v1, v2, Lg/a;->d:I
 
-    const-string v0, "fallbackTint"
+    iget-object v2, v2, Lg/a;->e:Landroid/content/Intent;
 
-    invoke-static {v9, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v5, v2, v1}, Lh/a;->c(Landroid/content/Intent;I)Ljava/lang/Object;
 
-    invoke-static {p0}, Lj0/k;->Q(Ljava/lang/Object;)Ljava/util/List;
+    move-result-object v1
 
-    move-result-object v6
+    invoke-interface {p1, v1}, Lg/b;->a(Ljava/lang/Object;)V
 
-    const v8, 0x3e19999a    # 0.15f
+    :cond_1
+    new-instance p1, Lg/g;
 
-    invoke-direct/range {v3 .. v9}, Lp3/s;-><init>(JLjava/util/List;FFLp3/u;)V
+    invoke-direct {p1, v0, v3, v5}, Lg/g;-><init>(Lg/e;Ljava/lang/String;Lh/a;)V
 
-    return-object v3
+    iget-object p0, p0, Ld/b;->d:Ld/a;
 
-    :pswitch_4
-    invoke-static {v1}, Lp3/o;->a(Z)Ljava/lang/String;
+    iput-object p1, p0, Ld/a;->a:Lg/g;
 
-    move-result-object p0
+    new-instance p1, Ld/d$a;
 
-    return-object p0
+    invoke-direct {p1, p0}, Ld/d$a;-><init>(Ld/a;)V
 
-    :pswitch_5
-    const/4 p0, 0x1
-
-    invoke-static {p0}, Lp3/o;->a(Z)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_6
-    new-instance p0, Lq/r;
-
-    const/16 v0, 0x32
-
-    invoke-direct {p0, v0}, Lq/r;-><init>(I)V
-
-    return-object p0
-
-    :pswitch_7
-    new-instance p0, Lp3/c;
-
-    invoke-direct {p0}, Lp3/c;-><init>()V
-
-    return-object p0
-
-    :pswitch_8
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string v0, "CompositionLocal LocalSavedStateRegistryOwner not present"
-
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :pswitch_9
-    sget-object p0, Lo0/b;->a:Ld0/R0;
-
-    sget-object p0, Lo0/a;->i:Lo0/a;
-
-    return-object p0
-
-    :pswitch_a
-    sget p0, Ln3/f;->d:F
-
-    new-instance v0, Lp1/f;
-
-    invoke-direct {v0, p0}, Lp1/f;-><init>(F)V
-
-    return-object v0
-
-    :pswitch_b
-    sget-object p0, Ln3/o;->a:Ld0/R0;
-
-    sget-object p0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    return-object p0
-
-    :pswitch_c
-    new-instance p0, Ln3/j;
-
-    invoke-direct {p0, v2, v1, v0}, Ln3/j;-><init>(Ljava/lang/String;IF)V
-
-    return-object p0
-
-    :pswitch_d
-    sget-object p0, Ln3/c;->a:Ld0/R0;
-
-    const p0, 0x3ee66666    # 0.45f
-
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_e
-    sget-object p0, Ln3/e;->j:Ln3/e;
-
-    return-object p0
-
-    :pswitch_f
-    sget-object p0, Ln3/c;->a:Ld0/R0;
-
-    return-object v2
-
-    :pswitch_10
-    sget-object p0, LH3/e;->i:LH3/a;
-
-    sget-object p0, LH3/e;->i:LH3/a;
-
-    invoke-virtual {p0}, LH3/a;->d()Ljava/util/Random;
-
-    move-result-object p0
-
-    const/high16 v0, 0x7fff0000
-
-    invoke-virtual {p0, v0}, Ljava/util/Random;->nextInt(I)I
-
-    move-result p0
-
-    const/high16 v0, 0x10000
-
-    add-int/2addr p0, v0
-
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_11
-    new-instance p0, LU2/a;
-
-    invoke-direct {p0}, LU2/a;-><init>()V
-
-    return-object p0
-
-    :pswitch_12
-    new-instance p0, LU2/a;
-
-    invoke-direct {p0}, LU2/a;-><init>()V
-
-    return-object p0
-
-    :pswitch_13
-    new-instance p0, LU2/a;
-
-    invoke-direct {p0}, LU2/a;-><init>()V
-
-    return-object p0
-
-    :pswitch_14
-    sget-object p0, Le3/a;->a:Ld0/R0;
-
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_15
-    new-instance p0, Ld/b;
-
-    const/16 v0, 0x8
-
-    invoke-direct {p0, v0}, Ld/b;-><init>(I)V
-
-    return-object p0
-
-    :pswitch_16
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string v0, "CompositionLocal LocalLifecycleOwner not present"
-
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :pswitch_17
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string v0, "CompositionLocal LocalHostDefaultProvider not present"
-
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :pswitch_18
-    const-string p0, "Unexpected call to default provider"
-
-    invoke-static {p0}, Ld0/l;->b(Ljava/lang/String;)Ljava/lang/Void;
-
-    new-instance p0, LO3/t;
-
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw p0
-
-    :pswitch_19
-    sget-object p0, Ld/i;->a:Ld0/t;
-
-    return-object v2
-
-    :pswitch_1a
-    sget-object p0, Ld/h;->a:Ld0/t;
-
-    return-object v2
-
-    :pswitch_1b
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_1c
-    invoke-static {}, Ljava/util/UUID;->randomUUID()Ljava/util/UUID;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Ljava/util/UUID;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1c
-        :pswitch_1b
-        :pswitch_1a
-        :pswitch_19
-        :pswitch_18
-        :pswitch_17
-        :pswitch_16
-        :pswitch_15
-        :pswitch_14
-        :pswitch_13
-        :pswitch_12
-        :pswitch_11
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p1
 .end method

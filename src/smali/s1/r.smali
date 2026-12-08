@@ -1,27 +1,62 @@
-.class public abstract Ls1/r;
-.super Ljava/lang/Object;
+.class public final Ls1/r;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
 
-# static fields
-.field public static final a:Ln0/f;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lb0/K;",
+        "Lb0/J;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:Ls1/M;
+
+.field public final synthetic f:Ls1/S;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ls1/M;Ls1/S;)V
+    .locals 0
 
-    sget-object v0, Ls1/q;->k:Ls1/q;
+    iput-object p1, p0, Ls1/r;->e:Ls1/M;
 
-    new-instance v1, Ln0/f;
+    iput-object p2, p0, Ls1/r;->f:Ls1/S;
 
-    const v2, 0xc869e20
+    const/4 p1, 0x1
 
-    const/4 v3, 0x0
-
-    invoke-direct {v1, v2, v3, v0}, Ln0/f;-><init>(IZLq3/c;)V
-
-    sput-object v1, Ls1/r;->a:Ln0/f;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lb0/K;
+
+    iget-object p1, p0, Ls1/r;->f:Ls1/S;
+
+    iget-object p0, p0, Ls1/r;->e:Ls1/M;
+
+    invoke-virtual {p0, p1}, Ls1/M;->setPositionProvider(Ls1/S;)V
+
+    invoke-virtual {p0}, Ls1/M;->r()V
+
+    new-instance p0, Ls1/q;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-object p0
 .end method

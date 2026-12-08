@@ -1,103 +1,130 @@
-.class public final LH/b;
-.super Ljava/lang/Object;
+.class final LH/b;
+.super LR0/T;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/f;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LR0/T<",
+        "LH/g;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:Lv/W;
-
-.field public final synthetic j:Z
-
-.field public final synthetic k:Z
-
-.field public final synthetic l:LE3/a;
+.field public final d:LH/a;
 
 
 # direct methods
-.method public constructor <init>(Lv/W;ZZLE3/a;)V
+.method public constructor <init>(LH/a;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, LR0/T;-><init>()V
 
-    iput-object p1, p0, LH/b;->i:Lv/W;
-
-    iput-boolean p2, p0, LH/b;->j:Z
-
-    iput-boolean p3, p0, LH/b;->k:Z
-
-    iput-object p4, p0, LH/b;->l:LE3/a;
+    iput-object p1, p0, LH/b;->d:LH/a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final a()Ls0/h$c;
+    .locals 1
 
-    check-cast p1, Lt0/q;
+    new-instance v0, LH/g;
 
-    check-cast p2, Ld0/k;
+    invoke-direct {v0}, Ls0/h$c;-><init>()V
 
-    check-cast p3, Ljava/lang/Number;
+    iget-object p0, p0, LH/b;->d:LH/a;
 
-    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
+    iput-object p0, v0, LH/g;->r:LH/a;
 
-    check-cast p2, Ld0/G;
+    return-object v0
+.end method
 
-    const p1, -0x5af0b3b9
+.method public final d(Ls0/h$c;)V
+    .locals 2
 
-    invoke-virtual {p2, p1}, Ld0/G;->X(I)V
+    check-cast p1, LH/g;
 
-    invoke-virtual {p2}, Ld0/G;->M()Ljava/lang/Object;
+    iget-object v0, p1, LH/g;->r:LH/a;
 
-    move-result-object p1
+    instance-of v1, v0, LH/e;
 
-    sget-object p3, Ld0/j;->a:Ld0/c;
+    if-eqz v1, :cond_0
 
-    if-ne p1, p3, :cond_0
+    check-cast v0, LH/e;
 
-    new-instance p1, Lz/i;
+    iget-object v0, v0, LH/e;->a:Lc0/c;
 
-    invoke-direct {p1}, Lz/i;-><init>()V
-
-    invoke-virtual {p2, p1}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lc0/c;->j(Ljava/lang/Object;)Z
 
     :cond_0
-    move-object v2, p1
+    iget-object p0, p0, LH/b;->d:LH/a;
 
-    check-cast v2, Lz/i;
+    instance-of v0, p0, LH/e;
 
-    sget-object p1, Lt0/n;->a:Lt0/n;
+    if-eqz v0, :cond_1
 
-    iget-object p3, p0, LH/b;->i:Lv/W;
+    move-object v0, p0
 
-    invoke-static {p1, v2, p3}, Lv/S;->a(Lt0/q;Lz/i;Lv/W;)Lt0/q;
+    check-cast v0, LH/e;
 
-    move-result-object p1
+    iget-object v0, v0, LH/e;->a:Lc0/c;
 
-    new-instance v0, LH/a;
+    invoke-virtual {v0, p1}, Lc0/c;->b(Ljava/lang/Object;)V
 
-    iget-boolean v4, p0, LH/b;->k:Z
+    :cond_1
+    iput-object p0, p1, LH/g;->r:LH/a;
 
-    iget-object v5, p0, LH/b;->l:LE3/a;
+    return-void
+.end method
 
-    iget-boolean v1, p0, LH/b;->j:Z
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
-    const/4 v3, 0x0
+    if-eq p0, p1, :cond_1
 
-    invoke-direct/range {v0 .. v5}, LH/a;-><init>(ZLz/i;La0/k1;ZLE3/a;)V
+    instance-of v0, p1, LH/b;
 
-    invoke-interface {p1, v0}, Lt0/q;->c(Lt0/q;)Lt0/q;
+    if-eqz v0, :cond_0
 
-    move-result-object p0
+    check-cast p1, LH/b;
 
-    const/4 p1, 0x0
+    iget-object p1, p1, LH/b;->d:LH/a;
 
-    invoke-virtual {p2, p1}, Ld0/G;->q(Z)V
+    iget-object p0, p0, LH/b;->d:LH/a;
 
-    return-object p0
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, LH/b;->d:LH/a;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    return p0
 .end method

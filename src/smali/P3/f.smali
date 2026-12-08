@@ -1,197 +1,60 @@
-.class public abstract LP3/f;
+.class public final LP3/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LP3/g;
 
-# static fields
-.field public static final synthetic a:I
 
-.field private static volatile choreographer:Landroid/view/Choreographer;
+# instance fields
+.field public final d:Ljava/util/concurrent/ScheduledFuture;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Ljava/util/concurrent/ScheduledFuture;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LP3/f;->d:Ljava/util/concurrent/ScheduledFuture;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c(Ljava/lang/Throwable;)V
+    .locals 0
+
+    iget-object p0, p0, LP3/f;->d:Ljava/util/concurrent/ScheduledFuture;
+
+    const/4 p1, 0x0
+
+    invoke-interface {p0, p1}, Ljava/util/concurrent/Future;->cancel(Z)Z
+
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
     .locals 2
 
-    :try_start_0
-    new-instance v0, LP3/d;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+    const-string v1, "CancelFutureOnCancel["
 
-    move-result-object v1
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v1}, LP3/f;->b(Landroid/os/Looper;)Landroid/os/Handler;
+    iget-object p0, p0, LP3/f;->d:Ljava/util/concurrent/ScheduledFuture;
 
-    move-result-object v1
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, v1}, LP3/d;-><init>(Landroid/os/Handler;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const/16 p0, 0x5d
 
-    goto :goto_0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    :catchall_0
-    move-exception v0
-
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
-
-    move-result-object v0
-
-    :goto_0
-    instance-of v1, v0, Lq3/h;
-
-    if-eqz v1, :cond_0
-
-    const/4 v0, 0x0
-
-    :cond_0
-    check-cast v0, LP3/d;
-
-    return-void
-.end method
-
-.method public static final a(LO3/l;)V
-    .locals 3
-
-    sget-object v0, LP3/f;->choreographer:Landroid/view/Choreographer;
-
-    if-nez v0, :cond_0
-
-    invoke-static {}, Landroid/view/Choreographer;->getInstance()Landroid/view/Choreographer;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    sput-object v0, LP3/f;->choreographer:Landroid/view/Choreographer;
-
-    :cond_0
-    new-instance v1, LP3/e;
-
-    const/4 v2, 0x0
-
-    invoke-direct {v1, p0, v2}, LP3/e;-><init>(Ljava/lang/Runnable;I)V
-
-    invoke-virtual {v0, v1}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
-
-    return-void
-.end method
-
-.method public static final b(Landroid/os/Looper;)Landroid/os/Handler;
-    .locals 3
-
-    const-class v0, Landroid/os/Looper;
-
-    filled-new-array {v0}, [Ljava/lang/Class;
-
-    move-result-object v0
-
-    const-class v1, Landroid/os/Handler;
-
-    const-string v2, "createAsync"
-
-    invoke-virtual {v1, v2, v0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    move-result-object v0
-
-    const/4 v1, 0x0
-
-    filled-new-array {p0}, [Ljava/lang/Object;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
-
-    invoke-virtual {v0, v1, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    const-string v0, "null cannot be cast to non-null type android.os.Handler"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    check-cast p0, Landroid/os/Handler;
-
-    return-object p0
-.end method
-
-.method public static final c(LF/f;)Ljava/lang/Object;
-    .locals 4
-
-    sget-object v0, LP3/f;->choreographer:Landroid/view/Choreographer;
-
-    const/4 v1, 0x1
-
-    if-eqz v0, :cond_0
-
-    new-instance v2, LO3/l;
-
-    invoke-static {p0}, Lk/a;->E(Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    invoke-direct {v2, v1, p0}, LO3/l;-><init>(ILv3/c;)V
-
-    invoke-virtual {v2}, LO3/l;->p()V
-
-    new-instance p0, LP3/e;
-
-    const/4 v1, 0x0
-
-    invoke-direct {p0, v2, v1}, LP3/e;-><init>(Ljava/lang/Runnable;I)V
-
-    invoke-virtual {v0, p0}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
-
-    invoke-virtual {v2}, LO3/l;->o()Ljava/lang/Object;
-
-    move-result-object p0
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    return-object p0
-
-    :cond_0
-    new-instance v0, LO3/l;
-
-    invoke-static {p0}, Lk/a;->E(Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    invoke-direct {v0, v1, p0}, LO3/l;-><init>(ILv3/c;)V
-
-    invoke-virtual {v0}, LO3/l;->p()V
-
-    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
-
-    move-result-object p0
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v2
-
-    if-ne p0, v2, :cond_1
-
-    invoke-static {v0}, LP3/f;->a(LO3/l;)V
-
-    goto :goto_0
-
-    :cond_1
-    sget-object p0, LO3/J;->a:LV3/e;
-
-    sget-object p0, LT3/m;->a:LP3/d;
-
-    iget-object v2, v0, LO3/l;->m:Lv3/h;
-
-    new-instance v3, LD2/g;
-
-    invoke-direct {v3, v1, v0}, LD2/g;-><init>(ILjava/lang/Object;)V
-
-    invoke-virtual {p0, v2, v3}, LP3/d;->i(Lv3/h;Ljava/lang/Runnable;)V
-
-    :goto_0
-    invoke-virtual {v0}, LO3/l;->o()Ljava/lang/Object;
-
-    move-result-object p0
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
 
     return-object p0
 .end method

@@ -24,7 +24,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/g;)V
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/h;)V
     .locals 0
 
     .line 1
@@ -33,17 +33,24 @@
     return-void
 .end method
 
-.method public static synthetic createIntent$default(Lcom/spark/noticeflow/ui/screens/SettingsSubPageActivity$Companion;Landroid/content/Context;Lcom/spark/noticeflow/ui/screens/SettingsPage;Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;ILjava/lang/Object;)Landroid/content/Intent;
+.method public static synthetic createIntent$default(Lcom/spark/noticeflow/ui/screens/SettingsSubPageActivity$Companion;Landroid/content/Context;Lcom/spark/noticeflow/ui/screens/SettingsPage;Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;ZILjava/lang/Object;)Landroid/content/Intent;
     .locals 0
 
-    and-int/lit8 p4, p4, 0x4
+    and-int/lit8 p6, p5, 0x4
 
-    if-eqz p4, :cond_0
+    if-eqz p6, :cond_0
 
     const/4 p3, 0x0
 
     :cond_0
-    invoke-virtual {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/SettingsSubPageActivity$Companion;->createIntent(Landroid/content/Context;Lcom/spark/noticeflow/ui/screens/SettingsPage;Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;)Landroid/content/Intent;
+    and-int/lit8 p5, p5, 0x8
+
+    if-eqz p5, :cond_1
+
+    const/4 p4, 0x0
+
+    :cond_1
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/ui/screens/SettingsSubPageActivity$Companion;->createIntent(Landroid/content/Context;Lcom/spark/noticeflow/ui/screens/SettingsPage;Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;Z)Landroid/content/Intent;
 
     move-result-object p0
 
@@ -52,16 +59,16 @@
 
 
 # virtual methods
-.method public final createIntent(Landroid/content/Context;Lcom/spark/noticeflow/ui/screens/SettingsPage;Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;)Landroid/content/Intent;
+.method public final createIntent(Landroid/content/Context;Lcom/spark/noticeflow/ui/screens/SettingsPage;Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;Z)Landroid/content/Intent;
     .locals 1
 
     const-string p0, "context"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "page"
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Landroid/content/Intent;
 
@@ -88,5 +95,9 @@
     invoke-virtual {p0, p1, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
     :cond_0
+    const-string p1, "settings_seamless"
+
+    invoke-virtual {p0, p1, p4}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
+
     return-object p0
 .end method

@@ -1,49 +1,90 @@
 .class public final Lg1/j;
-.super Landroid/text/style/CharacterStyle;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
 .field public final a:I
 
-.field public final b:F
-
-.field public final c:F
-
-.field public final d:F
-
 
 # direct methods
-.method public constructor <init>(IFFF)V
+.method public synthetic constructor <init>(I)V
     .locals 0
+    .annotation runtime Lp3/d;
+    .end annotation
 
-    invoke-direct {p0}, Landroid/text/style/CharacterStyle;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput p1, p0, Lg1/j;->a:I
-
-    iput p2, p0, Lg1/j;->b:F
-
-    iput p3, p0, Lg1/j;->c:F
-
-    iput p4, p0, Lg1/j;->d:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 3
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
-    iget v0, p0, Lg1/j;->c:F
+    instance-of v0, p1, Lg1/j;
 
-    iget v1, p0, Lg1/j;->a:I
+    if-nez v0, :cond_0
 
-    iget v2, p0, Lg1/j;->d:F
+    goto :goto_0
 
-    iget p0, p0, Lg1/j;->b:F
+    :cond_0
+    check-cast p1, Lg1/j;
 
-    invoke-virtual {p1, v2, p0, v0, v1}, Landroid/graphics/Paint;->setShadowLayer(FFFI)V
+    iget p1, p1, Lg1/j;->a:I
 
-    return-void
+    iget p0, p0, Lg1/j;->a:I
+
+    if-eq p0, p1, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget p0, p0, Lg1/j;->a:I
+
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    iget p0, p0, Lg1/j;->a:I
+
+    if-nez p0, :cond_0
+
+    const-string p0, "Normal"
+
+    return-object p0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    if-ne p0, v0, :cond_1
+
+    const-string p0, "Italic"
+
+    return-object p0
+
+    :cond_1
+    const-string p0, "Invalid"
+
+    return-object p0
 .end method

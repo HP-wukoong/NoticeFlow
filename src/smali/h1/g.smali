@@ -1,27 +1,68 @@
-.class public abstract Lh1/g;
+.class public final Lh1/g;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final a:Lh0/L;
+# interfaces
+.implements Lh1/j;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
-    new-instance v0, Lh0/L;
-
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1}, Lh0/L;-><init>(I)V
-
-    sput-object v0, Lh1/g;->a:Lh0/L;
-
-    new-instance v0, Lh1/b;
-
-    invoke-direct {v0}, Lh1/b;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lh1/k;)V
+    .locals 2
+
+    iget-object p0, p1, Lh1/k;->a:Lh1/x;
+
+    invoke-virtual {p0}, Lh1/x;->a()I
+
+    move-result p0
+
+    const-string v0, ""
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v1, p0, v0}, Lh1/k;->f(IILjava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    instance-of p0, p1, Lh1/g;
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    const-class p0, Lh1/g;
+
+    invoke-static {p0}, Lkotlin/jvm/internal/A;->a(Ljava/lang/Class;)Lkotlin/jvm/internal/f;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Lkotlin/jvm/internal/f;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "DeleteAllCommand()"
+
+    return-object p0
 .end method

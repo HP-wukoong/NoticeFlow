@@ -24,7 +24,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/g;)V
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/h;)V
     .locals 0
 
     .line 1

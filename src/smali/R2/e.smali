@@ -3,66 +3,66 @@
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/os/Handler$Callback;
+.implements LR2/s;
 
 
 # instance fields
-.field public final synthetic a:LP1/e;
+.field public final a:Landroid/graphics/RuntimeShader;
 
 
 # direct methods
-.method public constructor <init>(LP1/e;)V
+.method public constructor <init>(Landroid/graphics/RuntimeShader;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LR2/e;->a:LP1/e;
+    iput-object p1, p0, LR2/e;->a:Landroid/graphics/RuntimeShader;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final handleMessage(Landroid/os/Message;)Z
-    .locals 1
+.method public final a(Ljava/lang/String;F)V
+    .locals 0
 
-    iget v0, p1, Landroid/os/Message;->what:I
+    iget-object p0, p0, LR2/e;->a:Landroid/graphics/RuntimeShader;
 
-    if-eqz v0, :cond_0
+    invoke-static {p0, p1, p2}, LR2/c;->b(Landroid/graphics/RuntimeShader;Ljava/lang/String;F)V
 
-    const/4 p0, 0x0
+    return-void
+.end method
 
-    return p0
+.method public final b(Ljava/lang/String;FF)V
+    .locals 0
 
-    :cond_0
-    iget-object p0, p0, LR2/e;->a:LP1/e;
+    iget-object p0, p0, LR2/e;->a:Landroid/graphics/RuntimeShader;
 
-    iget-object p1, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
+    invoke-static {p0, p1, p2, p3}, LR2/b;->b(Landroid/graphics/RuntimeShader;Ljava/lang/String;FF)V
 
-    if-nez p1, :cond_1
+    return-void
+.end method
 
-    iget-object p0, p0, LP1/e;->a:Ljava/lang/Object;
+.method public final c([F)V
+    .locals 0
 
-    monitor-enter p0
+    iget-object p0, p0, LR2/e;->a:Landroid/graphics/RuntimeShader;
 
-    const/4 p1, 0x0
+    invoke-static {p0, p1}, LR2/d;->a(Landroid/graphics/RuntimeShader;[F)V
 
-    :try_start_0
-    throw p1
+    return-void
+.end method
 
-    :catchall_0
-    move-exception p1
+.method public final d(J)V
+    .locals 0
 
-    monitor-exit p0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iget-object p0, p0, LR2/e;->a:Landroid/graphics/RuntimeShader;
 
-    throw p1
+    invoke-static {p1, p2}, LS0/U0;->p(J)I
 
-    :cond_1
-    new-instance p0, Ljava/lang/ClassCastException;
+    move-result p1
 
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-static {p0, p1}, LR2/a;->b(Landroid/graphics/RuntimeShader;I)V
 
-    throw p0
+    return-void
 .end method

@@ -1,69 +1,90 @@
-.class public final LZ/b;
+.class public final synthetic LZ/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
 
-    const/4 v0, 0x1
+# instance fields
+.field public final synthetic d:I
 
-    if-ne p0, p1, :cond_0
 
-    return v0
+# direct methods
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
-    :cond_0
-    instance-of p0, p1, LZ/b;
+    iput p1, p0, LZ/b;->d:I
 
-    if-nez p0, :cond_1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_1
-    return v0
+    return-void
 .end method
 
-.method public final hashCode()I
-    .locals 3
 
-    const p0, 0x3e23d70a    # 0.16f
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+    iget p0, p0, LZ/b;->d:I
 
-    move-result p0
+    packed-switch p0, :pswitch_data_0
 
-    const/16 v0, 0x1f
+    check-cast p1, Lcom/spark/noticeflow/monitor/DeviceIslandConfig$Metric;
 
-    mul-int/2addr p0, v0
+    invoke-static {p1}, Lcom/spark/noticeflow/monitor/DeviceIslandConfig;->c(Lcom/spark/noticeflow/monitor/DeviceIslandConfig$Metric;)Ljava/lang/CharSequence;
 
-    const v1, 0x3dcccccd    # 0.1f
+    move-result-object p0
 
-    invoke-static {v1, p0, v0}, LB/a;->c(FII)I
+    return-object p0
 
-    move-result p0
+    :pswitch_0
+    const-string p0, "null cannot be cast to non-null type kotlin.collections.List<kotlin.Float>"
 
-    const v2, 0x3da3d70a    # 0.08f
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v2, p0, v0}, LB/a;->c(FII)I
+    check-cast p1, Ljava/util/List;
 
-    move-result p0
+    new-instance p0, Ln1/m;
 
-    invoke-static {v1}, Ljava/lang/Float;->hashCode(F)I
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Number;
+
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
 
     move-result v0
 
-    add-int/2addr v0, p0
+    const/4 v1, 0x1
 
-    return v0
-.end method
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-.method public final toString()Ljava/lang/String;
-    .locals 0
+    move-result-object p1
 
-    const-string p0, "RippleAlpha(draggedAlpha=0.16, focusedAlpha=0.1, hoveredAlpha=0.08, pressedAlpha=0.1)"
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
+
+    move-result p1
+
+    invoke-direct {p0, v0, p1}, Ln1/m;-><init>(FF)V
 
     return-object p0
+
+    :pswitch_1
+    check-cast p1, LZ0/J;
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

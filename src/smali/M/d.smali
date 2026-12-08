@@ -1,65 +1,74 @@
-.class public final LM/d;
-.super LM/b;
+.class public final synthetic LM/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
 
 
 # instance fields
-.field public final b:Ljava/lang/String;
+.field public final synthetic d:Landroid/content/Context;
 
-.field public final c:I
+.field public final synthetic e:Landroid/content/pm/ResolveInfo;
 
-.field public final d:LE3/c;
+.field public final synthetic f:Z
+
+.field public final synthetic g:Ljava/lang/String;
+
+.field public final synthetic h:J
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;Ljava/lang/String;ILE3/c;)V
+.method public synthetic constructor <init>(Landroid/content/Context;Landroid/content/pm/ResolveInfo;ZLjava/lang/String;J)V
     .locals 0
 
-    invoke-direct {p0, p1}, LM/b;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, LM/d;->b:Ljava/lang/String;
+    iput-object p1, p0, LM/d;->d:Landroid/content/Context;
 
-    iput p3, p0, LM/d;->c:I
+    iput-object p2, p0, LM/d;->e:Landroid/content/pm/ResolveInfo;
 
-    iput-object p4, p0, LM/d;->d:LE3/c;
+    iput-boolean p3, p0, LM/d;->f:Z
+
+    iput-object p4, p0, LM/d;->g:Ljava/lang/String;
+
+    iput-wide p5, p0, LM/d;->h:J
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    check-cast p1, LO/g;
 
-    const-string v1, "TextContextMenuItem(key="
+    iget-boolean v0, p0, LM/d;->f:Z
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    iget-object v1, p0, LM/b;->a:Ljava/lang/Object;
+    move-result-object v4
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    new-instance v6, Lc1/J0;
 
-    const-string v1, ", label=\""
+    iget-wide v0, p0, LM/d;->h:J
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v6, v0, v1}, Lc1/J0;-><init>(J)V
 
-    iget-object v1, p0, LM/d;->b:Ljava/lang/String;
+    sget-object v1, LM/c;->b:LM/b;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v2, p0, LM/d;->d:Landroid/content/Context;
 
-    const-string v1, "\", leadingIcon="
+    iget-object v3, p0, LM/d;->e:Landroid/content/pm/ResolveInfo;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v5, p0, LM/d;->g:Ljava/lang/String;
 
-    iget p0, p0, LM/d;->c:I
+    invoke-virtual/range {v1 .. v6}, LM/b;->c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/16 v1, 0x29
+    invoke-interface {p1}, LO/g;->close()V
 
-    invoke-static {v0, p0, v1}, LB/a;->q(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
-
-    move-result-object p0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

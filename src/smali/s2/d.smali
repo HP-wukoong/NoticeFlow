@@ -1,86 +1,89 @@
 .class public final Ls2/d;
-.super Ls2/n;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/p<",
+        "Lb0/n;",
+        "Ljava/lang/Integer;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public a:Z
+.field public final synthetic e:Ls0/h;
 
-.field public final b:Landroid/view/ViewGroup;
+.field public final synthetic f:Ls2/f;
+
+.field public final synthetic g:Ls0/b;
+
+.field public final synthetic h:LP0/j;
+
+.field public final synthetic i:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/ViewGroup;)V
-    .locals 1
+.method public constructor <init>(Ls0/h;Ls2/f;Ls0/b;LP0/j;I)V
+    .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Ls2/d;->e:Ls0/h;
 
-    const/4 v0, 0x0
+    iput-object p2, p0, Ls2/d;->f:Ls2/f;
 
-    iput-boolean v0, p0, Ls2/d;->a:Z
+    iput-object p3, p0, Ls2/d;->g:Ls0/b;
 
-    iput-object p1, p0, Ls2/d;->b:Landroid/view/ViewGroup;
+    iput-object p4, p0, Ls2/d;->h:LP0/j;
+
+    iput p5, p0, Ls2/d;->i:I
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
-    iget-object p0, p0, Ls2/d;->b:Landroid/view/ViewGroup;
+    move-object v4, p1
 
-    const/4 v0, 0x0
+    check-cast v4, Lb0/n;
 
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->suppressLayout(Z)V
+    check-cast p2, Ljava/lang/Number;
 
-    return-void
-.end method
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
-.method public final c()V
-    .locals 1
+    iget p1, p0, Ls2/d;->i:I
 
-    iget-object p0, p0, Ls2/d;->b:Landroid/view/ViewGroup;
+    or-int/lit8 p1, p1, 0x1
 
-    const/4 v0, 0x1
+    invoke-static {p1}, LU3/i;->b(I)I
 
-    invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->suppressLayout(Z)V
+    move-result v5
 
-    return-void
-.end method
+    iget-object v0, p0, Ls2/d;->e:Ls0/h;
 
-.method public final d(Ls2/m;)V
-    .locals 2
+    iget-object v1, p0, Ls2/d;->f:Ls2/f;
 
-    iget-boolean v0, p0, Ls2/d;->a:Z
+    iget-object v2, p0, Ls2/d;->g:Ls0/b;
 
-    if-nez v0, :cond_0
+    iget-object v3, p0, Ls2/d;->h:LP0/j;
 
-    iget-object v0, p0, Ls2/d;->b:Landroid/view/ViewGroup;
+    invoke-static/range {v0 .. v5}, Ls2/e;->b(Ls0/h;Ls2/f;Ls0/b;LP0/j;Lb0/n;I)V
 
-    const/4 v1, 0x0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->suppressLayout(Z)V
-
-    :cond_0
-    invoke-virtual {p1, p0}, Ls2/m;->x(Ls2/k;)Ls2/m;
-
-    return-void
-.end method
-
-.method public final e(Ls2/m;)V
-    .locals 1
-
-    iget-object p1, p0, Ls2/d;->b:Landroid/view/ViewGroup;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->suppressLayout(Z)V
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, Ls2/d;->a:Z
-
-    return-void
+    return-object p0
 .end method

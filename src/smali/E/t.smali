@@ -1,267 +1,122 @@
 .class public final LE/t;
-.super Lt0/p;
+.super LE/B;
 .source "SourceFile"
-
-# interfaces
-.implements LS0/w;
-.implements LS0/h;
-
-
-# static fields
-.field public static final z:LE/r;
 
 
 # instance fields
-.field public w:LE/u;
+.field public final synthetic e:LF/X;
 
-.field public x:LE/o;
+.field public final synthetic f:I
 
-.field public y:Lx/n0;
+.field public final synthetic g:I
+
+.field public final synthetic h:Ls0/b$b;
+
+.field public final synthetic i:I
+
+.field public final synthetic j:I
+
+.field public final synthetic k:J
+
+.field public final synthetic l:LE/N;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(JLE/l;LF/X;IILs0/b$b;IIJLE/N;)V
+    .locals 0
 
-    new-instance v0, LE/r;
+    iput-object p4, p0, LE/t;->e:LF/X;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput p5, p0, LE/t;->f:I
 
-    sput-object v0, LE/t;->z:LE/r;
+    iput p6, p0, LE/t;->g:I
+
+    iput-object p7, p0, LE/t;->h:Ls0/b$b;
+
+    iput p8, p0, LE/t;->i:I
+
+    iput p9, p0, LE/t;->j:I
+
+    iput-wide p10, p0, LE/t;->k:J
+
+    iput-object p12, p0, LE/t;->l:LE/N;
+
+    invoke-direct {p0, p1, p2, p3, p4}, LE/B;-><init>(JLE/l;LF/X;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(LQ0/S;LQ0/O;J)LQ0/Q;
-    .locals 1
+.method public final a(ILjava/lang/Object;Ljava/lang/Object;Ljava/util/List;J)LE/A;
+    .locals 17
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ljava/lang/Object;",
+            "Ljava/lang/Object;",
+            "Ljava/util/List<",
+            "+",
+            "LP0/r0;",
+            ">;J)",
+            "LE/A;"
+        }
+    .end annotation
 
-    invoke-interface {p2, p3, p4}, LQ0/O;->e(J)LQ0/d0;
+    move-object/from16 v0, p0
 
-    move-result-object p0
+    iget v1, v0, LE/t;->f:I
 
-    iget p2, p0, LQ0/d0;->i:I
+    add-int/lit8 v1, v1, -0x1
 
-    iget p3, p0, LQ0/d0;->j:I
+    move/from16 v3, p1
 
-    new-instance p4, LB/D;
+    if-ne v3, v1, :cond_0
 
-    const/4 v0, 0x5
-
-    invoke-direct {p4, p0, v0}, LB/D;-><init>(LQ0/d0;I)V
-
-    sget-object p0, Lr3/t;->i:Lr3/t;
-
-    invoke-interface {p1, p2, p3, p0, p4}, LQ0/S;->n(IILjava/util/Map;LE3/c;)LQ0/Q;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final n1(LE/n;I)Z
-    .locals 3
-
-    const/4 v0, 0x5
-
-    const/4 v1, 0x1
-
-    if-ne p2, v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x6
-
-    if-ne p2, v0, :cond_1
+    const/4 v1, 0x0
 
     :goto_0
-    iget-object v0, p0, LE/t;->y:Lx/n0;
-
-    sget-object v2, Lx/n0;->j:Lx/n0;
-
-    if-ne v0, v2, :cond_5
-
-    goto :goto_4
-
-    :cond_1
-    const/4 v0, 0x3
-
-    if-ne p2, v0, :cond_2
+    move v9, v1
 
     goto :goto_1
 
-    :cond_2
-    const/4 v0, 0x4
+    :cond_0
+    iget v1, v0, LE/t;->g:I
 
-    if-ne p2, v0, :cond_3
+    goto :goto_0
 
     :goto_1
-    iget-object v0, p0, LE/t;->y:Lx/n0;
+    new-instance v2, LE/A;
 
-    sget-object v2, Lx/n0;->i:Lx/n0;
+    iget-object v1, v0, LE/t;->e:LF/X;
 
-    if-ne v0, v2, :cond_5
+    iget-object v1, v1, LF/X;->e:LP0/J0;
 
-    goto :goto_4
+    invoke-interface {v1}, LP0/v;->getLayoutDirection()Lo1/n;
 
-    :cond_3
-    if-ne p2, v1, :cond_4
+    move-result-object v6
 
-    goto :goto_2
+    iget-object v1, v0, LE/t;->l:LE/N;
 
-    :cond_4
-    const/4 v0, 0x2
+    iget-object v14, v1, LE/N;->n:LF/x;
 
-    if-ne p2, v0, :cond_8
+    iget-object v5, v0, LE/t;->h:Ls0/b$b;
 
-    :cond_5
-    :goto_2
-    invoke-virtual {p0, p2}, LE/t;->o1(I)Z
+    iget v7, v0, LE/t;->i:I
 
-    move-result p2
+    iget v8, v0, LE/t;->j:I
 
-    if-eqz p2, :cond_6
+    iget-wide v10, v0, LE/t;->k:J
 
-    iget p1, p1, LE/n;->b:I
+    move-object/from16 v12, p2
 
-    iget-object p0, p0, LE/t;->w:LE/u;
+    move-object/from16 v13, p3
 
-    invoke-interface {p0}, LE/u;->a()I
+    move-object/from16 v4, p4
 
-    move-result p0
+    move-wide/from16 v15, p5
 
-    sub-int/2addr p0, v1
+    invoke-direct/range {v2 .. v16}, LE/A;-><init>(ILjava/util/List;Ls0/b$b;Lo1/n;IIIJLjava/lang/Object;Ljava/lang/Object;LF/x;J)V
 
-    if-ge p1, p0, :cond_7
-
-    goto :goto_3
-
-    :cond_6
-    iget p0, p1, LE/n;->a:I
-
-    if-lez p0, :cond_7
-
-    :goto_3
-    return v1
-
-    :cond_7
-    :goto_4
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_8
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "Lazy list does not support beyond bounds layout for the specified direction"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-.end method
-
-.method public final o1(I)Z
-    .locals 3
-
-    const/4 v0, 0x0
-
-    const/4 v1, 0x1
-
-    if-ne p1, v1, :cond_0
-
-    return v0
-
-    :cond_0
-    const/4 v2, 0x2
-
-    if-ne p1, v2, :cond_1
-
-    return v1
-
-    :cond_1
-    const/4 v2, 0x5
-
-    if-ne p1, v2, :cond_2
-
-    return v0
-
-    :cond_2
-    const/4 v2, 0x6
-
-    if-ne p1, v2, :cond_3
-
-    return v1
-
-    :cond_3
-    const/4 v2, 0x3
-
-    if-ne p1, v2, :cond_6
-
-    invoke-static {p0}, LS0/l;->w(LS0/h;)LS0/G;
-
-    move-result-object p0
-
-    iget-object p0, p0, LS0/G;->G:Lp1/m;
-
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
-
-    move-result p0
-
-    if-eqz p0, :cond_5
-
-    if-ne p0, v1, :cond_4
-
-    return v1
-
-    :cond_4
-    new-instance p0, LO3/t;
-
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw p0
-
-    :cond_5
-    return v0
-
-    :cond_6
-    const/4 v2, 0x4
-
-    if-ne p1, v2, :cond_9
-
-    invoke-static {p0}, LS0/l;->w(LS0/h;)LS0/G;
-
-    move-result-object p0
-
-    iget-object p0, p0, LS0/G;->G:Lp1/m;
-
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
-
-    move-result p0
-
-    if-eqz p0, :cond_8
-
-    if-ne p0, v1, :cond_7
-
-    return v0
-
-    :cond_7
-    new-instance p0, LO3/t;
-
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw p0
-
-    :cond_8
-    return v1
-
-    :cond_9
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "Lazy list does not support beyond bounds layout for the specified direction"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
+    return-object v2
 .end method

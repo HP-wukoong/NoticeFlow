@@ -1,89 +1,272 @@
 .class public final Lg1/b;
-.super Landroid/text/style/MetricAffectingSpan;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic i:I
-
-.field public final j:Ljava/lang/Object;
-
-
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
-
-    iput p1, p0, Lg1/b;->i:I
-
-    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
-
-    iput-object p2, p0, Lg1/b;->j:Ljava/lang/Object;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
+.method public static a(I)Ljava/lang/String;
     .locals 1
 
-    iget v0, p0, Lg1/b;->i:I
+    if-nez p0, :cond_0
 
-    packed-switch v0, :pswitch_data_0
+    const-string p0, "Clear"
 
-    iget-object p0, p0, Lg1/b;->j:Ljava/lang/Object;
+    return-object p0
 
-    check-cast p0, Landroid/graphics/Typeface;
+    :cond_0
+    const/4 v0, 0x1
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    if-ne p0, v0, :cond_1
 
-    return-void
+    const-string p0, "Src"
 
-    :pswitch_0
-    iget-object p0, p0, Lg1/b;->j:Ljava/lang/Object;
+    return-object p0
 
-    check-cast p0, Ljava/lang/String;
+    :cond_1
+    const/4 v0, 0x2
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setFontFeatureSettings(Ljava/lang/String;)V
+    if-ne p0, v0, :cond_2
 
-    return-void
+    const-string p0, "Dst"
 
-    nop
+    return-object p0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    :cond_2
+    const/4 v0, 0x3
 
-.method public final updateMeasureState(Landroid/text/TextPaint;)V
-    .locals 1
+    if-ne p0, v0, :cond_3
 
-    iget v0, p0, Lg1/b;->i:I
+    const-string p0, "SrcOver"
 
-    packed-switch v0, :pswitch_data_0
+    return-object p0
 
-    iget-object p0, p0, Lg1/b;->j:Ljava/lang/Object;
+    :cond_3
+    const/4 v0, 0x4
 
-    check-cast p0, Landroid/graphics/Typeface;
+    if-ne p0, v0, :cond_4
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setTypeface(Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    const-string p0, "DstOver"
 
-    return-void
+    return-object p0
 
-    :pswitch_0
-    iget-object p0, p0, Lg1/b;->j:Ljava/lang/Object;
+    :cond_4
+    const/4 v0, 0x5
 
-    check-cast p0, Ljava/lang/String;
+    if-ne p0, v0, :cond_5
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setFontFeatureSettings(Ljava/lang/String;)V
+    const-string p0, "SrcIn"
 
-    return-void
+    return-object p0
 
-    nop
+    :cond_5
+    const/4 v0, 0x6
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    if-ne p0, v0, :cond_6
+
+    const-string p0, "DstIn"
+
+    return-object p0
+
+    :cond_6
+    const/4 v0, 0x7
+
+    if-ne p0, v0, :cond_7
+
+    const-string p0, "SrcOut"
+
+    return-object p0
+
+    :cond_7
+    const/16 v0, 0x8
+
+    if-ne p0, v0, :cond_8
+
+    const-string p0, "DstOut"
+
+    return-object p0
+
+    :cond_8
+    const/16 v0, 0x9
+
+    if-ne p0, v0, :cond_9
+
+    const-string p0, "SrcAtop"
+
+    return-object p0
+
+    :cond_9
+    const/16 v0, 0xa
+
+    if-ne p0, v0, :cond_a
+
+    const-string p0, "DstAtop"
+
+    return-object p0
+
+    :cond_a
+    const/16 v0, 0xb
+
+    if-ne p0, v0, :cond_b
+
+    const-string p0, "Xor"
+
+    return-object p0
+
+    :cond_b
+    const/16 v0, 0xc
+
+    if-ne p0, v0, :cond_c
+
+    const-string p0, "Plus"
+
+    return-object p0
+
+    :cond_c
+    const/16 v0, 0xd
+
+    if-ne p0, v0, :cond_d
+
+    const-string p0, "Modulate"
+
+    return-object p0
+
+    :cond_d
+    const/16 v0, 0xe
+
+    if-ne p0, v0, :cond_e
+
+    const-string p0, "Screen"
+
+    return-object p0
+
+    :cond_e
+    const/16 v0, 0xf
+
+    if-ne p0, v0, :cond_f
+
+    const-string p0, "Overlay"
+
+    return-object p0
+
+    :cond_f
+    const/16 v0, 0x10
+
+    if-ne p0, v0, :cond_10
+
+    const-string p0, "Darken"
+
+    return-object p0
+
+    :cond_10
+    const/16 v0, 0x11
+
+    if-ne p0, v0, :cond_11
+
+    const-string p0, "Lighten"
+
+    return-object p0
+
+    :cond_11
+    const/16 v0, 0x12
+
+    if-ne p0, v0, :cond_12
+
+    const-string p0, "ColorDodge"
+
+    return-object p0
+
+    :cond_12
+    const/16 v0, 0x13
+
+    if-ne p0, v0, :cond_13
+
+    const-string p0, "ColorBurn"
+
+    return-object p0
+
+    :cond_13
+    const/16 v0, 0x14
+
+    if-ne p0, v0, :cond_14
+
+    const-string p0, "HardLight"
+
+    return-object p0
+
+    :cond_14
+    const/16 v0, 0x15
+
+    if-ne p0, v0, :cond_15
+
+    const-string p0, "Softlight"
+
+    return-object p0
+
+    :cond_15
+    const/16 v0, 0x16
+
+    if-ne p0, v0, :cond_16
+
+    const-string p0, "Difference"
+
+    return-object p0
+
+    :cond_16
+    const/16 v0, 0x17
+
+    if-ne p0, v0, :cond_17
+
+    const-string p0, "Exclusion"
+
+    return-object p0
+
+    :cond_17
+    const/16 v0, 0x18
+
+    if-ne p0, v0, :cond_18
+
+    const-string p0, "Multiply"
+
+    return-object p0
+
+    :cond_18
+    const/16 v0, 0x19
+
+    if-ne p0, v0, :cond_19
+
+    const-string p0, "Hue"
+
+    return-object p0
+
+    :cond_19
+    const/16 v0, 0x1a
+
+    if-ne p0, v0, :cond_1a
+
+    const-string p0, "Saturation"
+
+    return-object p0
+
+    :cond_1a
+    const/16 v0, 0x1b
+
+    if-ne p0, v0, :cond_1b
+
+    const-string p0, "Color"
+
+    return-object p0
+
+    :cond_1b
+    const/16 v0, 0x1c
+
+    if-ne p0, v0, :cond_1c
+
+    const-string p0, "Luminosity"
+
+    return-object p0
+
+    :cond_1c
+    const-string p0, "Unknown"
+
+    return-object p0
 .end method

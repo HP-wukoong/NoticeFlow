@@ -1,7 +1,13 @@
-.class public abstract LH1/b;
-.super Landroid/graphics/drawable/Drawable;
+.class public final LH1/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/graphics/drawable/Drawable$Callback;
-.implements LH1/a;
+
+# direct methods
+.method public static a(Landroid/view/accessibility/AccessibilityEvent;Z)V
+    .locals 0
+
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityEvent;->setAccessibilityDataSensitive(Z)V
+
+    return-void
+.end method

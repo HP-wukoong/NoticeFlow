@@ -1,62 +1,50 @@
-.class public final synthetic LQ0/b;
-.super Lkotlin/jvm/internal/k;
+.class public final LQ0/b;
+.super LH1/g;
 .source "SourceFile"
-
-# interfaces
-.implements LE3/e;
 
 
 # static fields
-.field public static final i:LQ0/b;
+.field public static final d:LQ0/b;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 1
 
     new-instance v0, LQ0/b;
 
-    const-string v4, "min(II)I"
+    invoke-direct {v0}, LH1/g;-><init>()V
 
-    const/4 v5, 0x1
-
-    const/4 v1, 0x2
-
-    const-class v2, LG3/a;
-
-    const-string v3, "min"
-
-    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/k;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    sput-object v0, LQ0/b;->i:LQ0/b;
+    sput-object v0, LQ0/b;->d:LQ0/b;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final d0(LQ0/c;)Z
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LQ0/c<",
+            "*>;)Z"
+        }
+    .end annotation
 
-    check-cast p1, Ljava/lang/Number;
+    const/4 p0, 0x0
 
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    return p0
+.end method
 
-    move-result p0
+.method public final j0()Ljava/lang/Object;
+    .locals 1
 
-    check-cast p2, Ljava/lang/Number;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    const-string v0, ""
 
-    move-result p1
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
-
-    move-result p0
-
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p0
-
-    return-object p0
+    throw p0
 .end method

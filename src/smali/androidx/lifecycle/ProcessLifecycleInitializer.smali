@@ -3,14 +3,16 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq2/b;
+.implements Lf2/b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lq2/b;"
+        "Lf2/b<",
+        "Landroidx/lifecycle/p;",
+        ">;"
     }
 .end annotation
 
@@ -28,8 +30,18 @@
 # virtual methods
 .method public final a()Ljava/util/List;
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/Class<",
+            "+",
+            "Lf2/b<",
+            "*>;>;>;"
+        }
+    .end annotation
 
-    sget-object p0, Lr3/s;->i:Lr3/s;
+    sget-object p0, Lq3/w;->d:Lq3/w;
 
     return-object p0
 .end method
@@ -39,19 +51,19 @@
 
     const-string p0, "context"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p1}, Lq2/a;->c(Landroid/content/Context;)Lq2/a;
+    invoke-static {p1}, Lf2/a;->c(Landroid/content/Context;)Lf2/a;
 
     move-result-object p0
 
     const-string v0, "getInstance(...)"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-class v0, Landroidx/lifecycle/ProcessLifecycleInitializer;
 
-    iget-object p0, p0, Lq2/a;->b:Ljava/util/HashSet;
+    iget-object p0, p0, Lf2/a;->b:Ljava/util/HashSet;
 
     invoke-virtual {p0, v0}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
 
@@ -59,7 +71,7 @@
 
     if-eqz p0, :cond_1
 
-    sget-object p0, Landroidx/lifecycle/r;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+    sget-object p0, Landroidx/lifecycle/m;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     const/4 v0, 0x1
 
@@ -78,18 +90,18 @@
 
     move-result-object p0
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast p0, Landroid/app/Application;
 
-    new-instance v1, Landroidx/lifecycle/q;
+    new-instance v1, Landroidx/lifecycle/m$a;
 
-    invoke-direct {v1}, Landroidx/lifecycle/q;-><init>()V
+    invoke-direct {v1}, Landroidx/lifecycle/m$a;-><init>()V
 
     invoke-virtual {p0, v1}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 
     :goto_0
-    sget-object p0, Landroidx/lifecycle/B;->p:Landroidx/lifecycle/B;
+    sget-object p0, Landroidx/lifecycle/v;->k:Landroidx/lifecycle/v;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -97,25 +109,25 @@
 
     invoke-direct {v1}, Landroid/os/Handler;-><init>()V
 
-    iput-object v1, p0, Landroidx/lifecycle/B;->m:Landroid/os/Handler;
+    iput-object v1, p0, Landroidx/lifecycle/v;->h:Landroid/os/Handler;
 
-    iget-object v1, p0, Landroidx/lifecycle/B;->n:Landroidx/lifecycle/w;
+    iget-object v1, p0, Landroidx/lifecycle/v;->i:Landroidx/lifecycle/q;
 
-    sget-object v2, Landroidx/lifecycle/n;->ON_CREATE:Landroidx/lifecycle/n;
+    sget-object v2, Landroidx/lifecycle/l$a;->ON_CREATE:Landroidx/lifecycle/l$a;
 
-    invoke-virtual {v1, v2}, Landroidx/lifecycle/w;->e(Landroidx/lifecycle/n;)V
+    invoke-virtual {v1, v2}, Landroidx/lifecycle/q;->g(Landroidx/lifecycle/l$a;)V
 
     invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
     move-result-object p1
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast p1, Landroid/app/Application;
 
-    new-instance v0, Landroidx/lifecycle/A;
+    new-instance v0, Landroidx/lifecycle/u;
 
-    invoke-direct {v0, p0}, Landroidx/lifecycle/A;-><init>(Landroidx/lifecycle/B;)V
+    invoke-direct {v0, p0}, Landroidx/lifecycle/u;-><init>(Landroidx/lifecycle/v;)V
 
     invoke-virtual {p1, v0}, Landroid/app/Application;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
 

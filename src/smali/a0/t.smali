@@ -1,330 +1,205 @@
-.class public final La0/t;
-.super Ljava/lang/Object;
+.class public final enum La0/t;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
-# interfaces
-.implements LR3/f;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "La0/t;",
+        ">;"
+    }
+.end annotation
 
 
-# instance fields
-.field public final synthetic i:I
+# static fields
+.field public static final enum d:La0/t;
 
-.field public final synthetic j:Lr0/q;
+.field public static final enum e:La0/t;
+
+.field public static final enum f:La0/t;
+
+.field public static final synthetic g:[La0/t;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lr0/q;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 17
 
-    iput p2, p0, La0/t;->i:I
+    new-instance v0, La0/t;
 
-    iput-object p1, p0, La0/t;->j:Lr0/q;
+    const-string v1, "CornerExtraExtraLarge"
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/t;
+
+    const-string v2, "CornerExtraLarge"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v2, La0/t;
+
+    const-string v3, "CornerExtraLargeIncreased"
+
+    const/4 v4, 0x2
+
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v3, La0/t;
+
+    const-string v4, "CornerExtraLargeTop"
+
+    const/4 v5, 0x3
+
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v4, La0/t;
+
+    const-string v5, "CornerExtraSmall"
+
+    const/4 v6, 0x4
+
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v4, La0/t;->d:La0/t;
+
+    new-instance v5, La0/t;
+
+    const-string v6, "CornerExtraSmallTop"
+
+    const/4 v7, 0x5
+
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v6, La0/t;
+
+    const-string v7, "CornerFull"
+
+    const/4 v8, 0x6
+
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v6, La0/t;->e:La0/t;
+
+    new-instance v7, La0/t;
+
+    const-string v8, "CornerLarge"
+
+    const/4 v9, 0x7
+
+    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v8, La0/t;
+
+    const-string v9, "CornerLargeEnd"
+
+    const/16 v10, 0x8
+
+    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v9, La0/t;
+
+    const-string v10, "CornerLargeIncreased"
+
+    const/16 v11, 0x9
+
+    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v10, La0/t;
+
+    const-string v11, "CornerLargeStart"
+
+    const/16 v12, 0xa
+
+    invoke-direct {v10, v11, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v11, La0/t;
+
+    const-string v12, "CornerLargeTop"
+
+    const/16 v13, 0xb
+
+    invoke-direct {v11, v12, v13}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v12, La0/t;
+
+    const-string v13, "CornerMedium"
+
+    const/16 v14, 0xc
+
+    invoke-direct {v12, v13, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v13, La0/t;
+
+    const-string v14, "CornerNone"
+
+    const/16 v15, 0xd
+
+    invoke-direct {v13, v14, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v14, La0/t;
+
+    const-string v15, "CornerSmall"
+
+    move-object/from16 v16, v0
+
+    const/16 v0, 0xe
+
+    invoke-direct {v14, v15, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v14, La0/t;->f:La0/t;
+
+    move-object/from16 v0, v16
+
+    filled-new-array/range {v0 .. v14}, [La0/t;
+
+    move-result-object v0
+
+    sput-object v0, La0/t;->g:[La0/t;
+
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
 .end method
 
-
-# virtual methods
-.method public final d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
+.method public constructor <init>()V
     .locals 0
 
-    iget p2, p0, La0/t;->i:I
+    const/4 p0, 0x0
 
-    packed-switch p2, :pswitch_data_0
+    throw p0
+.end method
 
-    check-cast p1, Lz/h;
+.method public static valueOf(Ljava/lang/String;)La0/t;
+    .locals 1
 
-    instance-of p2, p1, Lz/k;
+    const-class v0, La0/t;
 
-    iget-object p0, p0, La0/t;->j:Lr0/q;
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    if-eqz p2, :cond_0
+    move-result-object p0
 
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_0
-    instance-of p2, p1, Lz/l;
-
-    if-eqz p2, :cond_1
-
-    check-cast p1, Lz/l;
-
-    iget-object p1, p1, Lz/l;->a:Lz/k;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_1
-    instance-of p2, p1, Lz/j;
-
-    if-eqz p2, :cond_2
-
-    check-cast p1, Lz/j;
-
-    iget-object p1, p1, Lz/j;->a:Lz/k;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_2
-    instance-of p2, p1, Lz/b;
-
-    if-eqz p2, :cond_3
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_3
-    instance-of p2, p1, Lz/c;
-
-    if-eqz p2, :cond_4
-
-    check-cast p1, Lz/c;
-
-    iget-object p1, p1, Lz/c;->a:Lz/b;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_4
-    instance-of p2, p1, Lz/a;
-
-    if-eqz p2, :cond_5
-
-    check-cast p1, Lz/a;
-
-    iget-object p1, p1, Lz/a;->a:Lz/b;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    :cond_5
-    :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    check-cast p0, La0/t;
 
     return-object p0
+.end method
 
-    :pswitch_0
-    check-cast p1, Lz/h;
+.method public static values()[La0/t;
+    .locals 1
 
-    instance-of p2, p1, Lz/f;
+    sget-object v0, La0/t;->g:[La0/t;
 
-    iget-object p0, p0, La0/t;->j:Lr0/q;
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    if-eqz p2, :cond_6
+    move-result-object v0
 
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
+    check-cast v0, [La0/t;
 
-    goto :goto_1
-
-    :cond_6
-    instance-of p2, p1, Lz/g;
-
-    if-eqz p2, :cond_7
-
-    check-cast p1, Lz/g;
-
-    iget-object p1, p1, Lz/g;->a:Lz/f;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_7
-    instance-of p2, p1, Lz/d;
-
-    if-eqz p2, :cond_8
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_8
-    instance-of p2, p1, Lz/e;
-
-    if-eqz p2, :cond_9
-
-    check-cast p1, Lz/e;
-
-    iget-object p1, p1, Lz/e;->a:Lz/d;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_9
-    instance-of p2, p1, Lz/k;
-
-    if-eqz p2, :cond_a
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_a
-    instance-of p2, p1, Lz/l;
-
-    if-eqz p2, :cond_b
-
-    check-cast p1, Lz/l;
-
-    iget-object p1, p1, Lz/l;->a:Lz/k;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_b
-    instance-of p2, p1, Lz/j;
-
-    if-eqz p2, :cond_c
-
-    check-cast p1, Lz/j;
-
-    iget-object p1, p1, Lz/j;->a:Lz/k;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_c
-    instance-of p2, p1, Lz/b;
-
-    if-eqz p2, :cond_d
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_d
-    instance-of p2, p1, Lz/c;
-
-    if-eqz p2, :cond_e
-
-    check-cast p1, Lz/c;
-
-    iget-object p1, p1, Lz/c;->a:Lz/b;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_1
-
-    :cond_e
-    instance-of p2, p1, Lz/a;
-
-    if-eqz p2, :cond_f
-
-    check-cast p1, Lz/a;
-
-    iget-object p1, p1, Lz/a;->a:Lz/b;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    :cond_f
-    :goto_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_1
-    check-cast p1, Lz/h;
-
-    instance-of p2, p1, Lz/f;
-
-    iget-object p0, p0, La0/t;->j:Lr0/q;
-
-    if-eqz p2, :cond_10
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    :cond_10
-    instance-of p2, p1, Lz/g;
-
-    if-eqz p2, :cond_11
-
-    check-cast p1, Lz/g;
-
-    iget-object p1, p1, Lz/g;->a:Lz/f;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    :cond_11
-    instance-of p2, p1, Lz/d;
-
-    if-eqz p2, :cond_12
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    :cond_12
-    instance-of p2, p1, Lz/e;
-
-    if-eqz p2, :cond_13
-
-    check-cast p1, Lz/e;
-
-    iget-object p1, p1, Lz/e;->a:Lz/d;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    :cond_13
-    instance-of p2, p1, Lz/k;
-
-    if-eqz p2, :cond_14
-
-    invoke-virtual {p0, p1}, Lr0/q;->add(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    :cond_14
-    instance-of p2, p1, Lz/l;
-
-    if-eqz p2, :cond_15
-
-    check-cast p1, Lz/l;
-
-    iget-object p1, p1, Lz/l;->a:Lz/k;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    goto :goto_2
-
-    :cond_15
-    instance-of p2, p1, Lz/j;
-
-    if-eqz p2, :cond_16
-
-    check-cast p1, Lz/j;
-
-    iget-object p1, p1, Lz/j;->a:Lz/k;
-
-    invoke-virtual {p0, p1}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    :cond_16
-    :goto_2
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

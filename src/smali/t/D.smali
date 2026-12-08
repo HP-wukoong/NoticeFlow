@@ -1,74 +1,67 @@
 .class public final Lt/D;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements Ld0/Q0;
+.implements LE3/p;
 
 
-# instance fields
-.field public i:Ljava/lang/Float;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/p<",
+        "Lt/M;",
+        "Lt/M;",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
 
-.field public j:Ljava/lang/Float;
 
-.field public final k:Ld0/k0;
-
-.field public l:Lt/b0;
-
-.field public m:Z
-
-.field public n:Z
-
-.field public o:J
-
-.field public final synthetic p:Lt/F;
+# static fields
+.field public static final e:Lt/D;
 
 
 # direct methods
-.method public constructor <init>(Lt/F;Ljava/lang/Float;Ljava/lang/Float;Lt/C;)V
-    .locals 6
+.method static constructor <clinit>()V
+    .locals 2
 
-    sget-object v2, Lt/d;->j:Lt/p0;
+    new-instance v0, Lt/D;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x2
 
-    iput-object p1, p0, Lt/D;->p:Lt/F;
+    invoke-direct {v0, v1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
-    iput-object p2, p0, Lt/D;->i:Ljava/lang/Float;
-
-    iput-object p3, p0, Lt/D;->j:Ljava/lang/Float;
-
-    invoke-static {p2}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lt/D;->k:Ld0/k0;
-
-    new-instance v0, Lt/b0;
-
-    iget-object v3, p0, Lt/D;->i:Ljava/lang/Float;
-
-    iget-object v4, p0, Lt/D;->j:Ljava/lang/Float;
-
-    const/4 v5, 0x0
-
-    move-object v1, p4
-
-    invoke-direct/range {v0 .. v5}, Lt/b0;-><init>(Lt/j;Lt/p0;Ljava/lang/Object;Ljava/lang/Object;Lt/p;)V
-
-    iput-object v0, p0, Lt/D;->l:Lt/b0;
+    sput-object v0, Lt/D;->e:Lt/D;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final getValue()Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    iget-object p0, p0, Lt/D;->k:Ld0/k0;
+    check-cast p1, Lt/M;
 
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    check-cast p2, Lt/M;
+
+    if-ne p1, p2, :cond_0
+
+    sget-object p0, Lt/M;->f:Lt/M;
+
+    if-ne p2, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p0
 

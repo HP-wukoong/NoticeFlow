@@ -1,87 +1,47 @@
-.class public final enum LQ3/a;
-.super Ljava/lang/Enum;
+.class public final LQ3/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final enum i:LQ3/a;
-
-.field public static final enum j:LQ3/a;
-
-.field public static final enum k:LQ3/a;
-
-.field public static final synthetic l:[LQ3/a;
+# interfaces
+.implements Lkotlinx/coroutines/internal/MainDispatcherFactory;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>()V
+    .locals 0
 
-    new-instance v0, LQ3/a;
-
-    const-string v1, "SUSPEND"
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LQ3/a;->i:LQ3/a;
-
-    new-instance v1, LQ3/a;
-
-    const-string v2, "DROP_OLDEST"
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, LQ3/a;->j:LQ3/a;
-
-    new-instance v2, LQ3/a;
-
-    const-string v3, "DROP_LATEST"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, LQ3/a;->k:LQ3/a;
-
-    filled-new-array {v0, v1, v2}, [LQ3/a;
-
-    move-result-object v0
-
-    sput-object v0, LQ3/a;->l:[LQ3/a;
-
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)LQ3/a;
+
+# virtual methods
+.method public final a()LQ3/f;
     .locals 1
 
-    const-class v0, LQ3/a;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     move-result-object p0
 
-    check-cast p0, LQ3/a;
+    if-eqz p0, :cond_0
 
-    return-object p0
-.end method
+    new-instance v0, LQ3/f;
 
-.method public static values()[LQ3/a;
-    .locals 1
+    invoke-static {p0}, LQ3/j;->b(Landroid/os/Looper;)Landroid/os/Handler;
 
-    sget-object v0, LQ3/a;->l:[LQ3/a;
+    move-result-object p0
 
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [LQ3/a;
+    invoke-direct {v0, p0}, LQ3/f;-><init>(Landroid/os/Handler;)V
 
     return-object v0
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string v0, "The main looper is not available"
+
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method

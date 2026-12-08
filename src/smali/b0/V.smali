@@ -1,77 +1,26 @@
-.class public abstract synthetic Lb0/V;
+.class public final synthetic Lb0/V;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/Comparator;
 
-# static fields
-.field public static final synthetic a:[I
 
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 5
+    check-cast p1, Lb0/h0;
 
-    invoke-static {}, Lb0/Y;->values()[Lb0/Y;
+    check-cast p2, Lb0/h0;
 
-    move-result-object v0
+    iget p0, p1, Lb0/h0;->b:I
 
-    array-length v0, v0
+    iget p1, p2, Lb0/h0;->b:I
 
-    new-array v0, v0, [I
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->g(II)I
 
-    const/4 v1, 0x0
+    move-result p0
 
-    const/4 v2, 0x1
-
-    :try_start_0
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
-    :catch_0
-    const/4 v3, 0x2
-
-    :try_start_1
-    sget-object v4, Lb0/Y;->i:[Lb0/Y;
-
-    aput v3, v0, v2
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
-    :catch_1
-    invoke-static {}, Lb0/D;->values()[Lb0/D;
-
-    move-result-object v0
-
-    array-length v0, v0
-
-    new-array v0, v0, [I
-
-    :try_start_2
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
-    :catch_2
-    :try_start_3
-    sget-object v1, Lb0/D;->i:Lb0/D;
-
-    aput v3, v0, v2
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
-
-    :catch_3
-    :try_start_4
-    sget-object v1, Lb0/D;->i:Lb0/D;
-
-    const/4 v1, 0x3
-
-    aput v1, v0, v3
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
-    :catch_4
-    sput-object v0, Lb0/V;->a:[I
-
-    return-void
+    return p0
 .end method

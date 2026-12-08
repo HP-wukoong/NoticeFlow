@@ -16,15 +16,25 @@
 
 .field public static final Companion:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$Companion;
 
+.field private static final SELF_PACKAGE:Ljava/lang/String; = "com.spark.noticeflow"
+
+.field private static final TAG:Ljava/lang/String; = "SdkBridgeService"
+
 
 # instance fields
-.field public final i:LW3/c;
+.field private final binder:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
 
-.field public j:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
+.field private final mutex:LY3/a;
 
-.field public k:Lg3/o;
+.field private final prefs$delegate:Lp3/h;
 
-.field public final l:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
+.field private publisher:Lcom/spark/noticeflow/liveupdate/LiveUpdatePublisher;
+
+.field private rateLimit:Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy;
+
+.field private registry:Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry;
+
+.field private whitelist:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
 
 
 # direct methods
@@ -35,7 +45,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService$Companion;-><init>(Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService$Companion;-><init>(Lkotlin/jvm/internal/h;)V
 
     sput-object v0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->Companion:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$Companion;
 
@@ -47,37 +57,85 @@
 .end method
 
 .method public constructor <init>()V
-    .locals 1
+    .locals 2
 
     invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
-    new-instance v0, LW3/c;
+    new-instance v0, LY3/d;
 
-    invoke-direct {v0}, LW3/c;-><init>()V
+    invoke-direct {v0}, LY3/d;-><init>()V
 
-    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->i:LW3/c;
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->mutex:LY3/a;
+
+    new-instance v0, Lcom/spark/noticeflow/sdk/host/a;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1, p0}, Lcom/spark/noticeflow/sdk/host/a;-><init>(ILjava/lang/Object;)V
+
+    invoke-static {v0}, LS3/G;->c(LE3/a;)Lp3/q;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->prefs$delegate:Lp3/h;
 
     new-instance v0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
 
     invoke-direct {v0, p0}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;-><init>(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)V
 
-    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->l:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->binder:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
 
     return-void
 .end method
 
-.method public static final synthetic access$getMutex$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)LW3/a;
+.method public static synthetic a(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->i:LW3/c;
+    invoke-static {p0}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->prefs_delegate$lambda$0(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final synthetic access$getPublisher$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lg3/c;
+.method public static final synthetic access$getMutex$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)LY3/a;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->k:Lg3/o;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->mutex:LY3/a;
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getPrefs(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
+    .locals 0
+
+    invoke-direct {p0}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getPublisher$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/liveupdate/LiveUpdatePublisher;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->publisher:Lcom/spark/noticeflow/liveupdate/LiveUpdatePublisher;
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getRateLimit$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->rateLimit:Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy;
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$getRegistry$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->registry:Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry;
 
     return-object p0
 .end method
@@ -85,21 +143,53 @@
 .method public static final synthetic access$getWhitelist$p(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->j:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->whitelist:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
 
     return-object p0
 .end method
 
-.method public static final access$loadIconBitmap(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;Ljava/lang/String;)Landroid/graphics/Bitmap;
-    .locals 4
+.method public static final synthetic access$loadIconBitmap(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;Ljava/lang/String;)Landroid/graphics/Bitmap;
+    .locals 0
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {p0, p1}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->loadIconBitmap(Ljava/lang/String;)Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final synthetic access$parseClickIntent(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;Ljava/lang/String;)Landroid/app/PendingIntent;
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->parseClickIntent(Ljava/lang/String;)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private final getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->prefs$delegate:Lp3/h;
+
+    invoke-interface {p0}, Lp3/h;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    return-object p0
+.end method
+
+.method private final loadIconBitmap(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    .locals 4
 
     const/4 v0, 0x0
 
     if-eqz p1, :cond_2
 
-    invoke-static {p1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
     move-result v1
 
@@ -119,7 +209,7 @@
 
     const-string v3, "file"
 
-    invoke-static {v2, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v2
 
@@ -151,6 +241,8 @@
     const/4 v3, 0x1
 
     invoke-virtual {v2, v1, v3}, Landroid/content/ContentResolver;->takePersistableUriPermission(Landroid/net/Uri;I)V
+
+    sget-object v2, Lp3/C;->a:Lp3/C;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -160,7 +252,7 @@
     move-exception v2
 
     :try_start_2
-    invoke-static {v2}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {v2}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     :goto_0
     invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -203,7 +295,7 @@
     move-exception v2
 
     :try_start_6
-    invoke-static {p0, v1}, La/a;->r(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, v1}, LB3/b;->a(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v2
     :try_end_6
@@ -225,16 +317,14 @@
     return-object v0
 .end method
 
-.method public static final access$parseClickIntent(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;Ljava/lang/String;)Landroid/app/PendingIntent;
+.method private final parseClickIntent(Ljava/lang/String;)Landroid/app/PendingIntent;
     .locals 4
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const/4 v0, 0x0
 
     if-eqz p1, :cond_1
 
-    invoke-static {p1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
     move-result v1
 
@@ -267,9 +357,15 @@
     :catch_0
     move-exception p0
 
-    const-string v1, "Failed to parse click intent "
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    const-string v2, "Failed to parse click intent "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -279,6 +375,16 @@
 
     :cond_1
     :goto_0
+    return-object v0
+.end method
+
+.method private static final prefs_delegate$lambda$0(Lcom/spark/noticeflow/sdk/host/SdkBridgeService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
+    .locals 1
+
+    new-instance v0, Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    invoke-direct {v0, p0}, Lcom/spark/noticeflow/feature/FeaturePreferences;-><init>(Landroid/content/Context;)V
+
     return-object v0
 .end method
 
@@ -301,7 +407,7 @@
     :goto_0
     const-string v0, "com.spark.noticeflow.sdk.BIND"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -325,18 +431,18 @@
 
     new-instance p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService$onBind$1;
 
-    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+    invoke-direct {p0}, Lcom/spark/noticeflow/sdk/host/SdkBridgeService$onBind$1;-><init>()V
 
     return-object p0
 
     :cond_1
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->l:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->binder:Lcom/spark/noticeflow/sdk/host/SdkBridgeService$binder$1;
 
     return-object p0
 .end method
 
 .method public onCreate()V
-    .locals 1
+    .locals 3
 
     invoke-super {p0}, Landroid/app/Service;->onCreate()V
 
@@ -346,15 +452,43 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->j:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->whitelist:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
 
-    sget-object v0, Lg3/o;->q:LP2/e;
+    sget-object v0, Lcom/spark/noticeflow/liveupdate/IslandRouter;->Companion:Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;
 
-    invoke-virtual {v0, p0}, LP2/e;->c(Landroid/content/Context;)Lg3/o;
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;->get(Landroid/content/Context;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->k:Lg3/o;
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->publisher:Lcom/spark/noticeflow/liveupdate/LiveUpdatePublisher;
+
+    sget-object v0, Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy;->Companion:Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy$Companion;
+
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->whitelist:Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;->getRateLimitPerMinute()I
+
+    move-result v1
+
+    const/16 v2, 0x14
+
+    invoke-virtual {v0, v2, v1}, Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy$Companion;->reconfigure(II)V
+
+    invoke-virtual {v0}, Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy$Companion;->get()Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->rateLimit:Lcom/spark/noticeflow/sdk/host/SdkRateLimitPolicy;
+
+    sget-object v0, Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry;->Companion:Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry$Companion;
+
+    invoke-virtual {v0}, Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry$Companion;->get()Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/spark/noticeflow/sdk/host/SdkBridgeService;->registry:Lcom/spark/noticeflow/sdk/host/SdkSessionRegistry;
 
     const-string p0, "SdkBridgeService"
 
@@ -363,4 +497,13 @@
     invoke-static {p0, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
     return-void
+
+    :cond_0
+    const-string p0, "whitelist"
+
+    invoke-static {p0}, Lkotlin/jvm/internal/n;->j(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
 .end method

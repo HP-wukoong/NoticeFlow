@@ -4,7 +4,22 @@
 
 # interfaces
 .implements LK3/b;
-.implements Lq3/c;
+.implements Lp3/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<R:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LK3/b<",
+        "TR;>;",
+        "Lp3/f<",
+        "TR;>;"
+    }
+.end annotation
 
 
 # virtual methods

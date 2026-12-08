@@ -1,573 +1,801 @@
 .class public final Ly1/e;
-.super Landroid/view/ViewGroup$MarginLayoutParams;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public A:F
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Ly1/e$a;,
+        Ly1/e$d;,
+        Ly1/e$c;,
+        Ly1/e$b;
+    }
+.end annotation
+
+
+# direct methods
+.method public static a(Landroid/content/res/XmlResourceParser;Landroid/content/res/Resources;)Ly1/e$a;
+    .locals 25
+
+    move-object/from16 v0, p1
 
-.field public B:Ljava/lang/String;
-
-.field public C:I
-
-.field public D:F
-
-.field public E:F
-
-.field public F:I
-
-.field public G:I
-
-.field public H:I
-
-.field public I:I
-
-.field public J:I
-
-.field public K:I
-
-.field public L:I
-
-.field public M:I
-
-.field public N:F
-
-.field public O:F
-
-.field public P:I
-
-.field public Q:I
-
-.field public R:I
-
-.field public S:Z
-
-.field public T:Z
-
-.field public U:Ljava/lang/String;
-
-.field public V:Z
-
-.field public W:Z
-
-.field public X:Z
-
-.field public Y:Z
-
-.field public Z:Z
-
-.field public a:I
-
-.field public a0:I
-
-.field public b:I
-
-.field public b0:I
-
-.field public c:F
-
-.field public c0:I
-
-.field public d:I
-
-.field public d0:I
-
-.field public e:I
-
-.field public e0:I
-
-.field public f:I
-
-.field public f0:I
-
-.field public g:I
-
-.field public g0:F
-
-.field public h:I
-
-.field public h0:I
-
-.field public i:I
-
-.field public i0:I
-
-.field public j:I
-
-.field public j0:F
-
-.field public k:I
-
-.field public k0:Lw1/d;
-
-.field public l:I
-
-.field public m:I
-
-.field public n:I
-
-.field public o:F
-
-.field public p:I
-
-.field public q:I
-
-.field public r:I
-
-.field public s:I
-
-.field public t:I
-
-.field public u:I
-
-.field public v:I
-
-.field public w:I
-
-.field public x:I
-
-.field public y:I
-
-.field public z:F
-
-
-# virtual methods
-.method public final a()V
-    .locals 6
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Ly1/e;->Y:Z
-
-    const/4 v1, 0x1
-
-    iput-boolean v1, p0, Ly1/e;->V:Z
-
-    iput-boolean v1, p0, Ly1/e;->W:Z
-
-    iget v2, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    const/4 v3, -0x2
-
-    if-ne v2, v3, :cond_0
-
-    iget-boolean v4, p0, Ly1/e;->S:Z
-
-    if-eqz v4, :cond_0
-
-    iput-boolean v0, p0, Ly1/e;->V:Z
-
-    iget v4, p0, Ly1/e;->H:I
-
-    if-nez v4, :cond_0
-
-    iput v1, p0, Ly1/e;->H:I
-
-    :cond_0
-    iget v4, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    if-ne v4, v3, :cond_1
-
-    iget-boolean v5, p0, Ly1/e;->T:Z
-
-    if-eqz v5, :cond_1
-
-    iput-boolean v0, p0, Ly1/e;->W:Z
-
-    iget v5, p0, Ly1/e;->I:I
-
-    if-nez v5, :cond_1
-
-    iput v1, p0, Ly1/e;->I:I
-
-    :cond_1
-    const/4 v5, -0x1
-
-    if-eqz v2, :cond_2
-
-    if-ne v2, v5, :cond_3
-
-    :cond_2
-    iput-boolean v0, p0, Ly1/e;->V:Z
-
-    if-nez v2, :cond_3
-
-    iget v2, p0, Ly1/e;->H:I
-
-    if-ne v2, v1, :cond_3
-
-    iput v3, p0, Landroid/view/ViewGroup$MarginLayoutParams;->width:I
-
-    iput-boolean v1, p0, Ly1/e;->S:Z
-
-    :cond_3
-    if-eqz v4, :cond_4
-
-    if-ne v4, v5, :cond_5
-
-    :cond_4
-    iput-boolean v0, p0, Ly1/e;->W:Z
-
-    if-nez v4, :cond_5
-
-    iget v0, p0, Ly1/e;->I:I
-
-    if-ne v0, v1, :cond_5
-
-    iput v3, p0, Landroid/view/ViewGroup$MarginLayoutParams;->height:I
-
-    iput-boolean v1, p0, Ly1/e;->T:Z
-
-    :cond_5
-    iget v0, p0, Ly1/e;->c:F
-
-    const/high16 v2, -0x40800000    # -1.0f
-
-    cmpl-float v0, v0, v2
-
-    if-nez v0, :cond_7
-
-    iget v0, p0, Ly1/e;->a:I
-
-    if-ne v0, v5, :cond_7
-
-    iget v0, p0, Ly1/e;->b:I
-
-    if-eq v0, v5, :cond_6
-
-    goto :goto_0
-
-    :cond_6
-    return-void
-
-    :cond_7
     :goto_0
-    iput-boolean v1, p0, Ly1/e;->Y:Z
+    invoke-interface/range {p0 .. p0}, Lorg/xmlpull/v1/XmlPullParser;->next()I
 
-    iput-boolean v1, p0, Ly1/e;->V:Z
+    move-result v1
 
-    iput-boolean v1, p0, Ly1/e;->W:Z
+    const/4 v2, 0x1
 
-    iget-object v0, p0, Ly1/e;->k0:Lw1/d;
+    const/4 v3, 0x2
 
-    instance-of v0, v0, Lw1/h;
+    if-eq v1, v3, :cond_0
 
-    if-nez v0, :cond_8
-
-    new-instance v0, Lw1/h;
-
-    invoke-direct {v0}, Lw1/h;-><init>()V
-
-    iput-object v0, p0, Ly1/e;->k0:Lw1/d;
-
-    :cond_8
-    iget-object v0, p0, Ly1/e;->k0:Lw1/d;
-
-    check-cast v0, Lw1/h;
-
-    iget p0, p0, Ly1/e;->R:I
-
-    invoke-virtual {v0, p0}, Lw1/h;->B(I)V
-
-    return-void
-.end method
-
-.method public final resolveLayoutDirection(I)V
-    .locals 9
-
-    iget v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    iget v1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    invoke-super {p0, p1}, Landroid/view/ViewGroup$MarginLayoutParams;->resolveLayoutDirection(I)V
-
-    invoke-virtual {p0}, Landroid/view/ViewGroup$MarginLayoutParams;->getLayoutDirection()I
-
-    move-result p1
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
-    if-ne v3, p1, :cond_0
-
-    move p1, v3
+    if-eq v1, v2, :cond_0
 
     goto :goto_0
 
     :cond_0
-    move p1, v2
+    if-ne v1, v3, :cond_17
 
-    :goto_0
-    const/4 v4, -0x1
+    const/4 v1, 0x0
 
-    iput v4, p0, Ly1/e;->c0:I
+    const-string v4, "font-family"
 
-    iput v4, p0, Ly1/e;->d0:I
+    move-object/from16 v5, p0
 
-    iput v4, p0, Ly1/e;->a0:I
+    invoke-interface {v5, v3, v1, v4}, Lorg/xmlpull/v1/XmlPullParser;->require(ILjava/lang/String;Ljava/lang/String;)V
 
-    iput v4, p0, Ly1/e;->b0:I
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
 
-    iget v5, p0, Ly1/e;->t:I
+    move-result-object v6
 
-    iput v5, p0, Ly1/e;->e0:I
+    invoke-virtual {v6, v4}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    iget v5, p0, Ly1/e;->v:I
+    move-result v4
 
-    iput v5, p0, Ly1/e;->f0:I
+    if-eqz v4, :cond_16
 
-    iget v5, p0, Ly1/e;->z:F
+    invoke-static {v5}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
 
-    iput v5, p0, Ly1/e;->g0:F
+    move-result-object v4
 
-    iget v6, p0, Ly1/e;->a:I
+    sget-object v6, Lu1/a;->b:[I
 
-    iput v6, p0, Ly1/e;->h0:I
+    invoke-virtual {v0, v4, v6}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
-    iget v7, p0, Ly1/e;->b:I
+    move-result-object v4
 
-    iput v7, p0, Ly1/e;->i0:I
+    const/4 v6, 0x0
 
-    iget v8, p0, Ly1/e;->c:F
+    invoke-virtual {v4, v6}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
-    iput v8, p0, Ly1/e;->j0:F
+    move-result-object v8
 
-    if-eqz p1, :cond_a
+    const/4 v7, 0x5
 
-    iget p1, p0, Ly1/e;->p:I
+    invoke-virtual {v4, v7}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
 
-    if-eq p1, v4, :cond_1
+    move-result-object v9
 
-    iput p1, p0, Ly1/e;->c0:I
+    const/4 v10, 0x6
+
+    invoke-virtual {v4, v10}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v14
+
+    invoke-virtual {v4, v3}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v15
+
+    invoke-virtual {v4, v2, v6}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v11
+
+    const/4 v12, 0x3
+
+    invoke-virtual {v4, v12, v2}, Landroid/content/res/TypedArray;->getInteger(II)I
+
+    move-result v13
+
+    move-object/from16 v16, v1
+
+    const/16 v1, 0x1f4
+
+    const/4 v7, 0x4
+
+    invoke-virtual {v4, v7, v1}, Landroid/content/res/TypedArray;->getInteger(II)I
+
+    move-result v1
+
+    const/4 v7, 0x7
+
+    invoke-virtual {v4, v7}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
+
+    if-eqz v8, :cond_a
+
+    if-eqz v9, :cond_a
+
+    invoke-static {v0, v11}, Ly1/e;->b(Landroid/content/res/Resources;I)Ljava/util/List;
+
+    move-result-object v11
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
     :goto_1
-    move v2, v3
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v7
+
+    if-eq v7, v12, :cond_6
+
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->getEventType()I
+
+    move-result v7
+
+    if-eq v7, v3, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+
+    move-result-object v7
+
+    const-string v10, "fallback"
+
+    invoke-virtual {v7, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_5
+
+    invoke-static {v5}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
+
+    move-result-object v7
+
+    sget-object v10, Lu1/a;->d:[I
+
+    invoke-virtual {v0, v7, v10}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object v7
+
+    :try_start_0
+    invoke-virtual {v7, v6}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v10
+
+    const/4 v6, 0x1
+
+    invoke-virtual {v7, v6}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v16
+
+    move v6, v13
+
+    invoke-virtual {v7, v3}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v13
+
+    if-eqz v10, :cond_3
+
+    :goto_2
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v3
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_3
+
+    if-eq v3, v12, :cond_2
+
+    :try_start_1
+    invoke-static {v5}, Ly1/e;->c(Lorg/xmlpull/v1/XmlPullParser;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_2
 
+    :catchall_0
+    move-exception v0
+
+    move-object v1, v0
+
+    move-object/from16 v16, v7
+
+    goto :goto_4
+
+    :cond_2
+    move-object v3, v7
+
+    :try_start_2
+    new-instance v7, LD1/f;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+
+    move-object/from16 v24, v16
+
+    move-object/from16 v16, v3
+
+    move v3, v12
+
+    move-object/from16 v12, v24
+
+    :try_start_3
+    invoke-direct/range {v7 .. v13}, LD1/f;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;)V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
+
+    invoke-virtual/range {v16 .. v16}, Landroid/content/res/TypedArray;->close()V
+
+    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_6
+
+    :catchall_1
+    move-exception v0
+
+    :goto_3
+    move-object v1, v0
+
+    goto :goto_4
+
+    :catchall_2
+    move-exception v0
+
+    move-object/from16 v16, v3
+
+    goto :goto_3
+
+    :catchall_3
+    move-exception v0
+
+    move-object/from16 v16, v7
+
+    goto :goto_3
+
+    :cond_3
+    move-object/from16 v16, v7
+
+    :try_start_4
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
+
+    const-string v1, "query attribute must be set in fallback element"
+
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    :goto_4
+    if-eqz v16, :cond_4
+
+    :try_start_5
+    invoke-virtual/range {v16 .. v16}, Landroid/content/res/TypedArray;->close()V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_4
+
+    goto :goto_5
+
+    :catchall_4
+    move-exception v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    :cond_4
+    :goto_5
+    throw v1
+
+    :cond_5
+    move v3, v12
+
+    move v6, v13
+
+    invoke-static {v5}, Ly1/e;->c(Lorg/xmlpull/v1/XmlPullParser;)V
+
+    :goto_6
+    move v12, v3
+
+    move v13, v6
+
+    const/4 v3, 0x2
+
+    const/4 v6, 0x0
+
+    goto :goto_1
+
+    :cond_6
+    move v6, v13
+
+    invoke-virtual {v4}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    if-nez v0, :cond_7
+
+    new-instance v0, Ly1/e$d;
+
+    invoke-direct {v0, v4, v6, v1, v2}, Ly1/e$d;-><init>(Ljava/util/ArrayList;IILjava/lang/String;)V
+
+    return-object v0
+
+    :cond_7
+    if-eqz v14, :cond_9
+
+    new-instance v7, LD1/f;
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    move-object v10, v14
+
+    invoke-direct/range {v7 .. v13}, LD1/f;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    if-eqz v15, :cond_8
+
+    new-instance v7, LD1/f;
+
+    const/4 v12, 0x0
+
+    const/4 v13, 0x0
+
+    move-object v10, v15
+
+    invoke-direct/range {v7 .. v13}, LD1/f;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_8
+    new-instance v0, Ly1/e$d;
+
+    invoke-direct {v0, v4, v6, v1, v2}, Ly1/e$d;-><init>(Ljava/util/ArrayList;IILjava/lang/String;)V
+
+    return-object v0
+
+    :cond_9
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    const-string v1, "The provider font XML requires query attribute or fallback children."
+
+    invoke-direct {v0, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_a
+    move v3, v12
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
+    :goto_7
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v2
+
+    if-eq v2, v3, :cond_14
+
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->getEventType()I
+
+    move-result v2
+
+    const/4 v4, 0x2
+
+    if-eq v2, v4, :cond_b
+
+    goto :goto_7
+
+    :cond_b
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v6, "font"
+
+    invoke-virtual {v2, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_13
+
+    invoke-static {v5}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
+
+    move-result-object v2
+
+    sget-object v6, Lu1/a;->c:[I
+
+    invoke-virtual {v0, v2, v6}, Landroid/content/res/Resources;->obtainAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object v2
+
+    const/16 v6, 0x8
+
+    invoke-virtual {v2, v6}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_c
+
+    goto :goto_8
+
+    :cond_c
+    const/4 v6, 0x1
+
+    :goto_8
+    const/16 v8, 0x190
+
+    invoke-virtual {v2, v6, v8}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result v18
+
+    invoke-virtual {v2, v10}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_d
+
+    move v6, v10
+
+    :goto_9
+    const/4 v8, 0x0
+
+    goto :goto_a
+
+    :cond_d
+    move v6, v4
+
+    goto :goto_9
+
+    :goto_a
+    invoke-virtual {v2, v6, v8}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result v6
+
+    const/4 v8, 0x1
+
+    if-ne v8, v6, :cond_e
+
+    move/from16 v23, v8
+
+    goto :goto_b
+
+    :cond_e
+    const/16 v23, 0x0
+
+    :goto_b
+    const/16 v12, 0x9
+
+    invoke-virtual {v2, v12}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_f
+
+    goto :goto_c
+
+    :cond_f
+    move v12, v3
+
+    :goto_c
+    invoke-virtual {v2, v7}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_10
+
+    move v6, v7
+
+    goto :goto_d
+
+    :cond_10
+    const/4 v6, 0x4
+
+    :goto_d
+    invoke-virtual {v2, v6}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v22
+
+    const/4 v6, 0x0
+
+    invoke-virtual {v2, v12, v6}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result v19
+
+    const/4 v9, 0x5
+
+    invoke-virtual {v2, v9}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v11
+
+    if-eqz v11, :cond_11
+
+    move v11, v9
+
+    goto :goto_e
+
+    :cond_11
+    move v11, v6
+
+    :goto_e
+    invoke-virtual {v2, v11, v6}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v20
+
+    invoke-virtual {v2, v11}, Landroid/content/res/TypedArray;->getString(I)Ljava/lang/String;
+
+    move-result-object v21
+
+    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
+
+    :goto_f
+    invoke-interface {v5}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v2
+
+    if-eq v2, v3, :cond_12
+
+    invoke-static {v5}, Ly1/e;->c(Lorg/xmlpull/v1/XmlPullParser;)V
+
+    goto :goto_f
+
+    :cond_12
+    new-instance v17, Ly1/e$c;
+
+    invoke-direct/range {v17 .. v23}, Ly1/e$c;-><init>(IIILjava/lang/String;Ljava/lang/String;Z)V
+
+    move-object/from16 v2, v17
+
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto/16 :goto_7
+
+    :cond_13
+    const/4 v8, 0x1
+
+    const/4 v9, 0x5
+
+    invoke-static {v5}, Ly1/e;->c(Lorg/xmlpull/v1/XmlPullParser;)V
+
+    goto/16 :goto_7
+
+    :cond_14
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_15
+
+    return-object v16
+
+    :cond_15
+    new-instance v0, Ly1/e$b;
+
+    const/4 v6, 0x0
+
+    new-array v2, v6, [Ly1/e$c;
+
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, [Ly1/e$c;
+
+    invoke-direct {v0, v1}, Ly1/e$b;-><init>([Ly1/e$c;)V
+
+    return-object v0
+
+    :cond_16
+    move-object/from16 v16, v1
+
+    invoke-static {v5}, Ly1/e;->c(Lorg/xmlpull/v1/XmlPullParser;)V
+
+    return-object v16
+
+    :cond_17
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
+
+    const-string v1, "No start tag found"
+
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public static b(Landroid/content/res/Resources;I)Ljava/util/List;
+    .locals 8
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/res/Resources;",
+            "I)",
+            "Ljava/util/List<",
+            "Ljava/util/List<",
+            "[B>;>;"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    return-object p0
+
+    :cond_0
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->obtainTypedArray(I)Landroid/content/res/TypedArray;
+
+    move-result-object v0
+
+    :try_start_0
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->length()I
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
+
+    return-object p0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_3
+
     :cond_1
-    iget p1, p0, Ly1/e;->q:I
+    :try_start_1
+    new-instance v1, Ljava/util/ArrayList;
 
-    if-eq p1, v4, :cond_2
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    iput p1, p0, Ly1/e;->d0:I
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v2}, Landroid/content/res/TypedArray;->getType(I)I
+
+    move-result v3
+
+    const/4 v4, 0x1
+
+    if-ne v3, v4, :cond_4
+
+    move p1, v2
+
+    :goto_0
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->length()I
+
+    move-result v3
+
+    if-ge p1, v3, :cond_6
+
+    invoke-virtual {v0, p1, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    move-result v3
+
+    if-eqz v3, :cond_3
+
+    invoke-virtual {p0, v3}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v3
+
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
+
+    array-length v5, v3
+
+    move v6, v2
+
+    :goto_1
+    if-ge v6, v5, :cond_2
+
+    aget-object v7, v3, v6
+
+    invoke-static {v7, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+
+    move-result-object v7
+
+    invoke-virtual {v4, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_1
 
     :cond_2
-    :goto_2
-    iget p1, p0, Ly1/e;->r:I
-
-    if-eq p1, v4, :cond_3
-
-    iput p1, p0, Ly1/e;->b0:I
-
-    move v2, v3
+    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_3
-    iget p1, p0, Ly1/e;->s:I
+    add-int/lit8 p1, p1, 0x1
 
-    if-eq p1, v4, :cond_4
-
-    iput p1, p0, Ly1/e;->a0:I
-
-    move v2, v3
+    goto :goto_0
 
     :cond_4
-    iget p1, p0, Ly1/e;->x:I
+    invoke-virtual {p0, p1}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
 
-    if-eq p1, v4, :cond_5
+    move-result-object p0
 
-    iput p1, p0, Ly1/e;->f0:I
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    array-length v3, p0
+
+    move v4, v2
+
+    :goto_2
+    if-ge v4, v3, :cond_5
+
+    aget-object v5, p0, v4
+
+    invoke-static {v5, v2}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
+
+    move-result-object v5
+
+    invoke-virtual {p1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_2
 
     :cond_5
-    iget p1, p0, Ly1/e;->y:I
-
-    if-eq p1, v4, :cond_6
-
-    iput p1, p0, Ly1/e;->e0:I
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :cond_6
-    const/high16 p1, 0x3f800000    # 1.0f
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
 
-    if-eqz v2, :cond_7
+    return-object v1
 
-    sub-float v2, p1, v5
-
-    iput v2, p0, Ly1/e;->g0:F
-
-    :cond_7
-    iget-boolean v2, p0, Ly1/e;->Y:Z
-
-    if-eqz v2, :cond_10
-
-    iget v2, p0, Ly1/e;->R:I
-
-    if-ne v2, v3, :cond_10
-
-    const/high16 v2, -0x40800000    # -1.0f
-
-    cmpl-float v3, v8, v2
-
-    if-eqz v3, :cond_8
-
-    sub-float/2addr p1, v8
-
-    iput p1, p0, Ly1/e;->j0:F
-
-    iput v4, p0, Ly1/e;->h0:I
-
-    iput v4, p0, Ly1/e;->i0:I
-
-    goto :goto_3
-
-    :cond_8
-    if-eq v6, v4, :cond_9
-
-    iput v6, p0, Ly1/e;->i0:I
-
-    iput v4, p0, Ly1/e;->h0:I
-
-    iput v2, p0, Ly1/e;->j0:F
-
-    goto :goto_3
-
-    :cond_9
-    if-eq v7, v4, :cond_10
-
-    iput v7, p0, Ly1/e;->h0:I
-
-    iput v4, p0, Ly1/e;->i0:I
-
-    iput v2, p0, Ly1/e;->j0:F
-
-    goto :goto_3
-
-    :cond_a
-    iget p1, p0, Ly1/e;->p:I
-
-    if-eq p1, v4, :cond_b
-
-    iput p1, p0, Ly1/e;->b0:I
-
-    :cond_b
-    iget p1, p0, Ly1/e;->q:I
-
-    if-eq p1, v4, :cond_c
-
-    iput p1, p0, Ly1/e;->a0:I
-
-    :cond_c
-    iget p1, p0, Ly1/e;->r:I
-
-    if-eq p1, v4, :cond_d
-
-    iput p1, p0, Ly1/e;->c0:I
-
-    :cond_d
-    iget p1, p0, Ly1/e;->s:I
-
-    if-eq p1, v4, :cond_e
-
-    iput p1, p0, Ly1/e;->d0:I
-
-    :cond_e
-    iget p1, p0, Ly1/e;->x:I
-
-    if-eq p1, v4, :cond_f
-
-    iput p1, p0, Ly1/e;->e0:I
-
-    :cond_f
-    iget p1, p0, Ly1/e;->y:I
-
-    if-eq p1, v4, :cond_10
-
-    iput p1, p0, Ly1/e;->f0:I
-
-    :cond_10
     :goto_3
-    iget p1, p0, Ly1/e;->r:I
+    invoke-virtual {v0}, Landroid/content/res/TypedArray;->recycle()V
 
-    if-ne p1, v4, :cond_14
+    throw p0
+.end method
 
-    iget p1, p0, Ly1/e;->s:I
+.method public static c(Lorg/xmlpull/v1/XmlPullParser;)V
+    .locals 3
 
-    if-ne p1, v4, :cond_14
+    const/4 v0, 0x1
 
-    iget p1, p0, Ly1/e;->q:I
+    :goto_0
+    if-lez v0, :cond_2
 
-    if-ne p1, v4, :cond_14
+    invoke-interface {p0}, Lorg/xmlpull/v1/XmlPullParser;->next()I
 
-    iget p1, p0, Ly1/e;->p:I
+    move-result v1
 
-    if-ne p1, v4, :cond_14
+    const/4 v2, 0x2
 
-    iget p1, p0, Ly1/e;->f:I
+    if-eq v1, v2, :cond_1
 
-    if-eq p1, v4, :cond_11
+    const/4 v2, 0x3
 
-    iput p1, p0, Ly1/e;->c0:I
+    if-eq v1, v2, :cond_0
 
-    iget p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    goto :goto_0
 
-    if-gtz p1, :cond_12
+    :cond_0
+    add-int/lit8 v0, v0, -0x1
 
-    if-lez v1, :cond_12
+    goto :goto_0
 
-    iput v1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
 
-    goto :goto_4
+    goto :goto_0
 
-    :cond_11
-    iget p1, p0, Ly1/e;->g:I
-
-    if-eq p1, v4, :cond_12
-
-    iput p1, p0, Ly1/e;->d0:I
-
-    iget p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    if-gtz p1, :cond_12
-
-    if-lez v1, :cond_12
-
-    iput v1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    :cond_12
-    :goto_4
-    iget p1, p0, Ly1/e;->d:I
-
-    if-eq p1, v4, :cond_13
-
-    iput p1, p0, Ly1/e;->a0:I
-
-    iget p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    if-gtz p1, :cond_14
-
-    if-lez v0, :cond_14
-
-    iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    return-void
-
-    :cond_13
-    iget p1, p0, Ly1/e;->e:I
-
-    if-eq p1, v4, :cond_14
-
-    iput p1, p0, Ly1/e;->b0:I
-
-    iget p1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    if-gtz p1, :cond_14
-
-    if-lez v0, :cond_14
-
-    iput v0, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    :cond_14
+    :cond_2
     return-void
 .end method

@@ -1,171 +1,108 @@
-.class public interface abstract LS0/w;
-.super Ljava/lang/Object;
+.class public final LS0/w;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LS0/h;
+.implements LE3/l;
+
+
+# instance fields
+.field public final synthetic e:I
+
+.field public final synthetic f:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
+
+    iput p1, p0, LS0/w;->e:I
+
+    iput-object p2, p0, LS0/w;->f:Ljava/lang/Object;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public A0(LS0/P;LQ0/O;I)I
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
-    new-instance v0, LQ0/i;
+    iget v0, p0, LS0/w;->e:I
 
-    sget-object v1, LS0/l0;->j:LS0/l0;
+    packed-switch v0, :pswitch_data_0
 
-    sget-object v2, LS0/m0;->i:LS0/m0;
+    check-cast p1, Lo1/m;
 
-    const/4 v3, 0x2
+    iget-wide v0, p1, Lo1/m;->a:J
 
-    invoke-direct {v0, p2, v1, v2, v3}, LQ0/i;-><init>(LQ0/O;Ljava/lang/Enum;Ljava/lang/Enum;I)V
+    iget-object p0, p0, LS0/w;->f:Ljava/lang/Object;
 
-    const/4 p2, 0x0
+    check-cast p0, LE3/l;
 
-    const/4 v1, 0x7
+    const-wide v2, 0xffffffffL
 
-    invoke-static {p2, p2, p2, p3, v1}, Lp1/b;->b(IIIII)J
+    and-long/2addr v0, v2
 
-    move-result-wide p2
+    long-to-int p1, v0
 
-    new-instance v1, LQ0/t;
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-interface {p1}, LQ0/p;->getLayoutDirection()Lp1/m;
+    move-result-object p1
 
-    move-result-object v2
-
-    invoke-direct {v1, p1, v2}, LQ0/t;-><init>(LQ0/p;Lp1/m;)V
-
-    invoke-interface {p0, v1, v0, p2, p3}, LS0/w;->e(LQ0/S;LQ0/O;J)LQ0/Q;
+    invoke-interface {p0, p1}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
-    invoke-interface {p0}, LQ0/Q;->f()I
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
 
     move-result p0
 
-    return p0
-.end method
+    const/4 p1, 0x0
 
-.method public N(LS0/P;LQ0/O;I)I
-    .locals 4
+    int-to-long v0, p1
 
-    new-instance v0, LQ0/i;
+    const/16 p1, 0x20
 
-    sget-object v1, LS0/l0;->i:LS0/l0;
+    shl-long/2addr v0, p1
 
-    sget-object v2, LS0/m0;->i:LS0/m0;
+    int-to-long p0, p0
 
-    const/4 v3, 0x2
+    and-long/2addr p0, v2
 
-    invoke-direct {v0, p2, v1, v2, v3}, LQ0/i;-><init>(LQ0/O;Ljava/lang/Enum;Ljava/lang/Enum;I)V
+    or-long/2addr p0, v0
 
-    const/4 p2, 0x0
+    new-instance v0, Lo1/k;
 
-    const/4 v1, 0x7
+    invoke-direct {v0, p0, p1}, Lo1/k;-><init>(J)V
 
-    invoke-static {p2, p2, p2, p3, v1}, Lp1/b;->b(IIIII)J
+    return-object v0
 
-    move-result-wide p2
+    :pswitch_0
+    check-cast p1, LP3/C;
 
-    new-instance v1, LQ0/t;
+    new-instance v0, LS0/S;
 
-    invoke-interface {p1}, LQ0/p;->getLayoutDirection()Lp1/m;
+    iget-object p0, p0, LS0/w;->f:Ljava/lang/Object;
 
-    move-result-object v2
+    check-cast p0, LS0/q;
 
-    invoke-direct {v1, p1, v2}, LQ0/t;-><init>(LQ0/p;Lp1/m;)V
+    invoke-virtual {p0}, LS0/q;->getTextInputService()Lh1/E;
 
-    invoke-interface {p0, v1, v0, p2, p3}, LS0/w;->e(LQ0/S;LQ0/O;J)LQ0/Q;
+    move-result-object v1
 
-    move-result-object p0
+    invoke-direct {v0, p0, v1, p1}, LS0/S;-><init>(Landroid/view/View;Lh1/E;LP3/C;)V
 
-    invoke-interface {p0}, LQ0/Q;->f()I
+    return-object v0
 
-    move-result p0
-
-    return p0
-.end method
-
-.method public abstract e(LQ0/S;LQ0/O;J)LQ0/Q;
-.end method
-
-.method public v0(LS0/P;LQ0/O;I)I
-    .locals 4
-
-    new-instance v0, LQ0/i;
-
-    sget-object v1, LS0/l0;->j:LS0/l0;
-
-    sget-object v2, LS0/m0;->j:LS0/m0;
-
-    const/4 v3, 0x2
-
-    invoke-direct {v0, p2, v1, v2, v3}, LQ0/i;-><init>(LQ0/O;Ljava/lang/Enum;Ljava/lang/Enum;I)V
-
-    const/4 p2, 0x0
-
-    const/16 v1, 0xd
-
-    invoke-static {p2, p3, p2, p2, v1}, Lp1/b;->b(IIIII)J
-
-    move-result-wide p2
-
-    new-instance v1, LQ0/t;
-
-    invoke-interface {p1}, LQ0/p;->getLayoutDirection()Lp1/m;
-
-    move-result-object v2
-
-    invoke-direct {v1, p1, v2}, LQ0/t;-><init>(LQ0/p;Lp1/m;)V
-
-    invoke-interface {p0, v1, v0, p2, p3}, LS0/w;->e(LQ0/S;LQ0/O;J)LQ0/Q;
-
-    move-result-object p0
-
-    invoke-interface {p0}, LQ0/Q;->d()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public y(LS0/P;LQ0/O;I)I
-    .locals 4
-
-    new-instance v0, LQ0/i;
-
-    sget-object v1, LS0/l0;->i:LS0/l0;
-
-    sget-object v2, LS0/m0;->j:LS0/m0;
-
-    const/4 v3, 0x2
-
-    invoke-direct {v0, p2, v1, v2, v3}, LQ0/i;-><init>(LQ0/O;Ljava/lang/Enum;Ljava/lang/Enum;I)V
-
-    const/4 p2, 0x0
-
-    const/16 v1, 0xd
-
-    invoke-static {p2, p3, p2, p2, v1}, Lp1/b;->b(IIIII)J
-
-    move-result-wide p2
-
-    new-instance v1, LQ0/t;
-
-    invoke-interface {p1}, LQ0/p;->getLayoutDirection()Lp1/m;
-
-    move-result-object v2
-
-    invoke-direct {v1, p1, v2}, LQ0/t;-><init>(LQ0/p;Lp1/m;)V
-
-    invoke-interface {p0, v1, v0, p2, p3}, LS0/w;->e(LQ0/S;LQ0/O;J)LQ0/Q;
-
-    move-result-object p0
-
-    invoke-interface {p0}, LQ0/Q;->d()I
-
-    move-result p0
-
-    return p0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

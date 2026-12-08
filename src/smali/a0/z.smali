@@ -2,680 +2,1071 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
 
+# static fields
+.field public static final A:J
 
-# instance fields
-.field public final synthetic i:I
+.field public static final A0:J
 
-.field public final synthetic j:Ljava/lang/Object;
+.field public static final A1:Lg1/n;
 
-.field public final synthetic k:LE3/f;
+.field public static final B:J
+
+.field public static final B0:Lg1/l;
+
+.field public static final B1:J
+
+.field public static final C:J
+
+.field public static final C0:Lg1/n;
+
+.field public static final C1:J
+
+.field public static final D:Lg1/l;
+
+.field public static final D0:J
+
+.field public static final D1:J
+
+.field public static final E:Lg1/n;
+
+.field public static final E0:J
+
+.field public static final E1:Lg1/l;
+
+.field public static final F:J
+
+.field public static final F0:J
+
+.field public static final F1:Lg1/n;
+
+.field public static final G:J
+
+.field public static final G0:Lg1/l;
+
+.field public static final G1:J
+
+.field public static final H:J
+
+.field public static final H0:Lg1/n;
+
+.field public static final H1:J
+
+.field public static final I:Lg1/l;
+
+.field public static final I0:J
+
+.field public static final I1:J
+
+.field public static final J:Lg1/n;
+
+.field public static final J0:J
+
+.field public static final J1:Lg1/l;
+
+.field public static final K:J
+
+.field public static final K0:J
+
+.field public static final K1:Lg1/n;
+
+.field public static final L:J
+
+.field public static final L0:Lg1/l;
+
+.field public static final L1:J
+
+.field public static final M:J
+
+.field public static final M0:Lg1/n;
+
+.field public static final M1:J
+
+.field public static final N:Lg1/l;
+
+.field public static final N0:J
+
+.field public static final N1:J
+
+.field public static final O:Lg1/n;
+
+.field public static final O0:J
+
+.field public static final O1:Lg1/l;
+
+.field public static final P:J
+
+.field public static final P0:J
+
+.field public static final P1:Lg1/n;
+
+.field public static final Q:J
+
+.field public static final Q0:Lg1/l;
+
+.field public static final Q1:J
+
+.field public static final R:J
+
+.field public static final R0:Lg1/n;
+
+.field public static final R1:J
+
+.field public static final S:Lg1/l;
+
+.field public static final S0:J
+
+.field public static final S1:J
+
+.field public static final T:Lg1/n;
+
+.field public static final T0:J
+
+.field public static final T1:Lg1/l;
+
+.field public static final U:J
+
+.field public static final U0:J
+
+.field public static final V:J
+
+.field public static final V0:Lg1/l;
+
+.field public static final W:J
+
+.field public static final W0:Lg1/n;
+
+.field public static final X:Lg1/l;
+
+.field public static final X0:J
+
+.field public static final Y:Lg1/n;
+
+.field public static final Y0:J
+
+.field public static final Z:J
+
+.field public static final Z0:J
+
+.field public static final a:Lg1/n;
+
+.field public static final a0:J
+
+.field public static final a1:Lg1/l;
+
+.field public static final b:J
+
+.field public static final b0:J
+
+.field public static final b1:Lg1/n;
+
+.field public static final c:J
+
+.field public static final c0:Lg1/l;
+
+.field public static final c1:J
+
+.field public static final d:J
+
+.field public static final d0:Lg1/n;
+
+.field public static final d1:J
+
+.field public static final e:Lg1/l;
+
+.field public static final e0:J
+
+.field public static final e1:J
+
+.field public static final f:Lg1/n;
+
+.field public static final f0:J
+
+.field public static final f1:Lg1/l;
+
+.field public static final g:J
+
+.field public static final g0:J
+
+.field public static final g1:Lg1/n;
+
+.field public static final h:J
+
+.field public static final h0:Lg1/l;
+
+.field public static final h1:J
+
+.field public static final i:J
+
+.field public static final i0:Lg1/n;
+
+.field public static final i1:J
+
+.field public static final j:Lg1/l;
+
+.field public static final j0:J
+
+.field public static final j1:J
+
+.field public static final k:Lg1/n;
+
+.field public static final k0:J
+
+.field public static final k1:Lg1/l;
+
+.field public static final l:J
+
+.field public static final l0:J
+
+.field public static final l1:Lg1/n;
+
+.field public static final m:J
+
+.field public static final m0:Lg1/l;
+
+.field public static final m1:J
+
+.field public static final n:J
+
+.field public static final n0:Lg1/n;
+
+.field public static final n1:J
+
+.field public static final o:Lg1/l;
+
+.field public static final o0:J
+
+.field public static final o1:J
+
+.field public static final p:Lg1/n;
+
+.field public static final p0:J
+
+.field public static final p1:Lg1/l;
+
+.field public static final q:J
+
+.field public static final q0:J
+
+.field public static final q1:Lg1/n;
+
+.field public static final r:J
+
+.field public static final r0:Lg1/l;
+
+.field public static final r1:J
+
+.field public static final s:J
+
+.field public static final s0:Lg1/n;
+
+.field public static final s1:J
+
+.field public static final t:Lg1/l;
+
+.field public static final t0:J
+
+.field public static final t1:J
+
+.field public static final u:Lg1/n;
+
+.field public static final u0:J
+
+.field public static final u1:Lg1/l;
+
+.field public static final v:J
+
+.field public static final v0:J
+
+.field public static final v1:Lg1/n;
+
+.field public static final w:J
+
+.field public static final w0:Lg1/l;
+
+.field public static final w1:J
+
+.field public static final x:J
+
+.field public static final x0:Lg1/n;
+
+.field public static final x1:J
+
+.field public static final y:Lg1/l;
+
+.field public static final y0:J
+
+.field public static final y1:J
+
+.field public static final z:Lg1/n;
+
+.field public static final z0:J
+
+.field public static final z1:Lg1/l;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILE3/f;Ljava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 47
 
-    .line 1
-    iput p1, p0, La0/z;->i:I
+    sget-object v0, La0/A;->b:Lg1/n;
 
-    iput-object p3, p0, La0/z;->j:Ljava/lang/Object;
+    sput-object v0, La0/z;->a:Lg1/n;
 
-    iput-object p2, p0, La0/z;->k:LE3/f;
+    const-wide/high16 v1, 0x4038000000000000L    # 24.0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v1, v2}, LD3/a;->h(D)J
 
-    return-void
-.end method
+    move-result-wide v3
 
-.method public constructor <init>(LE3/f;Lb0/U;)V
-    .locals 1
+    sput-wide v3, La0/z;->b:J
 
-    const/4 v0, 0x4
+    const/16 v3, 0x10
 
-    iput v0, p0, La0/z;->i:I
+    invoke-static {v3}, LD3/a;->i(I)J
 
-    .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-wide v4
 
-    iput-object p1, p0, La0/z;->k:LE3/f;
+    sput-wide v4, La0/z;->c:J
 
-    iput-object p2, p0, La0/z;->j:Ljava/lang/Object;
+    const-wide/high16 v4, 0x3fe0000000000000L    # 0.5
 
-    return-void
-.end method
+    invoke-static {v4, v5}, LD3/a;->h(D)J
 
+    move-result-wide v6
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+    sput-wide v6, La0/z;->d:J
 
-    iget v0, p0, La0/z;->i:I
+    sget-object v6, La0/A;->e:Lg1/l;
 
-    packed-switch v0, :pswitch_data_0
+    sput-object v6, La0/z;->e:Lg1/l;
 
-    check-cast p1, Ld0/k;
+    sput-object v0, La0/z;->f:Lg1/n;
 
-    check-cast p2, Ljava/lang/Number;
+    const-wide/high16 v7, 0x4034000000000000L    # 20.0
 
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    invoke-static {v7, v8}, LD3/a;->h(D)J
 
-    move-result p2
+    move-result-wide v9
 
-    and-int/lit8 v0, p2, 0x3
+    sput-wide v9, La0/z;->g:J
 
-    const/4 v1, 0x2
+    const/16 v9, 0xe
 
-    const/4 v2, 0x1
+    invoke-static {v9}, LD3/a;->i(I)J
 
-    if-eq v0, v1, :cond_0
+    move-result-wide v10
 
-    move v0, v2
+    sput-wide v10, La0/z;->h:J
 
-    goto :goto_0
+    const-wide v10, 0x3fc999999999999aL    # 0.2
+
+    invoke-static {v10, v11}, LD3/a;->h(D)J
+
+    move-result-wide v12
+
+    sput-wide v12, La0/z;->i:J
+
+    sput-object v6, La0/z;->j:Lg1/l;
+
+    sput-object v0, La0/z;->k:Lg1/n;
+
+    const-wide/high16 v12, 0x4030000000000000L    # 16.0
+
+    invoke-static {v12, v13}, LD3/a;->h(D)J
+
+    move-result-wide v14
+
+    sput-wide v14, La0/z;->l:J
+
+    const/16 v14, 0xc
+
+    invoke-static {v14}, LD3/a;->i(I)J
+
+    move-result-wide v15
+
+    sput-wide v15, La0/z;->m:J
+
+    const-wide v15, 0x3fd999999999999aL    # 0.4
+
+    invoke-static/range {v15 .. v16}, LD3/a;->h(D)J
+
+    move-result-wide v17
+
+    sput-wide v17, La0/z;->n:J
+
+    sput-object v6, La0/z;->o:Lg1/l;
+
+    sget-object v17, La0/A;->a:Lg1/n;
+
+    sput-object v17, La0/z;->p:Lg1/n;
+
+    const-wide/high16 v18, 0x4050000000000000L    # 64.0
+
+    invoke-static/range {v18 .. v19}, LD3/a;->h(D)J
+
+    move-result-wide v20
+
+    sput-wide v20, La0/z;->q:J
+
+    const/16 v20, 0x39
+
+    invoke-static/range {v20 .. v20}, LD3/a;->i(I)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->r:J
+
+    invoke-static {v10, v11}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sget-object v23, Lo1/p;->b:[Lo1/q;
+
+    const-wide v23, 0xff00000000L
+
+    move-wide/from16 v25, v1
+
+    and-long v1, v21, v23
+
+    const-wide/16 v23, 0x0
+
+    cmp-long v23, v1, v23
+
+    if-nez v23, :cond_0
+
+    const-string v23, "Cannot perform operation for Unspecified type."
+
+    invoke-static/range {v23 .. v23}, Lo1/j;->a(Ljava/lang/String;)V
 
     :cond_0
-    const/4 v0, 0x0
+    move/from16 v23, v3
 
-    :goto_0
-    and-int/2addr p2, v2
-
-    move-object v1, p1
-
-    check-cast v1, Ld0/G;
-
-    invoke-virtual {v1, p2, v0}, Ld0/G;->P(IZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_1
-
-    iget-object p2, p0, La0/z;->j:Ljava/lang/Object;
-
-    check-cast p2, Lb0/U;
-
-    const/4 v0, 0x6
-
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v0
-
-    iget-object p0, p0, La0/z;->k:LE3/f;
-
-    invoke-interface {p0, p2, p1, v0}, LE3/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v1}, Ld0/G;->S()V
-
-    :goto_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_0
-    check-cast p1, Ld0/k;
-
-    check-cast p2, Ljava/lang/Number;
-
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
-
-    move-result p2
-
-    iget-object v0, p0, La0/z;->j:Ljava/lang/Object;
-
-    check-cast v0, Ljava/lang/String;
-
-    and-int/lit8 v1, p2, 0x3
-
-    const/4 v2, 0x2
-
-    const/4 v3, 0x1
-
-    const/4 v4, 0x0
-
-    if-eq v1, v2, :cond_2
-
-    move v1, v3
-
-    goto :goto_2
-
-    :cond_2
-    move v1, v4
-
-    :goto_2
-    and-int/2addr p2, v3
-
-    move-object v2, p1
-
-    check-cast v2, Ld0/G;
-
-    invoke-virtual {v2, p2, v1}, Ld0/G;->P(IZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_8
-
-    invoke-virtual {v2, v0}, Ld0/G;->g(Ljava/lang/Object;)Z
-
-    move-result p2
-
-    invoke-virtual {v2}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v1
-
-    if-nez p2, :cond_3
-
-    sget-object p2, Ld0/j;->a:Ld0/c;
-
-    if-ne v1, p2, :cond_4
-
-    :cond_3
-    new-instance v1, LZ3/b;
-
-    const/4 p2, 0x5
-
-    invoke-direct {v1, v0, p2}, LZ3/b;-><init>(Ljava/lang/String;I)V
-
-    invoke-virtual {v2, v1}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_4
-    check-cast v1, LE3/c;
-
-    sget-object p2, Lt0/n;->a:Lt0/n;
-
-    invoke-static {p2, v4, v1}, La1/p;->a(Lt0/q;ZLE3/c;)Lt0/q;
-
-    move-result-object p2
-
-    iget-object p0, p0, La0/z;->k:LE3/f;
-
-    check-cast p0, Ln0/f;
-
-    sget-object v0, Lt0/b;->i:Lt0/i;
-
-    invoke-static {v0, v4}, LB/o;->d(Lt0/d;Z)LQ0/P;
-
-    move-result-object v0
-
-    invoke-static {p1}, Ld0/q;->q(Ld0/k;)I
-
-    move-result v1
-
-    invoke-virtual {v2}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v5
-
-    invoke-static {p1, p2}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object p2
-
-    sget-object v6, LS0/f;->b:LS0/e;
-
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v6, LS0/e;->b:LS0/z;
-
-    invoke-virtual {v2}, Ld0/G;->a0()V
-
-    iget-boolean v7, v2, Ld0/G;->S:Z
-
-    if-eqz v7, :cond_5
-
-    invoke-virtual {v2, v6}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_3
-
-    :cond_5
-    invoke-virtual {v2}, Ld0/G;->k0()V
-
-    :goto_3
-    sget-object v6, LS0/e;->e:LS0/d;
-
-    invoke-static {v6, p1, v0}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v0, LS0/e;->d:LS0/d;
-
-    invoke-static {v0, p1, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v0, LS0/e;->f:LS0/d;
-
-    iget-boolean v5, v2, Ld0/G;->S:Z
-
-    if-nez v5, :cond_6
-
-    invoke-virtual {v2}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v5
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    invoke-static {v5, v6}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v5
-
-    if-nez v5, :cond_7
-
-    :cond_6
-    invoke-static {v1, v2, v1, v0}, LB/a;->w(ILd0/G;ILS0/d;)V
-
-    :cond_7
-    sget-object v0, LS0/e;->c:LS0/d;
-
-    invoke-static {v0, p1, p2}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    invoke-virtual {p0, p1, p2}, Ln0/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-virtual {v2, v3}, Ld0/G;->q(Z)V
-
-    goto :goto_4
-
-    :cond_8
-    invoke-virtual {v2}, Ld0/G;->S()V
-
-    :goto_4
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_1
-    check-cast p1, Ld0/k;
-
-    check-cast p2, Ljava/lang/Number;
-
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
-
-    move-result p2
-
-    and-int/lit8 v0, p2, 0x3
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
-
-    const/4 v3, 0x0
-
-    if-eq v0, v1, :cond_9
-
-    move v0, v2
-
-    goto :goto_5
-
-    :cond_9
-    move v0, v3
-
-    :goto_5
-    and-int/2addr p2, v2
-
-    move-object v1, p1
-
-    check-cast v1, Ld0/G;
-
-    invoke-virtual {v1, p2, v0}, Ld0/G;->P(IZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_e
-
-    iget-object p2, p0, La0/z;->j:Ljava/lang/Object;
-
-    check-cast p2, Ld0/b0;
-
-    invoke-virtual {v1}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v0
-
-    sget-object v4, Ld0/j;->a:Ld0/c;
-
-    if-ne v0, v4, :cond_a
-
-    new-instance v0, LJ/m0;
-
-    const/4 v4, 0x4
-
-    invoke-direct {v0, p2, v4}, LJ/m0;-><init>(Ld0/b0;I)V
-
-    invoke-virtual {v1, v0}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_a
-    check-cast v0, LE3/c;
-
-    sget-object p2, Lt0/n;->a:Lt0/n;
-
-    invoke-static {p2, v0}, LQ0/x;->m(Lt0/q;LE3/c;)Lt0/q;
-
-    move-result-object p2
-
-    iget-object p0, p0, La0/z;->k:LE3/f;
-
-    check-cast p0, Ln0/f;
-
-    sget-object v0, Lt0/b;->i:Lt0/i;
-
-    invoke-static {v0, v3}, LB/o;->d(Lt0/d;Z)LQ0/P;
-
-    move-result-object v0
-
-    invoke-static {p1}, Ld0/q;->q(Ld0/k;)I
-
-    move-result v4
-
-    invoke-virtual {v1}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v5
-
-    invoke-static {p1, p2}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object p2
-
-    sget-object v6, LS0/f;->b:LS0/e;
-
-    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v6, LS0/e;->b:LS0/z;
-
-    invoke-virtual {v1}, Ld0/G;->a0()V
-
-    iget-boolean v7, v1, Ld0/G;->S:Z
-
-    if-eqz v7, :cond_b
-
-    invoke-virtual {v1, v6}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_6
-
-    :cond_b
-    invoke-virtual {v1}, Ld0/G;->k0()V
-
-    :goto_6
-    sget-object v6, LS0/e;->e:LS0/d;
-
-    invoke-static {v6, p1, v0}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v0, LS0/e;->d:LS0/d;
-
-    invoke-static {v0, p1, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v0, LS0/e;->f:LS0/d;
-
-    iget-boolean v5, v1, Ld0/G;->S:Z
-
-    if-nez v5, :cond_c
-
-    invoke-virtual {v1}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v5
-
-    invoke-static {v4}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v6
-
-    invoke-static {v5, v6}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v5
-
-    if-nez v5, :cond_d
-
-    :cond_c
-    invoke-static {v4, v1, v4, v0}, LB/a;->w(ILd0/G;ILS0/d;)V
-
-    :cond_d
-    sget-object v0, LS0/e;->c:LS0/d;
-
-    invoke-static {v0, p1, p2}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    invoke-virtual {p0, p1, p2}, Ln0/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    invoke-virtual {v1, v2}, Ld0/G;->q(Z)V
-
-    goto :goto_7
-
-    :cond_e
-    invoke-virtual {v1}, Ld0/G;->S()V
-
-    :goto_7
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_2
-    check-cast p1, Ld0/k;
-
-    check-cast p2, Ljava/lang/Number;
-
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
-
-    move-result p2
-
-    and-int/lit8 v0, p2, 0x3
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x1
-
-    if-eq v0, v1, :cond_f
-
-    move v0, v3
-
-    goto :goto_8
-
-    :cond_f
-    move v0, v2
-
-    :goto_8
-    and-int/2addr p2, v3
-
-    move-object v1, p1
-
-    check-cast v1, Ld0/G;
-
-    invoke-virtual {v1, p2, v0}, Ld0/G;->P(IZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_10
-
-    iget-object p2, p0, La0/z;->j:Ljava/lang/Object;
-
-    check-cast p2, La0/u2;
-
-    iget-object p2, p2, La0/u2;->j:Ld1/O;
-
-    iget-object p0, p0, La0/z;->k:LE3/f;
-
-    check-cast p0, Ln0/f;
-
-    invoke-static {p2, p0, p1, v2}, La0/i2;->a(Ld1/O;Ln0/f;Ld0/k;I)V
-
-    goto :goto_9
-
-    :cond_10
-    invoke-virtual {v1}, Ld0/G;->S()V
-
-    :goto_9
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_3
-    check-cast p1, Ld0/k;
-
-    check-cast p2, Ljava/lang/Number;
-
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
-
-    move-result p2
-
-    and-int/lit8 v0, p2, 0x3
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
-
-    if-eq v0, v1, :cond_11
-
-    move v0, v2
-
-    goto :goto_a
-
-    :cond_11
-    const/4 v0, 0x0
-
-    :goto_a
-    and-int/2addr p2, v2
-
-    move-object v1, p1
-
-    check-cast v1, Ld0/G;
-
-    invoke-virtual {v1, p2, v0}, Ld0/G;->P(IZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_15
-
-    sget p2, La0/s;->c:F
-
-    sget v0, La0/s;->d:F
-
-    sget-object v3, Lt0/n;->a:Lt0/n;
-
-    invoke-static {v3, p2, v0}, LB/v0;->a(Lt0/q;FF)Lt0/q;
-
-    move-result-object p2
-
-    iget-object v0, p0, La0/z;->j:Ljava/lang/Object;
-
-    check-cast v0, LB/j0;
-
-    invoke-static {p2, v0}, LB/d;->n(Lt0/q;LB/j0;)Lt0/q;
-
-    move-result-object p2
-
-    sget-object v0, LB/j;->d:LB/f;
-
-    sget-object v3, Lt0/b;->s:Lt0/h;
-
-    const/16 v4, 0x36
-
-    invoke-static {v0, v3, p1, v4}, LB/p0;->a(LB/g;Lt0/h;Ld0/k;I)LB/r0;
-
-    move-result-object v0
-
-    invoke-static {p1}, Ld0/q;->q(Ld0/k;)I
+    invoke-static/range {v21 .. v22}, Lo1/p;->c(J)F
 
     move-result v3
 
-    invoke-virtual {v1}, Ld0/G;->m()Ld0/o0;
+    neg-float v3, v3
 
-    move-result-object v4
+    invoke-static {v3, v1, v2}, LD3/a;->m(FJ)J
 
-    invoke-static {p1, p2}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
+    move-result-wide v1
 
-    move-result-object p2
+    sput-wide v1, La0/z;->s:J
 
-    sget-object v5, LS0/f;->b:LS0/e;
+    sput-object v6, La0/z;->t:Lg1/l;
 
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sput-object v17, La0/z;->u:Lg1/n;
 
-    sget-object v5, LS0/e;->b:LS0/z;
+    const-wide/high16 v1, 0x404a000000000000L    # 52.0
 
-    invoke-virtual {v1}, Ld0/G;->a0()V
+    invoke-static {v1, v2}, LD3/a;->h(D)J
 
-    iget-boolean v6, v1, Ld0/G;->S:Z
+    move-result-wide v21
 
-    if-eqz v6, :cond_12
+    sput-wide v21, La0/z;->v:J
 
-    invoke-virtual {v1, v5}, Ld0/G;->l(LE3/a;)V
+    const/16 v3, 0x2d
 
-    goto :goto_b
+    invoke-static {v3}, LD3/a;->i(I)J
 
-    :cond_12
-    invoke-virtual {v1}, Ld0/G;->k0()V
+    move-result-wide v21
 
-    :goto_b
-    sget-object v5, LS0/e;->e:LS0/d;
+    sput-wide v21, La0/z;->w:J
 
-    invoke-static {v5, p1, v0}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    const-wide/16 v21, 0x0
 
-    sget-object v0, LS0/e;->d:LS0/d;
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
 
-    invoke-static {v0, p1, v4}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    move-result-wide v27
 
-    sget-object v0, LS0/e;->f:LS0/d;
+    sput-wide v27, La0/z;->x:J
 
-    iget-boolean v4, v1, Ld0/G;->S:Z
+    sput-object v6, La0/z;->y:Lg1/l;
 
-    if-nez v4, :cond_13
+    sput-object v17, La0/z;->z:Lg1/n;
 
-    invoke-virtual {v1}, Ld0/G;->M()Ljava/lang/Object;
+    const-wide/high16 v27, 0x4046000000000000L    # 44.0
 
-    move-result-object v4
+    invoke-static/range {v27 .. v28}, LD3/a;->h(D)J
 
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-wide v29
 
-    move-result-object v5
+    sput-wide v29, La0/z;->A:J
 
-    invoke-static {v4, v5}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    const/16 v24, 0x24
 
-    move-result v4
+    invoke-static/range {v24 .. v24}, LD3/a;->i(I)J
 
-    if-nez v4, :cond_14
+    move-result-wide v29
 
-    :cond_13
-    invoke-static {v3, v1, v3, v0}, LB/a;->w(ILd0/G;ILS0/d;)V
+    sput-wide v29, La0/z;->B:J
 
-    :cond_14
-    sget-object v0, LS0/e;->c:LS0/d;
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
 
-    invoke-static {v0, p1, p2}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    move-result-wide v29
 
-    const/4 p2, 0x6
+    sput-wide v29, La0/z;->C:J
 
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    sput-object v6, La0/z;->D:Lg1/l;
 
-    move-result-object p2
+    sput-object v17, La0/z;->E:Lg1/n;
 
-    iget-object p0, p0, La0/z;->k:LE3/f;
+    const-wide/high16 v29, 0x4044000000000000L    # 40.0
 
-    sget-object v0, LB/t0;->a:LB/t0;
+    invoke-static/range {v29 .. v30}, LD3/a;->h(D)J
 
-    invoke-interface {p0, v0, p1, p2}, LE3/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-wide v31
 
-    invoke-virtual {v1, v2}, Ld0/G;->q(Z)V
+    sput-wide v31, La0/z;->F:J
 
-    goto :goto_c
+    const/16 v31, 0x20
 
-    :cond_15
-    invoke-virtual {v1}, Ld0/G;->S()V
+    invoke-static/range {v31 .. v31}, LD3/a;->i(I)J
 
-    :goto_c
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    move-result-wide v32
 
-    return-object p0
+    sput-wide v32, La0/z;->G:J
 
-    nop
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    move-result-wide v32
+
+    sput-wide v32, La0/z;->H:J
+
+    sput-object v6, La0/z;->I:Lg1/l;
+
+    sput-object v17, La0/z;->J:Lg1/n;
+
+    const-wide/high16 v32, 0x4042000000000000L    # 36.0
+
+    invoke-static/range {v32 .. v33}, LD3/a;->h(D)J
+
+    move-result-wide v34
+
+    sput-wide v34, La0/z;->K:J
+
+    const/16 v34, 0x1c
+
+    invoke-static/range {v34 .. v34}, LD3/a;->i(I)J
+
+    move-result-wide v35
+
+    sput-wide v35, La0/z;->L:J
+
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
+
+    move-result-wide v35
+
+    sput-wide v35, La0/z;->M:J
+
+    sput-object v6, La0/z;->N:Lg1/l;
+
+    sput-object v17, La0/z;->O:Lg1/n;
+
+    const-wide/high16 v35, 0x4040000000000000L    # 32.0
+
+    invoke-static/range {v35 .. v36}, LD3/a;->h(D)J
+
+    move-result-wide v37
+
+    sput-wide v37, La0/z;->P:J
+
+    const/16 v37, 0x18
+
+    invoke-static/range {v37 .. v37}, LD3/a;->i(I)J
+
+    move-result-wide v38
+
+    sput-wide v38, La0/z;->Q:J
+
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
+
+    move-result-wide v38
+
+    sput-wide v38, La0/z;->R:J
+
+    sput-object v6, La0/z;->S:Lg1/l;
+
+    sput-object v0, La0/z;->T:Lg1/n;
+
+    invoke-static {v7, v8}, LD3/a;->h(D)J
+
+    move-result-wide v38
+
+    sput-wide v38, La0/z;->U:J
+
+    invoke-static {v9}, LD3/a;->i(I)J
+
+    move-result-wide v38
+
+    sput-wide v38, La0/z;->V:J
+
+    const-wide v38, 0x3fb999999999999aL    # 0.1
+
+    invoke-static/range {v38 .. v39}, LD3/a;->h(D)J
+
+    move-result-wide v40
+
+    sput-wide v40, La0/z;->W:J
+
+    sget-object v40, La0/A;->d:Lg1/l;
+
+    sput-object v40, La0/z;->X:Lg1/l;
+
+    sput-object v0, La0/z;->Y:Lg1/n;
+
+    invoke-static {v12, v13}, LD3/a;->h(D)J
+
+    move-result-wide v41
+
+    sput-wide v41, La0/z;->Z:J
+
+    invoke-static {v14}, LD3/a;->i(I)J
+
+    move-result-wide v41
+
+    sput-wide v41, La0/z;->a0:J
+
+    invoke-static {v4, v5}, LD3/a;->h(D)J
+
+    move-result-wide v41
+
+    sput-wide v41, La0/z;->b0:J
+
+    sput-object v40, La0/z;->c0:Lg1/l;
+
+    sput-object v0, La0/z;->d0:Lg1/n;
+
+    invoke-static {v12, v13}, LD3/a;->h(D)J
+
+    move-result-wide v41
+
+    sput-wide v41, La0/z;->e0:J
+
+    const/16 v41, 0xb
+
+    invoke-static/range {v41 .. v41}, LD3/a;->i(I)J
+
+    move-result-wide v42
+
+    sput-wide v42, La0/z;->f0:J
+
+    invoke-static {v4, v5}, LD3/a;->h(D)J
+
+    move-result-wide v42
+
+    sput-wide v42, La0/z;->g0:J
+
+    sput-object v40, La0/z;->h0:Lg1/l;
+
+    sput-object v17, La0/z;->i0:Lg1/n;
+
+    const-wide/high16 v42, 0x403c000000000000L    # 28.0
+
+    invoke-static/range {v42 .. v43}, LD3/a;->h(D)J
+
+    move-result-wide v44
+
+    sput-wide v44, La0/z;->j0:J
+
+    const/16 v44, 0x16
+
+    invoke-static/range {v44 .. v44}, LD3/a;->i(I)J
+
+    move-result-wide v45
+
+    sput-wide v45, La0/z;->k0:J
+
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->l0:J
+
+    sput-object v6, La0/z;->m0:Lg1/l;
+
+    sput-object v0, La0/z;->n0:Lg1/n;
+
+    invoke-static/range {v25 .. v26}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->o0:J
+
+    invoke-static/range {v23 .. v23}, LD3/a;->i(I)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->p0:J
+
+    invoke-static {v10, v11}, LD3/a;->h(D)J
+
+    move-result-wide v10
+
+    sput-wide v10, La0/z;->q0:J
+
+    sput-object v40, La0/z;->r0:Lg1/l;
+
+    sput-object v0, La0/z;->s0:Lg1/n;
+
+    invoke-static {v7, v8}, LD3/a;->h(D)J
+
+    move-result-wide v10
+
+    sput-wide v10, La0/z;->t0:J
+
+    invoke-static {v9}, LD3/a;->i(I)J
+
+    move-result-wide v10
+
+    sput-wide v10, La0/z;->u0:J
+
+    invoke-static/range {v38 .. v39}, LD3/a;->h(D)J
+
+    move-result-wide v10
+
+    sput-wide v10, La0/z;->v0:J
+
+    sput-object v40, La0/z;->w0:Lg1/l;
+
+    sput-object v0, La0/z;->x0:Lg1/n;
+
+    invoke-static/range {v25 .. v26}, LD3/a;->h(D)J
+
+    move-result-wide v10
+
+    sput-wide v10, La0/z;->y0:J
+
+    invoke-static/range {v23 .. v23}, LD3/a;->i(I)J
+
+    move-result-wide v10
+
+    sput-wide v10, La0/z;->z0:J
+
+    const-wide v10, 0x3fc3333333333333L    # 0.15
+
+    invoke-static {v10, v11}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->A0:J
+
+    sput-object v40, La0/z;->B0:Lg1/l;
+
+    sput-object v0, La0/z;->C0:Lg1/n;
+
+    invoke-static {v7, v8}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->D0:J
+
+    invoke-static {v9}, LD3/a;->i(I)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->E0:J
+
+    const-wide/high16 v21, 0x3fd0000000000000L    # 0.25
+
+    invoke-static/range {v21 .. v22}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->F0:J
+
+    sput-object v40, La0/z;->G0:Lg1/l;
+
+    sput-object v0, La0/z;->H0:Lg1/n;
+
+    invoke-static {v12, v13}, LD3/a;->h(D)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->I0:J
+
+    invoke-static {v14}, LD3/a;->i(I)J
+
+    move-result-wide v21
+
+    sput-wide v21, La0/z;->J0:J
+
+    invoke-static/range {v15 .. v16}, LD3/a;->h(D)J
+
+    move-result-wide v15
+
+    sput-wide v15, La0/z;->K0:J
+
+    sput-object v40, La0/z;->L0:Lg1/l;
+
+    sput-object v17, La0/z;->M0:Lg1/n;
+
+    invoke-static/range {v18 .. v19}, LD3/a;->h(D)J
+
+    move-result-wide v15
+
+    sput-wide v15, La0/z;->N0:J
+
+    invoke-static/range {v20 .. v20}, LD3/a;->i(I)J
+
+    move-result-wide v15
+
+    sput-wide v15, La0/z;->O0:J
+
+    const/4 v6, 0x0
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v15
+
+    sput-wide v15, La0/z;->P0:J
+
+    sput-object v40, La0/z;->Q0:Lg1/l;
+
+    sput-object v17, La0/z;->R0:Lg1/n;
+
+    invoke-static {v1, v2}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->S0:J
+
+    invoke-static {v3}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->T0:J
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->U0:J
+
+    sput-object v40, La0/z;->V0:Lg1/l;
+
+    sput-object v17, La0/z;->W0:Lg1/n;
+
+    invoke-static/range {v27 .. v28}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->X0:J
+
+    invoke-static/range {v24 .. v24}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->Y0:J
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->Z0:J
+
+    sput-object v40, La0/z;->a1:Lg1/l;
+
+    sput-object v17, La0/z;->b1:Lg1/n;
+
+    invoke-static/range {v29 .. v30}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->c1:J
+
+    invoke-static/range {v31 .. v31}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->d1:J
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->e1:J
+
+    sput-object v40, La0/z;->f1:Lg1/l;
+
+    sput-object v17, La0/z;->g1:Lg1/n;
+
+    invoke-static/range {v32 .. v33}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->h1:J
+
+    invoke-static/range {v34 .. v34}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->i1:J
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->j1:J
+
+    sput-object v40, La0/z;->k1:Lg1/l;
+
+    sput-object v17, La0/z;->l1:Lg1/n;
+
+    invoke-static/range {v35 .. v36}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->m1:J
+
+    invoke-static/range {v37 .. v37}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->n1:J
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->o1:J
+
+    sput-object v40, La0/z;->p1:Lg1/l;
+
+    sput-object v0, La0/z;->q1:Lg1/n;
+
+    invoke-static {v7, v8}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->r1:J
+
+    invoke-static {v9}, LD3/a;->i(I)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->s1:J
+
+    invoke-static/range {v38 .. v39}, LD3/a;->h(D)J
+
+    move-result-wide v1
+
+    sput-wide v1, La0/z;->t1:J
+
+    sget-object v1, La0/A;->c:Lg1/l;
+
+    sput-object v1, La0/z;->u1:Lg1/l;
+
+    sput-object v0, La0/z;->v1:Lg1/n;
+
+    invoke-static {v12, v13}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->w1:J
+
+    invoke-static {v14}, LD3/a;->i(I)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->x1:J
+
+    invoke-static {v4, v5}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->y1:J
+
+    sput-object v1, La0/z;->z1:Lg1/l;
+
+    sput-object v0, La0/z;->A1:Lg1/n;
+
+    invoke-static {v12, v13}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->B1:J
+
+    invoke-static/range {v41 .. v41}, LD3/a;->i(I)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->C1:J
+
+    invoke-static {v4, v5}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->D1:J
+
+    sput-object v1, La0/z;->E1:Lg1/l;
+
+    sput-object v17, La0/z;->F1:Lg1/n;
+
+    invoke-static/range {v42 .. v43}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->G1:J
+
+    invoke-static/range {v44 .. v44}, LD3/a;->i(I)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->H1:J
+
+    invoke-static {v6}, LD3/a;->i(I)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->I1:J
+
+    sput-object v40, La0/z;->J1:Lg1/l;
+
+    sput-object v0, La0/z;->K1:Lg1/n;
+
+    invoke-static/range {v25 .. v26}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->L1:J
+
+    invoke-static/range {v23 .. v23}, LD3/a;->i(I)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->M1:J
+
+    invoke-static {v10, v11}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->N1:J
+
+    sput-object v1, La0/z;->O1:Lg1/l;
+
+    sput-object v0, La0/z;->P1:Lg1/n;
+
+    invoke-static {v7, v8}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->Q1:J
+
+    invoke-static {v9}, LD3/a;->i(I)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->R1:J
+
+    invoke-static/range {v38 .. v39}, LD3/a;->h(D)J
+
+    move-result-wide v2
+
+    sput-wide v2, La0/z;->S1:J
+
+    sput-object v1, La0/z;->T1:Lg1/l;
+
+    return-void
 .end method

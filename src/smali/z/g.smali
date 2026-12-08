@@ -1,22 +1,63 @@
 .class public final Lz/g;
-.super Ljava/lang/Object;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements Lz/h;
+
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.gestures.snapping.SnapFlingBehavior"
+    f = "SnapFlingBehavior.kt"
+    l = {
+        0x64
+    }
+    m = "performFling"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final a:Lz/f;
+.field public synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:Lz/i;
+
+.field public f:I
 
 
 # direct methods
-.method public constructor <init>(Lz/f;)V
+.method public constructor <init>(Lz/i;Lw3/c;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lz/g;->e:Lz/i;
 
-    iput-object p1, p0, Lz/g;->a:Lz/f;
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    iput-object p1, p0, Lz/g;->d:Ljava/lang/Object;
+
+    iget p1, p0, Lz/g;->f:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lz/g;->f:I
+
+    const/4 p1, 0x0
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, Lz/g;->e:Lz/i;
+
+    invoke-virtual {v1, p1, v0, p1, p0}, Lz/i;->b(Ly/n0;FLE3/l;Lw3/c;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -1,151 +1,114 @@
 .class public final LG2/b;
-.super LG3/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic d:I
-
-.field public final synthetic e:Ljava/lang/Object;
-
-
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
+.method public static final a(Ljava/util/ArrayList;)Ljava/util/List;
+    .locals 2
 
-    iput p1, p0, LG2/b;->d:I
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
-    iput-object p2, p0, LG2/b;->e:Ljava/lang/Object;
+    move-result v0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    if-eqz v0, :cond_1
 
-    return-void
-.end method
+    const/4 v1, 0x1
 
-.method private final i0(I)V
-    .locals 0
+    if-eq v0, v1, :cond_0
 
-    return-void
-.end method
+    new-instance v0, Ljava/util/ArrayList;
 
+    invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-# virtual methods
-.method public final P(I)V
-    .locals 0
-
-    iget p1, p0, LG2/b;->d:I
-
-    packed-switch p1, :pswitch_data_0
-
-    iget-object p0, p0, LG2/b;->e:Ljava/lang/Object;
-
-    check-cast p0, LK2/i;
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, LK2/i;->d:Z
-
-    iget-object p0, p0, LK2/i;->e:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
 
     move-result-object p0
 
-    check-cast p0, LK2/h;
-
-    if-eqz p0, :cond_0
-
-    check-cast p0, LG2/f;
-
-    invoke-virtual {p0}, LG2/f;->t()V
-
-    invoke-virtual {p0}, LP2/g;->invalidateSelf()V
+    return-object p0
 
     :cond_0
-    :pswitch_0
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final Q(Landroid/graphics/Typeface;Z)V
-    .locals 0
-
-    iget p1, p0, LG2/b;->d:I
-
-    packed-switch p1, :pswitch_data_0
-
-    if-eqz p2, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    iget-object p0, p0, LG2/b;->e:Ljava/lang/Object;
-
-    check-cast p0, LK2/i;
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, LK2/i;->d:Z
-
-    iget-object p0, p0, LK2/i;->e:Ljava/lang/ref/WeakReference;
-
-    invoke-virtual {p0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-static {p0}, Lq3/u;->x(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LK2/h;
+    invoke-static {p0}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
 
-    if-eqz p0, :cond_1
+    move-result-object p0
 
-    check-cast p0, LG2/f;
-
-    invoke-virtual {p0}, LG2/f;->t()V
-
-    invoke-virtual {p0}, LP2/g;->invalidateSelf()V
+    return-object p0
 
     :cond_1
-    :goto_0
-    return-void
+    sget-object p0, Lq3/w;->d:Lq3/w;
 
-    :pswitch_0
-    iget-object p0, p0, LG2/b;->e:Ljava/lang/Object;
+    return-object p0
+.end method
 
-    check-cast p0, Lcom/google/android/material/chip/Chip;
+.method public static final b(Ljava/util/Map;)Ljava/util/Map;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<K:",
+            "Ljava/lang/Object;",
+            "V:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Ljava/util/Map<",
+            "TK;+TV;>;)",
+            "Ljava/util/Map<",
+            "TK;TV;>;"
+        }
+    .end annotation
 
-    iget-object p1, p0, Lcom/google/android/material/chip/Chip;->m:LG2/f;
+    invoke-interface {p0}, Ljava/util/Map;->size()I
 
-    iget-boolean p2, p1, LG2/f;->I0:Z
+    move-result v0
 
-    if-eqz p2, :cond_2
+    if-eqz v0, :cond_1
 
-    iget-object p1, p1, LG2/f;->K:Ljava/lang/CharSequence;
+    const/4 v1, 0x1
 
-    goto :goto_1
+    if-eq v0, v1, :cond_0
 
-    :cond_2
-    invoke-virtual {p0}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
-    move-result-object p1
+    invoke-direct {v0, p0}, Ljava/util/LinkedHashMap;-><init>(Ljava/util/Map;)V
 
-    :goto_1
-    invoke-virtual {p0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
 
-    invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
+    move-result-object p0
 
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
+    return-object p0
 
-    return-void
+    :cond_0
+    invoke-interface {p0}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
-    nop
+    move-result-object p0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    check-cast p0, Ljava/lang/Iterable;
+
+    invoke-static {p0}, Lq3/u;->w(Ljava/lang/Iterable;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Ljava/util/Map$Entry;
+
+    invoke-interface {p0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-interface {p0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    invoke-static {v0, p0}, Ljava/util/Collections;->singletonMap(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    sget-object p0, Lq3/x;->d:Lq3/x;
+
+    return-object p0
 .end method

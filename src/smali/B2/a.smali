@@ -1,121 +1,60 @@
 .class public final LB2/a;
-.super Landroid/animation/AnimatorListenerAdapter;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LB2/m;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final d:Landroidx/lifecycle/l;
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final e:LP3/m0;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
+.method public constructor <init>(Landroidx/lifecycle/l;LP3/m0;)V
     .locals 0
 
-    iput p1, p0, LB2/a;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, LB2/a;->b:Ljava/lang/Object;
+    iput-object p1, p0, LB2/a;->d:Landroidx/lifecycle/l;
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-object p2, p0, LB2/a;->e:LP3/m0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 1
+.method public final h(Landroidx/lifecycle/p;)V
+    .locals 0
 
-    iget v0, p0, LB2/a;->a:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationCancel(Landroid/animation/Animator;)V
-
-    return-void
-
-    :pswitch_0
-    iget-object p0, p0, LB2/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Landroidx/appcompat/widget/ActionBarOverlayLayout;
+    iget-object p0, p0, LB2/a;->e:LP3/m0;
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->B:Landroid/view/ViewPropertyAnimator;
-
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->q:Z
+    invoke-interface {p0, p1}, LP3/m0;->c(Ljava/util/concurrent/CancellationException;)V
 
     return-void
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
+.method public final p()V
     .locals 1
 
-    iget v0, p0, LB2/a;->a:I
+    iget-object v0, p0, LB2/a;->d:Landroidx/lifecycle/l;
 
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, LB2/a;->b:Ljava/lang/Object;
-
-    check-cast v0, Ls2/m;
-
-    invoke-virtual {v0}, Ls2/m;->m()V
-
-    invoke-virtual {p1, p0}, Landroid/animation/Animator;->removeListener(Landroid/animation/Animator$AnimatorListener;)V
+    invoke-virtual {v0, p0}, Landroidx/lifecycle/l;->d(Landroidx/lifecycle/o;)V
 
     return-void
+.end method
 
-    :pswitch_0
-    iget-object p0, p0, LB2/a;->b:Ljava/lang/Object;
+.method public final start()V
+    .locals 1
 
-    check-cast p0, Landroidx/appcompat/widget/ActionBarOverlayLayout;
+    iget-object v0, p0, LB2/a;->d:Landroidx/lifecycle/l;
 
-    const/4 p1, 0x0
-
-    iput-object p1, p0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->B:Landroid/view/ViewPropertyAnimator;
-
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ActionBarOverlayLayout;->q:Z
+    invoke-virtual {v0, p0}, Landroidx/lifecycle/l;->a(Landroidx/lifecycle/o;)V
 
     return-void
-
-    :pswitch_1
-    iget-object p0, p0, LB2/a;->b:Ljava/lang/Object;
-
-    check-cast p0, LS2/k;
-
-    invoke-virtual {p0}, LS2/p;->p()V
-
-    iget-object p0, p0, LS2/k;->r:Landroid/animation/ValueAnimator;
-
-    invoke-virtual {p0}, Landroid/animation/ValueAnimator;->start()V
-
-    return-void
-
-    :pswitch_2
-    iget-object p0, p0, LB2/a;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;
-
-    const/4 p1, 0x0
-
-    iput-object p1, p0, Lcom/google/android/material/behavior/HideBottomViewOnScrollBehavior;->h:Landroid/view/ViewPropertyAnimator;
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

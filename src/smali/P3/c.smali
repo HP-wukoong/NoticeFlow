@@ -1,42 +1,78 @@
-.class public final synthetic LP3/c;
+.class public final LP3/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LO3/L;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LP3/c$a;,
+        LP3/c$b;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final synthetic b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
 
 # instance fields
-.field public final synthetic i:LP3/d;
+.field public final a:[LP3/J;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "[",
+            "LP3/J<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic j:LO3/v0;
+.field private volatile synthetic notCompletedCount$volatile:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LP3/d;LO3/v0;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v0, LP3/c;
 
-    iput-object p1, p0, LP3/c;->i:LP3/d;
+    const-string v1, "notCompletedCount$volatile"
 
-    iput-object p2, p0, LP3/c;->j:LO3/v0;
+    invoke-static {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    move-result-object v0
+
+    sput-object v0, LP3/c;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
     return-void
 .end method
 
+.method public constructor <init>([LP3/J;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([",
+            "LP3/J<",
+            "+TT;>;)V"
+        }
+    .end annotation
 
-# virtual methods
-.method public final dispose()V
-    .locals 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iget-object v0, p0, LP3/c;->j:LO3/v0;
+    iput-object p1, p0, LP3/c;->a:[LP3/J;
 
-    iget-object p0, p0, LP3/c;->i:LP3/d;
+    array-length p1, p1
 
-    iget-object p0, p0, LP3/d;->k:Landroid/os/Handler;
-
-    invoke-virtual {p0, v0}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+    iput p1, p0, LP3/c;->notCompletedCount$volatile:I
 
     return-void
 .end method

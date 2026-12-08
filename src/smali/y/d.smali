@@ -1,51 +1,35 @@
 .class public final Ly/d;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public synthetic i:Ljava/lang/Object;
+# static fields
+.field public static final a:Lb0/B;
 
-.field public final synthetic j:Ly/f;
-
-.field public k:I
+.field public static final b:Ly/d$a;
 
 
 # direct methods
-.method public constructor <init>(Ly/f;Lx3/c;)V
-    .locals 0
-
-    iput-object p1, p0, Ly/d;->j:Ly/f;
-
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method static constructor <clinit>()V
     .locals 2
 
-    iput-object p1, p0, Ly/d;->i:Ljava/lang/Object;
+    new-instance v0, Lj3/e;
 
-    iget p1, p0, Ly/d;->k:I
+    const/4 v1, 0x1
 
-    const/high16 v0, -0x80000000
+    invoke-direct {v0, v1}, Lj3/e;-><init>(I)V
 
-    or-int/2addr p1, v0
+    new-instance v1, Lb0/B;
 
-    iput p1, p0, Ly/d;->k:I
+    invoke-direct {v1, v0}, Lb0/B;-><init>(LE3/l;)V
 
-    const/4 p1, 0x0
+    sput-object v1, Ly/d;->a:Lb0/B;
 
-    const/4 v0, 0x0
+    new-instance v0, Ly/d$a;
 
-    iget-object v1, p0, Ly/d;->j:Ly/f;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-virtual {v1, p1, v0, p1, p0}, Ly/f;->d(Lx/s0;FLE3/c;Lx3/c;)Ljava/lang/Object;
+    sput-object v0, Ly/d;->b:Ly/d$a;
 
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

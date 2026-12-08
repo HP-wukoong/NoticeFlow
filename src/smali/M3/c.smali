@@ -2,192 +2,226 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/Iterator;
-.implements LF3/a;
 
+# static fields
+.field public static final a:[I
 
-# instance fields
-.field public final i:Ljava/lang/CharSequence;
-
-.field public j:I
-
-.field public k:I
-
-.field public l:I
-
-.field public m:I
+.field public static final b:[J
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/CharSequence;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 10
 
-    const-string v0, "string"
+    const/16 v0, 0x100
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    new-array v1, v0, [I
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
-    iput-object p1, p0, LM3/c;->i:Ljava/lang/CharSequence;
+    move v3, v2
 
-    return-void
-.end method
+    :goto_0
+    const-string v4, "0123456789abcdef"
 
+    if-ge v3, v0, :cond_0
 
-# virtual methods
-.method public final hasNext()Z
-    .locals 9
+    shr-int/lit8 v5, v3, 0x4
 
-    iget v0, p0, LM3/c;->j:I
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-eqz v0, :cond_1
-
-    if-ne v0, v2, :cond_0
-
-    return v2
-
-    :cond_0
-    return v1
-
-    :cond_1
-    iget v0, p0, LM3/c;->m:I
-
-    const/4 v3, 0x2
-
-    if-gez v0, :cond_2
-
-    iput v3, p0, LM3/c;->j:I
-
-    return v1
-
-    :cond_2
-    iget-object v0, p0, LM3/c;->i:Ljava/lang/CharSequence;
-
-    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
-
-    move-result v1
-
-    iget v4, p0, LM3/c;->k:I
-
-    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+    invoke-virtual {v4, v5}, Ljava/lang/String;->charAt(I)C
 
     move-result v5
 
-    :goto_0
-    if-ge v4, v5, :cond_5
+    shl-int/lit8 v5, v5, 0x8
 
-    invoke-interface {v0, v4}, Ljava/lang/CharSequence;->charAt(I)C
+    and-int/lit8 v6, v3, 0xf
 
-    move-result v6
+    invoke-virtual {v4, v6}, Ljava/lang/String;->charAt(I)C
 
-    const/16 v7, 0xd
+    move-result v4
 
-    const/16 v8, 0xa
+    or-int/2addr v4, v5
 
-    if-eq v6, v8, :cond_3
+    aput v4, v1, v3
 
-    if-eq v6, v7, :cond_3
-
-    add-int/lit8 v4, v4, 0x1
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_0
 
-    :cond_3
-    if-ne v6, v7, :cond_4
+    :cond_0
+    sput-object v1, LM3/c;->a:[I
 
-    add-int/lit8 v1, v4, 0x1
+    new-array v1, v0, [I
 
-    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
-
-    move-result v5
-
-    if-ge v1, v5, :cond_4
-
-    invoke-interface {v0, v1}, Ljava/lang/CharSequence;->charAt(I)C
-
-    move-result v0
-
-    if-ne v0, v8, :cond_4
-
-    goto :goto_1
-
-    :cond_4
     move v3, v2
 
     :goto_1
-    move v1, v4
+    const-string v5, "0123456789ABCDEF"
+
+    if-ge v3, v0, :cond_1
+
+    shr-int/lit8 v6, v3, 0x4
+
+    invoke-virtual {v5, v6}, Ljava/lang/String;->charAt(I)C
+
+    move-result v6
+
+    shl-int/lit8 v6, v6, 0x8
+
+    and-int/lit8 v7, v3, 0xf
+
+    invoke-virtual {v5, v7}, Ljava/lang/String;->charAt(I)C
+
+    move-result v5
+
+    or-int/2addr v5, v6
+
+    aput v5, v1, v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_1
+
+    :cond_1
+    new-array v1, v0, [I
+
+    move v3, v2
+
+    :goto_2
+    if-ge v3, v0, :cond_2
+
+    const/4 v6, -0x1
+
+    aput v6, v1, v3
+
+    add-int/lit8 v3, v3, 0x1
 
     goto :goto_2
 
+    :cond_2
+    move v3, v2
+
+    move v6, v3
+
+    :goto_3
+    invoke-interface {v4}, Ljava/lang/CharSequence;->length()I
+
+    move-result v7
+
+    if-ge v3, v7, :cond_3
+
+    invoke-interface {v4, v3}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v7
+
+    add-int/lit8 v8, v6, 0x1
+
+    aput v6, v1, v7
+
+    add-int/lit8 v3, v3, 0x1
+
+    move v6, v8
+
+    goto :goto_3
+
+    :cond_3
+    move v3, v2
+
+    move v6, v3
+
+    :goto_4
+    invoke-interface {v5}, Ljava/lang/CharSequence;->length()I
+
+    move-result v7
+
+    if-ge v3, v7, :cond_4
+
+    invoke-interface {v5, v3}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v7
+
+    add-int/lit8 v8, v6, 0x1
+
+    aput v6, v1, v7
+
+    add-int/lit8 v3, v3, 0x1
+
+    move v6, v8
+
+    goto :goto_4
+
+    :cond_4
+    new-array v1, v0, [J
+
+    move v3, v2
+
+    :goto_5
+    if-ge v3, v0, :cond_5
+
+    const-wide/16 v6, -0x1
+
+    aput-wide v6, v1, v3
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_5
+
     :cond_5
-    const/4 v3, -0x1
+    move v0, v2
 
-    :goto_2
-    iput v2, p0, LM3/c;->j:I
+    move v3, v0
 
-    iput v3, p0, LM3/c;->m:I
+    :goto_6
+    invoke-interface {v4}, Ljava/lang/CharSequence;->length()I
 
-    iput v1, p0, LM3/c;->l:I
+    move-result v6
 
-    return v2
-.end method
+    if-ge v0, v6, :cond_6
 
-.method public final next()Ljava/lang/Object;
-    .locals 3
+    invoke-interface {v4, v0}, Ljava/lang/CharSequence;->charAt(I)C
 
-    invoke-virtual {p0}, LM3/c;->hasNext()Z
+    move-result v6
 
-    move-result v0
+    add-int/lit8 v7, v3, 0x1
 
-    if-eqz v0, :cond_0
+    int-to-long v8, v3
 
-    const/4 v0, 0x0
+    aput-wide v8, v1, v6
 
-    iput v0, p0, LM3/c;->j:I
+    add-int/lit8 v0, v0, 0x1
 
-    iget v0, p0, LM3/c;->l:I
+    move v3, v7
 
-    iget v1, p0, LM3/c;->k:I
+    goto :goto_6
 
-    iget v2, p0, LM3/c;->m:I
+    :cond_6
+    move v0, v2
 
-    add-int/2addr v2, v0
+    :goto_7
+    invoke-interface {v5}, Ljava/lang/CharSequence;->length()I
 
-    iput v2, p0, LM3/c;->k:I
+    move-result v3
 
-    iget-object p0, p0, LM3/c;->i:Ljava/lang/CharSequence;
+    if-ge v2, v3, :cond_7
 
-    invoke-interface {p0, v1, v0}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+    invoke-interface {v5, v2}, Ljava/lang/CharSequence;->charAt(I)C
 
-    move-result-object p0
+    move-result v3
 
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    add-int/lit8 v4, v0, 0x1
 
-    move-result-object p0
+    int-to-long v6, v0
 
-    return-object p0
+    aput-wide v6, v1, v3
 
-    :cond_0
-    new-instance p0, Ljava/util/NoSuchElementException;
+    add-int/lit8 v2, v2, 0x1
 
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
+    move v0, v4
 
-    throw p0
-.end method
+    goto :goto_7
 
-.method public final remove()V
-    .locals 1
+    :cond_7
+    sput-object v1, LM3/c;->b:[J
 
-    new-instance p0, Ljava/lang/UnsupportedOperationException;
-
-    const-string v0, "Operation is not supported for read-only collection"
-
-    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw p0
+    return-void
 .end method

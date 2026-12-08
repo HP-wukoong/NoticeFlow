@@ -2,56 +2,83 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final c:LE/h;
+# interfaces
+.implements LF/u$a;
 
 
 # instance fields
-.field public a:Ljava/lang/Object;
+.field public final a:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public b:I
+.field public final b:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final c:Lm0/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(LE3/l;LE3/l;Lm0/h;)V
+    .locals 0
 
-    new-instance v0, LE/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LE/i;->a:LE3/l;
 
-    sput-object v0, LE/i;->c:LE/h;
+    iput-object p2, p0, LE/i;->b:LE3/l;
+
+    iput-object p3, p0, LE/i;->c:Lm0/h;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final a()LE3/l;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LE3/l<",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object p0, p0, LE/i;->b:LE3/l;
 
-    const-string v1, "CachedItem(key="
+    return-object p0
+.end method
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+.method public final getKey()LE3/l;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LE3/l<",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
 
-    iget-object v1, p0, LE/i;->a:Ljava/lang/Object;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", mainAxisSize="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget p0, p0, LE/i;->b:I
-
-    const/16 v1, 0x29
-
-    invoke-static {v0, p0, v1}, LB/a;->q(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
-
-    move-result-object p0
+    iget-object p0, p0, LE/i;->a:LE3/l;
 
     return-object p0
 .end method

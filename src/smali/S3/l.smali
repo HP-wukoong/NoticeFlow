@@ -1,49 +1,150 @@
 .class public final LS3/l;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LS3/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LS3/f;"
+    }
+.end annotation
 
 
 # instance fields
-.field public synthetic i:Ljava/lang/Object;
+.field public final synthetic d:Lkotlin/jvm/internal/x;
 
-.field public final synthetic j:LS3/m;
-
-.field public k:I
+.field public final synthetic e:LS3/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LS3/f<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(LS3/m;Lv3/c;)V
+.method public constructor <init>(Lkotlin/jvm/internal/x;LS3/f;)V
     .locals 0
 
-    iput-object p1, p0, LS3/l;->j:LS3/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, LS3/l;->d:Lkotlin/jvm/internal/x;
+
+    iput-object p2, p0, LS3/l;->e:LS3/f;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final e(Ljava/lang/Object;Lu3/e;)Ljava/lang/Object;
+    .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
 
-    iput-object p1, p0, LS3/l;->i:Ljava/lang/Object;
+    instance-of v0, p2, LS3/l$a;
 
-    iget p1, p0, LS3/l;->k:I
+    if-eqz v0, :cond_0
 
-    const/high16 v0, -0x80000000
+    move-object v0, p2
 
-    or-int/2addr p1, v0
+    check-cast v0, LS3/l$a;
 
-    iput p1, p0, LS3/l;->k:I
+    iget v1, v0, LS3/l$a;->f:I
 
-    iget-object p1, p0, LS3/l;->j:LS3/m;
+    const/high16 v2, -0x80000000
 
-    const/4 v0, 0x0
+    and-int v3, v1, v2
 
-    invoke-virtual {p1, v0, p0}, LS3/m;->d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
+    if-eqz v3, :cond_0
+
+    sub-int/2addr v1, v2
+
+    iput v1, v0, LS3/l$a;->f:I
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, LS3/l$a;
+
+    invoke-direct {v0, p0, p2}, LS3/l$a;-><init>(LS3/l;Lu3/e;)V
+
+    :goto_0
+    iget-object p2, v0, LS3/l$a;->d:Ljava/lang/Object;
+
+    sget-object v1, Lv3/a;->d:Lv3/a;
+
+    iget v2, v0, LS3/l$a;->f:I
+
+    const/4 v3, 0x1
+
+    if-eqz v2, :cond_2
+
+    if-ne v2, v3, :cond_1
+
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_1
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_2
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    iget-object p2, p0, LS3/l;->d:Lkotlin/jvm/internal/x;
+
+    iget v2, p2, Lkotlin/jvm/internal/x;->d:I
+
+    if-lt v2, v3, :cond_4
+
+    iput v3, v0, LS3/l$a;->f:I
+
+    iget-object p0, p0, LS3/l;->e:LS3/f;
+
+    invoke-interface {p0, p1, v0}, LS3/f;->e(Ljava/lang/Object;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
+
+    if-ne p0, v1, :cond_3
+
+    return-object v1
+
+    :cond_3
+    :goto_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    :cond_4
+    add-int/2addr v2, v3
+
+    iput v2, p2, Lkotlin/jvm/internal/x;->d:I
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

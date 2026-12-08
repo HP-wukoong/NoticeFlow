@@ -1,53 +1,40 @@
-.class public final LP1/a;
-.super Landroid/text/style/ClickableSpan;
+.class public final synthetic LP1/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final i:I
-
-.field public final j:LP1/f;
-
-.field public final k:I
+.field public final synthetic a:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(ILP1/f;I)V
+.method public synthetic constructor <init>(Ljava/lang/String;)V
     .locals 0
 
-    invoke-direct {p0}, Landroid/text/style/ClickableSpan;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LP1/a;->i:I
-
-    iput-object p2, p0, LP1/a;->j:LP1/f;
-
-    iput p3, p0, LP1/a;->k:I
+    iput-object p1, p0, LP1/a;->a:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 1
 
-    new-instance p1, Landroid/os/Bundle;
+    new-instance v0, Ljava/lang/Thread;
 
-    invoke-direct {p1}, Landroid/os/Bundle;-><init>()V
+    iget-object p0, p0, LP1/a;->a:Ljava/lang/String;
 
-    const-string v0, "ACCESSIBILITY_CLICKABLE_SPAN_ID"
+    invoke-direct {v0, p1, p0}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
 
-    iget v1, p0, LP1/a;->i:I
+    const/16 p0, 0xa
 
-    invoke-virtual {p1, v0, v1}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+    invoke-virtual {v0, p0}, Ljava/lang/Thread;->setPriority(I)V
 
-    iget v0, p0, LP1/a;->k:I
-
-    iget-object p0, p0, LP1/a;->j:LP1/f;
-
-    iget-object p0, p0, LP1/f;->a:Landroid/view/accessibility/AccessibilityNodeInfo;
-
-    invoke-virtual {p0, v0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->performAction(ILandroid/os/Bundle;)Z
-
-    return-void
+    return-object v0
 .end method

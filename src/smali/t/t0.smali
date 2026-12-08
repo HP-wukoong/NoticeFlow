@@ -2,15 +2,18 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lt/q0;
-
 
 # virtual methods
-.method public a()Z
-    .locals 0
+.method public abstract a()Z
+.end method
 
-    const/4 p0, 0x0
-
-    return p0
+.method public abstract b(JJ)Lu/C;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(JJ)",
+            "Lu/C<",
+            "Lo1/m;",
+            ">;"
+        }
+    .end annotation
 .end method

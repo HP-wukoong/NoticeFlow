@@ -1,119 +1,139 @@
 .class public final LE1/a;
-.super Landroid/os/Binder;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LD1/c;
+.implements Landroid/text/Spannable;
 
 
-# instance fields
-.field public final synthetic d:Landroidx/core/content/UnusedAppRestrictionsBackportService;
-
-
-# direct methods
-.method public constructor <init>(Landroidx/core/content/UnusedAppRestrictionsBackportService;)V
-    .locals 0
-
-    iput-object p1, p0, LE1/a;->d:Landroidx/core/content/UnusedAppRestrictionsBackportService;
-
-    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
-
-    sget-object p1, LD1/c;->b:Ljava/lang/String;
-
-    invoke-virtual {p0, p0, p1}, Landroid/os/Binder;->attachInterface(Landroid/os/IInterface;Ljava/lang/String;)V
-
-    return-void
-.end method
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LE1/a$a;
+    }
+.end annotation
 
 
 # virtual methods
-.method public final asBinder()Landroid/os/IBinder;
+.method public final charAt(I)C
     .locals 0
 
-    return-object p0
+    const/4 p0, 0x0
+
+    throw p0
 .end method
 
-.method public final onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
-    .locals 3
+.method public final getSpanEnd(Ljava/lang/Object;)I
+    .locals 0
 
-    sget-object v0, LD1/c;->b:Ljava/lang/String;
+    const/4 p0, 0x0
 
-    const/4 v1, 0x1
+    throw p0
+.end method
 
-    if-lt p1, v1, :cond_0
+.method public final getSpanFlags(Ljava/lang/Object;)I
+    .locals 0
 
-    const v2, 0xffffff
+    const/4 p0, 0x0
 
-    if-gt p1, v2, :cond_0
+    throw p0
+.end method
 
-    invoke-virtual {p2, v0}, Landroid/os/Parcel;->enforceInterface(Ljava/lang/String;)V
+.method public final getSpanStart(Ljava/lang/Object;)I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(II",
+            "Ljava/lang/Class<",
+            "TT;>;)[TT;"
+        }
+    .end annotation
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final length()I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final nextSpanTransition(IILjava/lang/Class;)I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public final removeSpan(Ljava/lang/Object;)V
+    .locals 0
+
+    instance-of p0, p1, Landroid/text/style/MetricAffectingSpan;
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    throw p0
 
     :cond_0
-    const v2, 0x5f4e5446
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p1, v2, :cond_1
+    const-string p1, "MetricAffectingSpan can not be removed from PrecomputedText."
 
-    invoke-virtual {p3, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return v1
+    throw p0
+.end method
 
-    :cond_1
-    if-eq p1, v1, :cond_2
+.method public final setSpan(Ljava/lang/Object;III)V
+    .locals 0
 
-    invoke-super {p0, p1, p2, p3, p4}, Landroid/os/Binder;->onTransact(ILandroid/os/Parcel;Landroid/os/Parcel;I)Z
+    instance-of p0, p1, Landroid/text/style/MetricAffectingSpan;
 
-    move-result p0
+    if-nez p0, :cond_0
 
-    return p0
+    const/4 p0, 0x0
 
-    :cond_2
-    invoke-virtual {p2}, Landroid/os/Parcel;->readStrongBinder()Landroid/os/IBinder;
+    throw p0
 
-    move-result-object p1
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-nez p1, :cond_3
+    const-string p1, "MetricAffectingSpan can not be set to PrecomputedText."
 
-    const/4 p1, 0x0
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    goto :goto_0
+    throw p0
+.end method
 
-    :cond_3
-    sget-object p2, LD1/b;->a:Ljava/lang/String;
+.method public final subSequence(II)Ljava/lang/CharSequence;
+    .locals 0
 
-    invoke-interface {p1, p2}, Landroid/os/IBinder;->queryLocalInterface(Ljava/lang/String;)Landroid/os/IInterface;
+    const/4 p0, 0x0
 
-    move-result-object p2
+    throw p0
+.end method
 
-    if-eqz p2, :cond_4
+.method public final toString()Ljava/lang/String;
+    .locals 0
 
-    instance-of p3, p2, LD1/b;
+    const/4 p0, 0x0
 
-    if-eqz p3, :cond_4
-
-    move-object p1, p2
-
-    check-cast p1, LD1/b;
-
-    goto :goto_0
-
-    :cond_4
-    new-instance p2, LD1/a;
-
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p2, LD1/a;->d:Landroid/os/IBinder;
-
-    move-object p1, p2
-
-    :goto_0
-    if-nez p1, :cond_5
-
-    return v1
-
-    :cond_5
-    iget-object p0, p0, LE1/a;->d:Landroidx/core/content/UnusedAppRestrictionsBackportService;
-
-    invoke-virtual {p0}, Landroidx/core/content/UnusedAppRestrictionsBackportService;->a()V
-
-    return v1
+    throw p0
 .end method

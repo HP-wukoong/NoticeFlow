@@ -7,16 +7,26 @@
 
 
 # instance fields
-.field public i:J
+.field public d:F
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
 .method public final toString()Ljava/lang/String;
-    .locals 2
+    .locals 0
 
-    iget-wide v0, p0, Lkotlin/jvm/internal/w;->i:J
+    iget p0, p0, Lkotlin/jvm/internal/w;->d:F
 
-    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(J)Ljava/lang/String;
+    invoke-static {p0}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
     move-result-object p0
 

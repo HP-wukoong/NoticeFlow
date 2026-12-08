@@ -1,21 +1,28 @@
-.class public abstract LQ0/a;
-.super Ljava/lang/Object;
+.class public final LQ0/a;
+.super LH1/g;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Lkotlin/jvm/internal/k;
+# virtual methods
+.method public final d0(LQ0/c;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LQ0/c<",
+            "*>;)Z"
+        }
+    .end annotation
 
+    const/4 p0, 0x0
 
-# direct methods
-.method public constructor <init>(LE3/e;)V
+    throw p0
+.end method
+
+.method public final j0()Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 p0, 0x0
 
-    check-cast p1, Lkotlin/jvm/internal/k;
-
-    iput-object p1, p0, LQ0/a;->a:Lkotlin/jvm/internal/k;
-
-    return-void
+    throw p0
 .end method

@@ -1,79 +1,87 @@
-.class public abstract Landroidx/lifecycle/C;
+.class public final synthetic Landroidx/lifecycle/C;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/a;
+
+
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Ljava/lang/Object;
+
 
 # direct methods
-.method public static a(Landroid/app/Activity;Landroidx/lifecycle/n;)V
-    .locals 1
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
-    const-string v0, "event"
+    iput p1, p0, Landroidx/lifecycle/C;->d:I
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p2, p0, Landroidx/lifecycle/C;->e:Ljava/lang/Object;
 
-    instance-of v0, p0, Landroidx/lifecycle/u;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    if-eqz v0, :cond_0
-
-    check-cast p0, Landroidx/lifecycle/u;
-
-    invoke-interface {p0}, Landroidx/lifecycle/u;->getLifecycle()Landroidx/lifecycle/p;
-
-    move-result-object p0
-
-    instance-of v0, p0, Landroidx/lifecycle/w;
-
-    if-eqz v0, :cond_0
-
-    check-cast p0, Landroidx/lifecycle/w;
-
-    invoke-virtual {p0, p1}, Landroidx/lifecycle/w;->e(Landroidx/lifecycle/n;)V
-
-    :cond_0
     return-void
 .end method
 
-.method public static b(Landroid/app/Activity;)V
-    .locals 3
 
-    sget-object v0, Landroidx/lifecycle/E$a;->Companion:Landroidx/lifecycle/D;
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget v0, p0, Landroidx/lifecycle/C;->d:I
 
-    new-instance v0, Landroidx/lifecycle/E$a;
+    iget-object p0, p0, Landroidx/lifecycle/C;->e:Ljava/lang/Object;
 
-    invoke-direct {v0}, Landroidx/lifecycle/E$a;-><init>()V
+    packed-switch v0, :pswitch_data_0
 
-    invoke-virtual {p0, v0}, Landroid/app/Activity;->registerActivityLifecycleCallbacks(Landroid/app/Application$ActivityLifecycleCallbacks;)V
+    check-cast p0, Ly4/g;
 
-    invoke-virtual {p0}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
+    iget v0, p0, Ly4/g;->d:F
+
+    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
+
+    move-result v0
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    cmpg-float v0, v0, v1
+
+    if-gtz v0, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0}, Ly4/g;->g(F)V
+
+    iput v0, p0, Ly4/g;->g:F
+
+    :cond_0
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p0, Lb0/C0;
+
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->x1(Lb0/C0;)Lp3/C;
 
     move-result-object p0
 
-    const-string v0, "androidx.lifecycle.LifecycleDispatcher.report_fragment_tag"
+    return-object p0
 
-    invoke-virtual {p0, v0}, Landroid/app/FragmentManager;->findFragmentByTag(Ljava/lang/String;)Landroid/app/Fragment;
+    :pswitch_1
+    check-cast p0, Landroidx/lifecycle/L;
 
-    move-result-object v1
+    invoke-static {p0}, Landroidx/lifecycle/B;->b(Landroidx/lifecycle/L;)Landroidx/lifecycle/E;
 
-    if-nez v1, :cond_0
+    move-result-object p0
 
-    invoke-virtual {p0}, Landroid/app/FragmentManager;->beginTransaction()Landroid/app/FragmentTransaction;
+    return-object p0
 
-    move-result-object v1
-
-    new-instance v2, Landroidx/lifecycle/E;
-
-    invoke-direct {v2}, Landroidx/lifecycle/E;-><init>()V
-
-    invoke-virtual {v1, v2, v0}, Landroid/app/FragmentTransaction;->add(Landroid/app/Fragment;Ljava/lang/String;)Landroid/app/FragmentTransaction;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/app/FragmentTransaction;->commit()I
-
-    invoke-virtual {p0}, Landroid/app/FragmentManager;->executePendingTransactions()Z
-
-    :cond_0
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

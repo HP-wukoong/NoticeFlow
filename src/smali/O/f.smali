@@ -1,46 +1,25 @@
 .class public final LO/f;
-.super Ljava/lang/Object;
+.super LO/b;
 .source "SourceFile"
 
-# interfaces
-.implements LM/g;
 
-
-# instance fields
-.field public final a:LQ3/e;
+# static fields
+.field public static final b:LO/f;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method static constructor <clinit>()V
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LO/f;
 
-    const/4 v0, 0x0
+    new-instance v1, Ljava/lang/Object;
 
-    const/4 v1, 0x7
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, LO/b;-><init>(Ljava/lang/Object;)V
 
-    invoke-static {v2, v1, v0}, La/a;->a(IILQ3/a;)LQ3/e;
-
-    move-result-object v0
-
-    iput-object v0, p0, LO/f;->a:LQ3/e;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final close()V
-    .locals 1
-
-    iget-object p0, p0, LO/f;->a:LQ3/e;
-
-    sget-object v0, Lq3/m;->a:Lq3/m;
-
-    invoke-interface {p0, v0}, LQ3/u;->o(Ljava/lang/Object;)Ljava/lang/Object;
+    sput-object v0, LO/f;->b:LO/f;
 
     return-void
 .end method

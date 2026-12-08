@@ -1,35 +1,18 @@
-.class public final Lr0/h;
-.super Lr0/r;
+.class public final synthetic Lr0/h;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# instance fields
-.field public final c:Lr0/b;
-
-
-# direct methods
-.method public constructor <init>(Lr0/b;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lr0/h;->c:Lr0/b;
-
-    return-void
-.end method
+# interfaces
+.implements LE3/a;
 
 
 # virtual methods
-.method public final e()V
+.method public final invoke()Ljava/lang/Object;
     .locals 0
 
-    iget-object p0, p0, Lr0/h;->c:Lr0/b;
+    sget-object p0, Lr0/i;->a:Lb0/N1;
 
-    invoke-virtual {p0}, Lr0/b;->c()V
+    const/4 p0, 0x0
 
-    new-instance p0, Lr0/g;
-
-    invoke-direct {p0}, Ljava/lang/Exception;-><init>()V
-
-    throw p0
+    return-object p0
 .end method

@@ -1,87 +1,86 @@
-.class public final enum Lx/m;
-.super Ljava/lang/Enum;
+.class public final synthetic Lx/m;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/p;
 
-# static fields
-.field public static final enum i:Lx/m;
 
-.field public static final enum j:Lx/m;
+# instance fields
+.field public final synthetic d:Ljava/lang/String;
 
-.field public static final enum k:Lx/m;
+.field public final synthetic e:Z
 
-.field public static final synthetic l:[Lx/m;
+.field public final synthetic f:Lx/d;
+
+.field public final synthetic g:Ls0/h;
+
+.field public final synthetic h:LE3/q;
+
+.field public final synthetic i:LE3/a;
+
+.field public final synthetic j:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(Ljava/lang/String;ZLx/d;Ls0/h;LE3/q;LE3/a;I)V
+    .locals 0
 
-    new-instance v0, Lx/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const-string v1, "Yes"
+    iput-object p1, p0, Lx/m;->d:Ljava/lang/String;
 
-    const/4 v2, 0x0
+    iput-boolean p2, p0, Lx/m;->e:Z
 
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p3, p0, Lx/m;->f:Lx/d;
 
-    sput-object v0, Lx/m;->i:Lx/m;
+    iput-object p4, p0, Lx/m;->g:Ls0/h;
 
-    new-instance v1, Lx/m;
+    iput-object p5, p0, Lx/m;->h:LE3/q;
 
-    const-string v2, "No"
+    iput-object p6, p0, Lx/m;->i:LE3/a;
 
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v1, Lx/m;->j:Lx/m;
-
-    new-instance v2, Lx/m;
-
-    const-string v3, "NotInitialized"
-
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    sput-object v2, Lx/m;->k:Lx/m;
-
-    filled-new-array {v0, v1, v2}, [Lx/m;
-
-    move-result-object v0
-
-    sput-object v0, Lx/m;->l:[Lx/m;
-
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    iput p7, p0, Lx/m;->j:I
 
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lx/m;
-    .locals 1
 
-    const-class v0, Lx/m;
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
 
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    move-object v6, p1
 
-    move-result-object p0
+    check-cast v6, Lb0/n;
 
-    check-cast p0, Lx/m;
+    check-cast p2, Ljava/lang/Integer;
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    iget p1, p0, Lx/m;->j:I
+
+    or-int/lit8 p1, p1, 0x1
+
+    invoke-static {p1}, LU3/i;->b(I)I
+
+    move-result v7
+
+    iget-object v0, p0, Lx/m;->d:Ljava/lang/String;
+
+    iget-boolean v1, p0, Lx/m;->e:Z
+
+    iget-object v2, p0, Lx/m;->f:Lx/d;
+
+    iget-object v3, p0, Lx/m;->g:Ls0/h;
+
+    iget-object v4, p0, Lx/m;->h:LE3/q;
+
+    iget-object v5, p0, Lx/m;->i:LE3/a;
+
+    invoke-static/range {v0 .. v7}, Lx/n;->c(Ljava/lang/String;ZLx/d;Ls0/h;LE3/q;LE3/a;Lb0/n;I)V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
-.end method
-
-.method public static values()[Lx/m;
-    .locals 1
-
-    sget-object v0, Lx/m;->l:[Lx/m;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lx/m;
-
-    return-object v0
 .end method

@@ -1,13 +1,8 @@
-.class public final Lw3/d;
-.super Lx3/g;
+.class public interface abstract Lw3/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    return-object p1
+.method public abstract getCallerFrame()Lw3/d;
 .end method

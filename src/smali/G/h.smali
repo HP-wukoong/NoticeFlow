@@ -1,128 +1,140 @@
-.class public final LG/h;
-.super Lx3/i;
+.class public final synthetic LG/h;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/p;
 
 
 # instance fields
-.field public synthetic i:Ljava/lang/Object;
+.field public final synthetic d:Ls0/h;
 
-.field public final synthetic j:LG/i;
+.field public final synthetic e:LG/m0;
 
-.field public final synthetic k:LS0/j0;
+.field public final synthetic f:LC/w0;
 
-.field public final synthetic l:LM0/d;
+.field public final synthetic g:Ly/e1;
 
-.field public final synthetic m:LD/n;
+.field public final synthetic h:Z
+
+.field public final synthetic i:Lw/E0;
+
+.field public final synthetic j:F
+
+.field public final synthetic k:LG/q;
+
+.field public final synthetic l:LK0/a;
+
+.field public final synthetic m:Ls0/b$c;
+
+.field public final synthetic n:Lz/o;
+
+.field public final synthetic o:Lm0/h;
+
+.field public final synthetic p:I
+
+.field public final synthetic q:I
 
 
 # direct methods
-.method public constructor <init>(LG/i;LS0/j0;LM0/d;LD/n;Lv3/c;)V
-    .locals 0
+.method public synthetic constructor <init>(Ls0/h;LG/m0;LC/w0;Ly/e1;ZLw/E0;FLG/q;LK0/a;Ls0/b$c;Lz/o;Lm0/h;II)V
+    .locals 1
 
-    iput-object p1, p0, LG/h;->j:LG/i;
+    sget-object v0, Ly/h0;->d:Ly/h0;
 
-    iput-object p2, p0, LG/h;->k:LS0/j0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p3, p0, LG/h;->l:LM0/d;
+    iput-object p1, p0, LG/h;->d:Ls0/h;
 
-    iput-object p4, p0, LG/h;->m:LD/n;
+    iput-object p2, p0, LG/h;->e:LG/m0;
 
-    const/4 p1, 0x2
+    iput-object p3, p0, LG/h;->f:LC/w0;
 
-    invoke-direct {p0, p1, p5}, Lx3/i;-><init>(ILv3/c;)V
+    iput-object p4, p0, LG/h;->g:Ly/e1;
+
+    iput-boolean p5, p0, LG/h;->h:Z
+
+    iput-object p6, p0, LG/h;->i:Lw/E0;
+
+    iput p7, p0, LG/h;->j:F
+
+    iput-object p8, p0, LG/h;->k:LG/q;
+
+    iput-object p9, p0, LG/h;->l:LK0/a;
+
+    iput-object p10, p0, LG/h;->m:Ls0/b$c;
+
+    iput-object p11, p0, LG/h;->n:Lz/o;
+
+    iput-object p12, p0, LG/h;->o:Lm0/h;
+
+    iput p13, p0, LG/h;->p:I
+
+    iput p14, p0, LG/h;->q:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-    .locals 6
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 17
 
-    new-instance v0, LG/h;
+    move-object/from16 v0, p0
 
-    iget-object v3, p0, LG/h;->l:LM0/d;
+    sget-object v1, Ly/h0;->d:Ly/h0;
 
-    iget-object v4, p0, LG/h;->m:LD/n;
+    move-object/from16 v14, p1
 
-    iget-object v1, p0, LG/h;->j:LG/i;
+    check-cast v14, Lb0/n;
 
-    iget-object v2, p0, LG/h;->k:LS0/j0;
+    move-object/from16 v1, p2
 
-    move-object v5, p2
+    check-cast v1, Ljava/lang/Integer;
 
-    invoke-direct/range {v0 .. v5}, LG/h;-><init>(LG/i;LS0/j0;LM0/d;LD/n;Lv3/c;)V
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-object p1, v0, LG/h;->i:Ljava/lang/Object;
+    iget v1, v0, LG/h;->p:I
+
+    or-int/lit8 v1, v1, 0x1
+
+    invoke-static {v1}, LU3/i;->b(I)I
+
+    move-result v15
+
+    iget v1, v0, LG/h;->q:I
+
+    invoke-static {v1}, LU3/i;->b(I)I
+
+    move-result v16
+
+    iget-object v2, v0, LG/h;->d:Ls0/h;
+
+    iget-object v3, v0, LG/h;->e:LG/m0;
+
+    iget-object v4, v0, LG/h;->f:LC/w0;
+
+    iget-object v5, v0, LG/h;->g:Ly/e1;
+
+    iget-boolean v6, v0, LG/h;->h:Z
+
+    iget-object v7, v0, LG/h;->i:Lw/E0;
+
+    iget v8, v0, LG/h;->j:F
+
+    iget-object v9, v0, LG/h;->k:LG/q;
+
+    iget-object v10, v0, LG/h;->l:LK0/a;
+
+    iget-object v11, v0, LG/h;->m:Ls0/b$c;
+
+    iget-object v12, v0, LG/h;->n:Lz/o;
+
+    iget-object v13, v0, LG/h;->o:Lm0/h;
+
+    invoke-static/range {v2 .. v16}, LG/m;->a(Ls0/h;LG/m0;LC/w0;Ly/e1;ZLw/E0;FLG/q;LK0/a;Ls0/b$c;Lz/o;Lm0/h;Lb0/n;II)V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
     return-object v0
-.end method
-
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    check-cast p1, LO3/y;
-
-    check-cast p2, Lv3/c;
-
-    invoke-virtual {p0, p1, p2}, LG/h;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    check-cast p0, LG/h;
-
-    sget-object p1, Lq3/m;->a:Lq3/m;
-
-    invoke-virtual {p0, p1}, LG/h;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    iget-object p1, p0, LG/h;->i:Ljava/lang/Object;
-
-    check-cast p1, LO3/y;
-
-    new-instance v0, LG/g;
-
-    iget-object v3, p0, LG/h;->l:LM0/d;
-
-    const/4 v5, 0x0
-
-    iget-object v1, p0, LG/h;->j:LG/i;
-
-    iget-object v2, p0, LG/h;->k:LS0/j0;
-
-    const/4 v4, 0x0
-
-    invoke-direct/range {v0 .. v5}, LG/g;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Lv3/c;I)V
-
-    const/4 v2, 0x3
-
-    invoke-static {p1, v4, v0, v2}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
-
-    new-instance v0, LF/f;
-
-    iget-object p0, p0, LG/h;->m:LD/n;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v0, v1, p0, v4, v3}, LF/f;-><init>(Ljava/lang/Object;Ljava/lang/Object;Lv3/c;I)V
-
-    invoke-static {p1, v4, v0, v2}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
-
-    move-result-object p0
-
-    return-object p0
 .end method

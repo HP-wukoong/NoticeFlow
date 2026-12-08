@@ -1,99 +1,94 @@
-.class public abstract LK2/c;
+.class public final synthetic LK2/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/a;
 
-# static fields
-.field public static final a:Ljava/lang/ThreadLocal;
 
-.field public static final b:Ljava/lang/ThreadLocal;
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
 
-    new-instance v0, Ljava/lang/ThreadLocal;
+    iput p1, p0, LK2/c;->d:I
 
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+    iput-object p2, p0, LK2/c;->e:Ljava/lang/Object;
 
-    sput-object v0, LK2/c;->a:Ljava/lang/ThreadLocal;
+    iput-object p3, p0, LK2/c;->f:Ljava/lang/Object;
 
-    new-instance v0, Ljava/lang/ThreadLocal;
-
-    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
-
-    sput-object v0, LK2/c;->b:Ljava/lang/ThreadLocal;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public static a(Lcom/google/android/material/textfield/TextInputLayout;Landroid/view/View;Landroid/graphics/Matrix;)V
-    .locals 2
 
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
 
-    move-result-object v0
+    iget v0, p0, LK2/c;->d:I
 
-    instance-of v1, v0, Landroid/view/View;
+    packed-switch v0, :pswitch_data_0
 
-    if-eqz v1, :cond_0
+    iget-object v0, p0, LK2/c;->e:Ljava/lang/Object;
 
-    if-eq v0, p0, :cond_0
+    check-cast v0, Landroid/content/Context;
 
-    check-cast v0, Landroid/view/View;
+    iget-object p0, p0, LK2/c;->f:Ljava/lang/Object;
 
-    invoke-static {p0, v0, p2}, LK2/c;->a(Lcom/google/android/material/textfield/TextInputLayout;Landroid/view/View;Landroid/graphics/Matrix;)V
+    check-cast p0, Ljava/lang/String;
 
-    invoke-virtual {v0}, Landroid/view/View;->getScrollX()I
-
-    move-result p0
-
-    neg-int p0, p0
-
-    int-to-float p0, p0
-
-    invoke-virtual {v0}, Landroid/view/View;->getScrollY()I
-
-    move-result v0
-
-    neg-int v0, v0
-
-    int-to-float v0, v0
-
-    invoke-virtual {p2, p0, v0}, Landroid/graphics/Matrix;->preTranslate(FF)Z
-
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p0
-
-    int-to-float p0, p0
-
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
-
-    move-result v0
-
-    int-to-float v0, v0
-
-    invoke-virtual {p2, p0, v0}, Landroid/graphics/Matrix;->preTranslate(FF)Z
-
-    invoke-virtual {p1}, Landroid/view/View;->getMatrix()Landroid/graphics/Matrix;
+    invoke-static {v0, p0}, Lcom/spark/noticeflow/ui/screens/AboutScreenKt;->d(Landroid/content/Context;Ljava/lang/String;)Lp3/C;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Landroid/graphics/Matrix;->isIdentity()Z
+    return-object p0
 
-    move-result p0
+    :pswitch_0
+    iget-object v0, p0, LK2/c;->e:Ljava/lang/Object;
 
-    if-nez p0, :cond_1
+    check-cast v0, LO/d;
 
-    invoke-virtual {p1}, Landroid/view/View;->getMatrix()Landroid/graphics/Matrix;
+    iget-object p0, p0, LK2/c;->f:Ljava/lang/Object;
+
+    check-cast p0, LO/g;
+
+    iget-object v0, v0, LO/d;->d:LE3/l;
+
+    invoke-interface {v0, p0}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    :pswitch_1
+    iget-object v0, p0, LK2/c;->e:Ljava/lang/Object;
+
+    check-cast v0, Lcom/spark/noticeflow/MainActivity;
+
+    iget-object p0, p0, LK2/c;->f:Ljava/lang/Object;
+
+    check-cast p0, Lb0/C0;
+
+    invoke-static {v0, p0}, Lcom/spark/noticeflow/MainActivity;->t(Lcom/spark/noticeflow/MainActivity;Lb0/C0;)Lp3/C;
 
     move-result-object p0
 
-    invoke-virtual {p2, p0}, Landroid/graphics/Matrix;->preConcat(Landroid/graphics/Matrix;)Z
+    return-object p0
 
-    :cond_1
-    return-void
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

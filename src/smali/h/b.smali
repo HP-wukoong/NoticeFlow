@@ -3,6 +3,17 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lh/a<",
+        "Ljava/lang/String;",
+        "Landroid/net/Uri;",
+        ">;"
+    }
+.end annotation
+
+
 # instance fields
 .field public final a:Ljava/lang/String;
 
@@ -11,7 +22,7 @@
 .method public constructor <init>(Ljava/lang/String;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lh/a;-><init>()V
 
     iput-object p1, p0, Lh/b;->a:Ljava/lang/String;
 
@@ -20,14 +31,10 @@
 
 
 # virtual methods
-.method public final a(Landroid/content/Context;Ljava/lang/Object;)Landroid/content/Intent;
+.method public final a(Landroid/content/Context;Ljava/io/Serializable;)Landroid/content/Intent;
     .locals 1
 
     check-cast p2, Ljava/lang/String;
-
-    const-string p1, "input"
-
-    invoke-static {p2, p1}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p1, Landroid/content/Intent;
 
@@ -49,19 +56,15 @@
 
     const-string p1, "putExtra(...)"
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-object p0
 .end method
 
-.method public final b(Landroid/content/Context;Ljava/lang/Object;)Lb2/d;
+.method public final b(Landroid/content/Context;Ljava/io/Serializable;)Lh/a$a;
     .locals 0
 
     check-cast p2, Ljava/lang/String;
-
-    const-string p0, "input"
-
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 

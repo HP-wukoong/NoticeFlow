@@ -16,22 +16,22 @@
 
 
 # direct methods
-.method public constructor <init>(Lh2/b;)V
+.method public constructor <init>(LY1/b;)V
     .locals 6
 
     const-string v0, "navigationEvent"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget v0, p1, Lh2/b;->c:F
+    iget v0, p1, LY1/b;->c:F
 
-    iget v1, p1, Lh2/b;->d:F
+    iget v1, p1, LY1/b;->d:F
 
-    iget v2, p1, Lh2/b;->b:F
+    iget v2, p1, LY1/b;->b:F
 
-    iget v3, p1, Lh2/b;->a:I
+    iget v3, p1, LY1/b;->a:I
 
-    iget-wide v4, p1, Lh2/b;->e:J
+    iget-wide v4, p1, LY1/b;->e:J
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

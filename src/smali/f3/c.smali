@@ -1,186 +1,198 @@
 .class public final Lf3/c;
-.super Lx3/i;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/c;
 
-
-# instance fields
-.field public final synthetic i:Lf3/h;
-
-.field public final synthetic j:F
-
-.field public final synthetic k:LO3/y;
+# static fields
+.field public static a:LE0/d;
 
 
 # direct methods
-.method public constructor <init>(Lf3/h;FLO3/y;Lv3/c;)V
-    .locals 0
+.method public static final a()LE0/d;
+    .locals 12
 
-    iput-object p1, p0, Lf3/c;->i:Lf3/h;
+    sget-object v0, Lf3/c;->a:LE0/d;
 
-    iput p2, p0, Lf3/c;->j:F
-
-    iput-object p3, p0, Lf3/c;->k:LO3/y;
-
-    const/4 p1, 0x1
-
-    invoke-direct {p0, p1, p4}, Lx3/i;-><init>(ILv3/c;)V
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final create(Lv3/c;)Lv3/c;
-    .locals 3
-
-    new-instance v0, Lf3/c;
-
-    iget v1, p0, Lf3/c;->j:F
-
-    iget-object v2, p0, Lf3/c;->k:LO3/y;
-
-    iget-object p0, p0, Lf3/c;->i:Lf3/h;
-
-    invoke-direct {v0, p0, v1, v2, p1}, Lf3/c;-><init>(Lf3/h;FLO3/y;Lv3/c;)V
+    if-eqz v0, :cond_0
 
     return-object v0
-.end method
-
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    check-cast p1, Lv3/c;
-
-    invoke-virtual {p0, p1}, Lf3/c;->create(Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    check-cast p0, Lf3/c;
-
-    sget-object p1, Lq3/m;->a:Lq3/m;
-
-    invoke-virtual {p0, p1}, Lf3/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    return-object p1
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lf3/c;->i:Lf3/h;
-
-    iget-object v0, p1, Lf3/h;->p:LA0/v;
-
-    iget-object v0, v0, LA0/v;->j:Ljava/lang/Object;
-
-    check-cast v0, LN0/b;
-
-    iget-object v1, v0, LN0/b;->a:LN0/d;
-
-    iget-object v2, v1, LN0/d;->d:[LN0/a;
-
-    const/4 v3, 0x0
-
-    invoke-static {v2, v3}, Lr3/k;->k0([Ljava/lang/Object;Ljava/lang/Object;)V
-
-    const/4 v2, 0x0
-
-    iput v2, v1, LN0/d;->e:I
-
-    iget-object v1, v0, LN0/b;->b:LN0/d;
-
-    iget-object v4, v1, LN0/d;->d:[LN0/a;
-
-    invoke-static {v4, v3}, Lr3/k;->k0([Ljava/lang/Object;Ljava/lang/Object;)V
-
-    iput v2, v1, LN0/d;->e:I
-
-    const-wide/16 v4, 0x0
-
-    iput-wide v4, v0, LN0/b;->c:J
-
-    iget-object v0, p1, Lf3/h;->a:LO3/y;
-
-    new-instance v1, LS/g;
-
-    const/4 v4, 0x1
-
-    invoke-direct {v1, p1, v3, v4}, LS/g;-><init>(Ljava/lang/Object;Lv3/c;I)V
-
-    const/4 v4, 0x3
-
-    invoke-static {v0, v3, v1, v4}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
-
-    new-instance v1, Ljava/lang/Float;
-
-    iget v5, p0, Lf3/c;->j:F
-
-    invoke-direct {v1, v5}, Ljava/lang/Float;-><init>(F)V
-
-    iget-object v5, p1, Lf3/h;->b:LJ3/a;
-
-    invoke-static {v1, v5}, La/a;->w(Ljava/lang/Float;LJ3/a;)Ljava/lang/Comparable;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Number;
-
-    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
-
-    move-result v1
-
-    new-instance v5, Lf3/a;
-
-    invoke-direct {v5, p1, v1, v3, v2}, Lf3/a;-><init>(Lf3/h;FLv3/c;I)V
-
-    iget-object p0, p0, Lf3/c;->k:LO3/y;
-
-    invoke-static {p0, v3, v5, v4}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
-
-    iget-object v1, p1, Lf3/h;->k:Lt/c;
-
-    invoke-virtual {v1}, Lt/c;->d()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Number;
-
-    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
-
-    move-result v1
-
-    const/4 v5, 0x0
-
-    cmpg-float v1, v1, v5
-
-    if-nez v1, :cond_0
-
-    goto :goto_0
 
     :cond_0
-    new-instance v1, Lf3/b;
+    new-instance v1, LE0/d$a;
 
-    invoke-direct {v1, p1, v3, v2}, Lf3/b;-><init>(Lf3/h;Lv3/c;I)V
+    const/4 v9, 0x0
 
-    invoke-static {p0, v3, v1, v4}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    const/16 v11, 0x60
 
-    :goto_0
-    new-instance p0, LF/f;
+    const-string v2, "Outlined.Brightness6"
 
-    const/16 v1, 0x16
+    const/high16 v3, 0x41c00000    # 24.0f
 
-    invoke-direct {p0, p1, v3, v1}, LF/f;-><init>(Ljava/lang/Object;Lv3/c;I)V
+    const/high16 v4, 0x41c00000    # 24.0f
 
-    invoke-static {v0, v3, p0, v4}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    const/high16 v5, 0x41c00000    # 24.0f
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    const/high16 v6, 0x41c00000    # 24.0f
 
-    return-object p0
+    const-wide/16 v7, 0x0
+
+    const/4 v10, 0x0
+
+    invoke-direct/range {v1 .. v11}, LE0/d$a;-><init>(Ljava/lang/String;FFFFJIZI)V
+
+    sget v0, LE0/m;->a:I
+
+    new-instance v0, Lz0/f0;
+
+    sget-wide v2, Lz0/x;->b:J
+
+    invoke-direct {v0, v2, v3}, Lz0/f0;-><init>(J)V
+
+    new-instance v4, LE0/e;
+
+    invoke-direct {v4}, LE0/e;-><init>()V
+
+    const/high16 v2, 0x41a00000    # 20.0f
+
+    const v3, 0x410b0a3d    # 8.69f
+
+    invoke-virtual {v4, v2, v3}, LE0/e;->h(FF)V
+
+    const/high16 v5, 0x40800000    # 4.0f
+
+    invoke-virtual {v4, v2, v5}, LE0/e;->f(FF)V
+
+    const v6, -0x3f69eb85    # -4.69f
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    const/high16 v11, 0x41400000    # 12.0f
+
+    const v7, 0x3f30a3d7    # 0.69f
+
+    invoke-virtual {v4, v11, v7}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v3, v5}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v5, v5}, LE0/e;->f(FF)V
+
+    const v8, 0x4096147b    # 4.69f
+
+    invoke-virtual {v4, v8}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v7, v11}, LE0/e;->f(FF)V
+
+    const v7, 0x4174f5c3    # 15.31f
+
+    invoke-virtual {v4, v5, v7}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v5, v2}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v8}, LE0/e;->e(F)V
+
+    const v5, 0x41ba7ae1    # 23.31f
+
+    invoke-virtual {v4, v11, v5}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v7, v2}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v2, v2}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v6}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v5, v11}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v2, v3}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    const/high16 v2, 0x41900000    # 18.0f
+
+    const v3, 0x4167ae14    # 14.48f
+
+    invoke-virtual {v4, v2, v3}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v2, v2}, LE0/e;->f(FF)V
+
+    const v5, -0x3f9eb852    # -3.52f
+
+    invoke-virtual {v4, v5}, LE0/e;->e(F)V
+
+    const v6, 0x41a3d70a    # 20.48f
+
+    invoke-virtual {v4, v11, v6}, LE0/e;->f(FF)V
+
+    const v7, 0x411851ec    # 9.52f
+
+    invoke-virtual {v4, v7, v2}, LE0/e;->f(FF)V
+
+    const/high16 v8, 0x40c00000    # 6.0f
+
+    invoke-virtual {v4, v8, v2}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v5}, LE0/e;->m(F)V
+
+    const v5, 0x406147ae    # 3.52f
+
+    invoke-virtual {v4, v5, v11}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v8, v7}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v8, v8}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v5}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v11, v5}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v3, v8}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v2, v8}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v5}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v6, v11}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4, v2, v3}, LE0/e;->f(FF)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    const/high16 v2, 0x40d00000    # 6.5f
+
+    invoke-virtual {v4, v11, v2}, LE0/e;->h(FF)V
+
+    const/high16 v3, 0x41300000    # 11.0f
+
+    invoke-virtual {v4, v3}, LE0/e;->m(F)V
+
+    const/high16 v9, 0x40b00000    # 5.5f
+
+    const/high16 v10, -0x3f500000    # -5.5f
+
+    const v5, 0x4041eb85    # 3.03f
+
+    const/4 v6, 0x0
+
+    const/high16 v7, 0x40b00000    # 5.5f
+
+    const v8, -0x3fe1eb85    # -2.47f
+
+    invoke-virtual/range {v4 .. v10}, LE0/e;->c(FFFFFF)V
+
+    const v3, 0x41707ae1    # 15.03f
+
+    invoke-virtual {v4, v3, v2, v11, v2}, LE0/e;->j(FFFF)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    iget-object v2, v4, LE0/e;->a:Ljava/util/ArrayList;
+
+    invoke-static {v1, v2, v0}, LE0/d$a;->a(LE0/d$a;Ljava/util/ArrayList;Lz0/f0;)V
+
+    invoke-virtual {v1}, LE0/d$a;->b()LE0/d;
+
+    move-result-object v0
+
+    sput-object v0, Lf3/c;->a:LE0/d;
+
+    return-object v0
 .end method

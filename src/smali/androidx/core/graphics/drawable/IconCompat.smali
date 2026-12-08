@@ -120,7 +120,27 @@
     return-void
 .end method
 
-.method public static a(Landroid/content/res/Resources;Ljava/lang/String;I)Landroidx/core/graphics/drawable/IconCompat;
+.method public static a(Landroid/content/Context;I)Landroidx/core/graphics/drawable/IconCompat;
+    .locals 1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {v0, p0, p1}, Landroidx/core/graphics/drawable/IconCompat;->b(Landroid/content/res/Resources;Ljava/lang/String;I)Landroidx/core/graphics/drawable/IconCompat;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static b(Landroid/content/res/Resources;Ljava/lang/String;I)Landroidx/core/graphics/drawable/IconCompat;
     .locals 2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -177,7 +197,7 @@
 
 
 # virtual methods
-.method public final b()I
+.method public final c()I
     .locals 3
 
     iget v0, p0, Landroidx/core/graphics/drawable/IconCompat;->a:I
@@ -225,7 +245,7 @@
     throw v0
 .end method
 
-.method public final c()Landroid/graphics/drawable/Icon;
+.method public final d()Landroid/graphics/drawable/Icon;
     .locals 3
 
     iget v0, p0, Landroidx/core/graphics/drawable/IconCompat;->a:I
@@ -585,7 +605,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0}, Landroidx/core/graphics/drawable/IconCompat;->b()I
+    invoke-virtual {p0}, Landroidx/core/graphics/drawable/IconCompat;->c()I
 
     move-result v1
 

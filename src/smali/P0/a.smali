@@ -3,43 +3,37 @@
 .source "SourceFile"
 
 
+# instance fields
+.field public final a:LE3/p;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/p<",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Integer;",
+            "Ljava/lang/Integer;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
 # direct methods
-.method public static final a(Ljava/lang/String;)V
-    .locals 1
+.method public constructor <init>()V
+    .locals 0
 
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    const/4 p0, 0x0
 
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    throw p0
 .end method
 
-.method public static final b(Ljava/lang/String;)V
-    .locals 1
+.method public constructor <init>(LE3/p;)V
+    .locals 0
 
-    new-instance v0, Ljava/lang/IllegalStateException;
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    .line 2
+    iput-object p1, p0, LP0/a;->a:LE3/p;
 
-    throw v0
-.end method
-
-.method public static final c(Ljava/lang/String;)Ljava/lang/Void;
-    .locals 1
-
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-.end method
-
-.method public static final d(Ljava/lang/String;)V
-    .locals 1
-
-    new-instance v0, Ljava/lang/IndexOutOfBoundsException;
-
-    invoke-direct {v0, p0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    return-void
 .end method

@@ -1,42 +1,15 @@
-.class public final LU/e0;
+.class public final synthetic LU/e0;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LU/o;
-
-
-# instance fields
-.field public final synthetic a:LU/d0;
-
-.field public final synthetic b:Z
-
 
 # direct methods
-.method public constructor <init>(LU/d0;Z)V
+.method public static bridge synthetic a(Landroid/view/inputmethod/SelectGesture;)Landroid/graphics/RectF;
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, Landroid/view/inputmethod/SelectGesture;->getSelectionArea()Landroid/graphics/RectF;
 
-    iput-object p1, p0, LU/e0;->a:LU/d0;
+    move-result-object p0
 
-    iput-boolean p2, p0, LU/e0;->b:Z
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()J
-    .locals 2
-
-    iget-object v0, p0, LU/e0;->a:LU/d0;
-
-    iget-boolean p0, p0, LU/e0;->b:Z
-
-    invoke-virtual {v0, p0}, LU/d0;->l(Z)J
-
-    move-result-wide v0
-
-    return-wide v0
+    return-object p0
 .end method

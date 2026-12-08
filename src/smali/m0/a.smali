@@ -1,74 +1,29 @@
 .class public final Lm0/a;
-.super Ljava/lang/Object;
+.super Ljava/util/concurrent/atomic/AtomicInteger;
 .source "SourceFile"
 
 
-# instance fields
-.field public a:I
-
-
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    const/4 v0, 0x1
-
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, Lm0/a;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    check-cast p1, Lm0/a;
-
-    iget p0, p0, Lm0/a;->a:I
-
-    iget p1, p1, Lm0/a;->a:I
-
-    if-eq p0, p1, :cond_2
-
-    return v2
-
-    :cond_2
-    return v0
-.end method
-
-.method public final hashCode()I
+.method public final byteValue()B
     .locals 0
 
-    iget p0, p0, Lm0/a;->a:I
-
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-super {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->intValue()I
 
     move-result p0
+
+    int-to-byte p0, p0
 
     return p0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final shortValue()S
+    .locals 0
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-super {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->intValue()I
 
-    const-string v1, "DeltaCounter(count="
+    move-result p0
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    int-to-short p0, p0
 
-    iget p0, p0, Lm0/a;->a:I
-
-    const/16 v1, 0x29
-
-    invoke-static {v0, p0, v1}, LB/a;->q(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
+    return p0
 .end method

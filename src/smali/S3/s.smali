@@ -1,34 +1,57 @@
 .class public final LS3/s;
-.super Ljava/lang/Object;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements LR3/f;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lw3/c;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "kotlinx.coroutines.flow.FlowKt__ReduceKt"
+    f = "Reduce.kt"
+    l = {
+        0xb3
+    }
+    m = "first"
+.end annotation
 
 
-# static fields
-.field public static final i:LS3/s;
+# instance fields
+.field public d:Lkotlin/jvm/internal/z;
 
+.field public e:LS3/q;
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.field public synthetic f:Ljava/lang/Object;
 
-    new-instance v0, LS3/s;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, LS3/s;->i:LS3/s;
-
-    return-void
-.end method
+.field public g:I
 
 
 # virtual methods
-.method public final d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
-    .locals 0
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    iput-object p1, p0, LS3/s;->f:Ljava/lang/Object;
+
+    iget p1, p0, LS3/s;->g:I
+
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, LS3/s;->g:I
+
+    const/4 p1, 0x0
+
+    invoke-static {p1, p0}, LL/n0;->e(LS3/e;Lw3/c;)Ljava/lang/Object;
+
+    move-result-object p0
 
     return-object p0
 .end method

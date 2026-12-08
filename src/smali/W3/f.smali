@@ -1,58 +1,21 @@
-.class public final synthetic LW3/f;
-.super Lkotlin/jvm/internal/k;
+.class public LW3/f;
+.super LP3/d0;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
 
-
-# static fields
-.field public static final i:LW3/f;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 6
-
-    new-instance v0, LW3/f;
-
-    const-string v4, "createSegment(JLkotlinx/coroutines/sync/SemaphoreSegment;)Lkotlinx/coroutines/sync/SemaphoreSegment;"
-
-    const/4 v5, 0x1
-
-    const/4 v1, 0x2
-
-    const-class v2, LW3/h;
-
-    const-string v3, "createSegment"
-
-    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/k;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    sput-object v0, LW3/f;->i:LW3/f;
-
-    return-void
-.end method
+# instance fields
+.field public f:LW3/a;
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final S(Lu3/g;Ljava/lang/Runnable;)V
+    .locals 0
 
-    check-cast p1, Ljava/lang/Number;
+    iget-object p0, p0, LW3/f;->f:LW3/a;
 
-    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
+    const/4 p1, 0x6
 
-    move-result-wide p0
+    invoke-static {p0, p2, p1}, LW3/a;->e(LW3/a;Ljava/lang/Runnable;I)V
 
-    check-cast p2, LW3/i;
-
-    sget v0, LW3/h;->a:I
-
-    new-instance v0, LW3/i;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p0, p1, p2, v1}, LW3/i;-><init>(JLW3/i;I)V
-
-    return-object v0
+    return-void
 .end method

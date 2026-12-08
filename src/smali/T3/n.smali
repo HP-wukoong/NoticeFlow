@@ -1,45 +1,41 @@
-.class public final LT3/n;
+.class public interface abstract LT3/n;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LS3/e;
 
-# instance fields
-.field public final a:LT3/i;
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LT3/n$a;
+    }
+.end annotation
 
-# direct methods
-.method public constructor <init>(LT3/i;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LT3/n;->a:LT3/i;
-
-    return-void
-.end method
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LS3/e<",
+        "TT;>;"
+    }
+.end annotation
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "Removed["
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object p0, p0, LT3/n;->a:LT3/i;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x5d
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
+.method public abstract a(Lu3/g;ILR3/a;)LS3/e;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/g;",
+            "I",
+            "LR3/a;",
+            ")",
+            "LS3/e<",
+            "TT;>;"
+        }
+    .end annotation
 .end method

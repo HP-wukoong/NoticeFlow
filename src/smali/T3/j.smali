@@ -1,173 +1,88 @@
-.class public LT3/j;
-.super Ljava/lang/Object;
+.class public final LT3/j;
+.super LT3/i;
 .source "SourceFile"
 
 
-# static fields
-.field public static final synthetic a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-
-# instance fields
-.field private volatile synthetic _cur$volatile:Ljava/lang/Object;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 3
-
-    const-class v0, Ljava/lang/Object;
-
-    const-string v1, "_cur$volatile"
-
-    const-class v2, LT3/j;
-
-    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    move-result-object v0
-
-    sput-object v0, LT3/j;->a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
-    .locals 3
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, LT3/l;
-
-    const/16 v1, 0x8
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, LT3/l;-><init>(IZ)V
-
-    iput-object v0, p0, LT3/j;->_cur$volatile:Ljava/lang/Object;
-
-    return-void
-.end method
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LT3/i<",
+        "TT;TT;>;"
+    }
+.end annotation
 
 
 # virtual methods
-.method public final a(Ljava/lang/Runnable;)Z
-    .locals 4
+.method public final d(Lu3/g;ILR3/a;)LT3/g;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/g;",
+            "I",
+            "LR3/a;",
+            ")",
+            "LT3/g<",
+            "TT;>;"
+        }
+    .end annotation
 
-    :goto_0
-    sget-object v0, LT3/j;->a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    new-instance v0, LT3/j;
 
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object p0, p0, LT3/i;->g:LS3/e;
 
-    move-result-object v1
+    invoke-direct {v0, p0, p1, p2, p3}, LT3/i;-><init>(LS3/e;Lu3/g;ILR3/a;)V
 
-    check-cast v1, LT3/l;
-
-    invoke-virtual {v1, p1}, LT3/l;->a(Ljava/lang/Object;)I
-
-    move-result v2
-
-    const/4 v3, 0x1
-
-    if-eqz v2, :cond_2
-
-    if-eq v2, v3, :cond_1
-
-    const/4 v0, 0x2
-
-    if-eq v2, v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_1
-    invoke-virtual {v1}, LT3/l;->c()LT3/l;
-
-    move-result-object v2
-
-    invoke-virtual {v0, p0, v1, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_2
-    return v3
+    return-object v0
 .end method
 
-.method public final b()I
-    .locals 4
+.method public final e()LS3/e;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LS3/e<",
+            "TT;>;"
+        }
+    .end annotation
 
-    sget-object v0, LT3/j;->a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    iget-object p0, p0, LT3/i;->g:LS3/e;
 
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    return-object p0
+.end method
+
+.method public final f(LS3/f;Lu3/e;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LS3/f<",
+            "-TT;>;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    iget-object p0, p0, LT3/i;->g:LS3/e;
+
+    invoke-interface {p0, p1, p2}, LS3/e;->b(LS3/f;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LT3/l;
+    sget-object p1, Lv3/a;->d:Lv3/a;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-ne p0, p1, :cond_0
 
-    sget-object v0, LT3/l;->f:Ljava/util/concurrent/atomic/AtomicLongFieldUpdater;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicLongFieldUpdater;->get(Ljava/lang/Object;)J
-
-    move-result-wide v0
-
-    const-wide/32 v2, 0x3fffffff
-
-    and-long/2addr v2, v0
-
-    long-to-int p0, v2
-
-    const-wide v2, 0xfffffffc0000000L
-
-    and-long/2addr v0, v2
-
-    const/16 v2, 0x1e
-
-    shr-long/2addr v0, v2
-
-    long-to-int v0, v0
-
-    sub-int/2addr v0, p0
-
-    const p0, 0x3fffffff    # 1.9999999f
-
-    and-int/2addr p0, v0
-
-    return p0
-.end method
-
-.method public final c()Ljava/lang/Object;
-    .locals 4
-
-    :goto_0
-    sget-object v0, LT3/j;->a:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, LT3/l;
-
-    invoke-virtual {v1}, LT3/l;->d()Ljava/lang/Object;
-
-    move-result-object v2
-
-    sget-object v3, LT3/l;->g:LT3/s;
-
-    if-eq v2, v3, :cond_0
-
-    return-object v2
+    return-object p0
 
     :cond_0
-    invoke-virtual {v1}, LT3/l;->c()LT3/l;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    move-result-object v2
-
-    invoke-virtual {v0, p0, v1, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    goto :goto_0
+    return-object p0
 .end method

@@ -3,76 +3,65 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/util/function/DoubleUnaryOperator;
+.implements LA0/o;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:LE3/c;
+.field public final synthetic b:LA0/G;
 
 
 # direct methods
-.method public synthetic constructor <init>(LE3/c;I)V
+.method public synthetic constructor <init>(LA0/G;)V
     .locals 0
 
-    iput p2, p0, LA0/A;->a:I
-
-    iput-object p1, p0, LA0/A;->b:LE3/c;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LA0/A;->b:LA0/G;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final applyAsDouble(D)D
-    .locals 1
+.method public final b(D)D
+    .locals 14
 
-    iget v0, p0, LA0/A;->a:I
+    iget-object p0, p0, LA0/A;->b:LA0/G;
 
-    iget-object p0, p0, LA0/A;->b:LE3/c;
+    iget-wide v0, p0, LA0/G;->b:D
 
-    packed-switch v0, :pswitch_data_0
+    iget-wide v2, p0, LA0/G;->c:D
 
-    invoke-static {p1, p2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    iget-wide v4, p0, LA0/G;->d:D
 
-    move-result-object p1
+    iget-wide v6, p0, LA0/G;->e:D
 
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-wide v8, p0, LA0/G;->f:D
 
-    move-result-object p0
+    iget-wide v10, p0, LA0/G;->g:D
 
-    check-cast p0, Ljava/lang/Number;
+    iget-wide v12, p0, LA0/G;->a:D
 
-    invoke-virtual {p0}, Ljava/lang/Number;->doubleValue()D
+    cmpl-double p0, p1, v6
 
-    move-result-wide p0
+    if-ltz p0, :cond_0
 
-    return-wide p0
+    mul-double/2addr v0, p1
 
-    :pswitch_0
-    invoke-static {p1, p2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    add-double/2addr v0, v2
 
-    move-result-object p1
+    invoke-static {v0, v1, v12, v13}, Ljava/lang/Math;->pow(DD)D
 
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-wide v0
 
-    move-result-object p0
+    add-double/2addr v0, v8
 
-    check-cast p0, Ljava/lang/Number;
+    return-wide v0
 
-    invoke-virtual {p0}, Ljava/lang/Number;->doubleValue()D
+    :cond_0
+    mul-double/2addr v4, p1
 
-    move-result-wide p0
+    add-double/2addr v4, v10
 
-    return-wide p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-wide v4
 .end method

@@ -1,135 +1,28 @@
-.class public final LD2/b;
+.class public interface abstract LD2/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
+.implements LD2/a;
 
 
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
-
-
-# direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
-
-    iput p1, p0, LD2/b;->a:I
-
-    iput-object p2, p0, LD2/b;->b:Ljava/lang/Object;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Landroid/view/View;",
+        ">",
+        "Ljava/lang/Object;",
+        "LD2/a;"
+    }
+.end annotation
 
 
 # virtual methods
-.method public final onAnimationUpdate(Landroid/animation/ValueAnimator;)V
-    .locals 2
-
-    iget v0, p0, LD2/b;->a:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    const/high16 v0, 0x437f0000    # 255.0f
-
-    mul-float/2addr p1, v0
-
-    float-to-int p1, p1
-
-    iget-object p0, p0, LD2/b;->b:Ljava/lang/Object;
-
-    check-cast p0, Lm2/j;
-
-    iget-object v0, p0, Lm2/j;->b:Landroid/graphics/drawable/StateListDrawable;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    iget-object v0, p0, Lm2/j;->c:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->setAlpha(I)V
-
-    iget-object p0, p0, Lm2/j;->n:Landroidx/recyclerview/widget/RecyclerView;
-
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    return-void
-
-    :pswitch_0
-    iget-object p0, p0, LD2/b;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/material/textfield/TextInputLayout;
-
-    iget-object p0, p0, Lcom/google/android/material/textfield/TextInputLayout;->D0:LK2/b;
-
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    invoke-virtual {p0, p1}, LK2/b;->k(F)V
-
-    return-void
-
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/animation/ValueAnimator;->getAnimatedValue()Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Ljava/lang/Float;
-
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    move-result p1
-
-    iget-object p0, p0, LD2/b;->b:Ljava/lang/Object;
-
-    check-cast p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    iget-object p0, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->i:LP2/g;
-
-    if-eqz p0, :cond_0
-
-    iget-object v0, p0, LP2/g;->i:LP2/f;
-
-    iget v1, v0, LP2/f;->i:F
-
-    cmpl-float v1, v1, p1
-
-    if-eqz v1, :cond_0
-
-    iput p1, v0, LP2/f;->i:F
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, LP2/g;->m:Z
-
-    invoke-virtual {p0}, LP2/g;->invalidateSelf()V
-
-    :cond_0
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public abstract a()Landroid/view/View;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
 .end method

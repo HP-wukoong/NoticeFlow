@@ -43,7 +43,7 @@
     .line 1
     const-string p0, "parcel"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Lcom/spark/noticeflow/sdk/SdkCapability;
 

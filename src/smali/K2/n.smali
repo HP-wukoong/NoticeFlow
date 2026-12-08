@@ -1,23 +1,56 @@
-.class public final LK2/n;
+.class public final synthetic LK2/n;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/r;
+
 
 # instance fields
-.field public a:I
+.field public final synthetic d:Landroid/content/SharedPreferences;
 
-.field public b:I
 
-.field public c:I
+# direct methods
+.method public synthetic constructor <init>(Landroid/content/SharedPreferences;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LK2/n;->d:Landroid/content/SharedPreferences;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public a(Landroidx/recyclerview/widget/RecyclerView;Z)V
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    const/4 p1, 0x0
+    check-cast p1, Ljava/lang/String;
 
-    iput p1, p0, LK2/n;->c:I
+    check-cast p2, Ljava/lang/Integer;
 
-    return-void
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+
+    move-result p2
+
+    check-cast p3, Ljava/lang/Float;
+
+    invoke-virtual {p3}, Ljava/lang/Float;->floatValue()F
+
+    move-result p3
+
+    check-cast p4, Ljava/lang/Float;
+
+    invoke-virtual {p4}, Ljava/lang/Float;->floatValue()F
+
+    move-result p4
+
+    iget-object p0, p0, LK2/n;->d:Landroid/content/SharedPreferences;
+
+    invoke-static {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/MainActivity;->K(Landroid/content/SharedPreferences;Ljava/lang/String;IFF)Lp3/C;
+
+    move-result-object p0
+
+    return-object p0
 .end method

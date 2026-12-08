@@ -3,171 +3,103 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lb0/H;
+.implements LE3/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LE3/a<",
+        "Lc0/b<",
+        "Ljava/lang/Object;",
+        "Le0/f;",
+        ">;>;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:Lt0/e;
+.field public final synthetic d:Lb0/a0;
 
 
 # direct methods
-.method public constructor <init>(Lt0/e;)V
+.method public constructor <init>(Lb0/a0;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lb0/Z;->a:Lt0/e;
+    iput-object p1, p0, Lb0/Z;->d:Lb0/a0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lp1/k;JILp1/m;)I
-    .locals 0
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
 
-    const/16 p1, 0x20
+    iget-object p0, p0, Lb0/Z;->d:Lb0/a0;
 
-    shr-long p1, p2, p1
+    iget-object p0, p0, Lb0/a0;->a:Ljava/util/ArrayList;
 
-    long-to-int p1, p1
-
-    if-lt p4, p1, :cond_1
-
-    sub-int/2addr p1, p4
-
-    int-to-float p0, p1
-
-    const/high16 p1, 0x40000000    # 2.0f
-
-    div-float/2addr p0, p1
-
-    sget-object p1, Lp1/m;->i:Lp1/m;
-
-    const/4 p2, 0x0
-
-    if-ne p5, p1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p1, -0x1
-
-    int-to-float p1, p1
-
-    mul-float/2addr p2, p1
-
-    :goto_0
-    const/4 p1, 0x1
-
-    int-to-float p1, p1
-
-    invoke-static {p1, p2, p0}, LB/a;->b(FFF)I
-
-    move-result p0
-
-    return p0
-
-    :cond_1
-    iget-object p0, p0, Lb0/Z;->a:Lt0/e;
-
-    invoke-virtual {p0, p4, p1, p5}, Lt0/e;->a(IILp1/m;)I
-
-    move-result p0
-
-    sub-int/2addr p1, p4
-
-    const/4 p2, 0x0
-
-    invoke-static {p0, p2, p1}, La/a;->u(III)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    const/4 v0, 0x1
-
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, Lb0/Z;
-
-    if-nez v1, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    check-cast p1, Lb0/Z;
-
-    iget-object p0, p0, Lb0/Z;->a:Lt0/e;
-
-    iget-object p1, p1, Lb0/Z;->a:Lt0/e;
-
-    invoke-virtual {p0, p1}, Lt0/e;->equals(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_2
-
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_2
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    iget-object p0, p0, Lb0/Z;->a:Lt0/e;
-
-    iget p0, p0, Lt0/e;->a:F
-
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    move-result p0
-
-    mul-int/lit8 p0, p0, 0x1f
-
-    const/4 v0, 0x0
-
-    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
     move-result v0
 
-    add-int/2addr v0, p0
+    new-instance v1, Lr/E;
 
-    return v0
-.end method
+    invoke-direct {v1, v0}, Lr/E;-><init>(I)V
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    move-result v0
 
-    const-string v1, "Horizontal(alignment="
+    const/4 v2, 0x0
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :goto_0
+    if-ge v2, v0, :cond_1
 
-    iget-object p0, p0, Lb0/Z;->a:Lt0/e;
+    invoke-virtual {p0, v2}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result-object v3
 
-    const-string p0, ", margin=0)"
+    check-cast v3, Le0/f;
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object v4, v3, Le0/f;->b:Ljava/lang/Object;
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget v5, v3, Le0/f;->a:I
 
-    move-result-object p0
+    if-eqz v4, :cond_0
+
+    new-instance v4, Lb0/j0;
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    iget-object v6, v3, Le0/f;->b:Ljava/lang/Object;
+
+    invoke-direct {v4, v5, v6}, Lb0/j0;-><init>(Ljava/lang/Integer;Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_0
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v4
+
+    :goto_1
+    invoke-static {v1, v4, v3}, Lc0/b;->a(Lr/E;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    new-instance p0, Lc0/b;
+
+    invoke-direct {p0, v1}, Lc0/b;-><init>(Lr/E;)V
 
     return-object p0
 .end method

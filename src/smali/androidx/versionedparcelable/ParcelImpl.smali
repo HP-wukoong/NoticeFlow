@@ -27,18 +27,16 @@
 
 
 # instance fields
-.field public final i:Lu2/c;
+.field public final d:Li2/c;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
-    new-instance v0, LT1/g;
+    new-instance v0, Landroidx/versionedparcelable/ParcelImpl$a;
 
-    const/4 v1, 0x6
-
-    invoke-direct {v0, v1}, LT1/g;-><init>(I)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Landroidx/versionedparcelable/ParcelImpl;->CREATOR:Landroid/os/Parcelable$Creator;
 
@@ -50,15 +48,15 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lu2/b;
+    new-instance v0, Li2/b;
 
-    invoke-direct {v0, p1}, Lu2/b;-><init>(Landroid/os/Parcel;)V
+    invoke-direct {v0, p1}, Li2/b;-><init>(Landroid/os/Parcel;)V
 
-    invoke-virtual {v0}, Lu2/a;->g()Lu2/c;
+    invoke-virtual {v0}, Li2/a;->l()Li2/c;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/versionedparcelable/ParcelImpl;->i:Lu2/c;
+    iput-object p1, p0, Landroidx/versionedparcelable/ParcelImpl;->d:Li2/c;
 
     return-void
 .end method
@@ -76,13 +74,13 @@
 .method public final writeToParcel(Landroid/os/Parcel;I)V
     .locals 0
 
-    new-instance p2, Lu2/b;
+    new-instance p2, Li2/b;
 
-    invoke-direct {p2, p1}, Lu2/b;-><init>(Landroid/os/Parcel;)V
+    invoke-direct {p2, p1}, Li2/b;-><init>(Landroid/os/Parcel;)V
 
-    iget-object p0, p0, Landroidx/versionedparcelable/ParcelImpl;->i:Lu2/c;
+    iget-object p0, p0, Landroidx/versionedparcelable/ParcelImpl;->d:Li2/c;
 
-    invoke-virtual {p2, p0}, Lu2/a;->i(Lu2/c;)V
+    invoke-virtual {p2, p0}, Li2/a;->t(Li2/c;)V
 
     return-void
 .end method

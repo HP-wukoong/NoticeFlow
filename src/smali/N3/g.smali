@@ -1,23 +1,17 @@
-.class public abstract LN3/g;
-.super Ljava/lang/Object;
+.class public final LN3/g;
+.super Ljava/lang/IllegalArgumentException;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:J
-
-.field public static final synthetic b:I
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
 
-    invoke-static {}, Ljava/lang/System;->nanoTime()J
+    const-string v0, "message"
 
-    move-result-wide v0
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sput-wide v0, LN3/g;->a:J
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method

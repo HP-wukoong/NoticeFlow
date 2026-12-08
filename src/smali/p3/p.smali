@@ -1,193 +1,148 @@
 .class public final Lp3/p;
-.super LS0/a0;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Lp3/h;
+.implements Ljava/io/Serializable;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "LS0/a0;"
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lp3/h<",
+        "TT;>;",
+        "Ljava/io/Serializable;"
     }
 .end annotation
 
 
+# static fields
+.field public static final f:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater<",
+            "Lp3/p<",
+            "*>;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
 # instance fields
-.field public final a:Lp3/r;
+.field public volatile d:LE3/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/a<",
+            "+TT;>;"
+        }
+    .end annotation
+.end field
+
+.field public volatile e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lp3/r;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-class v0, Ljava/lang/Object;
 
-    iput-object p1, p0, Lp3/p;->a:Lp3/r;
+    const-string v1, "e"
+
+    const-class v2, Lp3/p;
+
+    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    move-result-object v0
+
+    sput-object v0, Lp3/p;->f:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
     return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+.method public final getValue()Ljava/lang/Object;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
 
-    if-ne p0, p1, :cond_0
+    iget-object v0, p0, Lp3/p;->e:Ljava/lang/Object;
 
-    goto :goto_1
+    sget-object v1, Lp3/y;->a:Lp3/y;
 
-    :cond_0
-    instance-of v0, p1, Lp3/p;
-
-    if-nez v0, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    check-cast p1, Lp3/p;
-
-    iget-object p0, p0, Lp3/p;->a:Lp3/r;
-
-    iget-object p1, p1, Lp3/p;->a:Lp3/r;
-
-    invoke-virtual {p0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    const/4 p0, 0x0
-
-    invoke-static {p0, p0}, Ljava/lang/Float;->compare(FF)I
-
-    move-result p0
-
-    if-eqz p0, :cond_3
-
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_3
-    :goto_1
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final f()Lt0/p;
-    .locals 1
-
-    new-instance v0, Lp3/q;
-
-    iget-object p0, p0, Lp3/p;->a:Lp3/r;
-
-    invoke-direct {v0, p0}, Lp3/q;-><init>(Lp3/r;)V
+    if-eq v0, v1, :cond_0
 
     return-object v0
-.end method
-
-.method public final g(Lt0/p;)V
-    .locals 4
-
-    check-cast p1, Lp3/q;
-
-    const-string v0, "node"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v0, p1, Lp3/q;->x:Lp3/r;
-
-    iget-object v0, v0, Lp3/r;->a:Lr0/q;
-
-    iget-object v1, p1, Lp3/q;->w:Lp3/c;
-
-    invoke-virtual {v0, v1}, Lr0/q;->contains(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    const-string v2, "area"
-
-    if-eqz v0, :cond_0
-
-    iget-object v3, p1, Lp3/q;->x:Lp3/r;
-
-    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v3, v3, Lp3/r;->a:Lr0/q;
-
-    invoke-virtual {v3, v1}, Lr0/q;->remove(Ljava/lang/Object;)Z
 
     :cond_0
-    iget-object p0, p0, Lp3/p;->a:Lp3/r;
-
-    iput-object p0, p1, Lp3/q;->x:Lp3/r;
+    iget-object v0, p0, Lp3/p;->d:LE3/a;
 
     if-eqz v0, :cond_1
 
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-interface {v0}, LE3/a;->invoke()Ljava/lang/Object;
 
-    iget-object p0, p0, Lp3/r;->a:Lr0/q;
+    move-result-object v0
 
-    invoke-virtual {p0, v1}, Lr0/q;->add(Ljava/lang/Object;)Z
+    sget-object v2, Lp3/p;->f:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
 
-    :cond_1
-    const/4 p0, 0x0
+    invoke-virtual {v2, p0, v1, v0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    iget-object p1, v1, Lp3/c;->c:Ld0/g0;
+    move-result v1
 
-    invoke-virtual {p1, p0}, Ld0/g0;->h(F)V
-
-    return-void
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    iget-object p0, p0, Lp3/p;->a:Lp3/r;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    const/16 v0, 0x1f
-
-    mul-int/2addr p0, v0
+    if-eqz v1, :cond_1
 
     const/4 v1, 0x0
 
-    invoke-static {v1, p0, v0}, LB/a;->c(FII)I
+    iput-object v1, p0, Lp3/p;->d:LE3/a;
 
-    move-result p0
+    return-object v0
 
-    return p0
+    :cond_1
+    iget-object p0, p0, Lp3/p;->e:Ljava/lang/Object;
+
+    return-object p0
 .end method
 
 .method public final toString()Ljava/lang/String;
     .locals 2
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Lp3/p;->e:Ljava/lang/Object;
 
-    const-string v1, "HazeSourceElement(state="
+    sget-object v1, Lp3/y;->a:Lp3/y;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eq v0, v1, :cond_0
 
-    iget-object p0, p0, Lp3/p;->a:Lp3/r;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p0, ", zIndex=0.0, key=null)"
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {p0}, Lp3/p;->getValue()Ljava/lang/Object;
 
     move-result-object p0
+
+    invoke-static {p0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    const-string p0, "Lazy value not initialized yet."
 
     return-object p0
 .end method

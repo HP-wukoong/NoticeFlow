@@ -1,87 +1,33 @@
 .class public final LR1/f;
-.super Landroid/view/View;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic i:Landroid/view/ViewGroup;
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LR1/f$b;,
+        LR1/f$c;,
+        LR1/f$a;
+    }
+.end annotation
 
-.field public final synthetic j:LR1/h;
+
+# instance fields
+.field public final a:LR1/f$b;
 
 
 # direct methods
-.method public constructor <init>(LR1/h;Landroid/content/Context;Landroid/view/ViewGroup;)V
-    .locals 0
+.method public constructor <init>(Landroid/widget/TextView;)V
+    .locals 1
 
-    iput-object p1, p0, LR1/f;->j:LR1/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p3, p0, LR1/f;->i:Landroid/view/ViewGroup;
+    new-instance v0, LR1/f$c;
 
-    invoke-direct {p0, p2}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p1}, LR1/f$c;-><init>(Landroid/widget/TextView;)V
 
-    return-void
-.end method
+    iput-object v0, p0, LR1/f;->a:LR1/f$b;
 
-
-# virtual methods
-.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
-    .locals 2
-
-    iget-object p1, p0, LR1/f;->i:Landroid/view/ViewGroup;
-
-    invoke-virtual {p1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
-
-    move-result-object p1
-
-    instance-of v0, p1, Landroid/graphics/drawable/ColorDrawable;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, Landroid/graphics/drawable/ColorDrawable;
-
-    invoke-virtual {p1}, Landroid/graphics/drawable/ColorDrawable;->getColor()I
-
-    move-result p1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p1, 0x0
-
-    :goto_0
-    iget-object p0, p0, LR1/f;->j:LR1/h;
-
-    iget v0, p0, LR1/h;->e:I
-
-    if-eq v0, p1, :cond_1
-
-    iput p1, p0, LR1/h;->e:I
-
-    iget-object v0, p0, LR1/h;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    move-result v0
-
-    add-int/lit8 v0, v0, -0x1
-
-    :goto_1
-    if-ltz v0, :cond_1
-
-    iget-object v1, p0, LR1/h;->b:Ljava/util/ArrayList;
-
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, LR1/c;
-
-    invoke-virtual {v1, p1}, LR1/c;->b(I)V
-
-    add-int/lit8 v0, v0, -0x1
-
-    goto :goto_1
-
-    :cond_1
     return-void
 .end method

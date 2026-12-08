@@ -1,61 +1,47 @@
-.class public final synthetic Lt/Y;
-.super Ljava/lang/Object;
+.class public final Lt/Y;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
 .implements LE3/a;
 
 
-# instance fields
-.field public final synthetic i:I
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/a<",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
 
-.field public final synthetic j:Lt/k;
+
+# static fields
+.field public static final e:Lt/Y;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lt/k;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    iput p2, p0, Lt/Y;->i:I
+    new-instance v0, Lt/Y;
 
-    iput-object p1, p0, Lt/Y;->j:Lt/k;
+    const/4 v1, 0x0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, Lkotlin/jvm/internal/p;-><init>(I)V
+
+    sput-object v0, Lt/Y;->e:Lt/Y;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 1
+.method public final bridge synthetic invoke()Ljava/lang/Object;
+    .locals 0
 
-    iget v0, p0, Lt/Y;->i:I
-
-    iget-object p0, p0, Lt/Y;->j:Lt/k;
-
-    packed-switch v0, :pswitch_data_0
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lt/k;->n:Z
-
-    :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     return-object p0
-
-    :pswitch_0
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lt/k;->n:Z
-
-    goto :goto_0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

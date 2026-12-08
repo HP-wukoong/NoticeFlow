@@ -1,60 +1,110 @@
 .class public final Lo/b;
-.super Ljava/lang/Object;
+.super Landroid/graphics/drawable/Drawable;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicInteger;
+.field public final a:Landroidx/appcompat/widget/ActionBarContainer;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public constructor <init>(Landroidx/appcompat/widget/ActionBarContainer;)V
+    .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Landroid/graphics/drawable/Drawable;-><init>()V
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicInteger;-><init>(I)V
-
-    iput-object v0, p0, Lo/b;->a:Ljava/util/concurrent/atomic/AtomicInteger;
+    iput-object p1, p0, Lo/b;->a:Landroidx/appcompat/widget/ActionBarContainer;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 2
+.method public final draw(Landroid/graphics/Canvas;)V
+    .locals 1
 
-    new-instance v0, Ljava/lang/Thread;
+    iget-object p0, p0, Lo/b;->a:Landroidx/appcompat/widget/ActionBarContainer;
 
-    invoke-direct {v0, p1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->k:Z
 
-    new-instance p1, Ljava/lang/StringBuilder;
+    if-eqz v0, :cond_0
 
-    const-string v1, "arch_disk_io_"
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/graphics/drawable/Drawable;
 
-    invoke-direct {p1, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-eqz p0, :cond_2
 
-    iget-object p0, p0, Lo/b;->a:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    invoke-virtual {p0}, Ljava/util/concurrent/atomic/AtomicInteger;->getAndIncrement()I
+    return-void
 
-    move-result p0
+    :cond_0
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->h:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    move-result-object p0
+    :cond_1
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->i:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {v0, p0}, Ljava/lang/Thread;->setName(Ljava/lang/String;)V
+    if-eqz v0, :cond_2
 
-    return-object v0
+    iget-boolean p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->l:Z
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {v0, p1}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
+
+    :cond_2
+    return-void
+.end method
+
+.method public final getOpacity()I
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final getOutline(Landroid/graphics/Outline;)V
+    .locals 1
+
+    iget-object p0, p0, Lo/b;->a:Landroidx/appcompat/widget/ActionBarContainer;
+
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->k:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionBarContainer;->j:Landroid/graphics/drawable/Drawable;
+
+    if-eqz v0, :cond_1
+
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->h:Landroid/graphics/drawable/Drawable;
+
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->getOutline(Landroid/graphics/Outline;)V
+
+    return-void
+
+    :cond_0
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionBarContainer;->h:Landroid/graphics/drawable/Drawable;
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/Drawable;->getOutline(Landroid/graphics/Outline;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public final setAlpha(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final setColorFilter(Landroid/graphics/ColorFilter;)V
+    .locals 0
+
+    return-void
 .end method

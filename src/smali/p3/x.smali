@@ -3,110 +3,447 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lp3/a;
+.implements Ljava/util/Collection;
+.implements LF3/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lp3/x$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Collection<",
+        "Lp3/w;",
+        ">;",
+        "LF3/a;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:Lp3/i;
-
-.field public b:LA0/U;
+.field public final d:[J
 
 
 # direct methods
-.method public constructor <init>(Lp3/i;)V
+.method public synthetic constructor <init>([J)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lp3/x;->a:Lp3/i;
+    iput-object p1, p0, Lp3/x;->d:[J
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(LS0/J;)V
-    .locals 12
+.method public final bridge synthetic add(Ljava/lang/Object;)Z
+    .locals 0
 
-    new-instance v0, LB/J0;
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    const/16 v1, 0x18
+    const-string p1, "Operation is not supported for read-only collection"
 
-    invoke-direct {v0, v1, p0}, LB/J0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
-    iget-object v3, p0, Lp3/x;->a:Lp3/i;
+    throw p0
+.end method
 
-    invoke-static {v3}, Lp3/k;->a(Lp3/i;)F
+.method public final addAll(Ljava/util/Collection;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "+",
+            "Lp3/w;",
+            ">;)Z"
+        }
+    .end annotation
 
-    move-result v4
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    iget-object p0, v3, Lp3/i;->T:LA0/T;
+    const-string p1, "Operation is not supported for read-only collection"
 
-    if-eqz p0, :cond_0
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final clear()V
+    .locals 1
+
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string v0, "Operation is not supported for read-only collection"
+
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final contains(Ljava/lang/Object;)Z
+    .locals 6
+
+    instance-of v0, p1, Lp3/w;
+
+    const/4 v1, 0x0
+
+    if-nez v0, :cond_0
+
+    return v1
+
+    :cond_0
+    check-cast p1, Lp3/w;
+
+    iget-wide v2, p1, Lp3/w;->d:J
+
+    iget-object p0, p0, Lp3/x;->d:[J
+
+    array-length p1, p0
+
+    move v0, v1
+
+    :goto_0
+    if-ge v0, p1, :cond_2
+
+    aget-wide v4, p0, v0
+
+    cmp-long v4, v2, v4
+
+    if-nez v4, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    const/4 v0, -0x1
+
+    :goto_1
+    if-ltz v0, :cond_3
 
     const/4 p0, 0x1
 
+    return p0
+
+    :cond_3
+    return v1
+.end method
+
+.method public final containsAll(Ljava/util/Collection;)Z
+    .locals 9
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "*>;)Z"
+        }
+    .end annotation
+
+    const-string v0, "elements"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Ljava/lang/Iterable;
+
+    move-object v0, p1
+
+    check-cast v0, Ljava/util/Collection;
+
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_0
+
+    goto :goto_4
+
+    :cond_0
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
     :goto_0
-    move v10, p0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_5
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v2, v0, Lp3/w;
+
+    const/4 v3, 0x0
+
+    if-eqz v2, :cond_4
+
+    check-cast v0, Lp3/w;
+
+    iget-wide v4, v0, Lp3/w;->d:J
+
+    iget-object v0, p0, Lp3/x;->d:[J
+
+    array-length v2, v0
+
+    move v6, v3
+
+    :goto_1
+    if-ge v6, v2, :cond_2
+
+    aget-wide v7, v0, v6
+
+    cmp-long v7, v4, v7
+
+    if-nez v7, :cond_1
+
+    goto :goto_2
+
+    :cond_1
+    add-int/lit8 v6, v6, 0x1
 
     goto :goto_1
+
+    :cond_2
+    const/4 v6, -0x1
+
+    :goto_2
+    if-ltz v6, :cond_3
+
+    move v0, v1
+
+    goto :goto_3
+
+    :cond_3
+    move v0, v3
+
+    :goto_3
+    if-eqz v0, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    return v3
+
+    :cond_5
+    :goto_4
+    return v1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
+
+    instance-of v0, p1, Lp3/x;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    check-cast p1, Lp3/x;
+
+    iget-object p1, p1, Lp3/x;->d:[J
+
+    iget-object p0, p0, Lp3/x;->d:[J
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Lp3/x;->d:[J
+
+    invoke-static {p0}, Ljava/util/Arrays;->hashCode([J)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final isEmpty()Z
+    .locals 0
+
+    iget-object p0, p0, Lp3/x;->d:[J
+
+    array-length p0, p0
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
 
     :cond_0
     const/4 p0, 0x0
 
-    goto :goto_0
+    return p0
+.end method
 
-    :goto_1
-    sget-object p0, LT0/m0;->g:Ld0/R0;
+.method public final iterator()Ljava/util/Iterator;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "Lp3/w;",
+            ">;"
+        }
+    .end annotation
 
-    invoke-static {v3, p0}, LS0/l;->h(LS0/g;Ld0/r0;)Ljava/lang/Object;
+    new-instance v0, Lp3/x$a;
+
+    iget-object p0, p0, Lp3/x;->d:[J
+
+    invoke-direct {v0, p0}, Lp3/x$a;-><init>([J)V
+
+    return-object v0
+.end method
+
+.method public final remove(Ljava/lang/Object;)Z
+    .locals 0
+
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string p1, "Operation is not supported for read-only collection"
+
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final removeAll(Ljava/util/Collection;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "*>;)Z"
+        }
+    .end annotation
+
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string p1, "Operation is not supported for read-only collection"
+
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final retainAll(Ljava/util/Collection;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "*>;)Z"
+        }
+    .end annotation
+
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
+
+    const-string p1, "Operation is not supported for read-only collection"
+
+    invoke-direct {p0, p1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final size()I
+    .locals 0
+
+    iget-object p0, p0, Lp3/x;->d:[J
+
+    array-length p0, p0
+
+    return p0
+.end method
+
+.method public final toArray()[Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Lkotlin/jvm/internal/g;->a(Ljava/util/Collection;)[Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LA0/D;
+    return-object p0
+.end method
 
-    iget-wide v5, v3, Lp3/i;->G:J
+.method public final toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">([TT;)[TT;"
+        }
+    .end annotation
 
-    iget-wide v7, v3, Lp3/i;->H:J
+    .line 2
+    const-string v0, "array"
 
-    move-object v2, p1
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static/range {v2 .. v8}, Lp3/d;->e(LS0/J;Lp3/i;FJJ)LD0/b;
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/g;->b(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
 
-    move-result-object p1
+    move-result-object p0
 
-    if-eqz p1, :cond_1
+    return-object p0
+.end method
 
-    invoke-virtual {p1, v10}, LD0/b;->h(Z)V
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    iget-wide v5, v3, Lp3/i;->H:J
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    const-wide v7, -0x7fffffff80000000L    # -1.0609978955E-314
+    const-string v1, "ULongArray(storage="
 
-    xor-long v6, v5, v7
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, v2, LS0/J;->i:LC0/c;
+    iget-object p0, p0, Lp3/x;->d:[J
 
-    invoke-interface {v1}, LC0/e;->a()J
+    invoke-static {p0}, Ljava/util/Arrays;->toString([J)Ljava/lang/String;
 
-    move-result-wide v8
+    move-result-object p0
 
-    invoke-static {v4, v8, v9}, Lz0/f;->d(FJ)J
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    move-result-wide v8
+    const/16 p0, 0x29
 
-    new-instance v11, LB/f0;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    const/16 v1, 0x1c
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-direct {v11, v1, v0, p1}, LB/f0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    move-result-object p0
 
-    move-object v5, v2
-
-    invoke-static/range {v5 .. v11}, Lp3/d;->g(LC0/e;JJZLE3/c;)V
-
-    invoke-interface {p0, p1}, LA0/D;->a(LD0/b;)V
-
-    :cond_1
-    return-void
+    return-object p0
 .end method

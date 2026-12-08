@@ -1,116 +1,38 @@
-.class public final LK2/i;
+.class public final synthetic LK2/i;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
+
 
 # instance fields
-.field public final a:Landroid/text/TextPaint;
-
-.field public final b:LG2/b;
-
-.field public c:F
-
-.field public d:Z
-
-.field public final e:Ljava/lang/ref/WeakReference;
-
-.field public f:LM2/d;
+.field public final synthetic d:Z
 
 
 # direct methods
-.method public constructor <init>(LG2/f;)V
-    .locals 3
+.method public synthetic constructor <init>(Z)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Landroid/text/TextPaint;
-
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1}, Landroid/text/TextPaint;-><init>(I)V
-
-    iput-object v0, p0, LK2/i;->a:Landroid/text/TextPaint;
-
-    new-instance v0, LG2/b;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v0, v2, p0}, LG2/b;-><init>(ILjava/lang/Object;)V
-
-    iput-object v0, p0, LK2/i;->b:LG2/b;
-
-    iput-boolean v1, p0, LK2/i;->d:Z
-
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iput-object v0, p0, LK2/i;->e:Ljava/lang/ref/WeakReference;
-
-    new-instance v0, Ljava/lang/ref/WeakReference;
-
-    invoke-direct {v0, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
-    iput-object v0, p0, LK2/i;->e:Ljava/lang/ref/WeakReference;
+    iput-boolean p1, p0, LK2/i;->d:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/String;)F
-    .locals 3
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    iget-boolean v0, p0, LK2/i;->d:Z
+    iget-boolean p0, p0, LK2/i;->d:Z
 
-    if-nez v0, :cond_0
+    check-cast p1, Lt/s;
 
-    iget p0, p0, LK2/i;->c:F
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/MainActivity;->D(ZLt/s;)Lt/L;
 
-    return p0
+    move-result-object p0
 
-    :cond_0
-    const/4 v0, 0x0
-
-    iget-object v1, p0, LK2/i;->a:Landroid/text/TextPaint;
-
-    if-nez p1, :cond_1
-
-    const/4 v2, 0x0
-
-    goto :goto_0
-
-    :cond_1
-    invoke-virtual {p1}, Ljava/lang/String;->length()I
-
-    move-result v2
-
-    invoke-virtual {v1, p1, v0, v2}, Landroid/graphics/Paint;->measureText(Ljava/lang/CharSequence;II)F
-
-    move-result v2
-
-    :goto_0
-    iput v2, p0, LK2/i;->c:F
-
-    if-nez p1, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    invoke-virtual {v1}, Landroid/graphics/Paint;->getFontMetrics()Landroid/graphics/Paint$FontMetrics;
-
-    move-result-object p1
-
-    iget p1, p1, Landroid/graphics/Paint$FontMetrics;->ascent:F
-
-    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
-
-    :goto_1
-    iput-boolean v0, p0, LK2/i;->d:Z
-
-    iget p0, p0, LK2/i;->c:F
-
-    return p0
+    return-object p0
 .end method

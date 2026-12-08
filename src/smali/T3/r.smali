@@ -1,119 +1,68 @@
-.class public abstract LT3/r;
+.class public final synthetic LT3/r;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/p;
 
-# static fields
-.field public static final synthetic a:I
+
+# instance fields
+.field public final synthetic d:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
-    new-instance v0, Ljava/lang/Exception;
+    iput p1, p0, LT3/r;->d:I
 
-    invoke-direct {v0}, Ljava/lang/Exception;-><init>()V
-
-    const-class v1, La/a;
-
-    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getStackTrace()[Ljava/lang/StackTraceElement;
-
-    move-result-object v0
-
-    const/4 v2, 0x0
-
-    aget-object v0, v0, v2
-
-    new-instance v2, Ljava/lang/StackTraceElement;
-
-    const-string v3, "_COROUTINE."
-
-    invoke-virtual {v3, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v0}, Ljava/lang/StackTraceElement;->getFileName()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {v0}, Ljava/lang/StackTraceElement;->getLineNumber()I
-
-    move-result v0
-
-    const-string v4, "_"
-
-    invoke-direct {v2, v1, v4, v3, v0}, Ljava/lang/StackTraceElement;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
-
-    :try_start_0
-    const-class v0, Lx3/a;
-
-    invoke-virtual {v0}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
-
-    move-result-object v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_0
-
-    :catchall_0
-    move-exception v0
-
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
-
-    move-result-object v0
-
-    :goto_0
-    invoke-static {v0}, Lq3/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
-
-    move-result-object v1
-
-    if-nez v1, :cond_0
-
-    goto :goto_1
-
-    :cond_0
-    const-string v0, "kotlin.coroutines.jvm.internal.BaseContinuationImpl"
-
-    :goto_1
-    check-cast v0, Ljava/lang/String;
-
-    :try_start_1
-    const-class v0, LT3/r;
-
-    invoke-virtual {v0}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
-
-    move-result-object v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    goto :goto_2
-
-    :catchall_1
-    move-exception v0
-
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
-
-    move-result-object v0
-
-    :goto_2
-    invoke-static {v0}, Lq3/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
-
-    move-result-object v1
-
-    if-nez v1, :cond_1
-
-    goto :goto_3
-
-    :cond_1
-    const-string v0, "kotlinx.coroutines.internal.StackTraceRecoveryKt"
-
-    :goto_3
-    check-cast v0, Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    iget p0, p0, LT3/r;->d:I
+
+    packed-switch p0, :pswitch_data_0
+
+    check-cast p1, Lp0/q;
+
+    check-cast p2, Lj1/a;
+
+    iget-object p0, p2, Lj1/a;->a:Ljava/util/Locale;
+
+    invoke-virtual {p0}, Ljava/util/Locale;->toLanguageTag()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    check-cast p2, Lu3/g$a;
+
+    add-int/lit8 p0, p0, 0x1
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

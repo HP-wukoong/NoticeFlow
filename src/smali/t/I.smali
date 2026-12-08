@@ -3,47 +3,29 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public a:I
-
-.field public final b:Lq/v;
+# static fields
+.field public static final a:J
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 6
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/high16 v0, -0x80000000
 
-    const/16 v0, 0x12c
+    int-to-long v0, v0
 
-    iput v0, p0, Lt/I;->a:I
+    const/16 v2, 0x20
 
-    sget-object v0, Lq/l;->a:Lq/v;
+    shl-long v2, v0, v2
 
-    new-instance v0, Lq/v;
+    const-wide v4, 0xffffffffL
 
-    invoke-direct {v0}, Lq/v;-><init>()V
+    and-long/2addr v0, v4
 
-    iput-object v0, p0, Lt/I;->b:Lq/v;
+    or-long/2addr v0, v2
+
+    sput-wide v0, Lt/I;->a:J
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Float;I)Lt/H;
-    .locals 2
-
-    new-instance v0, Lt/H;
-
-    sget-object v1, Lt/x;->b:LB/c;
-
-    invoke-direct {v0, p1, v1}, Lt/H;-><init>(Ljava/lang/Float;Lt/v;)V
-
-    iget-object p0, p0, Lt/I;->b:Lq/v;
-
-    invoke-virtual {p0, p2, v0}, Lq/v;->i(ILjava/lang/Object;)V
-
-    return-object v0
 .end method

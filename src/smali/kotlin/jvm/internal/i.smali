@@ -2,10 +2,14 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lq3/c;
-
 
 # virtual methods
-.method public abstract getArity()I
+.method public abstract b()Lp3/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lp3/f<",
+            "*>;"
+        }
+    .end annotation
 .end method

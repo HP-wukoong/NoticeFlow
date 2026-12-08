@@ -1,140 +1,124 @@
-.class public final synthetic LF/d;
-.super Ljava/lang/Object;
+.class public final LF/d;
+.super LR0/T;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LF/d$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LR0/T<",
+        "LF/d$a;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:Lt0/q;
+.field public d:LF/d$a;
 
-.field public final synthetic j:LF/H;
-
-.field public final synthetic k:LB/j0;
-
-.field public final synthetic l:Ly/f;
-
-.field public final synthetic m:Z
-
-.field public final synthetic n:Lv/j0;
-
-.field public final synthetic o:F
-
-.field public final synthetic p:LF/j;
-
-.field public final synthetic q:LL0/a;
-
-.field public final synthetic r:Lt0/h;
-
-.field public final synthetic s:Ly/k;
-
-.field public final synthetic t:Ln0/f;
-
-.field public final synthetic u:I
-
-.field public final synthetic v:I
+.field public e:LP3/q;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lt0/q;LF/H;LB/j0;Ly/f;ZLv/j0;FLF/j;LL0/a;Lt0/h;Ly/k;Ln0/f;II)V
-    .locals 1
+.method public constructor <init>()V
+    .locals 0
 
-    sget-object v0, Lx/n0;->i:Lx/n0;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LF/d;->i:Lt0/q;
-
-    iput-object p2, p0, LF/d;->j:LF/H;
-
-    iput-object p3, p0, LF/d;->k:LB/j0;
-
-    iput-object p4, p0, LF/d;->l:Ly/f;
-
-    iput-boolean p5, p0, LF/d;->m:Z
-
-    iput-object p6, p0, LF/d;->n:Lv/j0;
-
-    iput p7, p0, LF/d;->o:F
-
-    iput-object p8, p0, LF/d;->p:LF/j;
-
-    iput-object p9, p0, LF/d;->q:LL0/a;
-
-    iput-object p10, p0, LF/d;->r:Lt0/h;
-
-    iput-object p11, p0, LF/d;->s:Ly/k;
-
-    iput-object p12, p0, LF/d;->t:Ln0/f;
-
-    iput p13, p0, LF/d;->u:I
-
-    iput p14, p0, LF/d;->v:I
+    invoke-direct {p0}, LR0/T;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 17
+.method public final a()Ls0/h$c;
+    .locals 1
 
-    move-object/from16 v0, p0
+    new-instance v0, LF/d$a;
 
-    sget-object v1, Lx/n0;->i:Lx/n0;
-
-    move-object/from16 v14, p1
-
-    check-cast v14, Ld0/k;
-
-    move-object/from16 v1, p2
-
-    check-cast v1, Ljava/lang/Integer;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget v1, v0, LF/d;->u:I
-
-    or-int/lit8 v1, v1, 0x1
-
-    invoke-static {v1}, Ld0/q;->C(I)I
-
-    move-result v15
-
-    iget v1, v0, LF/d;->v:I
-
-    invoke-static {v1}, Ld0/q;->C(I)I
-
-    move-result v16
-
-    iget-object v2, v0, LF/d;->i:Lt0/q;
-
-    iget-object v3, v0, LF/d;->j:LF/H;
-
-    iget-object v4, v0, LF/d;->k:LB/j0;
-
-    iget-object v5, v0, LF/d;->l:Ly/f;
-
-    iget-boolean v6, v0, LF/d;->m:Z
-
-    iget-object v7, v0, LF/d;->n:Lv/j0;
-
-    iget v8, v0, LF/d;->o:F
-
-    iget-object v9, v0, LF/d;->p:LF/j;
-
-    iget-object v10, v0, LF/d;->q:LL0/a;
-
-    iget-object v11, v0, LF/d;->r:Lt0/h;
-
-    iget-object v12, v0, LF/d;->s:Ly/k;
-
-    iget-object v13, v0, LF/d;->t:Ln0/f;
-
-    invoke-static/range {v2 .. v16}, La/a;->d(Lt0/q;LF/H;LB/j0;Ly/f;ZLv/j0;FLF/j;LL0/a;Lt0/h;Ly/k;Ln0/f;Ld0/k;II)V
-
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    invoke-direct {v0, p0}, LF/d$a;-><init>(LF/d;)V
 
     return-object v0
+.end method
+
+.method public final bridge synthetic d(Ls0/h$c;)V
+    .locals 0
+
+    check-cast p1, LF/d$a;
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final g(Lw3/c;)Ljava/lang/Object;
+    .locals 2
+
+    iget-object v0, p0, LF/d;->e:LP3/q;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, LP3/q;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, LP3/s0;-><init>(Z)V
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, LP3/s0;->Y(LP3/m0;)V
+
+    iput-object v0, p0, LF/d;->e:LP3/q;
+
+    iget-object p0, p0, LF/d;->d:LF/d$a;
+
+    if-eqz p0, :cond_0
+
+    iget-boolean v1, p0, Ls0/h$c;->q:Z
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {p0}, LF/d$a;->j2()V
+
+    :cond_0
+    invoke-virtual {v0, p1}, LP3/s0;->x(Lw3/c;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    sget-object p1, Lv3/a;->d:Lv3/a;
+
+    if-ne p0, p1, :cond_1
+
+    return-object p0
+
+    :cond_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    const/16 p0, 0xea
+
+    return p0
 .end method

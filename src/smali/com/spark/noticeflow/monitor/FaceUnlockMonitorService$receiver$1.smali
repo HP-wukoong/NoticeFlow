@@ -14,60 +14,70 @@
 .end annotation
 
 
-# static fields
-.field public static final synthetic b:I
-
-
 # instance fields
-.field public final synthetic a:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+.field final synthetic this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
 
 
 # direct methods
 .method public constructor <init>(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->a:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+    iput-object p1, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
 
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
 
     return-void
 .end method
 
+.method public static synthetic a(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
+    .locals 0
+
+    invoke-static {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->onReceive$lambda$0(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
+
+    return-void
+.end method
+
+.method private static final onReceive$lambda$0(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    invoke-static {p0, v0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$evaluateLockState(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;Z)V
+
+    return-void
+.end method
+
 
 # virtual methods
-.method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
-    .locals 2
-
-    iget-object p0, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->a:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
-
-    iget-object p1, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->l:Landroid/os/Handler;
+.method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
+    .locals 3
 
     if-eqz p2, :cond_0
 
     invoke-virtual {p2}, Landroid/content/Intent;->getAction()Ljava/lang/String;
 
-    move-result-object p2
+    move-result-object p1
 
     goto :goto_0
 
     :cond_0
-    const/4 p2, 0x0
+    const/4 p1, 0x0
 
     :goto_0
-    if-eqz p2, :cond_5
+    if-eqz p1, :cond_4
 
-    invoke-virtual {p2}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {p1}, Ljava/lang/String;->hashCode()I
 
-    move-result v0
+    move-result p2
 
-    sparse-switch v0, :sswitch_data_0
+    sparse-switch p2, :sswitch_data_0
 
     goto :goto_1
 
     :sswitch_0
-    const-string p1, "android.intent.action.USER_UNLOCKED"
+    const-string p2, "android.intent.action.USER_UNLOCKED"
 
-    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
@@ -76,9 +86,9 @@
     goto :goto_1
 
     :sswitch_1
-    const-string p1, "android.intent.action.USER_PRESENT"
+    const-string p2, "android.intent.action.USER_PRESENT"
 
-    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
@@ -87,72 +97,73 @@
     goto :goto_1
 
     :cond_1
-    sget p1, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->u:I
+    iget-object p0, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
 
-    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->c()V
+    invoke-static {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$onUserUnlocked(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
 
     return-void
 
     :sswitch_2
-    const-string v0, "android.intent.action.SCREEN_ON"
+    const-string p2, "android.intent.action.SCREEN_ON"
 
-    invoke-virtual {p2, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result p2
+    move-result p1
 
-    if-nez p2, :cond_2
+    if-nez p1, :cond_2
 
     goto :goto_1
 
     :cond_2
-    new-instance p2, Lh3/b;
+    iget-object p1, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
 
-    const/4 v0, 0x1
+    invoke-static {p1}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$getMainHandler$p(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)Landroid/os/Handler;
 
-    invoke-direct {p2, p0, v0}, Lh3/b;-><init>(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;I)V
+    move-result-object p1
 
-    const-wide/16 v0, 0x3c
+    iget-object p2, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
 
-    invoke-virtual {p1, p2, v0, v1}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+    new-instance v0, Lcom/spark/noticeflow/monitor/j;
 
-    iget-object p2, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->p:LD2/g;
+    invoke-direct {v0, p2}, Lcom/spark/noticeflow/monitor/j;-><init>(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
 
-    if-eqz p2, :cond_3
+    const-wide/16 v1, 0x3c
 
-    goto :goto_1
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
-    :cond_3
-    new-instance p2, LD2/g;
+    iget-object p0, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
 
-    const/16 v0, 0x8
-
-    invoke-direct {p2, v0, p0}, LD2/g;-><init>(ILjava/lang/Object;)V
-
-    iput-object p2, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->p:LD2/g;
-
-    invoke-virtual {p1, p2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    invoke-static {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$startPolling(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
 
     return-void
 
     :sswitch_3
-    const-string p1, "android.intent.action.SCREEN_OFF"
+    const-string p2, "android.intent.action.SCREEN_OFF"
 
-    invoke-virtual {p2, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {p1, p2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result p1
 
-    if-nez p1, :cond_4
+    if-nez p1, :cond_3
 
     goto :goto_1
 
+    :cond_3
+    iget-object p1, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {p1, v0, v1}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$setLastUnlockElapsed$p(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;J)V
+
+    iget-object p1, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+
+    invoke-static {p1}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$stopPolling(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
+
+    iget-object p0, p0, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;
+
+    invoke-static {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->access$hideIsland(Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;)V
+
     :cond_4
-    sget p1, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->u:I
-
-    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->e()V
-
-    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/FaceUnlockMonitorService;->b()V
-
-    :cond_5
     :goto_1
     return-void
 

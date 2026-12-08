@@ -1,30 +1,81 @@
 .class public final LE/j;
-.super Ljava/lang/Object;
+.super LF/u;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/os/Parcelable$Creator;
+.implements LE/C;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LF/u<",
+        "LE/i;",
+        ">;",
+        "LE/C;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:LF/H0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LF/H0<",
+            "LE/i;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(LE3/l;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LE3/l<",
+            "-",
+            "LE/C;",
+            "Lp3/C;",
+            ">;)V"
+        }
+    .end annotation
+
+    invoke-direct {p0}, LF/u;-><init>()V
+
+    new-instance v0, LF/H0;
+
+    invoke-direct {v0}, LF/H0;-><init>()V
+
+    iput-object v0, p0, LE/j;->a:LF/H0;
+
+    invoke-interface {p1, p0}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-    .locals 0
+.method public final a(ILE3/l;LE3/l;Lm0/h;)V
+    .locals 1
 
-    new-instance p0, LE/k;
+    new-instance v0, LE/i;
 
-    invoke-virtual {p1}, Landroid/os/Parcel;->readInt()I
+    invoke-direct {v0, p2, p3, p4}, LE/i;-><init>(LE3/l;LE3/l;Lm0/h;)V
 
-    move-result p1
+    iget-object p0, p0, LE/j;->a:LF/H0;
 
-    invoke-direct {p0, p1}, LE/k;-><init>(I)V
+    invoke-virtual {p0, p1, v0}, LF/H0;->a(ILF/u$a;)V
 
-    return-object p0
+    return-void
 .end method
 
-.method public final newArray(I)[Ljava/lang/Object;
+.method public final b()LF/H0;
     .locals 0
 
-    new-array p0, p1, [LE/k;
+    iget-object p0, p0, LE/j;->a:LF/H0;
 
     return-object p0
 .end method

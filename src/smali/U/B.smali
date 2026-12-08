@@ -1,35 +1,13 @@
-.class public final LU/B;
-.super Lx3/c;
+.class public final synthetic LU/B;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public i:LM0/K;
+# direct methods
+.method public static bridge synthetic a(Landroid/view/inputmethod/EditorInfo;Ljava/util/Set;)V
+    .locals 0
 
-.field public synthetic j:Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Landroid/view/inputmethod/EditorInfo;->setSupportedHandwritingGesturePreviews(Ljava/util/Set;)V
 
-.field public k:I
-
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    iput-object p1, p0, LU/B;->j:Ljava/lang/Object;
-
-    iget p1, p0, LU/B;->k:I
-
-    const/high16 v0, -0x80000000
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, LU/B;->k:I
-
-    const/4 p1, 0x0
-
-    invoke-static {p1, p0}, LG3/a;->d(LM0/K;Lx3/a;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

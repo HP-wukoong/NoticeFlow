@@ -1,38 +1,56 @@
-.class public final synthetic Lt/Z;
-.super Ljava/lang/Object;
+.class public final Lt/Z;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lz0/K;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:Lkotlin/jvm/internal/x;
+.field public final synthetic e:Z
 
-.field public final synthetic j:F
-
-.field public final synthetic k:Lt/f;
-
-.field public final synthetic l:Lt/k;
-
-.field public final synthetic m:LE3/c;
+.field public final synthetic f:LE3/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/a<",
+            "Ljava/lang/Boolean;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/x;FLt/f;Lt/k;LE3/c;)V
+.method public constructor <init>(ZLE3/a;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(Z",
+            "LE3/a<",
+            "Ljava/lang/Boolean;",
+            ">;)V"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-boolean p1, p0, Lt/Z;->e:Z
 
-    iput-object p1, p0, Lt/Z;->i:Lkotlin/jvm/internal/x;
+    iput-object p2, p0, Lt/Z;->f:LE3/a;
 
-    iput p2, p0, Lt/Z;->j:F
+    const/4 p1, 0x1
 
-    iput-object p3, p0, Lt/Z;->k:Lt/f;
-
-    iput-object p4, p0, Lt/Z;->l:Lt/k;
-
-    iput-object p5, p0, Lt/Z;->m:LE3/c;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
@@ -40,35 +58,39 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+    .locals 1
 
-    check-cast p1, Ljava/lang/Long;
+    check-cast p1, Lz0/K;
 
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+    iget-boolean v0, p0, Lt/Z;->e:Z
 
-    move-result-wide v1
+    if-nez v0, :cond_0
 
-    iget-object p1, p0, Lt/Z;->i:Lkotlin/jvm/internal/x;
+    iget-object p0, p0, Lt/Z;->f:LE3/a;
 
-    iget-object p1, p1, Lkotlin/jvm/internal/x;->i:Ljava/lang/Object;
+    invoke-interface {p0}, LE3/a;->invoke()Ljava/lang/Object;
 
-    invoke-static {p1}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    move-result-object p0
 
-    move-object v0, p1
+    check-cast p0, Ljava/lang/Boolean;
 
-    check-cast v0, Lt/i;
+    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
 
-    iget v3, p0, Lt/Z;->j:F
+    move-result p0
 
-    iget-object v4, p0, Lt/Z;->k:Lt/f;
+    if-eqz p0, :cond_0
 
-    iget-object v5, p0, Lt/Z;->l:Lt/k;
+    const/4 p0, 0x1
 
-    iget-object v6, p0, Lt/Z;->m:LE3/c;
+    goto :goto_0
 
-    invoke-static/range {v0 .. v6}, Lt/d;->m(Lt/i;JFLt/f;Lt/k;LE3/c;)V
+    :cond_0
+    const/4 p0, 0x0
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    :goto_0
+    invoke-interface {p1, p0}, Lz0/K;->I0(Z)V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

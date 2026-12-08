@@ -1,46 +1,64 @@
 .class public final LS3/g;
-.super LS3/f;
+.super Lw3/c;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lw3/c;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "kotlinx.coroutines.flow.FlowKt__ChannelsKt"
+    f = "Channels.kt"
+    l = {
+        0x20,
+        0x21
+    }
+    m = "emitAllImpl$FlowKt__ChannelsKt"
+.end annotation
+
+
+# instance fields
+.field public d:LS3/f;
+
+.field public e:LR3/u;
+
+.field public f:LR3/g;
+
+.field public g:Z
+
+.field public synthetic h:Ljava/lang/Object;
+
+.field public i:I
+
+
 # virtual methods
-.method public final a(Lv3/h;ILQ3/a;)LS3/f;
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    new-instance v0, LS3/g;
+    iput-object p1, p0, LS3/g;->h:Ljava/lang/Object;
 
-    iget-object p0, p0, LS3/f;->l:LR3/e;
+    iget p1, p0, LS3/g;->i:I
 
-    invoke-direct {v0, p0, p1, p2, p3}, LS3/f;-><init>(LR3/e;Lv3/h;ILQ3/a;)V
+    const/high16 v0, -0x80000000
 
-    return-object v0
-.end method
+    or-int/2addr p1, v0
 
-.method public final b()LR3/e;
-    .locals 0
+    iput p1, p0, LS3/g;->i:I
 
-    iget-object p0, p0, LS3/f;->l:LR3/e;
+    const/4 p1, 0x0
 
-    return-object p0
-.end method
+    const/4 v0, 0x0
 
-.method public final c(LR3/f;Lv3/c;)Ljava/lang/Object;
-    .locals 0
-
-    iget-object p0, p0, LS3/f;->l:LR3/e;
-
-    invoke-interface {p0, p1, p2}, LR3/e;->e(LR3/f;Lv3/c;)Ljava/lang/Object;
+    invoke-static {p1, p1, v0, p0}, LL/q0;->a(LS3/f;LR3/r;ZLw3/c;)Ljava/lang/Object;
 
     move-result-object p0
-
-    sget-object p1, Lw3/a;->i:Lw3/a;
-
-    if-ne p0, p1, :cond_0
-
-    return-object p0
-
-    :cond_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
 
     return-object p0
 .end method

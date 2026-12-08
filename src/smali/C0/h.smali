@@ -1,5 +1,5 @@
 .class public final LC0/h;
-.super LC0/f;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 

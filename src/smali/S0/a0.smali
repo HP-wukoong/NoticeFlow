@@ -1,14 +1,23 @@
-.class public abstract LS0/a0;
+.class public final synthetic LS0/a0;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lt0/o;
 
+# direct methods
+.method public static bridge synthetic a(Landroid/view/ViewConfiguration;)I
+    .locals 0
 
-# virtual methods
-.method public abstract f()Lt0/p;
+    invoke-virtual {p0}, Landroid/view/ViewConfiguration;->getScaledHandwritingGestureLineMargin()I
+
+    move-result p0
+
+    return p0
 .end method
 
-.method public abstract g(Lt0/p;)V
+.method public static bridge synthetic b(Ljava/lang/Object;)Landroid/view/inputmethod/HandwritingGesture;
+    .locals 0
+
+    check-cast p0, Landroid/view/inputmethod/HandwritingGesture;
+
+    return-object p0
 .end method

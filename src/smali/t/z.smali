@@ -1,49 +1,50 @@
-.class public interface abstract Lt/z;
-.super Ljava/lang/Object;
+.class public final Lt/z;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements Lt/j;
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Ljava/lang/Boolean;",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final e:Lt/z;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lt/z;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lkotlin/jvm/internal/p;-><init>(I)V
+
+    sput-object v0, Lt/z;->e:Lt/z;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public a(Lt/p0;)Lt/q0;
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    new-instance p1, LA1/h;
+    check-cast p1, Ljava/lang/Boolean;
 
-    invoke-direct {p1, p0}, LA1/h;-><init>(Lt/z;)V
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     return-object p1
-.end method
-
-.method public abstract b(JFFF)F
-.end method
-
-.method public abstract c(JFFF)F
-.end method
-
-.method public abstract d(FFF)J
-.end method
-
-.method public e(FFF)F
-    .locals 6
-
-    invoke-interface {p0, p1, p2, p3}, Lt/z;->d(FFF)J
-
-    move-result-wide v1
-
-    move-object v0, p0
-
-    move v3, p1
-
-    move v4, p2
-
-    move v5, p3
-
-    invoke-interface/range {v0 .. v5}, Lt/z;->c(JFFF)F
-
-    move-result p0
-
-    return p0
 .end method

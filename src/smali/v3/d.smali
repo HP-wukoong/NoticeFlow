@@ -1,24 +1,35 @@
 .class public final Lv3/d;
-.super Ljava/lang/Object;
+.super Lw3/g;
 .source "SourceFile"
-
-# interfaces
-.implements Lv3/g;
-
-
-# static fields
-.field public static final synthetic i:Lv3/d;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(Lu3/e;)V
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/e<",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
 
-    new-instance v0, Lv3/d;
+    const-string v0, "null cannot be cast to non-null type kotlin.coroutines.Continuation<kotlin.Any?>"
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    sput-object v0, Lv3/d;->i:Lv3/d;
+    invoke-direct {p0, p1}, Lw3/g;-><init>(Lu3/e;)V
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    return-object p1
 .end method

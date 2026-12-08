@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final i:I
+.field private final code:I
 
 
 # direct methods
@@ -13,11 +13,11 @@
 
     const-string v0, "message"
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0, p2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
-    iput p1, p0, Lcom/spark/noticeflow/sdk/SdkException;->i:I
+    iput p1, p0, Lcom/spark/noticeflow/sdk/SdkException;->code:I
 
     return-void
 .end method
@@ -27,7 +27,7 @@
 .method public final getCode()I
     .locals 0
 
-    iget p0, p0, Lcom/spark/noticeflow/sdk/SdkException;->i:I
+    iget p0, p0, Lcom/spark/noticeflow/sdk/SdkException;->code:I
 
     return p0
 .end method

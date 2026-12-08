@@ -24,7 +24,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/g;)V
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/h;)V
     .locals 0
 
     .line 1
@@ -40,7 +40,7 @@
 
     const-string p0, "context"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Landroid/content/Intent;
 
@@ -58,7 +58,7 @@
 
     const-string p0, "context"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Landroid/content/Intent;
 

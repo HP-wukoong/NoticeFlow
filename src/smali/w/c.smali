@@ -1,228 +1,166 @@
 .class public final Lw/c;
-.super Ljava/lang/Object;
+.super Lw3/i;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.AbstractClickableNode$emitHoverExit$1$1$1"
+    f = "Clickable.kt"
+    l = {
+        0x8ff
+    }
+    m = "invokeSuspend"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final a:J
+.field public d:I
 
-.field public final b:J
+.field public final synthetic e:LA/l;
 
-.field public final c:J
-
-.field public final d:J
-
-.field public final e:J
+.field public final synthetic f:LA/i;
 
 
 # direct methods
-.method public constructor <init>(JJJJJ)V
+.method public constructor <init>(LA/l;LA/i;Lu3/e;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LA/l;",
+            "LA/i;",
+            "Lu3/e<",
+            "-",
+            "Lw/c;",
+            ">;)V"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lw/c;->e:LA/l;
 
-    iput-wide p1, p0, Lw/c;->a:J
+    iput-object p2, p0, Lw/c;->f:LA/i;
 
-    iput-wide p3, p0, Lw/c;->b:J
+    const/4 p1, 0x2
 
-    iput-wide p5, p0, Lw/c;->c:J
-
-    iput-wide p7, p0, Lw/c;->d:J
-
-    iput-wide p9, p0, Lw/c;->e:J
+    invoke-direct {p0, p1, p3}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 6
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
 
-    const/4 v0, 0x1
+    new-instance p1, Lw/c;
 
-    if-ne p0, p1, :cond_0
+    iget-object v0, p0, Lw/c;->e:LA/l;
 
-    return v0
+    iget-object p0, p0, Lw/c;->f:LA/i;
 
-    :cond_0
-    const/4 v1, 0x0
+    invoke-direct {p1, v0, p0, p2}, Lw/c;-><init>(LA/l;LA/i;Lu3/e;)V
 
-    if-eqz p1, :cond_7
+    return-object p1
+.end method
 
-    instance-of v2, p1, Lw/c;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    if-nez v2, :cond_1
+    check-cast p1, LP3/C;
+
+    check-cast p2, Lu3/e;
+
+    invoke-virtual {p0, p1, p2}, Lw/c;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+
+    move-result-object p0
+
+    check-cast p0, Lw/c;
+
+    sget-object p1, Lp3/C;->a:Lp3/C;
+
+    invoke-virtual {p0, p1}, Lw/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    sget-object v0, Lv3/a;->d:Lv3/a;
+
+    iget v1, p0, Lw/c;->d:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
     :cond_1
-    check-cast p1, Lw/c;
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    iget-wide v2, p1, Lw/c;->a:J
+    iput v2, p0, Lw/c;->d:I
 
-    iget-wide v4, p0, Lw/c;->a:J
+    iget-object p1, p0, Lw/c;->e:LA/l;
 
-    invoke-static {v4, v5, v2, v3}, LA0/w;->c(JJ)Z
+    iget-object v1, p0, Lw/c;->f:LA/i;
 
-    move-result v2
+    invoke-interface {p1, v1, p0}, LA/l;->b(LA/j;Lu3/e;)Ljava/lang/Object;
 
-    if-nez v2, :cond_2
+    move-result-object p0
 
-    return v1
+    if-ne p0, v0, :cond_2
+
+    return-object v0
 
     :cond_2
-    iget-wide v2, p0, Lw/c;->b:J
-
-    iget-wide v4, p1, Lw/c;->b:J
-
-    invoke-static {v2, v3, v4, v5}, LA0/w;->c(JJ)Z
-
-    move-result v2
-
-    if-nez v2, :cond_3
-
-    return v1
-
-    :cond_3
-    iget-wide v2, p0, Lw/c;->c:J
-
-    iget-wide v4, p1, Lw/c;->c:J
-
-    invoke-static {v2, v3, v4, v5}, LA0/w;->c(JJ)Z
-
-    move-result v2
-
-    if-nez v2, :cond_4
-
-    return v1
-
-    :cond_4
-    iget-wide v2, p0, Lw/c;->d:J
-
-    iget-wide v4, p1, Lw/c;->d:J
-
-    invoke-static {v2, v3, v4, v5}, LA0/w;->c(JJ)Z
-
-    move-result v2
-
-    if-nez v2, :cond_5
-
-    return v1
-
-    :cond_5
-    iget-wide v2, p0, Lw/c;->e:J
-
-    iget-wide p0, p1, Lw/c;->e:J
-
-    invoke-static {v2, v3, p0, p1}, LA0/w;->c(JJ)Z
-
-    move-result p0
-
-    if-nez p0, :cond_6
-
-    return v1
-
-    :cond_6
-    return v0
-
-    :cond_7
     :goto_0
-    return v1
-.end method
-
-.method public final hashCode()I
-    .locals 4
-
-    sget v0, LA0/w;->i:I
-
-    iget-wide v0, p0, Lw/c;->a:J
-
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result v0
-
-    const/16 v1, 0x1f
-
-    mul-int/2addr v0, v1
-
-    iget-wide v2, p0, Lw/c;->b:J
-
-    invoke-static {v2, v3, v0, v1}, LB/a;->f(JII)I
-
-    move-result v0
-
-    iget-wide v2, p0, Lw/c;->c:J
-
-    invoke-static {v2, v3, v0, v1}, LB/a;->f(JII)I
-
-    move-result v0
-
-    iget-wide v2, p0, Lw/c;->d:J
-
-    invoke-static {v2, v3, v0, v1}, LB/a;->f(JII)I
-
-    move-result v0
-
-    iget-wide v1, p0, Lw/c;->e:J
-
-    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 4
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "ContextMenuColors(backgroundColor="
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-wide v1, p0, Lw/c;->a:J
-
-    const-string v3, ", textColor="
-
-    invoke-static {v1, v2, v0, v3}, Lt/G;->f(JLjava/lang/StringBuilder;Ljava/lang/String;)V
-
-    iget-wide v1, p0, Lw/c;->b:J
-
-    const-string v3, ", iconColor="
-
-    invoke-static {v1, v2, v0, v3}, Lt/G;->f(JLjava/lang/StringBuilder;Ljava/lang/String;)V
-
-    iget-wide v1, p0, Lw/c;->c:J
-
-    const-string v3, ", disabledTextColor="
-
-    invoke-static {v1, v2, v0, v3}, Lt/G;->f(JLjava/lang/StringBuilder;Ljava/lang/String;)V
-
-    iget-wide v1, p0, Lw/c;->d:J
-
-    const-string v3, ", disabledIconColor="
-
-    invoke-static {v1, v2, v0, v3}, Lt/G;->f(JLjava/lang/StringBuilder;Ljava/lang/String;)V
-
-    iget-wide v1, p0, Lw/c;->e:J
-
-    invoke-static {v1, v2}, LA0/w;->i(J)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x29
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

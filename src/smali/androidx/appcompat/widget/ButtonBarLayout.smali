@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public i:Z
+.field public d:Z
 
-.field public j:Z
+.field public e:Z
 
-.field public k:I
+.field public f:I
 
 
 # direct methods
@@ -19,7 +19,7 @@
 
     const/4 v0, -0x1
 
-    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->k:I
+    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->f:I
 
     sget-object v3, Lj/a;->i:[I
 
@@ -27,7 +27,7 @@
 
     move-result-object v5
 
-    sget-object v0, LO1/G;->a:[I
+    sget-object v0, LG1/u;->a:LG1/u$a;
 
     const/4 v6, 0x0
 
@@ -39,7 +39,7 @@
 
     move-object v4, p2
 
-    invoke-static/range {v1 .. v7}, LO1/E;->b(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
+    invoke-static/range {v1 .. v7}, LG1/u$f;->b(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
     const/4 p0, 0x0
 
@@ -49,7 +49,7 @@
 
     move-result p0
 
-    iput-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iput-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     invoke-virtual {v5}, Landroid/content/res/TypedArray;->recycle()V
 
@@ -59,7 +59,7 @@
 
     if-ne p0, p1, :cond_0
 
-    iget-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iget-boolean p0, v1, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     invoke-direct {v1, p0}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
 
@@ -70,18 +70,18 @@
 .method private setStacked(Z)V
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     if-eq v0, p1, :cond_4
 
     if-eqz p1, :cond_0
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     if-eqz v0, :cond_4
 
     :cond_0
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     invoke-virtual {p0, p1}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
@@ -97,7 +97,7 @@
     :goto_0
     invoke-virtual {p0, v0}, Landroid/widget/LinearLayout;->setGravity(I)V
 
-    const v0, 0x7f080185
+    const v0, 0x7f0800a6
 
     invoke-virtual {p0, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
@@ -150,27 +150,27 @@
 
     move-result v0
 
-    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     const/4 v2, 0x0
 
     if-eqz v1, :cond_1
 
-    iget v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->k:I
+    iget v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->f:I
 
     if-le v0, v1, :cond_0
 
-    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     if-eqz v1, :cond_0
 
     invoke-direct {p0, v2}, Landroidx/appcompat/widget/ButtonBarLayout;->setStacked(Z)V
 
     :cond_0
-    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->k:I
+    iput v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->f:I
 
     :cond_1
-    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iget-boolean v1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     const/4 v3, 0x1
 
@@ -202,11 +202,11 @@
     :goto_0
     invoke-super {p0, v0, p2}, Landroid/widget/LinearLayout;->onMeasure(II)V
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     if-eqz v0, :cond_3
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     if-nez v0, :cond_3
 
@@ -294,7 +294,7 @@
 
     add-int/2addr v0, v2
 
-    iget-boolean v2, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iget-boolean v2, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     if-eqz v2, :cond_a
 
@@ -376,7 +376,7 @@
 
     :cond_b
     :goto_5
-    sget-object v0, LO1/G;->a:[I
+    sget-object v0, LG1/u;->a:LG1/u$a;
 
     invoke-virtual {p0}, Landroid/view/View;->getMinimumHeight()I
 
@@ -397,15 +397,15 @@
 .method public setAllowStacking(Z)V
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     if-eq v0, p1, :cond_1
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->i:Z
+    iput-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->d:Z
 
     if-nez p1, :cond_0
 
-    iget-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->j:Z
+    iget-boolean p1, p0, Landroidx/appcompat/widget/ButtonBarLayout;->e:Z
 
     if-eqz p1, :cond_0
 

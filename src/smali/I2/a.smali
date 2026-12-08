@@ -1,13 +1,19 @@
-.class public abstract LI2/a;
+.class public final synthetic LI2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # direct methods
-.method public static a(Landroid/graphics/Outline;Landroid/graphics/Path;)V
-    .locals 0
+.method public static bridge synthetic a(Landroid/os/Bundle;)Ljava/lang/Object;
+    .locals 2
 
-    invoke-virtual {p0, p1}, Landroid/graphics/Outline;->setPath(Landroid/graphics/Path;)V
+    const-string v0, "sharedView.bounds"
 
-    return-void
+    const-class v1, Landroid/graphics/Rect;
+
+    invoke-virtual {p0, v0, v1}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method

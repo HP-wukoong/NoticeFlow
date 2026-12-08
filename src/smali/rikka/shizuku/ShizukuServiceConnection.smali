@@ -64,7 +64,7 @@
     return-void
 .end method
 
-.method public static synthetic a(Lrikka/shizuku/ShizukuServiceConnection;)V
+.method public static synthetic b(Lrikka/shizuku/ShizukuServiceConnection;)V
     .locals 0
 
     invoke-direct {p0}, Lrikka/shizuku/ShizukuServiceConnection;->lambda$died$1()V
@@ -72,7 +72,7 @@
     return-void
 .end method
 
-.method public static synthetic b(Lrikka/shizuku/ShizukuServiceConnection;Landroid/os/IBinder;)V
+.method public static synthetic c(Lrikka/shizuku/ShizukuServiceConnection;Landroid/os/IBinder;)V
     .locals 0
 
     invoke-direct {p0, p1}, Lrikka/shizuku/ShizukuServiceConnection;->lambda$connected$0(Landroid/os/IBinder;)V
@@ -180,20 +180,18 @@
 
     sget-object v0, Lrikka/shizuku/ShizukuServiceConnection;->MAIN_HANDLER:Landroid/os/Handler;
 
-    new-instance v1, Lrikka/shizuku/d;
+    new-instance v1, Lrikka/shizuku/j;
 
-    invoke-direct {v1, p0, p1}, Lrikka/shizuku/d;-><init>(Lrikka/shizuku/ShizukuServiceConnection;Landroid/os/IBinder;)V
+    invoke-direct {v1, p0, p1}, Lrikka/shizuku/j;-><init>(Lrikka/shizuku/ShizukuServiceConnection;Landroid/os/IBinder;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
     iput-object p1, p0, Lrikka/shizuku/ShizukuServiceConnection;->binder:Landroid/os/IBinder;
 
     :try_start_0
-    new-instance v0, Lrikka/shizuku/e;
+    new-instance v0, Lrikka/shizuku/k;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, p0}, Lrikka/shizuku/e;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, p0}, Lrikka/shizuku/k;-><init>(Lrikka/shizuku/ShizukuServiceConnection;)V
 
     const/4 p0, 0x0
 
@@ -206,7 +204,7 @@
 .end method
 
 .method public died()V
-    .locals 3
+    .locals 2
 
     const/4 v0, 0x0
 
@@ -225,11 +223,9 @@
 
     sget-object v0, Lrikka/shizuku/ShizukuServiceConnection;->MAIN_HANDLER:Landroid/os/Handler;
 
-    new-instance v1, Lrikka/shizuku/f;
+    new-instance v1, Lrikka/shizuku/l;
 
-    const/4 v2, 0x0
-
-    invoke-direct {v1, v2, p0}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, p0}, Lrikka/shizuku/l;-><init>(Lrikka/shizuku/ShizukuServiceConnection;)V
 
     invoke-virtual {v0, v1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

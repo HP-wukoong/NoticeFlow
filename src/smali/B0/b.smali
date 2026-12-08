@@ -1,152 +1,255 @@
-.class public abstract LB0/b;
+.class public final LB0/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:J
-
-.field public static final b:J
-
-.field public static final c:J
-
-.field public static final d:J
-
-.field public static final synthetic e:I
+# instance fields
+.field public final a:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
+.method public constructor <init>()V
+    .locals 1
 
-    const/4 v0, 0x3
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    int-to-long v0, v0
+    .line 2
+    new-instance v0, Lz0/b;
 
-    const/16 v2, 0x20
+    invoke-direct {v0}, Lz0/b;-><init>()V
 
-    shl-long v3, v0, v2
-
-    const/4 v5, 0x0
-
-    int-to-long v5, v5
-
-    const-wide v7, 0xffffffffL
-
-    and-long/2addr v5, v7
-
-    or-long/2addr v5, v3
-
-    sput-wide v5, LB0/b;->a:J
-
-    const/4 v5, 0x1
-
-    int-to-long v5, v5
-
-    and-long/2addr v5, v7
-
-    or-long/2addr v5, v3
-
-    sput-wide v5, LB0/b;->b:J
-
-    const/4 v5, 0x2
-
-    int-to-long v5, v5
-
-    and-long/2addr v5, v7
-
-    or-long/2addr v3, v5
-
-    sput-wide v3, LB0/b;->c:J
-
-    const/4 v3, 0x4
-
-    int-to-long v3, v3
-
-    shl-long v2, v3, v2
-
-    and-long/2addr v0, v7
-
-    or-long/2addr v0, v2
-
-    sput-wide v0, LB0/b;->d:J
+    iput-object v0, p0, LB0/b;->a:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public static final a(JJ)Z
+.method public constructor <init>(LB0/a$b;)V
     .locals 0
 
-    cmp-long p0, p0, p2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    if-nez p0, :cond_0
+    .line 4
+    iput-object p1, p0, LB0/b;->a:Ljava/lang/Object;
 
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
+    return-void
 .end method
 
-.method public static b(J)Ljava/lang/String;
-    .locals 2
 
-    sget-wide v0, LB0/b;->a:J
+# virtual methods
+.method public a(Lz0/V;)V
+    .locals 0
 
-    invoke-static {p0, p1, v0, v1}, LB0/b;->a(JJ)Z
+    iget-object p0, p0, LB0/b;->a:Ljava/lang/Object;
 
-    move-result v0
+    check-cast p0, LB0/a$b;
 
-    if-eqz v0, :cond_0
+    invoke-virtual {p0}, LB0/a$b;->a()Lz0/w;
 
-    const-string p0, "Rgb"
+    move-result-object p0
 
-    return-object p0
+    invoke-interface {p0, p1}, Lz0/w;->h(Lz0/V;)V
+
+    return-void
+.end method
+
+.method public b(FFFFI)V
+    .locals 6
+
+    iget-object p0, p0, LB0/b;->a:Ljava/lang/Object;
+
+    check-cast p0, LB0/a$b;
+
+    invoke-virtual {p0}, LB0/a$b;->a()Lz0/w;
+
+    move-result-object v0
+
+    move v1, p1
+
+    move v2, p2
+
+    move v3, p3
+
+    move v4, p4
+
+    move v5, p5
+
+    invoke-interface/range {v0 .. v5}, Lz0/w;->k(FFFFI)V
+
+    return-void
+.end method
+
+.method public c(FFFF)V
+    .locals 8
+
+    iget-object p0, p0, LB0/b;->a:Ljava/lang/Object;
+
+    check-cast p0, LB0/a$b;
+
+    invoke-virtual {p0}, LB0/a$b;->a()Lz0/w;
+
+    move-result-object v0
+
+    invoke-virtual {p0}, LB0/a$b;->d()J
+
+    move-result-wide v1
+
+    const/16 v3, 0x20
+
+    shr-long/2addr v1, v3
+
+    long-to-int v1, v1
+
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    add-float/2addr p3, p1
+
+    sub-float/2addr v1, p3
+
+    invoke-virtual {p0}, LB0/a$b;->d()J
+
+    move-result-wide v4
+
+    const-wide v6, 0xffffffffL
+
+    and-long/2addr v4, v6
+
+    long-to-int p3, v4
+
+    invoke-static {p3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p3
+
+    add-float/2addr p4, p2
+
+    sub-float/2addr p3, p4
+
+    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    move-result p4
+
+    int-to-long v1, p4
+
+    invoke-static {p3}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    move-result p3
+
+    int-to-long p3, p3
+
+    shl-long/2addr v1, v3
+
+    and-long/2addr p3, v6
+
+    or-long/2addr p3, v1
+
+    shr-long v1, p3, v3
+
+    long-to-int v1, v1
+
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    cmpl-float v1, v1, v2
+
+    if-ltz v1, :cond_0
+
+    and-long v3, p3, v6
+
+    long-to-int v1, v3
+
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    cmpl-float v1, v1, v2
+
+    if-ltz v1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    sget-wide v0, LB0/b;->b:J
+    const-string v1, "Width and height must be greater than or equal to zero"
 
-    invoke-static {p0, p1, v0, v1}, LB0/b;->a(JJ)Z
+    invoke-static {v1}, Lz0/O;->a(Ljava/lang/String;)V
 
-    move-result v0
+    :goto_0
+    invoke-virtual {p0, p3, p4}, LB0/a$b;->h(J)V
 
-    if-eqz v0, :cond_1
+    invoke-interface {v0, p1, p2}, Lz0/w;->l(FF)V
 
-    const-string p0, "Xyz"
+    return-void
+.end method
 
-    return-object p0
+.method public d(FFJ)V
+    .locals 4
 
-    :cond_1
-    sget-wide v0, LB0/b;->c:J
+    iget-object p0, p0, LB0/b;->a:Ljava/lang/Object;
 
-    invoke-static {p0, p1, v0, v1}, LB0/b;->a(JJ)Z
+    check-cast p0, LB0/a$b;
 
-    move-result v0
+    invoke-virtual {p0}, LB0/a$b;->a()Lz0/w;
 
-    if-eqz v0, :cond_2
+    move-result-object p0
 
-    const-string p0, "Lab"
+    const/16 v0, 0x20
 
-    return-object p0
+    shr-long v0, p3, v0
 
-    :cond_2
-    sget-wide v0, LB0/b;->d:J
+    long-to-int v0, v0
 
-    invoke-static {p0, p1, v0, v1}, LB0/b;->a(JJ)Z
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    move-result p0
+    move-result v1
 
-    if-eqz p0, :cond_3
+    const-wide v2, 0xffffffffL
 
-    const-string p0, "Cmyk"
+    and-long/2addr p3, v2
 
-    return-object p0
+    long-to-int p3, p3
 
-    :cond_3
-    const-string p0, "Unknown"
+    invoke-static {p3}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    return-object p0
+    move-result p4
+
+    invoke-interface {p0, v1, p4}, Lz0/w;->l(FF)V
+
+    invoke-interface {p0, p1, p2}, Lz0/w;->b(FF)V
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p1
+
+    neg-float p1, p1
+
+    invoke-static {p3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p2
+
+    neg-float p2, p2
+
+    invoke-interface {p0, p1, p2}, Lz0/w;->l(FF)V
+
+    return-void
+.end method
+
+.method public e(FF)V
+    .locals 0
+
+    iget-object p0, p0, LB0/b;->a:Ljava/lang/Object;
+
+    check-cast p0, LB0/a$b;
+
+    invoke-virtual {p0}, LB0/a$b;->a()Lz0/w;
+
+    move-result-object p0
+
+    invoke-interface {p0, p1, p2}, Lz0/w;->l(FF)V
+
+    return-void
 .end method

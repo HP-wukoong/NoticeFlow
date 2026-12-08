@@ -1,49 +1,34 @@
-.class public final LS0/u;
+.class public final synthetic LS0/u;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/lang/Runnable;
+
 
 # instance fields
-.field public a:F
-
-.field public b:F
-
-.field public c:F
-
-.field public d:F
-
-.field public e:F
-
-.field public f:F
-
-.field public g:F
-
-.field public h:F
-
-.field public i:J
+.field public final synthetic d:LE3/a;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(LE3/a;)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/high16 v0, 0x3f800000    # 1.0f
+    iput-object p1, p0, LS0/u;->d:LE3/a;
 
-    iput v0, p0, LS0/u;->a:F
+    return-void
+.end method
 
-    iput v0, p0, LS0/u;->b:F
 
-    const/high16 v0, 0x41000000    # 8.0f
+# virtual methods
+.method public final run()V
+    .locals 0
 
-    iput v0, p0, LS0/u;->h:F
+    iget-object p0, p0, LS0/u;->d:LE3/a;
 
-    sget v0, LA0/c0;->c:I
-
-    sget-wide v0, LA0/c0;->b:J
-
-    iput-wide v0, p0, LS0/u;->i:J
+    invoke-interface {p0}, LE3/a;->invoke()Ljava/lang/Object;
 
     return-void
 .end method

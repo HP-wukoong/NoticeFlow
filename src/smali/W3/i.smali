@@ -1,83 +1,118 @@
 .class public final LW3/i;
-.super LT3/q;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic e:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+# static fields
+.field public static final a:Ljava/lang/String;
+
+.field public static final b:J
+
+.field public static final c:I
+
+.field public static final d:I
+
+.field public static final e:J
+
+.field public static final f:LW3/e;
 
 
 # direct methods
-.method public constructor <init>(JLW3/i;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 8
 
-    invoke-direct {p0, p1, p2, p3, p4}, LT3/q;-><init>(JLT3/q;I)V
+    const-string v0, "kotlinx.coroutines.scheduler.default.name"
 
-    new-instance p1, Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    sget v1, LU3/w;->a:I
 
-    sget p2, LW3/h;->f:I
+    :try_start_0
+    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-direct {p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;-><init>(I)V
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
 
-    iput-object p1, p0, LW3/i;->e:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+    goto :goto_0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    :goto_0
+    if-nez v0, :cond_0
+
+    const-string v0, "DefaultDispatcher"
+
+    :cond_0
+    sput-object v0, LW3/i;->a:Ljava/lang/String;
+
+    const-wide/16 v4, 0x1
+
+    const-wide v6, 0x7fffffffffffffffL
+
+    const-string v1, "kotlinx.coroutines.scheduler.resolution.ns"
+
+    const-wide/32 v2, 0x186a0
+
+    invoke-static/range {v1 .. v7}, LJ0/i;->d(Ljava/lang/String;JJJ)J
+
+    move-result-wide v0
+
+    sput-wide v0, LW3/i;->b:J
+
+    sget v0, LU3/w;->a:I
+
+    const/4 v1, 0x2
+
+    if-ge v0, v1, :cond_1
+
+    move v0, v1
+
+    :cond_1
+    const/16 v1, 0x8
+
+    const-string v2, "kotlinx.coroutines.scheduler.core.pool.size"
+
+    invoke-static {v0, v1, v2}, LJ0/i;->e(IILjava/lang/String;)I
+
+    move-result v0
+
+    sput v0, LW3/i;->c:I
+
+    const v0, 0x1ffffe
+
+    const/4 v1, 0x4
+
+    const-string v2, "kotlinx.coroutines.scheduler.max.pool.size"
+
+    invoke-static {v0, v1, v2}, LJ0/i;->e(IILjava/lang/String;)I
+
+    move-result v0
+
+    sput v0, LW3/i;->d:I
+
+    sget-object v0, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
+
+    const-wide/16 v4, 0x1
+
+    const-wide v6, 0x7fffffffffffffffL
+
+    const-string v1, "kotlinx.coroutines.scheduler.keep.alive.sec"
+
+    const-wide/16 v2, 0x3c
+
+    invoke-static/range {v1 .. v7}, LJ0/i;->d(Ljava/lang/String;JJJ)J
+
+    move-result-wide v1
+
+    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+
+    move-result-wide v0
+
+    sput-wide v0, LW3/i;->e:J
+
+    sget-object v0, LW3/e;->d:LW3/e;
+
+    sput-object v0, LW3/i;->f:LW3/e;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final g()I
-    .locals 0
-
-    sget p0, LW3/h;->f:I
-
-    return p0
-.end method
-
-.method public final h(ILv3/h;)V
-    .locals 1
-
-    sget-object p2, LW3/h;->e:LT3/s;
-
-    iget-object v0, p0, LW3/i;->e:Ljava/util/concurrent/atomic/AtomicReferenceArray;
-
-    invoke-virtual {v0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->set(ILjava/lang/Object;)V
-
-    invoke-virtual {p0}, LT3/q;->i()V
-
-    return-void
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "SemaphoreSegment[id="
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-wide v1, p0, LT3/q;->c:J
-
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    const-string v1, ", hashCode="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x5d
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
 .end method

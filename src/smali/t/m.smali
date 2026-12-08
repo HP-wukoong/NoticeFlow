@@ -1,188 +1,123 @@
 .class public final Lt/m;
-.super Lt/p;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/p<",
+        "Lb0/n;",
+        "Ljava/lang/Integer;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public a:F
+.field public final synthetic e:Lu/c0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu/c0<",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public b:F
+.field public final synthetic f:Ls0/h;
+
+.field public final synthetic g:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "Lt/s<",
+            "Ljava/lang/Object;",
+            ">;",
+            "Lt/L;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final synthetic h:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "Ljava/lang/Object;",
+            "Ljava/lang/Object;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final synthetic i:Lm0/h;
+
+.field public final synthetic j:I
 
 
 # direct methods
-.method public constructor <init>(FF)V
+.method public constructor <init>(Lu/c0;Ls0/h;LE3/l;LE3/l;Lm0/h;I)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt/m;->e:Lu/c0;
 
-    iput p1, p0, Lt/m;->a:F
+    iput-object p2, p0, Lt/m;->f:Ls0/h;
 
-    iput p2, p0, Lt/m;->b:F
+    iput-object p3, p0, Lt/m;->g:LE3/l;
+
+    iput-object p4, p0, Lt/m;->h:LE3/l;
+
+    iput-object p5, p0, Lt/m;->i:Lm0/h;
+
+    iput p6, p0, Lt/m;->j:I
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)F
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
-    if-eqz p1, :cond_1
+    move-object v5, p1
 
-    const/4 v0, 0x1
+    check-cast v5, Lb0/n;
 
-    if-eq p1, v0, :cond_0
+    check-cast p2, Ljava/lang/Number;
 
-    const/4 p0, 0x0
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
-    return p0
+    iget p1, p0, Lt/m;->j:I
 
-    :cond_0
-    iget p0, p0, Lt/m;->b:F
+    or-int/lit8 p1, p1, 0x1
 
-    return p0
+    invoke-static {p1}, LU3/i;->b(I)I
 
-    :cond_1
-    iget p0, p0, Lt/m;->a:F
+    move-result v6
 
-    return p0
-.end method
+    iget-object v0, p0, Lt/m;->e:Lu/c0;
 
-.method public final b()I
-    .locals 0
+    iget-object v1, p0, Lt/m;->f:Ls0/h;
 
-    const/4 p0, 0x2
+    iget-object v2, p0, Lt/m;->g:LE3/l;
 
-    return p0
-.end method
+    iget-object v3, p0, Lt/m;->h:LE3/l;
 
-.method public final c()Lt/p;
-    .locals 1
+    iget-object v4, p0, Lt/m;->i:Lm0/h;
 
-    new-instance p0, Lt/m;
+    invoke-static/range {v0 .. v6}, Lt/o;->b(Lu/c0;Ls0/h;LE3/l;LE3/l;Lm0/h;Lb0/n;I)V
 
-    const/4 v0, 0x0
-
-    invoke-direct {p0, v0, v0}, Lt/m;-><init>(FF)V
-
-    return-object p0
-.end method
-
-.method public final d()V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    iput v0, p0, Lt/m;->a:F
-
-    iput v0, p0, Lt/m;->b:F
-
-    return-void
-.end method
-
-.method public final e(IF)V
-    .locals 1
-
-    if-eqz p1, :cond_1
-
-    const/4 v0, 0x1
-
-    if-eq p1, v0, :cond_0
-
-    return-void
-
-    :cond_0
-    iput p2, p0, Lt/m;->b:F
-
-    return-void
-
-    :cond_1
-    iput p2, p0, Lt/m;->a:F
-
-    return-void
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    instance-of v0, p1, Lt/m;
-
-    if-eqz v0, :cond_0
-
-    check-cast p1, Lt/m;
-
-    iget v0, p1, Lt/m;->a:F
-
-    iget v1, p0, Lt/m;->a:F
-
-    cmpg-float v0, v0, v1
-
-    if-nez v0, :cond_0
-
-    iget p1, p1, Lt/m;->b:F
-
-    iget p0, p0, Lt/m;->b:F
-
-    cmpg-float p0, p1, p0
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    iget v0, p0, Lt/m;->a:F
-
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
-
-    move-result v0
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget p0, p0, Lt/m;->b:F
-
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "AnimationVector2D: v1 = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget v1, p0, Lt/m;->a:F
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    const-string v1, ", v2 = "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget p0, p0, Lt/m;->b:F
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

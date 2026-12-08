@@ -1,62 +1,118 @@
 .class public final Ls1/g;
-.super Lkotlin/jvm/internal/n;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/p<",
+        "Lb0/n;",
+        "Ljava/lang/Integer;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic j:Ls1/y;
-
-.field public final synthetic k:LE3/a;
-
-.field public final synthetic l:Ls1/B;
-
-.field public final synthetic m:Ljava/lang/String;
-
-.field public final synthetic n:Lp1/m;
+.field public final synthetic e:Lb0/C0;
 
 
 # direct methods
-.method public constructor <init>(Ls1/y;LE3/a;Ls1/B;Ljava/lang/String;Lp1/m;)V
+.method public constructor <init>(Lb0/C0;)V
     .locals 0
 
-    iput-object p1, p0, Ls1/g;->j:Ls1/y;
+    iput-object p1, p0, Ls1/g;->e:Lb0/C0;
 
-    iput-object p2, p0, Ls1/g;->k:LE3/a;
+    const/4 p1, 0x2
 
-    iput-object p3, p0, Ls1/g;->l:Ls1/B;
-
-    iput-object p4, p0, Ls1/g;->m:Ljava/lang/String;
-
-    iput-object p5, p0, Ls1/g;->n:Lp1/m;
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
-    iget-object v0, p0, Ls1/g;->m:Ljava/lang/String;
+    check-cast p1, Lb0/n;
 
-    iget-object v1, p0, Ls1/g;->n:Lp1/m;
+    check-cast p2, Ljava/lang/Number;
 
-    iget-object v2, p0, Ls1/g;->j:Ls1/y;
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
-    iget-object v3, p0, Ls1/g;->k:LE3/a;
+    move-result p2
 
-    iget-object p0, p0, Ls1/g;->l:Ls1/B;
+    and-int/lit8 v0, p2, 0x3
 
-    invoke-virtual {v2, v3, p0, v0, v1}, Ls1/y;->o(LE3/a;Ls1/B;Ljava/lang/String;Lp1/m;)V
+    const/4 v1, 0x2
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    const/4 v2, 0x1
+
+    const/4 v3, 0x0
+
+    if-eq v0, v1, :cond_0
+
+    move v0, v2
+
+    goto :goto_0
+
+    :cond_0
+    move v0, v3
+
+    :goto_0
+    and-int/2addr p2, v2
+
+    invoke-interface {p1, p2, v0}, Lb0/n;->C(IZ)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_2
+
+    invoke-interface {p1}, Lb0/n;->k()Ljava/lang/Object;
+
+    move-result-object p2
+
+    sget-object v0, Lb0/n$a;->a:Lb0/n$a$a;
+
+    if-ne p2, v0, :cond_1
+
+    sget-object p2, Ls1/f;->e:Ls1/f;
+
+    invoke-interface {p1, p2}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_1
+    check-cast p2, LE3/l;
+
+    sget-object v0, Ls0/h$a;->d:Ls0/h$a;
+
+    invoke-static {v0, v3, p2}, LZ0/u;->a(Ls0/h;ZLE3/l;)Ls0/h;
+
+    move-result-object p2
+
+    iget-object p0, p0, Ls1/g;->e:Lb0/C0;
+
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LE3/p;
+
+    invoke-static {p2, p0, p1, v3}, Ls1/k;->b(Ls0/h;LE3/p;Lb0/n;I)V
+
+    goto :goto_1
+
+    :cond_2
+    invoke-interface {p1}, Lb0/n;->g()V
+
+    :goto_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

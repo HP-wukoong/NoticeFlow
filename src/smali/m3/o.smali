@@ -1,105 +1,139 @@
-.class public final enum Lm3/o;
-.super Ljava/lang/Enum;
+.class public final Lm3/o;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final enum j:Lm3/o;
-
-.field public static final synthetic k:[Lm3/o;
-
-.field public static final synthetic l:Ly3/b;
-
-
-# instance fields
-.field public final i:Ljava/lang/String;
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public static final a(Lm3/l;LR0/H;)V
+    .locals 2
 
-    new-instance v0, Lm3/o;
+    iget-object p1, p1, LR0/H;->d:LB0/a;
+
+    iget-object p1, p1, LB0/a;->e:LB0/a$b;
+
+    invoke-virtual {p1}, LB0/a$b;->a()Lz0/w;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lz0/c;->a(Lz0/w;)Landroid/graphics/Canvas;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Landroid/graphics/Canvas;->isHardwareAccelerated()Z
+
+    move-result p1
+
+    invoke-static {p0}, Lm3/n;->e(Lm3/l;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    if-eqz p1, :cond_1
+
+    iget-object p1, p0, Lm3/l;->O:Lm3/a;
+
+    instance-of v0, p1, Lm3/J;
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Lm3/J;
+
+    invoke-direct {p1, p0}, Lm3/J;-><init>(Lm3/l;)V
+
+    :goto_0
+    invoke-virtual {p0, p1}, Lm3/l;->n2(Lm3/a;)V
+
+    return-void
+
+    :cond_1
+    if-eqz v0, :cond_6
+
+    iget-object p1, p0, Lm3/l;->O:Lm3/a;
+
+    instance-of v0, p1, Lm3/Q;
+
+    if-eqz v0, :cond_2
+
+    goto :goto_3
+
+    :cond_2
+    sget-object p1, Lm3/Q;->h:Lm3/Q$a;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-boolean p1, Lm3/Q;->i:Z
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_5
+
+    :try_start_0
+    new-instance p1, Lm3/Q;
+
+    invoke-direct {p1, p0}, Lm3/Q;-><init>(Lm3/l;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception p1
+
+    invoke-static {p1}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    move-result-object p1
+
+    :goto_1
+    invoke-static {p1}, Lp3/n;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+
+    move-result-object v1
+
+    if-eqz v1, :cond_3
 
     const/4 v1, 0x0
 
-    const-string v2, "T\u1ed5ng quan"
+    sput-boolean v1, Lm3/Q;->i:Z
 
-    const-string v3, "Overview"
+    :cond_3
+    instance-of v1, p1, Lp3/n$a;
 
-    invoke-direct {v0, v1, v3, v2}, Lm3/o;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    if-eqz v1, :cond_4
 
-    sput-object v0, Lm3/o;->j:Lm3/o;
+    goto :goto_2
 
-    new-instance v1, Lm3/o;
+    :cond_4
+    move-object v0, p1
 
-    const/4 v2, 0x1
+    :goto_2
+    check-cast v0, Lm3/Q;
 
-    const-string v3, "T\u00ednh n\u0103ng"
+    :cond_5
+    move-object p1, v0
 
-    const-string v4, "Features"
+    :goto_3
+    if-eqz p1, :cond_6
 
-    invoke-direct {v1, v2, v4, v3}, Lm3/o;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    new-instance v2, Lm3/o;
-
-    const/4 v3, 0x2
-
-    const-string v4, "C\u00e0i \u0111\u1eb7t"
-
-    const-string v5, "Settings"
-
-    invoke-direct {v2, v3, v5, v4}, Lm3/o;-><init>(ILjava/lang/String;Ljava/lang/String;)V
-
-    filled-new-array {v0, v1, v2}, [Lm3/o;
-
-    move-result-object v0
-
-    sput-object v0, Lm3/o;->k:[Lm3/o;
-
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
-
-    move-result-object v0
-
-    sput-object v0, Lm3/o;->l:Ly3/b;
+    invoke-virtual {p0, p1}, Lm3/l;->n2(Lm3/a;)V
 
     return-void
-.end method
 
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
+    :cond_6
+    iget-object p1, p0, Lm3/l;->O:Lm3/a;
 
-    invoke-direct {p0, p2, p1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    instance-of p1, p1, Lm3/c0;
 
-    iput-object p3, p0, Lm3/o;->i:Ljava/lang/String;
+    if-nez p1, :cond_7
 
+    new-instance p1, Lm3/c0;
+
+    invoke-direct {p1, p0}, Lm3/c0;-><init>(Lm3/l;)V
+
+    invoke-virtual {p0, p1}, Lm3/l;->n2(Lm3/a;)V
+
+    :cond_7
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lm3/o;
-    .locals 1
-
-    const-class v0, Lm3/o;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    move-result-object p0
-
-    check-cast p0, Lm3/o;
-
-    return-object p0
-.end method
-
-.method public static values()[Lm3/o;
-    .locals 1
-
-    sget-object v0, Lm3/o;->k:[Lm3/o;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lm3/o;
-
-    return-object v0
 .end method

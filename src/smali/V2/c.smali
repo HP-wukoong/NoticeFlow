@@ -1,84 +1,64 @@
-.class public final synthetic LV2/c;
+.class public final LV2/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/g;
-
-
-# instance fields
-.field public final synthetic i:LB/j0;
-
-.field public final synthetic j:Z
-
-.field public final synthetic k:Lcom/spark/noticeflow/MainActivity;
-
-.field public final synthetic l:Landroid/content/SharedPreferences;
-
-.field public final synthetic m:Ld0/b0;
-
-.field public final synthetic n:Ld0/b0;
-
 
 # direct methods
-.method public synthetic constructor <init>(LB/j0;ZLcom/spark/noticeflow/MainActivity;Landroid/content/SharedPreferences;Ld0/b0;Ld0/b0;)V
-    .locals 0
+.method public static final a(Lz0/w;Lz0/S;Lz0/V;)V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "outline"
 
-    iput-object p1, p0, LV2/c;->i:LB/j0;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-boolean p2, p0, LV2/c;->j:Z
+    instance-of v0, p1, Lz0/S$b;
 
-    iput-object p3, p0, LV2/c;->k:Lcom/spark/noticeflow/MainActivity;
+    if-eqz v0, :cond_0
 
-    iput-object p4, p0, LV2/c;->l:Landroid/content/SharedPreferences;
+    check-cast p1, Lz0/S$b;
 
-    iput-object p5, p0, LV2/c;->m:Ld0/b0;
+    iget-object p1, p1, Lz0/S$b;->a:Ly0/c;
 
-    iput-object p6, p0, LV2/c;->n:Ld0/b0;
+    invoke-interface {p0, p1}, Lz0/w;->f(Ly0/c;)V
 
     return-void
-.end method
 
+    :cond_0
+    instance-of v0, p1, Lz0/S$c;
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+    if-eqz v0, :cond_1
 
-    move-object v6, p1
+    invoke-static {p2}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
-    check-cast v6, Ls/m;
+    invoke-interface {p2}, Lz0/V;->h()V
 
-    move-object v7, p2
+    check-cast p1, Lz0/S$c;
 
-    check-cast v7, Lm3/o;
+    iget-object p1, p1, Lz0/S$c;->a:Ly0/e;
 
-    move-object v8, p3
+    invoke-static {p2, p1}, Lz0/V;->b(Lz0/V;Ly0/e;)V
 
-    check-cast v8, Ld0/k;
+    invoke-interface {p0, p2}, Lz0/w;->h(Lz0/V;)V
 
-    check-cast p4, Ljava/lang/Integer;
+    return-void
 
-    invoke-virtual {p4}, Ljava/lang/Integer;->intValue()I
+    :cond_1
+    instance-of p2, p1, Lz0/S$a;
 
-    move-result v9
+    if-eqz p2, :cond_2
 
-    iget-object v0, p0, LV2/c;->i:LB/j0;
+    check-cast p1, Lz0/S$a;
 
-    iget-boolean v1, p0, LV2/c;->j:Z
+    iget-object p1, p1, Lz0/S$a;->a:Lz0/V;
 
-    iget-object v2, p0, LV2/c;->k:Lcom/spark/noticeflow/MainActivity;
+    invoke-interface {p0, p1}, Lz0/w;->h(Lz0/V;)V
 
-    iget-object v3, p0, LV2/c;->l:Landroid/content/SharedPreferences;
+    return-void
 
-    iget-object v4, p0, LV2/c;->m:Ld0/b0;
+    :cond_2
+    new-instance p0, Lp3/j;
 
-    iget-object v5, p0, LV2/c;->n:Ld0/b0;
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
-    invoke-static/range {v0 .. v9}, Lcom/spark/noticeflow/MainActivity;->A(LB/j0;ZLcom/spark/noticeflow/MainActivity;Landroid/content/SharedPreferences;Ld0/b0;Ld0/b0;Ls/m;Lm3/o;Ld0/k;I)Lq3/m;
-
-    move-result-object p0
-
-    return-object p0
+    throw p0
 .end method

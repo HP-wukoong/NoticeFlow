@@ -4,8 +4,8 @@
 
 
 # direct methods
-.method public static final ApplicationPickerDialog(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/c;Ld0/k;II)V
-    .locals 24
+.method public static final ApplicationPickerDialog(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/l;Lb0/n;II)V
+    .locals 22
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -13,9 +13,17 @@
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;Z",
-            "LE3/a;",
-            "LE3/c;",
-            "Ld0/k;",
+            "LE3/a<",
+            "Lp3/C;",
+            ">;",
+            "LE3/l<",
+            "-",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;",
+            "Lp3/C;",
+            ">;",
+            "Lb0/n;",
             "II)V"
         }
     .end annotation
@@ -28,518 +36,496 @@
 
     move-object/from16 v0, p4
 
-    move/from16 v4, p6
+    move/from16 v14, p6
 
-    const-string v5, "title"
+    const-string v4, "title"
 
-    invoke-static {v1, v5}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v4}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v5, "initialSelection"
+    const-string v4, "initialSelection"
 
-    invoke-static {v2, v5}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v4}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v5, "onDismiss"
+    const-string v4, "onDismiss"
 
-    invoke-static {v3, v5}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v5, "onConfirm"
+    const-string v4, "onConfirm"
 
-    invoke-static {v0, v5}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const v4, -0x144214e5
 
     move-object/from16 v5, p5
 
-    check-cast v5, Ld0/G;
+    invoke-interface {v5, v4}, Lb0/n;->E(I)Lb0/n;
 
-    const v6, -0x144214e5
+    move-result-object v11
 
-    invoke-virtual {v5, v6}, Ld0/G;->Y(I)Ld0/k;
+    and-int/lit8 v4, v14, 0x6
 
-    and-int/lit8 v6, v4, 0x6
+    if-nez v4, :cond_1
 
-    if-nez v6, :cond_1
+    invoke-interface {v11, v1}, Lb0/n;->S(Ljava/lang/Object;)Z
 
-    invoke-virtual {v5, v1}, Ld0/G;->g(Ljava/lang/Object;)Z
+    move-result v4
 
-    move-result v6
+    if-eqz v4, :cond_0
 
-    if-eqz v6, :cond_0
-
-    const/4 v6, 0x4
+    const/4 v4, 0x4
 
     goto :goto_0
 
     :cond_0
-    const/4 v6, 0x2
+    const/4 v4, 0x2
 
     :goto_0
-    or-int/2addr v6, v4
+    or-int/2addr v4, v14
 
     goto :goto_1
 
     :cond_1
-    move v6, v4
+    move v4, v14
 
     :goto_1
-    and-int/lit8 v7, v4, 0x30
+    and-int/lit8 v5, v14, 0x30
 
-    if-nez v7, :cond_3
+    if-nez v5, :cond_3
 
-    invoke-virtual {v5, v2}, Ld0/G;->i(Ljava/lang/Object;)Z
+    invoke-interface {v11, v2}, Lb0/n;->p(Ljava/lang/Object;)Z
 
-    move-result v7
+    move-result v5
 
-    if-eqz v7, :cond_2
+    if-eqz v5, :cond_2
 
-    const/16 v7, 0x20
+    const/16 v5, 0x20
 
     goto :goto_2
 
     :cond_2
-    const/16 v7, 0x10
+    const/16 v5, 0x10
 
     :goto_2
-    or-int/2addr v6, v7
+    or-int/2addr v4, v5
 
     :cond_3
-    and-int/lit8 v7, p7, 0x4
+    and-int/lit8 v5, p7, 0x4
 
-    if-eqz v7, :cond_5
+    if-eqz v5, :cond_5
 
-    or-int/lit16 v6, v6, 0x180
+    or-int/lit16 v4, v4, 0x180
 
     :cond_4
-    move/from16 v8, p2
+    move/from16 v6, p2
 
     goto :goto_4
 
     :cond_5
-    and-int/lit16 v8, v4, 0x180
+    and-int/lit16 v6, v14, 0x180
 
-    if-nez v8, :cond_4
+    if-nez v6, :cond_4
 
-    move/from16 v8, p2
+    move/from16 v6, p2
 
-    invoke-virtual {v5, v8}, Ld0/G;->h(Z)Z
+    invoke-interface {v11, v6}, Lb0/n;->e(Z)Z
 
-    move-result v9
+    move-result v7
 
-    if-eqz v9, :cond_6
+    if-eqz v7, :cond_6
 
-    const/16 v9, 0x100
+    const/16 v7, 0x100
 
     goto :goto_3
 
     :cond_6
-    const/16 v9, 0x80
+    const/16 v7, 0x80
 
     :goto_3
-    or-int/2addr v6, v9
+    or-int/2addr v4, v7
 
     :goto_4
-    and-int/lit16 v9, v4, 0xc00
+    and-int/lit16 v7, v14, 0xc00
 
-    if-nez v9, :cond_8
+    if-nez v7, :cond_8
 
-    invoke-virtual {v5, v3}, Ld0/G;->i(Ljava/lang/Object;)Z
+    invoke-interface {v11, v3}, Lb0/n;->p(Ljava/lang/Object;)Z
 
-    move-result v9
+    move-result v7
 
-    if-eqz v9, :cond_7
+    if-eqz v7, :cond_7
 
-    const/16 v9, 0x800
+    const/16 v7, 0x800
 
     goto :goto_5
 
     :cond_7
-    const/16 v9, 0x400
+    const/16 v7, 0x400
 
     :goto_5
-    or-int/2addr v6, v9
+    or-int/2addr v4, v7
 
     :cond_8
-    and-int/lit16 v9, v4, 0x6000
+    and-int/lit16 v7, v14, 0x6000
 
-    if-nez v9, :cond_a
+    if-nez v7, :cond_a
 
-    invoke-virtual {v5, v0}, Ld0/G;->i(Ljava/lang/Object;)Z
+    invoke-interface {v11, v0}, Lb0/n;->p(Ljava/lang/Object;)Z
 
-    move-result v9
+    move-result v7
 
-    if-eqz v9, :cond_9
+    if-eqz v7, :cond_9
 
-    const/16 v9, 0x4000
+    const/16 v7, 0x4000
 
     goto :goto_6
 
     :cond_9
-    const/16 v9, 0x2000
+    const/16 v7, 0x2000
 
     :goto_6
-    or-int/2addr v6, v9
+    or-int/2addr v4, v7
 
     :cond_a
-    and-int/lit16 v9, v6, 0x2493
+    and-int/lit16 v7, v4, 0x2493
 
-    const/16 v10, 0x2492
+    const/16 v8, 0x2492
 
-    const/4 v11, 0x0
+    const/4 v9, 0x0
 
-    const/4 v12, 0x1
+    const/4 v10, 0x1
 
-    if-eq v9, v10, :cond_b
+    if-eq v7, v8, :cond_b
 
-    move v9, v12
+    move v7, v10
 
     goto :goto_7
 
     :cond_b
-    move v9, v11
+    move v7, v9
 
     :goto_7
-    and-int/lit8 v10, v6, 0x1
+    and-int/lit8 v8, v4, 0x1
 
-    invoke-virtual {v5, v10, v9}, Ld0/G;->P(IZ)Z
+    invoke-interface {v11, v8, v7}, Lb0/n;->C(IZ)Z
 
-    move-result v9
+    move-result v7
 
-    if-eqz v9, :cond_16
+    if-eqz v7, :cond_16
 
-    if-eqz v7, :cond_c
+    if-eqz v5, :cond_c
 
-    move/from16 v16, v11
+    move/from16 v18, v9
 
     goto :goto_8
 
     :cond_c
-    move/from16 v16, v8
+    move/from16 v18, v6
 
     :goto_8
-    sget-object v7, LT0/M;->b:Ld0/R0;
+    sget-object v5, LS0/L;->b:Lb0/N1;
 
-    invoke-virtual {v5, v7}, Ld0/G;->k(Ld0/r0;)Ljava/lang/Object;
+    invoke-interface {v11, v5}, Lb0/n;->z(Lb0/Z0;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Landroid/content/Context;
+
+    invoke-interface {v11, v2}, Lb0/n;->S(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    invoke-interface {v11}, Lb0/n;->k()Ljava/lang/Object;
 
     move-result-object v7
 
-    check-cast v7, Landroid/content/Context;
+    sget-object v8, Lb0/n$a;->a:Lb0/n$a$a;
 
-    invoke-virtual {v5, v2}, Ld0/G;->g(Ljava/lang/Object;)Z
+    if-nez v6, :cond_d
 
-    move-result v8
-
-    invoke-virtual {v5}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v9
-
-    sget-object v10, Ld0/j;->a:Ld0/c;
-
-    if-nez v8, :cond_d
-
-    if-ne v9, v10, :cond_e
+    if-ne v7, v8, :cond_e
 
     :cond_d
-    invoke-static {v2}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
+    invoke-static {v2}, Lb0/F1;->d(Ljava/lang/Object;)Lb0/Q0;
 
-    move-result-object v9
+    move-result-object v7
 
-    invoke-virtual {v5, v9}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-interface {v11, v7}, Lb0/n;->H(Ljava/lang/Object;)V
 
     :cond_e
-    move-object v15, v9
+    move-object/from16 v17, v7
 
-    check-cast v15, Ld0/b0;
+    check-cast v17, Lb0/C0;
 
-    invoke-virtual {v5}, Ld0/G;->M()Ljava/lang/Object;
+    invoke-interface {v11}, Lb0/n;->k()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v6
 
-    if-ne v8, v10, :cond_f
+    if-ne v6, v8, :cond_f
 
-    sget-object v8, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    sget-object v6, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    invoke-static {v8}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
+    invoke-static {v6}, Lb0/F1;->d(Ljava/lang/Object;)Lb0/Q0;
 
-    move-result-object v8
+    move-result-object v6
 
-    invoke-virtual {v5, v8}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-interface {v11, v6}, Lb0/n;->H(Ljava/lang/Object;)V
 
     :cond_f
-    move-object/from16 v19, v8
+    move-object/from16 v21, v6
 
-    check-cast v19, Ld0/b0;
+    check-cast v21, Lb0/C0;
 
-    invoke-virtual {v5}, Ld0/G;->M()Ljava/lang/Object;
+    invoke-interface {v11}, Lb0/n;->k()Ljava/lang/Object;
 
-    move-result-object v8
+    move-result-object v6
 
-    if-ne v8, v10, :cond_10
+    if-ne v6, v8, :cond_10
 
-    const-string v8, ""
+    const-string v6, ""
 
-    invoke-static {v8}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
+    invoke-static {v6}, Lb0/F1;->d(Ljava/lang/Object;)Lb0/Q0;
 
-    move-result-object v8
+    move-result-object v6
 
-    invoke-virtual {v5, v8}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-interface {v11, v6}, Lb0/n;->H(Ljava/lang/Object;)V
 
     :cond_10
-    move-object/from16 v18, v8
+    move-object/from16 v20, v6
 
-    check-cast v18, Ld0/b0;
+    check-cast v20, Lb0/C0;
 
-    invoke-static/range {v19 .. v19}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Ld0/b0;)Z
+    invoke-static/range {v21 .. v21}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Lb0/C0;)Z
 
-    move-result v8
+    move-result v6
 
-    invoke-static/range {v18 .. v18}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Ld0/b0;)Ljava/lang/String;
+    invoke-static/range {v20 .. v20}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Lb0/C0;)Ljava/lang/String;
 
-    move-result-object v9
+    move-result-object v7
 
-    invoke-virtual {v5, v7}, Ld0/G;->g(Ljava/lang/Object;)Z
-
-    move-result v11
-
-    invoke-virtual {v5, v8}, Ld0/G;->h(Z)Z
-
-    move-result v8
-
-    or-int/2addr v8, v11
-
-    invoke-virtual {v5, v9}, Ld0/G;->g(Ljava/lang/Object;)Z
+    invoke-interface {v11, v5}, Lb0/n;->S(Ljava/lang/Object;)Z
 
     move-result v9
 
-    or-int/2addr v8, v9
+    invoke-interface {v11, v6}, Lb0/n;->e(Z)Z
 
-    invoke-virtual {v5}, Ld0/G;->M()Ljava/lang/Object;
+    move-result v6
 
-    move-result-object v9
+    or-int/2addr v6, v9
 
-    if-nez v8, :cond_11
+    invoke-interface {v11, v7}, Lb0/n;->S(Ljava/lang/Object;)Z
 
-    if-ne v9, v10, :cond_15
+    move-result v7
+
+    or-int/2addr v6, v7
+
+    invoke-interface {v11}, Lb0/n;->k()Ljava/lang/Object;
+
+    move-result-object v7
+
+    if-nez v6, :cond_11
+
+    if-ne v7, v8, :cond_15
 
     :cond_11
-    invoke-static/range {v19 .. v19}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Ld0/b0;)Z
+    invoke-static/range {v21 .. v21}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Lb0/C0;)Z
 
-    move-result v8
+    move-result v6
 
-    invoke-static {v7, v2, v8}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications(Landroid/content/Context;Ljava/util/Set;Z)Ljava/util/List;
+    invoke-static {v5, v2, v6}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications(Landroid/content/Context;Ljava/util/Set;Z)Ljava/util/List;
 
-    move-result-object v8
+    move-result-object v6
 
-    new-instance v9, Ljava/util/ArrayList;
+    new-instance v7, Ljava/util/ArrayList;
 
-    invoke-direct {v9}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {v7}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-interface {v8}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
+    invoke-interface {v6}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v8
+    move-result-object v6
 
     :cond_12
     :goto_9
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v6}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v10
+    move-result v8
 
-    if-eqz v10, :cond_14
+    if-eqz v8, :cond_14
 
-    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v6}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v8
 
-    move-object v11, v10
+    move-object v9, v8
 
-    check-cast v11, Lcom/spark/noticeflow/ui/screens/InstalledApplication;
+    check-cast v9, Lcom/spark/noticeflow/ui/screens/InstalledApplication;
 
-    invoke-static/range {v18 .. v18}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Ld0/b0;)Ljava/lang/String;
+    invoke-static/range {v20 .. v20}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Lb0/C0;)Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v12
 
-    invoke-static {v13}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
+    invoke-static {v12}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
-    move-result v13
+    move-result v12
 
-    if-nez v13, :cond_13
+    if-nez v12, :cond_13
 
-    invoke-virtual {v11}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getLabel()Ljava/lang/String;
+    invoke-virtual {v9}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getLabel()Ljava/lang/String;
 
-    move-result-object v13
+    move-result-object v12
 
-    invoke-static/range {v18 .. v18}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Ld0/b0;)Ljava/lang/String;
-
-    move-result-object v14
-
-    invoke-static {v13, v14, v12}, LM3/i;->t0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
-
-    move-result v13
-
-    if-nez v13, :cond_13
-
-    invoke-virtual {v11}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getPackageName()Ljava/lang/String;
-
-    move-result-object v11
-
-    invoke-static/range {v18 .. v18}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Ld0/b0;)Ljava/lang/String;
+    invoke-static/range {v20 .. v20}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Lb0/C0;)Ljava/lang/String;
 
     move-result-object v13
 
-    invoke-static {v11, v13, v12}, LM3/i;->t0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+    invoke-static {v12, v13, v10}, LM3/v;->y(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
 
-    move-result v11
+    move-result v12
 
-    if-eqz v11, :cond_12
+    if-nez v12, :cond_13
+
+    invoke-virtual {v9}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getPackageName()Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-static/range {v20 .. v20}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Lb0/C0;)Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-static {v9, v12, v10}, LM3/v;->y(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+
+    move-result v9
+
+    if-eqz v9, :cond_12
 
     :cond_13
-    invoke-virtual {v9, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v7, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     goto :goto_9
 
     :cond_14
-    invoke-virtual {v5, v9}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-interface {v11, v7}, Lb0/n;->H(Ljava/lang/Object;)V
 
     :cond_15
-    move-object v14, v9
+    move-object/from16 v16, v7
 
-    check-cast v14, Ljava/util/List;
+    check-cast v16, Ljava/util/List;
 
-    new-instance v8, Lcom/spark/noticeflow/ui/screens/d;
+    new-instance v6, Lcom/spark/noticeflow/ui/screens/J;
 
-    const/4 v9, 0x0
+    invoke-direct {v6, v1}, Lcom/spark/noticeflow/ui/screens/J;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {v8, v0, v15, v9}, Lcom/spark/noticeflow/ui/screens/d;-><init>(LE3/c;Ld0/b0;I)V
+    const v7, 0x35e9c0e8
 
-    const v9, 0x4e1441d3    # 6.2183546E8f
+    invoke-static {v7, v6, v11}, Lm0/i;->b(ILp3/f;Lb0/n;)Lm0/h;
 
-    invoke-static {v9, v8, v5}, Ln0/k;->d(ILq3/c;Ld0/k;)Ln0/f;
+    move-result-object v6
 
-    move-result-object v8
+    new-instance v15, Lcom/spark/noticeflow/ui/screens/K;
 
-    new-instance v9, Lcom/spark/noticeflow/ui/screens/e;
+    move-object/from16 v19, v5
 
-    const/4 v10, 0x0
+    invoke-direct/range {v15 .. v21}, Lcom/spark/noticeflow/ui/screens/K;-><init>(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;Lb0/C0;Lb0/C0;)V
 
-    invoke-direct {v9, v3, v10}, Lcom/spark/noticeflow/ui/screens/e;-><init>(LE3/a;I)V
+    move-object/from16 v7, v17
 
-    const v10, -0x34c446ef    # -1.2302609E7f
+    const v5, 0x2840947
 
-    invoke-static {v10, v9, v5}, Ln0/k;->d(ILq3/c;Ld0/k;)Ln0/f;
+    invoke-static {v5, v15, v11}, Lm0/i;->b(ILp3/f;Lb0/n;)Lm0/h;
 
-    move-result-object v9
+    move-result-object v5
 
-    new-instance v10, Lcom/spark/noticeflow/ui/screens/f;
+    new-instance v8, Lcom/spark/noticeflow/ui/screens/L;
 
-    const/4 v11, 0x0
+    invoke-direct {v8, v0, v7}, Lcom/spark/noticeflow/ui/screens/L;-><init>(LE3/l;Lb0/C0;)V
 
-    invoke-direct {v10, v1, v11}, Lcom/spark/noticeflow/ui/screens/f;-><init>(Ljava/lang/String;I)V
+    const v7, -0x30e1ae5a
 
-    const v11, 0x4863304f
-
-    invoke-static {v11, v10, v5}, Ln0/k;->d(ILq3/c;Ld0/k;)Ln0/f;
-
-    move-result-object v10
-
-    new-instance v13, Lcom/spark/noticeflow/ui/screens/g;
-
-    move-object/from16 v17, v7
-
-    invoke-direct/range {v13 .. v19}, Lcom/spark/noticeflow/ui/screens/g;-><init>(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;Ld0/b0;Ld0/b0;)V
-
-    move/from16 v23, v16
-
-    const v7, -0x79091412
-
-    invoke-static {v7, v13, v5}, Ln0/k;->d(ILq3/c;Ld0/k;)Ln0/f;
+    invoke-static {v7, v8, v11}, Lm0/i;->b(ILp3/f;Lb0/n;)Lm0/h;
 
     move-result-object v7
 
-    shr-int/lit8 v6, v6, 0x9
+    new-instance v8, Lcom/spark/noticeflow/ui/screens/M;
 
-    and-int/lit8 v6, v6, 0xe
+    invoke-direct {v8, v3}, Lcom/spark/noticeflow/ui/screens/M;-><init>(LE3/a;)V
 
-    const v11, 0x1b0c30
+    const v9, -0x644765fb
 
-    or-int v21, v6, v11
+    invoke-static {v9, v8, v11}, Lm0/i;->b(ILp3/f;Lb0/n;)Lm0/h;
 
-    const/16 v22, 0x3f94
+    move-result-object v8
 
-    move-object/from16 v20, v5
+    shr-int/lit8 v4, v4, 0x9
 
-    const/4 v5, 0x0
+    and-int/lit8 v4, v4, 0xe
 
-    move-object v6, v9
+    or-int/lit16 v12, v4, 0x6db0
+
+    const/16 v13, 0xe0
+
+    move-object v4, v6
+
+    move-object v6, v7
+
+    move-object v7, v8
+
+    const/4 v8, 0x0
 
     const/4 v9, 0x0
 
-    move-object v4, v8
+    const/4 v10, 0x0
 
-    move-object v8, v7
+    invoke-static/range {v3 .. v13}, Lh3/P;->a(LE3/a;LE3/p;LE3/p;Lm0/h;LE3/p;ZLs0/h;Ls1/J;Lb0/n;II)V
 
-    move-object v7, v10
-
-    const-wide/16 v10, 0x0
-
-    const-wide/16 v12, 0x0
-
-    const-wide/16 v14, 0x0
-
-    const-wide/16 v16, 0x0
-
-    const/16 v18, 0x0
-
-    const/16 v19, 0x0
-
-    invoke-static/range {v3 .. v22}, La0/i1;->a(LE3/a;Ln0/f;Lt0/q;LE3/e;LE3/e;LE3/e;LA0/Y;JJJJFLs1/v;Ld0/k;II)V
-
-    move/from16 v3, v23
+    move/from16 v3, v18
 
     goto :goto_a
 
     :cond_16
-    move-object/from16 v20, v5
+    invoke-interface {v11}, Lb0/n;->g()V
 
-    invoke-virtual/range {v20 .. v20}, Ld0/G;->S()V
-
-    move v3, v8
+    move v3, v6
 
     :goto_a
-    invoke-virtual/range {v20 .. v20}, Ld0/G;->s()Ld0/t0;
+    invoke-interface {v11}, Lb0/n;->U()Lb0/d1;
 
     move-result-object v8
 
     if-eqz v8, :cond_17
 
-    new-instance v0, Lcom/spark/noticeflow/ui/screens/h;
+    new-instance v0, Lcom/spark/noticeflow/ui/screens/N;
 
     move-object/from16 v4, p3
 
     move-object/from16 v5, p4
 
-    move/from16 v6, p6
-
     move/from16 v7, p7
 
-    invoke-direct/range {v0 .. v7}, Lcom/spark/noticeflow/ui/screens/h;-><init>(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/c;II)V
+    move v6, v14
 
-    iput-object v0, v8, Ld0/t0;->d:LE3/e;
+    invoke-direct/range {v0 .. v7}, Lcom/spark/noticeflow/ui/screens/N;-><init>(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/l;II)V
+
+    iput-object v0, v8, Lb0/d1;->d:LE3/p;
 
     :cond_17
     return-void
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$1(Ld0/b0;)Ljava/util/Set;
+.method private static final ApplicationPickerDialog$lambda$1(Lb0/C0;)Ljava/util/Set;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ld0/b0;",
-            ")",
+            "Lb0/C0<",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;>;)",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;"
         }
     .end annotation
 
-    invoke-interface {p0}, Ld0/Q0;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -548,189 +534,7 @@
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$10(LE3/c;Ld0/b0;Ld0/k;I)Lq3/m;
-    .locals 11
-
-    and-int/lit8 v0, p3, 0x3
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
-
-    if-eq v0, v1, :cond_0
-
-    move v0, v2
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    and-int/2addr p3, v2
-
-    move-object v1, p2
-
-    check-cast v1, Ld0/G;
-
-    invoke-virtual {v1, p3, v0}, Ld0/G;->P(IZ)Z
-
-    move-result p3
-
-    if-eqz p3, :cond_3
-
-    invoke-virtual {v1, p0}, Ld0/G;->g(Ljava/lang/Object;)Z
-
-    move-result p3
-
-    invoke-virtual {v1, p1}, Ld0/G;->g(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    or-int/2addr p3, v0
-
-    invoke-virtual {v1}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v0
-
-    if-nez p3, :cond_1
-
-    sget-object p3, Ld0/j;->a:Ld0/c;
-
-    if-ne v0, p3, :cond_2
-
-    :cond_1
-    new-instance v0, Lcom/spark/noticeflow/ui/screens/a;
-
-    const/4 p3, 0x0
-
-    invoke-direct {v0, p0, p1, p3}, Lcom/spark/noticeflow/ui/screens/a;-><init>(LE3/c;Ld0/b0;I)V
-
-    invoke-virtual {v1, v0}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_2
-    move-object v1, v0
-
-    check-cast v1, LE3/a;
-
-    sget-object p0, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;
-
-    invoke-virtual {p0}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->getLambda$-1085592714$app_release()LE3/f;
-
-    move-result-object v7
-
-    const/high16 v9, 0x30000000
-
-    const/16 v10, 0x1fe
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x0
-
-    const/4 v6, 0x0
-
-    move-object v8, p2
-
-    invoke-static/range {v1 .. v10}, La0/i1;->h(LE3/a;Lt0/q;ZLA0/Y;La0/r;LB/j0;LE3/f;Ld0/k;II)V
-
-    goto :goto_1
-
-    :cond_3
-    invoke-virtual {v1}, Ld0/G;->S()V
-
-    :goto_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-.end method
-
-.method private static final ApplicationPickerDialog$lambda$10$0$0(LE3/c;Ld0/b0;)Lq3/m;
-    .locals 0
-
-    invoke-static {p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$1(Ld0/b0;)Ljava/util/Set;
-
-    move-result-object p1
-
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-.end method
-
-.method private static final ApplicationPickerDialog$lambda$11(LE3/a;Ld0/k;I)Lq3/m;
-    .locals 10
-
-    and-int/lit8 v0, p2, 0x3
-
-    const/4 v1, 0x2
-
-    const/4 v2, 0x1
-
-    if-eq v0, v1, :cond_0
-
-    move v0, v2
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    and-int/2addr p2, v2
-
-    move-object v1, p1
-
-    check-cast v1, Ld0/G;
-
-    invoke-virtual {v1, p2, v0}, Ld0/G;->P(IZ)Z
-
-    move-result p2
-
-    if-eqz p2, :cond_1
-
-    sget-object p2, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;
-
-    invoke-virtual {p2}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->getLambda$1014145716$app_release()LE3/f;
-
-    move-result-object v6
-
-    const/high16 v8, 0x30000000
-
-    const/16 v9, 0x1fe
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x0
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x0
-
-    move-object v0, p0
-
-    move-object v7, p1
-
-    invoke-static/range {v0 .. v9}, La0/i1;->h(LE3/a;Lt0/q;ZLA0/Y;La0/r;LB/j0;LE3/f;Ld0/k;II)V
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v1}, Ld0/G;->S()V
-
-    :goto_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-.end method
-
-.method private static final ApplicationPickerDialog$lambda$12(Ljava/lang/String;Ld0/k;I)Lq3/m;
+.method private static final ApplicationPickerDialog$lambda$10(Ljava/lang/String;Lb0/n;I)Lp3/C;
     .locals 23
 
     and-int/lit8 v0, p2, 0x3
@@ -753,9 +557,7 @@
 
     move-object/from16 v2, p1
 
-    check-cast v2, Ld0/G;
-
-    invoke-virtual {v2, v1, v0}, Ld0/G;->P(IZ)Z
+    invoke-interface {v2, v1, v0}, Lb0/n;->C(IZ)Z
 
     move-result v0
 
@@ -765,15 +567,17 @@
 
     const v22, 0x3fffe
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
-    const-wide/16 v7, 0x0
+    const-wide/16 v6, 0x0
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    const-wide/16 v10, 0x0
+    const-wide/16 v9, 0x0
+
+    const/4 v11, 0x0
 
     const-wide/16 v12, 0x0
 
@@ -789,603 +593,607 @@
 
     const/16 v20, 0x0
 
-    move-object/from16 v3, p0
+    move-object/from16 v19, v2
 
-    move-object/from16 v19, p1
+    move-object/from16 v2, p0
 
-    invoke-static/range {v3 .. v22}, La0/i2;->b(Ljava/lang/String;Lt0/q;JJLh1/l;JJIZIILd1/O;Ld0/k;III)V
+    invoke-static/range {v2 .. v22}, LY/l2;->b(Ljava/lang/String;Ls0/h;JJLg1/l;JLn1/h;JIZIILc1/K0;Lb0/n;III)V
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v2}, Ld0/G;->S()V
+    invoke-interface/range {p1 .. p1}, Lb0/n;->g()V
 
     :goto_1
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
     return-object v0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$13(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;Ld0/b0;Ld0/b0;Ld0/k;I)Lq3/m;
+.method private static final ApplicationPickerDialog$lambda$11(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;Lb0/C0;Lb0/C0;Lb0/n;I)Lp3/C;
     .locals 40
 
-    move-object/from16 v9, p6
+    move-object/from16 v4, p5
 
-    and-int/lit8 v4, p7, 0x3
+    move-object/from16 v8, p6
 
-    const/4 v5, 0x2
+    and-int/lit8 v5, p7, 0x3
 
-    const/4 v6, 0x0
+    const/4 v6, 0x2
 
-    const/4 v7, 0x1
+    const/4 v7, 0x0
 
-    if-eq v4, v5, :cond_0
+    const/4 v9, 0x1
 
-    move v4, v7
+    if-eq v5, v6, :cond_0
+
+    move v5, v9
 
     goto :goto_0
 
     :cond_0
-    move v4, v6
+    move v5, v7
 
     :goto_0
-    and-int/lit8 v5, p7, 0x1
+    and-int/lit8 v6, p7, 0x1
 
-    move-object v8, v9
-
-    check-cast v8, Ld0/G;
-
-    iget-object v10, v8, Ld0/G;->a:LS0/H0;
-
-    invoke-virtual {v8, v5, v4}, Ld0/G;->P(IZ)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_8
-
-    sget-object v4, LB/j;->c:LB/e;
-
-    sget-object v5, Lt0/b;->u:Lt0/g;
-
-    invoke-static {v4, v5, v9, v6}, LB/w;->a(LB/i;Lt0/g;Ld0/k;I)LB/y;
-
-    move-result-object v4
-
-    iget-wide v5, v8, Ld0/G;->T:J
-
-    invoke-static {v5, v6}, Ljava/lang/Long;->hashCode(J)I
+    invoke-interface {v8, v6, v5}, Lb0/n;->C(IZ)Z
 
     move-result v5
 
-    invoke-virtual {v8}, Ld0/G;->m()Ld0/o0;
+    if-eqz v5, :cond_b
 
-    move-result-object v6
+    sget-object v5, LC/e;->c:LC/e$l;
 
-    sget-object v10, Lt0/n;->a:Lt0/n;
+    sget-object v6, Ls0/b$a;->m:Ls0/d$a;
 
-    invoke-static {v9, v10}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
+    invoke-static {v5, v6, v8, v7}, LC/v;->a(LC/e$m;Ls0/d$a;Lb0/n;I)LC/x;
 
-    move-result-object v11
+    move-result-object v5
 
-    sget-object v12, LS0/f;->b:LS0/e;
+    invoke-interface {v8}, Lb0/n;->j()J
 
-    invoke-virtual {v12}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-wide v10
 
-    sget-object v12, LS0/e;->b:LS0/z;
+    invoke-static {v10, v11}, Ljava/lang/Long;->hashCode(J)I
 
-    invoke-virtual {v8}, Ld0/G;->a0()V
+    move-result v6
 
-    iget-boolean v13, v8, Ld0/G;->S:Z
+    invoke-interface {v8}, Lb0/n;->v()Lb0/V0;
 
-    if-eqz v13, :cond_1
+    move-result-object v10
 
-    invoke-virtual {v8, v12}, Ld0/G;->l(LE3/a;)V
+    sget-object v11, Ls0/h$a;->d:Ls0/h$a;
+
+    invoke-static {v8, v11}, Ls0/g;->c(Lb0/n;Ls0/h;)Ls0/h;
+
+    move-result-object v12
+
+    sget-object v13, LR0/g;->a:LR0/g$a;
+
+    invoke-virtual {v13}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    sget-object v13, LR0/g$a;->b:LR0/E$a;
+
+    invoke-interface {v8}, Lb0/n;->R()Lb0/b;
+
+    move-result-object v14
+
+    if-eqz v14, :cond_a
+
+    invoke-interface {v8}, Lb0/n;->I()V
+
+    invoke-interface {v8}, Lb0/n;->t()Z
+
+    move-result v14
+
+    if-eqz v14, :cond_1
+
+    invoke-interface {v8, v13}, Lb0/n;->q(LE3/a;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v8}, Ld0/G;->k0()V
+    invoke-interface {v8}, Lb0/n;->x()V
 
     :goto_1
-    sget-object v13, LS0/e;->e:LS0/d;
+    sget-object v14, LR0/g$a;->e:LR0/g$a$c;
 
-    invoke-static {v13, v9, v4}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    invoke-static {v14, v8, v5}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
 
-    sget-object v4, LS0/e;->d:LS0/d;
+    sget-object v5, LR0/g$a;->d:LR0/g$a$e;
 
-    invoke-static {v4, v9, v6}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    invoke-static {v5, v8, v10}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
 
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    move-result-object v5
+    move-result-object v6
 
-    sget-object v6, LS0/e;->f:LS0/d;
+    sget-object v10, LR0/g$a;->f:LR0/g$a$b;
 
-    invoke-static {v6, v9, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    invoke-static {v10, v8, v6}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
 
-    sget-object v5, LS0/e;->g:LS0/c;
+    sget-object v6, LR0/g$a;->g:LR0/g$a$a;
 
-    invoke-static {v9, v5}, Ld0/q;->w(Ld0/k;LE3/c;)V
+    invoke-static {v8, v6}, LC/D0;->b(Lb0/n;LE3/l;)V
 
-    sget-object v14, LS0/e;->c:LS0/d;
+    sget-object v9, LR0/g$a;->c:LR0/g$a$d;
 
-    invoke-static {v14, v9, v11}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    invoke-static {v9, v8, v12}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
 
-    sget-object v11, La0/v2;->a:Ld0/R0;
+    sget-object v12, LY/o2;->a:Lb0/N1;
 
-    move-object v15, v9
-
-    check-cast v15, Ld0/G;
-
-    invoke-virtual {v15, v11}, Ld0/G;->k(Ld0/r0;)Ljava/lang/Object;
+    invoke-interface {v8, v12}, Lb0/n;->z(Lb0/Z0;)Ljava/lang/Object;
 
     move-result-object v16
 
     move-object/from16 v7, v16
 
-    check-cast v7, La0/u2;
+    check-cast v7, LY/m2;
 
-    iget-object v7, v7, La0/u2;->l:Ld1/O;
+    iget-object v7, v7, LY/m2;->l:Lc1/K0;
 
-    move-object/from16 p7, v4
+    sget-object v15, LY/M;->a:Lb0/N1;
 
-    sget-object v4, La0/S;->a:Ld0/R0;
+    invoke-interface {v8, v15}, Lb0/n;->z(Lb0/Z0;)Ljava/lang/Object;
 
-    invoke-virtual {v15, v4}, Ld0/G;->k(Ld0/r0;)Ljava/lang/Object;
+    move-result-object v15
 
-    move-result-object v4
+    check-cast v15, LY/J;
 
-    check-cast v4, La0/Q;
+    move-object/from16 v19, v12
 
-    move-object/from16 v18, v11
+    move-object/from16 v16, v13
 
-    move-object/from16 v16, v12
+    iget-wide v12, v15, LY/J;->s:J
 
-    iget-wide v11, v4, La0/Q;->s:J
+    const/16 v15, 0x8
 
-    const/16 v4, 0x8
+    int-to-float v15, v15
 
-    int-to-float v4, v4
+    move-object/from16 v20, v16
 
-    move-object/from16 v19, v15
+    const/16 v16, 0x7
 
-    const/4 v15, 0x7
-
-    move-wide/from16 v20, v11
-
-    const/4 v11, 0x0
+    move-wide/from16 v21, v12
 
     const/4 v12, 0x0
 
-    move-object/from16 v22, v13
-
     const/4 v13, 0x0
 
-    move-object/from16 v25, v14
+    move-object/from16 v23, v14
 
-    move v14, v4
+    const/4 v14, 0x0
 
-    move-object/from16 v4, v25
+    move-object/from16 v28, v19
 
-    move-object/from16 v25, v18
+    move-object/from16 v26, v20
 
-    move-object/from16 v26, v19
+    move-object/from16 v27, v23
 
-    invoke-static/range {v10 .. v15}, LB/d;->r(Lt0/q;FFFFI)Lt0/q;
+    invoke-static/range {v11 .. v16}, LC/t0;->h(Ls0/h;FFFFI)Ls0/h;
 
-    move-result-object v11
+    move-result-object v12
 
-    move/from16 v24, v14
+    const/16 v24, 0x0
 
-    move-object/from16 v12, v22
+    const v25, 0x1fff8
 
-    const/16 v22, 0x0
+    move-object v13, v5
 
-    const v23, 0x1fff8
+    const-string v5, "App \u0111\u00e3 ch\u1ecdn s\u1ebd hi\u1ec7n l\u00ean \u0111\u1ea7u. Ch\u1ecdn xong b\u1ea5m L\u01b0u, kh\u00f4ng c\u1ea7n nh\u1eadp t\u00ean g\u00f3i."
 
-    move-object v13, v4
+    move-object/from16 v16, v9
 
-    const-string v4, "App \u0111\u00e3 ch\u1ecdn s\u1ebd hi\u1ec7n l\u00ean \u0111\u1ea7u. Ch\u1ecdn xong b\u1ea5m L\u01b0u, kh\u00f4ng c\u1ea7n nh\u1eadp t\u00ean g\u00f3i."
+    move-object v14, v10
 
-    move-object v14, v8
+    const-wide/16 v9, 0x0
 
-    const-wide/16 v8, 0x0
+    move-object/from16 v19, v11
 
-    move-object v15, v10
+    const/4 v11, 0x0
 
-    const/4 v10, 0x0
+    move-object/from16 v23, v6
 
-    move-object/from16 v19, v5
+    move-object v6, v12
 
-    move-object v5, v11
+    move-object/from16 v20, v13
 
-    move-object/from16 v18, v12
+    const-wide/16 v12, 0x0
 
-    const-wide/16 v11, 0x0
+    move-object/from16 v30, v14
 
-    move-object/from16 v28, v13
+    const/4 v14, 0x0
 
-    move-object/from16 v27, v14
+    move/from16 v32, v15
 
-    const-wide/16 v13, 0x0
+    move-object/from16 v31, v16
 
-    move-object/from16 v29, v15
+    const-wide/16 v15, 0x0
 
-    const/4 v15, 0x0
-
-    move-object/from16 v30, v16
-
-    const/16 v16, 0x0
-
-    const/16 v31, 0x1
+    const/16 v33, 0x1
 
     const/16 v17, 0x0
 
-    move-object/from16 v32, v18
+    const/16 v34, 0x0
 
     const/16 v18, 0x0
 
-    move-object/from16 v33, v19
+    move-object/from16 v35, v19
 
-    move-object/from16 v19, v7
+    const/16 v19, 0x0
 
-    move-wide/from16 v38, v20
-
-    move-object/from16 v20, v6
-
-    move-wide/from16 v6, v38
-
-    const/16 v21, 0x36
-
-    move-object/from16 v1, p7
-
-    move-object/from16 v34, v27
-
-    move-object/from16 v36, v28
-
-    move-object/from16 v0, v29
-
-    move-object/from16 v3, v30
-
-    move-object/from16 v2, v32
-
-    move-object/from16 v35, v33
-
-    move-object/from16 v27, v20
-
-    move-object/from16 v20, p6
-
-    invoke-static/range {v4 .. v23}, La0/i2;->b(Ljava/lang/String;Lt0/q;JJLh1/l;JJIZIILd1/O;Ld0/k;III)V
-
-    invoke-static/range {p4 .. p4}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Ld0/b0;)Ljava/lang/String;
-
-    move-result-object v4
-
-    const/high16 v5, 0x3f800000    # 1.0f
-
-    invoke-static {v0, v5}, LB/v0;->b(Lt0/q;F)Lt0/q;
-
-    move-result-object v19
-
-    const/16 v22, 0x0
-
-    move/from16 v14, v24
-
-    const/16 v24, 0x7
+    move-object/from16 v36, v20
 
     const/16 v20, 0x0
 
-    const/16 v21, 0x0
+    move-object/from16 v37, v23
 
-    move/from16 v23, v14
+    const/16 v23, 0x36
 
-    invoke-static/range {v19 .. v24}, LB/d;->r(Lt0/q;FFFFI)Lt0/q;
+    move-object/from16 v2, v30
 
-    move-result-object v6
+    move/from16 v0, v32
 
-    invoke-virtual/range {v34 .. v34}, Ld0/G;->M()Ljava/lang/Object;
+    move-object/from16 v1, v35
 
-    move-result-object v7
+    move-object/from16 v3, v36
 
-    sget-object v8, Ld0/j;->a:Ld0/c;
+    move-wide/from16 v38, v21
 
-    if-ne v7, v8, :cond_2
+    move-object/from16 v21, v7
 
-    new-instance v7, Lcom/spark/noticeflow/ui/screens/n;
+    move-object/from16 v22, v8
 
-    const/4 v9, 0x1
+    move-wide/from16 v7, v38
 
-    move-object/from16 v10, p4
+    invoke-static/range {v5 .. v25}, LY/l2;->b(Ljava/lang/String;Ls0/h;JJLg1/l;JLn1/h;JIZIILc1/K0;Lb0/n;III)V
 
-    invoke-direct {v7, v10, v9}, Lcom/spark/noticeflow/ui/screens/n;-><init>(Ld0/b0;I)V
+    move-object/from16 v8, v22
 
-    move-object/from16 v9, v34
-
-    invoke-virtual {v9, v7}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :cond_2
-    move-object/from16 v9, v34
-
-    :goto_2
-    check-cast v7, LE3/c;
-
-    sget-object v10, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;
-
-    invoke-virtual {v10}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->getLambda$742870878$app_release()LE3/e;
-
-    move-result-object v10
-
-    const/high16 v21, 0xc00000
-
-    const v22, 0x7dffb8
-
-    move v11, v5
-
-    move-object v5, v7
-
-    const/4 v7, 0x0
-
-    move-object v12, v8
-
-    const/4 v8, 0x0
-
-    move-object v14, v9
-
-    move-object v9, v10
-
-    const/4 v10, 0x0
-
-    move v13, v11
-
-    const/4 v11, 0x0
-
-    move-object v15, v12
-
-    const/4 v12, 0x0
-
-    move/from16 v16, v13
-
-    const/4 v13, 0x0
-
-    move-object/from16 v34, v14
-
-    const/4 v14, 0x1
-
-    move-object/from16 v17, v15
-
-    const/4 v15, 0x0
-
-    move/from16 v18, v16
-
-    const/16 v16, 0x0
-
-    move-object/from16 v19, v17
-
-    const/16 v17, 0x0
-
-    move/from16 v20, v18
-
-    const/16 v18, 0x0
-
-    move/from16 v23, v20
-
-    const v20, 0x1801b0
-
-    move-object/from16 p7, v1
-
-    move-object/from16 v32, v2
-
-    move-object/from16 v37, v19
-
-    move/from16 v2, v23
-
-    move-object/from16 v1, v34
-
-    move-object/from16 v19, p6
-
-    invoke-static/range {v4 .. v22}, La0/Z0;->a(Ljava/lang/String;LE3/c;Lt0/q;ZLd1/O;LE3/e;LE3/e;LB/c;LJ/U;LJ/T;ZIILA0/Y;La0/d2;Ld0/k;III)V
-
-    move-object/from16 v9, v19
-
-    invoke-static {v0, v2}, LB/v0;->b(Lt0/q;F)Lt0/q;
-
-    move-result-object v4
-
-    sget-object v5, Lt0/b;->s:Lt0/h;
-
-    sget-object v6, LB/j;->a:LB/s;
-
-    const/16 v7, 0x30
-
-    invoke-static {v6, v5, v9, v7}, LB/p0;->a(LB/g;Lt0/h;Ld0/k;I)LB/r0;
+    invoke-static/range {p4 .. p4}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$7(Lb0/C0;)Ljava/lang/String;
 
     move-result-object v5
 
-    iget-wide v6, v1, Ld0/G;->T:J
+    const/high16 v15, 0x3f800000    # 1.0f
 
-    invoke-static {v6, v7}, Ljava/lang/Long;->hashCode(J)I
+    invoke-static {v1, v15}, LC/L0;->b(Ls0/h;F)Ls0/h;
 
-    move-result v6
+    move-result-object v9
 
-    invoke-virtual {v1}, Ld0/G;->m()Ld0/o0;
+    const/16 v6, 0xa
 
-    move-result-object v7
+    int-to-float v13, v6
 
-    invoke-static {v9, v4}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object v4
-
-    invoke-virtual {v1}, Ld0/G;->a0()V
-
-    iget-boolean v8, v1, Ld0/G;->S:Z
-
-    if-eqz v8, :cond_3
-
-    invoke-virtual {v1, v3}, Ld0/G;->l(LE3/a;)V
-
-    :goto_3
-    move-object/from16 v12, v32
-
-    goto :goto_4
-
-    :cond_3
-    invoke-virtual {v1}, Ld0/G;->k0()V
-
-    goto :goto_3
-
-    :goto_4
-    invoke-static {v12, v9, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    move-object/from16 v3, p7
-
-    invoke-static {v3, v9, v7}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    move-object/from16 v3, v27
-
-    move-object/from16 v5, v35
-
-    invoke-static {v6, v9, v3, v9, v5}, LB/a;->v(ILd0/k;LS0/d;Ld0/k;LS0/c;)V
-
-    move-object/from16 v13, v36
-
-    invoke-static {v13, v9, v4}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    move-object/from16 v3, v25
-
-    move-object/from16 v4, v26
-
-    invoke-virtual {v4, v3}, Ld0/G;->k(Ld0/r0;)Ljava/lang/Object;
-
-    move-result-object v3
-
-    check-cast v3, La0/u2;
-
-    iget-object v3, v3, La0/u2;->k:Ld1/O;
-
-    const/16 v22, 0x0
-
-    const v23, 0x1fffe
-
-    const-string v4, "Hi\u1ec7n \u1ee9ng d\u1ee5ng h\u1ec7 th\u1ed1ng"
-
-    const/4 v5, 0x0
-
-    const-wide/16 v6, 0x0
-
-    const-wide/16 v8, 0x0
+    const/4 v14, 0x7
 
     const/4 v10, 0x0
 
-    const-wide/16 v11, 0x0
+    const/4 v11, 0x0
 
-    const-wide/16 v13, 0x0
+    const/4 v12, 0x0
 
-    const/4 v15, 0x0
+    invoke-static/range {v9 .. v14}, LC/t0;->h(Ls0/h;FFFFI)Ls0/h;
 
-    const/16 v16, 0x0
+    move-result-object v7
+
+    invoke-interface {v8}, Lb0/n;->k()Ljava/lang/Object;
+
+    move-result-object v6
+
+    sget-object v9, Lb0/n$a;->a:Lb0/n$a$a;
+
+    if-ne v6, v9, :cond_2
+
+    new-instance v6, Lcom/spark/noticeflow/sdk/host/b;
+
+    const/4 v10, 0x1
+
+    move-object/from16 v11, p4
+
+    invoke-direct {v6, v10, v11}, Lcom/spark/noticeflow/sdk/host/b;-><init>(ILjava/lang/Object;)V
+
+    invoke-interface {v8, v6}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_2
+    check-cast v6, LE3/l;
+
+    const v13, 0x30db0
+
+    const/16 v14, 0x50
+
+    const-string v8, "T\u00ecm \u1ee9ng d\u1ee5ng ho\u1eb7c t\u00ean g\u00f3i"
+
+    move-object v10, v9
+
+    const/4 v9, 0x0
+
+    move-object v11, v10
+
+    const/4 v10, 0x1
+
+    move-object v12, v11
+
+    const/4 v11, 0x0
+
+    move-object/from16 v30, v2
+
+    move-object v2, v12
+
+    move-object/from16 v12, p6
+
+    invoke-static/range {v5 .. v14}, Lh3/w0;->d(Ljava/lang/String;LE3/l;Ls0/h;Ljava/lang/String;Ljava/lang/String;ZILb0/n;II)V
+
+    move-object v8, v12
+
+    invoke-static {v1, v15}, LC/L0;->b(Ls0/h;F)Ls0/h;
+
+    move-result-object v5
+
+    invoke-interface {v8}, Lb0/n;->k()Ljava/lang/Object;
+
+    move-result-object v6
+
+    if-ne v6, v2, :cond_3
+
+    new-instance v6, Lcom/spark/noticeflow/ui/screens/G;
+
+    invoke-direct {v6, v4}, Lcom/spark/noticeflow/ui/screens/G;-><init>(Lb0/C0;)V
+
+    invoke-interface {v8, v6}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_3
+    check-cast v6, LE3/a;
+
+    const/16 v7, 0xf
+
+    const/4 v9, 0x0
+
+    const/4 v10, 0x0
+
+    invoke-static {v7, v6, v9, v5, v10}, Lw/I;->b(ILE3/a;Ljava/lang/String;Ls0/h;Z)Ls0/h;
+
+    move-result-object v5
+
+    const/4 v6, 0x0
+
+    const/4 v7, 0x1
+
+    invoke-static {v5, v6, v0, v7}, LC/t0;->g(Ls0/h;FFI)Ls0/h;
+
+    move-result-object v0
+
+    sget-object v5, LC/e;->a:LC/e$k;
+
+    const/16 v10, 0x30
+
+    sget-object v11, Ls0/b$a;->k:Ls0/d$b;
+
+    invoke-static {v5, v11, v8, v10}, LC/F0;->a(LC/e$e;Ls0/b$c;Lb0/n;I)LC/H0;
+
+    move-result-object v5
+
+    invoke-interface {v8}, Lb0/n;->j()J
+
+    move-result-wide v10
+
+    invoke-static {v10, v11}, Ljava/lang/Long;->hashCode(J)I
+
+    move-result v10
+
+    invoke-interface {v8}, Lb0/n;->v()Lb0/V0;
+
+    move-result-object v11
+
+    invoke-static {v8, v0}, Ls0/g;->c(Lb0/n;Ls0/h;)Ls0/h;
+
+    move-result-object v0
+
+    invoke-interface {v8}, Lb0/n;->R()Lb0/b;
+
+    move-result-object v12
+
+    if-eqz v12, :cond_9
+
+    invoke-interface {v8}, Lb0/n;->I()V
+
+    invoke-interface {v8}, Lb0/n;->t()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_4
+
+    move-object/from16 v9, v26
+
+    invoke-interface {v8, v9}, Lb0/n;->q(LE3/a;)V
+
+    :goto_2
+    move-object/from16 v9, v27
+
+    goto :goto_3
+
+    :cond_4
+    invoke-interface {v8}, Lb0/n;->x()V
+
+    goto :goto_2
+
+    :goto_3
+    invoke-static {v9, v8, v5}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
+
+    invoke-static {v3, v8, v11}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
+
+    move-object/from16 v14, v30
+
+    move-object/from16 v3, v37
+
+    invoke-static {v10, v8, v14, v8, v3}, Lo4/b;->b(ILb0/n;LR0/g$a$b;Lb0/n;LR0/g$a$a;)V
+
+    move-object/from16 v3, v31
+
+    invoke-static {v3, v8, v0}, LC/D0;->c(LE3/p;Lb0/n;Ljava/lang/Object;)V
+
+    move-object/from16 v0, v28
+
+    invoke-interface {v8, v0}, Lb0/n;->z(Lb0/Z0;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LY/m2;
+
+    iget-object v0, v0, LY/m2;->k:Lc1/K0;
+
+    sget-object v21, Lg1/l;->g:Lg1/l;
+
+    const/16 v28, 0x0
+
+    const v29, 0xfffffb
+
+    const-wide/16 v17, 0x0
+
+    const-wide/16 v19, 0x0
+
+    const/16 v22, 0x0
+
+    const-wide/16 v23, 0x0
+
+    const-wide/16 v25, 0x0
+
+    const/16 v27, 0x0
+
+    move-object/from16 v16, v0
+
+    invoke-static/range {v16 .. v29}, Lc1/K0;->a(Lc1/K0;JJLg1/l;Lg1/e;JJLc1/A;Ln1/f;I)Lc1/K0;
+
+    move-result-object v21
+
+    const/16 v24, 0x0
+
+    const v25, 0x1fffe
+
+    const-string v5, "Hi\u1ec7n \u1ee9ng d\u1ee5ng h\u1ec7 th\u1ed1ng"
+
+    move v0, v6
+
+    const/4 v6, 0x0
+
+    move/from16 v17, v7
+
+    const-wide/16 v7, 0x0
+
+    const-wide/16 v9, 0x0
+
+    const/4 v11, 0x0
+
+    const-wide/16 v12, 0x0
+
+    const/4 v14, 0x0
+
+    move v3, v15
+
+    const-wide/16 v15, 0x0
+
+    move/from16 v33, v17
 
     const/16 v17, 0x0
 
     const/16 v18, 0x0
 
-    const/16 v21, 0x6
+    const/16 v19, 0x0
 
-    move-object/from16 v20, p6
+    const/16 v20, 0x0
 
-    move-object/from16 v19, v3
+    const/16 v23, 0x6
 
-    invoke-static/range {v4 .. v23}, La0/i2;->b(Ljava/lang/String;Lt0/q;JJLh1/l;JJIZIILd1/O;Ld0/k;III)V
+    move-object/from16 v22, p6
 
-    move-object/from16 v9, v20
+    move/from16 v0, v33
 
-    float-to-double v3, v2
+    invoke-static/range {v5 .. v25}, LY/l2;->b(Ljava/lang/String;Ls0/h;JJLg1/l;JLn1/h;JIZIILc1/K0;Lb0/n;III)V
 
-    const-wide/16 v5, 0x0
+    move-object/from16 v8, v22
 
-    cmpl-double v3, v3, v5
+    float-to-double v5, v3
 
-    if-lez v3, :cond_4
+    const-wide/16 v9, 0x0
 
-    goto :goto_5
+    cmpl-double v5, v5, v9
 
-    :cond_4
-    const-string v3, "invalid weight; must be greater than zero"
+    if-lez v5, :cond_5
 
-    invoke-static {v3}, LC/a;->a(Ljava/lang/String;)V
-
-    :goto_5
-    new-instance v3, LB/b0;
-
-    const/4 v11, 0x1
-
-    invoke-direct {v3, v2, v11}, LB/b0;-><init>(FZ)V
-
-    invoke-static {v9, v3}, LB/d;->e(Ld0/k;Lt0/q;)V
-
-    invoke-static/range {p5 .. p5}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Ld0/b0;)Z
-
-    move-result v4
-
-    invoke-virtual {v1}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v3
-
-    move-object/from16 v12, v37
-
-    if-ne v3, v12, :cond_5
-
-    new-instance v3, Lcom/spark/noticeflow/ui/screens/n;
-
-    const/4 v5, 0x2
-
-    move-object/from16 v6, p5
-
-    invoke-direct {v3, v6, v5}, Lcom/spark/noticeflow/ui/screens/n;-><init>(Ld0/b0;I)V
-
-    invoke-virtual {v1, v3}, Ld0/G;->h0(Ljava/lang/Object;)V
+    goto :goto_4
 
     :cond_5
-    move-object v5, v3
+    const-string v5, "invalid weight; must be greater than zero"
 
-    check-cast v5, LE3/c;
+    invoke-static {v5}, LD/a;->a(Ljava/lang/String;)V
 
-    const/4 v8, 0x0
+    :goto_4
+    new-instance v5, LC/c0;
 
-    const/16 v10, 0x30
+    invoke-direct {v5, v3, v0}, LC/c0;-><init>(FZ)V
+
+    invoke-static {v8, v5}, LC/O0;->a(Lb0/n;Ls0/h;)V
+
+    invoke-static {v4}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Lb0/C0;)Z
+
+    move-result v5
+
+    invoke-interface {v8}, Lb0/n;->k()Ljava/lang/Object;
+
+    move-result-object v6
+
+    if-ne v6, v2, :cond_6
+
+    new-instance v6, Lcom/spark/noticeflow/ui/screens/H;
+
+    const/4 v7, 0x0
+
+    invoke-direct {v6, v7, v4}, Lcom/spark/noticeflow/ui/screens/H;-><init>(ILjava/lang/Object;)V
+
+    invoke-interface {v8, v6}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_6
+    check-cast v6, LE3/l;
+
+    const/16 v9, 0x30
+
+    const/16 v10, 0xc
+
+    move v4, v5
+
+    move-object v5, v6
 
     const/4 v6, 0x0
 
     const/4 v7, 0x0
 
-    invoke-static/range {v4 .. v10}, La0/H;->a(ZLE3/c;Lt0/q;ZLa0/C;Ld0/k;I)V
+    invoke-static/range {v4 .. v10}, Lh3/w0;->c(ZLE3/l;Ls0/h;ZLb0/n;II)V
 
-    invoke-virtual {v1, v11}, Ld0/G;->q(Z)V
+    invoke-interface {v8}, Lb0/n;->P()V
 
-    invoke-static {v0, v2}, LB/v0;->b(Lt0/q;F)Lt0/q;
+    invoke-static {v1, v3}, LC/L0;->b(Ls0/h;F)Ls0/h;
+
+    move-result-object v1
+
+    const/16 v3, 0x1a4
+
+    int-to-float v3, v3
+
+    const/4 v4, 0x0
+
+    invoke-static {v1, v4, v3, v0}, LC/L0;->d(Ls0/h;FFI)Ls0/h;
 
     move-result-object v0
 
-    const/16 v2, 0x1a4
+    move-object/from16 v1, p0
 
-    int-to-float v2, v2
-
-    const/4 v3, 0x0
-
-    invoke-static {v0, v3, v2, v11}, LB/v0;->d(Lt0/q;FFI)Lt0/q;
-
-    move-result-object v0
-
-    move-object/from16 v2, p0
-
-    invoke-virtual {v1, v2}, Ld0/G;->i(Ljava/lang/Object;)Z
+    invoke-interface {v8, v1}, Lb0/n;->p(Ljava/lang/Object;)Z
 
     move-result v3
 
     move-object/from16 v4, p1
 
-    invoke-virtual {v1, v4}, Ld0/G;->g(Ljava/lang/Object;)Z
+    invoke-interface {v8, v4}, Lb0/n;->S(Ljava/lang/Object;)Z
 
     move-result v5
 
@@ -1393,7 +1201,7 @@
 
     move/from16 v5, p2
 
-    invoke-virtual {v1, v5}, Ld0/G;->h(Z)Z
+    invoke-interface {v8, v5}, Lb0/n;->e(Z)Z
 
     move-result v6
 
@@ -1401,35 +1209,31 @@
 
     move-object/from16 v6, p3
 
-    invoke-virtual {v1, v6}, Ld0/G;->i(Ljava/lang/Object;)Z
+    invoke-interface {v8, v6}, Lb0/n;->p(Ljava/lang/Object;)Z
 
     move-result v7
 
     or-int/2addr v3, v7
 
-    invoke-virtual {v1}, Ld0/G;->M()Ljava/lang/Object;
+    invoke-interface {v8}, Lb0/n;->k()Ljava/lang/Object;
 
     move-result-object v7
 
-    if-nez v3, :cond_6
+    if-nez v3, :cond_7
 
-    if-ne v7, v12, :cond_7
-
-    :cond_6
-    new-instance v7, LU/a;
-
-    invoke-direct {v7, v2, v4, v5, v6}, LU/a;-><init>(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;)V
-
-    invoke-virtual {v1, v7}, Ld0/G;->h0(Ljava/lang/Object;)V
+    if-ne v7, v2, :cond_8
 
     :cond_7
-    move-object v8, v7
+    new-instance v7, Lcom/spark/noticeflow/ui/screens/I;
 
-    check-cast v8, LE3/c;
+    invoke-direct {v7, v1, v4, v5, v6}, Lcom/spark/noticeflow/ui/screens/I;-><init>(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;)V
+
+    invoke-interface {v8, v7}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_8
+    check-cast v7, LE3/l;
 
     const/4 v10, 0x6
-
-    move-object v14, v1
 
     const/4 v1, 0x0
 
@@ -1443,111 +1247,131 @@
 
     const/4 v6, 0x0
 
+    move-object v8, v7
+
     const/4 v7, 0x0
 
     move-object/from16 v9, p6
 
-    invoke-static/range {v0 .. v10}, LG3/a;->b(Lt0/q;LD/D;LB/j0;LB/i;Lt0/c;Lx/Q;ZLv/j0;LE3/c;Ld0/k;I)V
+    invoke-static/range {v0 .. v10}, LE/c;->a(Ls0/h;LE/N;LC/w0;LC/e$m;Ls0/b$b;Ly/J;ZLw/E0;LE3/l;Lb0/n;I)V
 
-    invoke-virtual {v14, v11}, Ld0/G;->q(Z)V
+    invoke-interface/range {p6 .. p6}, Lb0/n;->P()V
 
-    goto :goto_6
+    goto :goto_5
 
-    :cond_8
-    move-object v14, v8
+    :cond_9
+    invoke-static {}, LD1/n;->b()V
 
-    invoke-virtual {v14}, Ld0/G;->S()V
+    throw v9
 
-    :goto_6
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    :cond_a
+    const/4 v9, 0x0
+
+    invoke-static {}, LD1/n;->b()V
+
+    throw v9
+
+    :cond_b
+    invoke-interface/range {p6 .. p6}, Lb0/n;->g()V
+
+    :goto_5
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
     return-object v0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$13$0$0$0(Ld0/b0;Ljava/lang/String;)Lq3/m;
+.method private static final ApplicationPickerDialog$lambda$11$0$0$0(Lb0/C0;Ljava/lang/String;)Lp3/C;
     .locals 1
 
     const-string v0, "it"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$8(Ld0/b0;Ljava/lang/String;)V
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$8(Lb0/C0;Ljava/lang/String;)V
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$13$0$1$0$0(Ld0/b0;Z)Lq3/m;
+.method private static final ApplicationPickerDialog$lambda$11$0$1$0(Lb0/C0;)Lp3/C;
+    .locals 1
+
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$4(Lb0/C0;)Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    invoke-static {p0, v0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$5(Lb0/C0;Z)V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+.end method
+
+.method private static final ApplicationPickerDialog$lambda$11$0$2$0$0(Lb0/C0;Z)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$5(Ld0/b0;Z)V
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$5(Lb0/C0;Z)V
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$13$0$2$0(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;LD/v;)Lq3/m;
+.method private static final ApplicationPickerDialog$lambda$11$0$3$0(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;LE/C;)Lp3/C;
     .locals 4
 
     const-string v0, "$this$LazyColumn"
 
-    invoke-static {p4, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p4, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, La0/f1;
+    new-instance v0, Lcom/spark/noticeflow/ui/screens/C;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, La0/f1;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/ui/screens/C;-><init>(I)V
 
-    sget-object v1, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$1;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$1;
+    sget-object v1, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$1;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$1;
 
     invoke-interface {p0}, Ljava/util/List;->size()I
 
     move-result v2
 
-    new-instance v3, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$2;
+    new-instance v3, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$2;
 
-    invoke-direct {v3, v0, p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$2;-><init>(LE3/c;Ljava/util/List;)V
+    invoke-direct {v3, v0, p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$2;-><init>(LE3/l;Ljava/util/List;)V
 
-    new-instance v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$3;
+    new-instance v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$3;
 
-    invoke-direct {v0, v1, p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$3;-><init>(LE3/c;Ljava/util/List;)V
+    invoke-direct {v0, v1, p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$3;-><init>(LE3/l;Ljava/util/List;)V
 
-    new-instance v1, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$4;
+    new-instance v1, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$4;
 
-    invoke-direct {v1, p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$13$0$2$0$$inlined$items$default$4;-><init>(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;)V
+    invoke-direct {v1, p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$ApplicationPickerDialog$lambda$11$0$3$0$$inlined$items$default$4;-><init>(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;)V
 
-    new-instance p0, Ln0/f;
+    new-instance p0, Lm0/h;
 
     const p1, 0x2fd4df92
 
     const/4 p2, 0x1
 
-    invoke-direct {p0, p1, p2, v1}, Ln0/f;-><init>(IZLq3/c;)V
+    invoke-direct {p0, p1, p2, v1}, Lm0/h;-><init>(IZLp3/f;)V
 
-    check-cast p4, LD/i;
+    invoke-interface {p4, v2, v3, v0, p0}, LE/C;->a(ILE3/l;LE3/l;Lm0/h;)V
 
-    iget-object p1, p4, LD/i;->b:LE/d0;
-
-    new-instance p2, LD/h;
-
-    invoke-direct {p2, v3, v0, p0}, LD/h;-><init>(LE3/c;LE3/c;Ln0/f;)V
-
-    invoke-virtual {p1, v2, p2}, LE/d0;->a(ILE/w;)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$13$0$2$0$0(Lcom/spark/noticeflow/ui/screens/InstalledApplication;)Ljava/lang/Object;
+.method private static final ApplicationPickerDialog$lambda$11$0$3$0$0(Lcom/spark/noticeflow/ui/screens/InstalledApplication;)Ljava/lang/Object;
     .locals 1
 
     const-string v0, "it"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {p0}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getPackageName()Ljava/lang/String;
 
@@ -1556,12 +1380,274 @@
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$14(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/c;IILd0/k;I)Lq3/m;
+.method private static final ApplicationPickerDialog$lambda$11$0$3$0$1$toggle(Lcom/spark/noticeflow/ui/screens/InstalledApplication;ZLb0/C0;Z)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/spark/noticeflow/ui/screens/InstalledApplication;",
+            "Z",
+            "Lb0/C0<",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;>;Z)V"
+        }
+    .end annotation
+
+    if-nez p3, :cond_0
+
+    invoke-static {p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$1(Lb0/C0;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p1, p0}, Lq3/K;->c(Ljava/util/Set;Ljava/lang/String;)Ljava/util/LinkedHashSet;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_0
+    if-eqz p1, :cond_1
+
+    invoke-virtual {p0}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lq3/K;->h(Ljava/lang/Object;)Ljava/util/Set;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_1
+    invoke-static {p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$1(Lb0/C0;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-virtual {p0}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;->getPackageName()Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string p3, "<this>"
+
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance p3, Ljava/util/LinkedHashSet;
+
+    invoke-interface {p1}, Ljava/util/Set;->size()I
+
+    move-result v0
+
+    add-int/lit8 v0, v0, 0x1
+
+    invoke-static {v0}, Lq3/F;->e(I)I
+
+    move-result v0
+
+    invoke-direct {p3, v0}, Ljava/util/LinkedHashSet;-><init>(I)V
+
+    check-cast p1, Ljava/util/Collection;
+
+    invoke-virtual {p3, p1}, Ljava/util/AbstractCollection;->addAll(Ljava/util/Collection;)Z
+
+    invoke-virtual {p3, p0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    move-object p0, p3
+
+    :goto_0
+    invoke-static {p2, p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$2(Lb0/C0;Ljava/util/Set;)V
+
+    return-void
+.end method
+
+.method private static final ApplicationPickerDialog$lambda$12(LE3/l;Lb0/C0;Lb0/n;I)Lp3/C;
+    .locals 11
+
+    and-int/lit8 v0, p3, 0x3
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x1
+
+    if-eq v0, v1, :cond_0
+
+    move v0, v2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    and-int/2addr p3, v2
+
+    invoke-interface {p2, p3, v0}, Lb0/n;->C(IZ)Z
+
+    move-result p3
+
+    if-eqz p3, :cond_3
+
+    invoke-interface {p2, p0}, Lb0/n;->S(Ljava/lang/Object;)Z
+
+    move-result p3
+
+    invoke-interface {p2, p1}, Lb0/n;->S(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    or-int/2addr p3, v0
+
+    invoke-interface {p2}, Lb0/n;->k()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-nez p3, :cond_1
+
+    sget-object p3, Lb0/n$a;->a:Lb0/n$a$a;
+
+    if-ne v0, p3, :cond_2
+
+    :cond_1
+    new-instance v0, Lcom/spark/noticeflow/liveupdate/hyper/i;
+
+    const/4 p3, 0x2
+
+    invoke-direct {v0, p3, p0, p1}, Lcom/spark/noticeflow/liveupdate/hyper/i;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    invoke-interface {p2, v0}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_2
+    move-object v1, v0
+
+    check-cast v1, LE3/a;
+
+    sget-object p0, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;
+
+    invoke-virtual {p0}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->getLambda$978990345$app_release()LE3/q;
+
+    move-result-object v7
+
+    const/high16 v9, 0x30000000
+
+    const/16 v10, 0x1fe
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    move-object v8, p2
+
+    invoke-static/range {v1 .. v10}, LY/p;->c(LE3/a;Ls0/h;ZLz0/d0;LY/e;LC/w0;LE3/q;Lb0/n;II)V
+
+    goto :goto_1
+
+    :cond_3
+    move-object v8, p2
+
+    invoke-interface {v8}, Lb0/n;->g()V
+
+    :goto_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+.end method
+
+.method private static final ApplicationPickerDialog$lambda$12$0$0(LE3/l;Lb0/C0;)Lp3/C;
+    .locals 0
+
+    invoke-static {p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$1(Lb0/C0;)Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {p0, p1}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+.end method
+
+.method private static final ApplicationPickerDialog$lambda$13(LE3/a;Lb0/n;I)Lp3/C;
+    .locals 10
+
+    and-int/lit8 v0, p2, 0x3
+
+    const/4 v1, 0x2
+
+    const/4 v2, 0x1
+
+    if-eq v0, v1, :cond_0
+
+    move v0, v2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    and-int/2addr p2, v2
+
+    invoke-interface {p1, p2, v0}, Lb0/n;->C(IZ)Z
+
+    move-result p2
+
+    if-eqz p2, :cond_1
+
+    sget-object p2, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;
+
+    invoke-virtual {p2}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$ApplicationPickerDialogKt;->getLambda$116686184$app_release()LE3/q;
+
+    move-result-object v6
+
+    const/high16 v8, 0x30000000
+
+    const/16 v9, 0x1fe
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    move-object v0, p0
+
+    move-object v7, p1
+
+    invoke-static/range {v0 .. v9}, LY/p;->c(LE3/a;Ls0/h;ZLz0/d0;LY/e;LC/w0;LE3/q;Lb0/n;II)V
+
+    goto :goto_1
+
+    :cond_1
+    move-object v7, p1
+
+    invoke-interface {v7}, Lb0/n;->g()V
+
+    :goto_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+.end method
+
+.method private static final ApplicationPickerDialog$lambda$14(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/l;IILb0/n;I)Lp3/C;
     .locals 8
 
     or-int/lit8 p5, p5, 0x1
 
-    invoke-static {p5}, Ld0/q;->C(I)I
+    invoke-static {p5}, LU3/i;->b(I)I
 
     move-result v6
 
@@ -1579,41 +1665,45 @@
 
     move-object v5, p7
 
-    invoke-static/range {v0 .. v7}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/c;Ld0/k;II)V
+    invoke-static/range {v0 .. v7}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/l;Lb0/n;II)V
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$2(Ld0/b0;Ljava/util/Set;)V
+.method private static final ApplicationPickerDialog$lambda$2(Lb0/C0;Ljava/util/Set;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ld0/b0;",
+            "Lb0/C0<",
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;>;",
             "Ljava/util/Set<",
             "Ljava/lang/String;",
             ">;)V"
         }
     .end annotation
 
-    invoke-interface {p0, p1}, Ld0/b0;->setValue(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lb0/C0;->setValue(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$4(Ld0/b0;)Z
+.method private static final ApplicationPickerDialog$lambda$4(Lb0/C0;)Z
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ld0/b0;",
-            ")Z"
+            "Lb0/C0<",
+            "Ljava/lang/Boolean;",
+            ">;)Z"
         }
     .end annotation
 
-    invoke-interface {p0}, Ld0/Q0;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1626,13 +1716,14 @@
     return p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$5(Ld0/b0;Z)V
+.method private static final ApplicationPickerDialog$lambda$5(Lb0/C0;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ld0/b0;",
-            "Z)V"
+            "Lb0/C0<",
+            "Ljava/lang/Boolean;",
+            ">;Z)V"
         }
     .end annotation
 
@@ -1640,23 +1731,24 @@
 
     move-result-object p1
 
-    invoke-interface {p0, p1}, Ld0/b0;->setValue(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lb0/C0;->setValue(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$7(Ld0/b0;)Ljava/lang/String;
+.method private static final ApplicationPickerDialog$lambda$7(Lb0/C0;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ld0/b0;",
-            ")",
+            "Lb0/C0<",
+            "Ljava/lang/String;",
+            ">;)",
             "Ljava/lang/String;"
         }
     .end annotation
 
-    invoke-interface {p0}, Ld0/Q0;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -1665,132 +1757,134 @@
     return-object p0
 .end method
 
-.method private static final ApplicationPickerDialog$lambda$8(Ld0/b0;Ljava/lang/String;)V
+.method private static final ApplicationPickerDialog$lambda$8(Lb0/C0;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Ld0/b0;",
+            "Lb0/C0<",
+            "Ljava/lang/String;",
+            ">;",
             "Ljava/lang/String;",
             ")V"
         }
     .end annotation
 
-    invoke-interface {p0, p1}, Ld0/b0;->setValue(Ljava/lang/Object;)V
+    invoke-interface {p0, p1}, Lb0/C0;->setValue(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public static synthetic a(LE3/a;Ld0/k;I)Lq3/m;
+.method public static synthetic a(Ljava/lang/String;Lb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11(LE3/a;Ld0/k;I)Lq3/m;
+    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$10(Ljava/lang/String;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final synthetic access$ApplicationPickerDialog$lambda$1(Ld0/b0;)Ljava/util/Set;
+.method public static final synthetic access$ApplicationPickerDialog$lambda$1(Lb0/C0;)Ljava/util/Set;
     .locals 0
 
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$1(Ld0/b0;)Ljava/util/Set;
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$1(Lb0/C0;)Ljava/util/Set;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final synthetic access$ApplicationPickerDialog$lambda$2(Ld0/b0;Ljava/util/Set;)V
+.method public static final synthetic access$ApplicationPickerDialog$lambda$11$0$3$0$1$toggle(Lcom/spark/noticeflow/ui/screens/InstalledApplication;ZLb0/C0;Z)V
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$2(Ld0/b0;Ljava/util/Set;)V
+    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11$0$3$0$1$toggle(Lcom/spark/noticeflow/ui/screens/InstalledApplication;ZLb0/C0;Z)V
 
     return-void
 .end method
 
-.method public static synthetic b(Ljava/lang/String;Ld0/k;I)Lq3/m;
+.method public static synthetic b(ZLjava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$12(Ljava/lang/String;Ld0/k;I)Lq3/m;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static synthetic c(Landroid/content/Context;Landroid/content/pm/ApplicationInfo;)Z
-    .locals 0
-
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$1(Landroid/content/Context;Landroid/content/pm/ApplicationInfo;)Z
+    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$2(ZLjava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public static synthetic d(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;Ld0/b0;Ld0/b0;Ld0/k;I)Lq3/m;
+.method public static synthetic c(Lb0/C0;Z)Lp3/C;
     .locals 0
 
-    invoke-static/range {p0 .. p7}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$13(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;Ld0/b0;Ld0/b0;Ld0/k;I)Lq3/m;
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11$0$2$0$0(Lb0/C0;Z)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic e(Ld0/b0;Ljava/lang/String;)Lq3/m;
+.method public static synthetic d(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;Lb0/C0;Lb0/C0;Lb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$13$0$0$0(Ld0/b0;Ljava/lang/String;)Lq3/m;
+    invoke-static/range {p0 .. p7}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;Lb0/C0;Lb0/C0;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic f(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/c;IILd0/k;I)Lq3/m;
+.method public static synthetic e(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;LE/C;)Lp3/C;
     .locals 0
 
-    invoke-static/range {p0 .. p8}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$14(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/c;IILd0/k;I)Lq3/m;
+    invoke-static {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11$0$3$0(Ljava/util/List;Lb0/C0;ZLandroid/content/Context;LE/C;)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic g(Landroid/content/pm/PackageManager;Landroid/content/pm/ApplicationInfo;)Lcom/spark/noticeflow/ui/screens/InstalledApplication;
+.method public static synthetic f(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/l;IILb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$4(Landroid/content/pm/PackageManager;Landroid/content/pm/ApplicationInfo;)Lcom/spark/noticeflow/ui/screens/InstalledApplication;
+    invoke-static/range {p0 .. p8}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$14(Ljava/lang/String;Ljava/util/Set;ZLE3/a;LE3/l;IILb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic h(ZLjava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
+.method public static synthetic g(LE3/l;Lb0/C0;)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$3(ZLjava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$12$0$0(LE3/l;Lb0/C0;)Lp3/C;
 
-    move-result p0
+    move-result-object p0
 
-    return p0
+    return-object p0
 .end method
 
-.method public static synthetic i(ZLjava/util/LinkedHashSet;Ljava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
+.method public static synthetic h(Lcom/spark/noticeflow/ui/screens/InstalledApplication;)Ljava/lang/Object;
     .locals 0
 
-    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$2(ZLjava/util/LinkedHashSet;Ljava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11$0$3$0$0(Lcom/spark/noticeflow/ui/screens/InstalledApplication;)Ljava/lang/Object;
 
-    move-result p0
+    move-result-object p0
 
-    return p0
+    return-object p0
+.end method
+
+.method public static synthetic i(Lb0/C0;)Lp3/C;
+    .locals 0
+
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11$0$1$0(Lb0/C0;)Lp3/C;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 .method public static final installedApplications(Landroid/content/Context;Ljava/util/Set;Z)Ljava/util/List;
-    .locals 5
+    .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
@@ -1806,117 +1900,103 @@
 
     const-string v0, "context"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "selected"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
+    move-result-object p0
+
+    new-instance v0, Landroid/content/Intent;
+
+    const-string v1, "android.intent.action.MAIN"
+
+    invoke-direct {v0, v1}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+
+    const-string v1, "android.intent.category.LAUNCHER"
+
+    invoke-virtual {v0, v1}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
+
     move-result-object v0
 
-    new-instance v1, Landroid/content/Intent;
+    const/4 v1, 0x0
 
-    const-string v2, "android.intent.action.MAIN"
+    invoke-virtual {p0, v0, v1}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
 
-    invoke-direct {v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    move-result-object v0
 
-    const-string v2, "android.intent.category.LAUNCHER"
+    const-string v2, "queryIntentActivities(...)"
 
-    invoke-virtual {v1, v2}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object v1
+    new-instance v2, Ljava/util/LinkedHashSet;
 
-    const/4 v2, 0x0
+    invoke-direct {v2}, Ljava/util/LinkedHashSet;-><init>()V
 
-    invoke-virtual {v0, v1, v2}, Landroid/content/pm/PackageManager;->queryIntentActivities(Landroid/content/Intent;I)Ljava/util/List;
+    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
-    move-result-object v1
-
-    const-string v3, "queryIntentActivities(...)"
-
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v3, Ljava/util/LinkedHashSet;
-
-    invoke-direct {v3}, Ljava/util/LinkedHashSet;-><init>()V
-
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v1
+    move-result-object v0
 
     :goto_0
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v4
+    move-result v3
 
-    if-eqz v4, :cond_0
+    if-eqz v3, :cond_0
 
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v4
+    move-result-object v3
 
-    check-cast v4, Landroid/content/pm/ResolveInfo;
+    check-cast v3, Landroid/content/pm/ResolveInfo;
 
-    iget-object v4, v4, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
+    iget-object v3, v3, Landroid/content/pm/ResolveInfo;->activityInfo:Landroid/content/pm/ActivityInfo;
 
-    iget-object v4, v4, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
+    iget-object v3, v3, Landroid/content/pm/ActivityInfo;->packageName:Ljava/lang/String;
 
-    invoke-interface {v3, v4}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
+    invoke-interface {v2, v3}, Ljava/util/Collection;->add(Ljava/lang/Object;)Z
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0, v2}, Landroid/content/pm/PackageManager;->getInstalledApplications(I)Ljava/util/List;
+    invoke-virtual {p0, v1}, Landroid/content/pm/PackageManager;->getInstalledApplications(I)Ljava/util/List;
 
-    move-result-object v1
+    move-result-object v0
 
-    const-string v2, "getInstalledApplications(...)"
+    const-string v1, "getInstalledApplications(...)"
 
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v2, LC3/c;
+    new-instance v1, Lq3/t;
 
-    const/4 v4, 0x4
+    invoke-direct {v1, v0}, Lq3/t;-><init>(Ljava/lang/Iterable;)V
 
-    invoke-direct {v2, v4, v1}, LC3/c;-><init>(ILjava/lang/Object;)V
+    new-instance v0, Lcom/spark/noticeflow/ui/screens/D;
 
-    new-instance v1, Lcom/spark/noticeflow/ui/screens/b;
+    invoke-direct {v0, p2, v2, p1}, Lcom/spark/noticeflow/ui/screens/D;-><init>(ZLjava/util/LinkedHashSet;Ljava/util/Set;)V
 
-    const/4 v4, 0x0
+    invoke-static {v1, v0}, LL3/q;->h(LL3/g;LE3/l;)LL3/e;
 
-    invoke-direct {v1, p0, v4}, Lcom/spark/noticeflow/ui/screens/b;-><init>(Landroid/content/Context;I)V
+    move-result-object v0
 
-    invoke-static {v2, v1}, LL3/i;->V(LL3/g;LE3/c;)LL3/d;
+    new-instance v1, Lcom/spark/noticeflow/ui/screens/E;
 
-    move-result-object p0
+    invoke-direct {v1, p1, p2}, Lcom/spark/noticeflow/ui/screens/E;-><init>(Ljava/util/Set;Z)V
 
-    new-instance v1, LF/q;
+    invoke-static {v0, v1}, LL3/q;->h(LL3/g;LE3/l;)LL3/e;
 
-    const/4 v2, 0x1
+    move-result-object p2
 
-    invoke-direct {v1, v2, v3, p1, p2}, LF/q;-><init>(ILjava/lang/Object;Ljava/lang/Object;Z)V
-
-    invoke-static {p0, v1}, LL3/i;->V(LL3/g;LE3/c;)LL3/d;
-
-    move-result-object p0
-
-    new-instance v1, La0/J1;
-
-    invoke-direct {v1, p2, p1, v2}, La0/J1;-><init>(ZLjava/lang/Object;I)V
-
-    invoke-static {p0, v1}, LL3/i;->V(LL3/g;LE3/c;)LL3/d;
-
-    move-result-object p0
-
-    new-instance p2, Lcom/spark/noticeflow/ui/screens/c;
+    new-instance v0, Lcom/spark/noticeflow/ui/screens/F;
 
     const/4 v1, 0x0
 
-    invoke-direct {p2, v1, v0}, Lcom/spark/noticeflow/ui/screens/c;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lcom/spark/noticeflow/ui/screens/F;-><init>(ILjava/lang/Object;)V
 
-    invoke-static {p0, p2}, LL3/i;->W(LL3/g;LE3/c;)LL3/f;
+    invoke-static {p2, v0}, LL3/q;->j(LL3/g;LE3/l;)LL3/r;
 
     move-result-object p0
 
@@ -1928,13 +2008,11 @@
 
     invoke-direct {p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt$installedApplications$$inlined$thenBy$1;-><init>(Ljava/util/Comparator;)V
 
-    new-instance p2, LL3/f;
+    new-instance p2, LL3/p;
 
-    const/4 v0, 0x1
+    invoke-direct {p2, p0, p1}, LL3/p;-><init>(LL3/g;Ljava/util/Comparator;)V
 
-    invoke-direct {p2, v0, p0, p1}, LL3/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    invoke-static {p2}, LL3/i;->X(LL3/g;)Ljava/util/List;
+    invoke-static {p2}, LL3/q;->l(LL3/g;)Ljava/util/List;
 
     move-result-object p0
 
@@ -1958,25 +2036,7 @@
     return-object p0
 .end method
 
-.method private static final installedApplications$lambda$1(Landroid/content/Context;Landroid/content/pm/ApplicationInfo;)Z
-    .locals 0
-
-    iget-object p1, p1, Landroid/content/pm/ApplicationInfo;->packageName:Ljava/lang/String;
-
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    xor-int/lit8 p0, p0, 0x1
-
-    return p0
-.end method
-
-.method private static final installedApplications$lambda$2(ZLjava/util/LinkedHashSet;Ljava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
+.method private static final installedApplications$lambda$1(ZLjava/util/LinkedHashSet;Ljava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
     .locals 0
 
     if-nez p0, :cond_1
@@ -2011,7 +2071,7 @@
     return p0
 .end method
 
-.method private static final installedApplications$lambda$3(ZLjava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
+.method private static final installedApplications$lambda$2(ZLjava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
     .locals 2
 
     const/4 v0, 0x1
@@ -2048,7 +2108,7 @@
     return v0
 .end method
 
-.method private static final installedApplications$lambda$4(Landroid/content/pm/PackageManager;Landroid/content/pm/ApplicationInfo;)Lcom/spark/noticeflow/ui/screens/InstalledApplication;
+.method private static final installedApplications$lambda$3(Landroid/content/pm/PackageManager;Landroid/content/pm/ApplicationInfo;)Lcom/spark/noticeflow/ui/screens/InstalledApplication;
     .locals 2
 
     new-instance v0, Lcom/spark/noticeflow/ui/screens/InstalledApplication;
@@ -2065,73 +2125,73 @@
 
     const-string v1, "packageName"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {v0, p0, p1}, Lcom/spark/noticeflow/ui/screens/InstalledApplication;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public static synthetic j(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;LD/v;)Lq3/m;
+.method public static synthetic j(Landroid/content/pm/PackageManager;Landroid/content/pm/ApplicationInfo;)Lcom/spark/noticeflow/ui/screens/InstalledApplication;
     .locals 0
 
-    invoke-static {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$13$0$2$0(Ljava/util/List;Ld0/b0;ZLandroid/content/Context;LD/v;)Lq3/m;
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$3(Landroid/content/pm/PackageManager;Landroid/content/pm/ApplicationInfo;)Lcom/spark/noticeflow/ui/screens/InstalledApplication;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic k(LE3/c;Ld0/b0;Ld0/k;I)Lq3/m;
+.method public static synthetic k(Lb0/C0;Ljava/lang/String;)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$10(LE3/c;Ld0/b0;Ld0/k;I)Lq3/m;
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$11$0$0$0(Lb0/C0;Ljava/lang/String;)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic l(LE3/c;Ld0/b0;)Lq3/m;
+.method public static synthetic l(LE3/a;Lb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$10$0$0(LE3/c;Ld0/b0;)Lq3/m;
+    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$13(LE3/a;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic m(Lcom/spark/noticeflow/ui/screens/InstalledApplication;)Ljava/lang/Object;
+.method public static synthetic m(LE3/l;Lb0/C0;Lb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$13$0$2$0$0(Lcom/spark/noticeflow/ui/screens/InstalledApplication;)Ljava/lang/Object;
+    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$12(LE3/l;Lb0/C0;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic n(Ld0/b0;Z)Lq3/m;
+.method public static synthetic n(ZLjava/util/LinkedHashSet;Ljava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
     .locals 0
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->ApplicationPickerDialog$lambda$13$0$1$0$0(Ld0/b0;Z)Lq3/m;
+    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/ApplicationPickerDialogKt;->installedApplications$lambda$1(ZLjava/util/LinkedHashSet;Ljava/util/Set;Landroid/content/pm/ApplicationInfo;)Z
 
-    move-result-object p0
+    move-result p0
 
-    return-object p0
+    return p0
 .end method
 
-.method public static final rememberAppIcon(Landroid/content/Context;Ljava/lang/String;Ld0/k;I)LA0/J;
+.method public static final rememberAppIcon(Landroid/content/Context;Ljava/lang/String;Lb0/n;I)Lz0/M;
     .locals 4
 
     const-string v0, "context"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "packageName"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     and-int/lit8 v0, p3, 0x70
 
@@ -2145,11 +2205,7 @@
 
     if-le v0, v3, :cond_0
 
-    move-object v0, p2
-
-    check-cast v0, Ld0/G;
-
-    invoke-virtual {v0, p1}, Ld0/G;->g(Ljava/lang/Object;)Z
+    invoke-interface {p2, p1}, Lb0/n;->S(Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -2169,15 +2225,13 @@
     move p3, v2
 
     :goto_0
-    check-cast p2, Ld0/G;
-
-    invoke-virtual {p2}, Ld0/G;->M()Ljava/lang/Object;
+    invoke-interface {p2}, Lb0/n;->k()Ljava/lang/Object;
 
     move-result-object v0
 
     if-nez p3, :cond_3
 
-    sget-object p3, Ld0/j;->a:Ld0/c;
+    sget-object p3, Lb0/n$a;->a:Lb0/n$a$a;
 
     if-ne v0, p3, :cond_5
 
@@ -2203,7 +2257,7 @@
 
     const-string p3, "createBitmap(...)"
 
-    invoke-static {p1, p3}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p3, Landroid/graphics/Canvas;
 
@@ -2221,9 +2275,9 @@
 
     invoke-virtual {p0, p3}, Landroid/graphics/drawable/Drawable;->draw(Landroid/graphics/Canvas;)V
 
-    new-instance p0, LA0/f;
+    new-instance p0, Lz0/g;
 
-    invoke-direct {p0, p1}, LA0/f;-><init>(Landroid/graphics/Bitmap;)V
+    invoke-direct {p0, p1}, Lz0/g;-><init>(Landroid/graphics/Bitmap;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2232,12 +2286,12 @@
     :catchall_0
     move-exception p0
 
-    invoke-static {p0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {p0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     move-result-object p0
 
     :goto_1
-    instance-of p1, p0, Lq3/h;
+    instance-of p1, p0, Lp3/n$a;
 
     if-eqz p1, :cond_4
 
@@ -2246,26 +2300,24 @@
     :cond_4
     move-object v0, p0
 
-    check-cast v0, LA0/J;
+    check-cast v0, Lz0/M;
 
-    invoke-virtual {p2, v0}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-interface {p2, v0}, Lb0/n;->H(Ljava/lang/Object;)V
 
     :cond_5
-    check-cast v0, LA0/J;
+    check-cast v0, Lz0/M;
 
     return-object v0
 .end method
 
-.method public static final rememberEmptyIconBitmap(Ld0/k;I)LA0/J;
+.method public static final rememberEmptyIconBitmap(Lb0/n;I)Lz0/M;
     .locals 1
 
-    check-cast p0, Ld0/G;
-
-    invoke-virtual {p0}, Ld0/G;->M()Ljava/lang/Object;
+    invoke-interface {p0}, Lb0/n;->k()Ljava/lang/Object;
 
     move-result-object p1
 
-    sget-object v0, Ld0/j;->a:Ld0/c;
+    sget-object v0, Lb0/n$a;->a:Lb0/n$a$a;
 
     if-ne p1, v0, :cond_0
 
@@ -2279,18 +2331,18 @@
 
     const-string v0, "createBitmap(...)"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, LA0/f;
+    new-instance v0, Lz0/g;
 
-    invoke-direct {v0, p1}, LA0/f;-><init>(Landroid/graphics/Bitmap;)V
+    invoke-direct {v0, p1}, Lz0/g;-><init>(Landroid/graphics/Bitmap;)V
 
-    invoke-virtual {p0, v0}, Ld0/G;->h0(Ljava/lang/Object;)V
+    invoke-interface {p0, v0}, Lb0/n;->H(Ljava/lang/Object;)V
 
     move-object p1, v0
 
     :cond_0
-    check-cast p1, LA0/J;
+    check-cast p1, Lz0/M;
 
     return-object p1
 .end method

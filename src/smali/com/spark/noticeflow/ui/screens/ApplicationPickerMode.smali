@@ -14,7 +14,7 @@
 
 
 # static fields
-.field private static final synthetic $ENTRIES:Ly3/a;
+.field private static final synthetic $ENTRIES:Lx3/a;
 
 .field private static final synthetic $VALUES:[Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;
 
@@ -123,11 +123,11 @@
 
     sput-object v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;->$VALUES:[Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;
 
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     move-result-object v0
 
-    sput-object v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;->$ENTRIES:Ly3/a;
+    sput-object v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;->$ENTRIES:Lx3/a;
 
     return-void
 .end method
@@ -145,16 +145,18 @@
     return-void
 .end method
 
-.method public static getEntries()Ly3/a;
+.method public static getEntries()Lx3/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ly3/a;"
+            "Lx3/a<",
+            "Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;",
+            ">;"
         }
     .end annotation
 
-    sget-object v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;->$ENTRIES:Ly3/a;
+    sget-object v0, Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;->$ENTRIES:Lx3/a;
 
     return-object v0
 .end method

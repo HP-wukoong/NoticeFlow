@@ -1,243 +1,197 @@
-.class public abstract Landroidx/lifecycle/M;
+.class public final Landroidx/lifecycle/M;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Ljava/util/List;
-
-.field public static final b:Ljava/util/List;
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    const-class v0, Landroid/app/Application;
-
-    const-class v1, Landroidx/lifecycle/F;
-
-    filled-new-array {v0, v1}, [Ljava/lang/Class;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lj0/k;->R([Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object v0
-
-    sput-object v0, Landroidx/lifecycle/M;->a:Ljava/util/List;
-
-    invoke-static {v1}, Lj0/k;->Q(Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object v0
-
-    sput-object v0, Landroidx/lifecycle/M;->b:Ljava/util/List;
-
-    return-void
-.end method
-
-.method public static final a(Ljava/lang/Class;Ljava/util/List;)Ljava/lang/reflect/Constructor;
+.method public static final a(II)J
     .locals 4
 
-    const-string v0, "signature"
+    if-ltz p0, :cond_0
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    if-ltz p1, :cond_0
 
-    invoke-virtual {p0}, Ljava/lang/Class;->getConstructors()[Ljava/lang/reflect/Constructor;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->i([Ljava/lang/Object;)Lkotlin/jvm/internal/b;
-
-    move-result-object v0
+    goto :goto_0
 
     :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "start and end cannot be negative. [start: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v1, ", end: "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const/16 v1, 0x5d
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Li1/a;->a(Ljava/lang/String;)V
+
     :goto_0
-    invoke-virtual {v0}, Lkotlin/jvm/internal/b;->hasNext()Z
+    int-to-long v0, p0
 
-    move-result v1
+    const/16 p0, 0x20
 
-    if-eqz v1, :cond_3
+    shl-long/2addr v0, p0
 
-    invoke-virtual {v0}, Lkotlin/jvm/internal/b;->next()Ljava/lang/Object;
+    int-to-long p0, p1
+
+    const-wide v2, 0xffffffffL
+
+    and-long/2addr p0, v2
+
+    or-long/2addr p0, v0
+
+    sget v0, Lc1/J0;->c:I
+
+    return-wide p0
+.end method
+
+.method public static final b(IJ)J
+    .locals 5
+
+    sget v0, Lc1/J0;->c:I
+
+    const/16 v0, 0x20
+
+    shr-long v0, p1, v0
+
+    long-to-int v0, v0
+
+    const/4 v1, 0x0
+
+    if-gez v0, :cond_0
+
+    move v2, v1
+
+    goto :goto_0
+
+    :cond_0
+    move v2, v0
+
+    :goto_0
+    if-le v2, p0, :cond_1
+
+    move v2, p0
+
+    :cond_1
+    const-wide v3, 0xffffffffL
+
+    and-long/2addr v3, p1
+
+    long-to-int v3, v3
+
+    if-gez v3, :cond_2
+
+    goto :goto_1
+
+    :cond_2
+    move v1, v3
+
+    :goto_1
+    if-le v1, p0, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    move p0, v1
+
+    :goto_2
+    if-ne v2, v0, :cond_5
+
+    if-eq p0, v3, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    return-wide p1
+
+    :cond_5
+    :goto_3
+    invoke-static {v2, p0}, Landroidx/lifecycle/M;->a(II)J
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method public static final c(Landroid/view/View;)Landroidx/lifecycle/p;
+    .locals 3
+
+    const-string v0, "<this>"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    :goto_0
+    const/4 v0, 0x0
+
+    if-eqz p0, :cond_3
+
+    const v1, 0x7f0800d7
+
+    invoke-virtual {p0, v1}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Ljava/lang/reflect/Constructor;
+    instance-of v2, v1, Landroidx/lifecycle/p;
 
-    invoke-virtual {v1}, Ljava/lang/reflect/Constructor;->getParameterTypes()[Ljava/lang/Class;
+    if-eqz v2, :cond_0
 
-    move-result-object v2
+    check-cast v1, Landroidx/lifecycle/p;
 
-    const-string v3, "getParameterTypes(...)"
+    goto :goto_1
 
-    invoke-static {v2, v3}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    :cond_0
+    move-object v1, v0
 
-    invoke-static {v2}, Lr3/k;->t0([Ljava/lang/Object;)Ljava/util/List;
-
-    move-result-object v2
-
-    invoke-virtual {p1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_1
+    :goto_1
+    if-eqz v1, :cond_1
 
     return-object v1
 
     :cond_1
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    invoke-static {p0}, LK1/a;->a(Landroid/view/View;)Landroid/view/ViewParent;
 
-    move-result v1
+    move-result-object p0
 
-    invoke-interface {v2}, Ljava/util/List;->size()I
+    instance-of v1, p0, Landroid/view/View;
 
-    move-result v3
+    if-eqz v1, :cond_2
 
-    if-ne v1, v3, :cond_0
-
-    invoke-interface {v2, p1}, Ljava/util/List;->containsAll(Ljava/util/Collection;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
+    check-cast p0, Landroid/view/View;
 
     goto :goto_0
 
     :cond_2
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "Class "
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p0, " must have parameters in the proper order: "
-
-    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :cond_3
-    const/4 p0, 0x0
-
-    return-object p0
-.end method
-
-.method public static final varargs b(Ljava/lang/Class;Ljava/lang/reflect/Constructor;[Ljava/lang/Object;)Landroidx/lifecycle/N;
-    .locals 2
-
-    :try_start_0
-    array-length v0, p2
-
-    invoke-static {p2, v0}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object p2
-
-    invoke-virtual {p1, p2}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Landroidx/lifecycle/N;
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
-    return-object p1
-
-    :catch_0
-    move-exception p1
+    move-object p0, v0
 
     goto :goto_0
 
-    :catch_1
-    move-exception p1
+    :cond_3
+    return-object v0
+.end method
 
-    goto :goto_1
+.method public static final d(Landroid/view/View;Landroidx/lifecycle/p;)V
+    .locals 1
 
-    :catch_2
-    move-exception p1
+    const-string v0, "<this>"
 
-    goto :goto_2
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :goto_0
-    new-instance p2, Ljava/lang/RuntimeException;
+    const v0, 0x7f0800d7
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v0, p1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
-    const-string v1, "An exception happened in constructor of "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {p1}, Ljava/lang/reflect/InvocationTargetException;->getCause()Ljava/lang/Throwable;
-
-    move-result-object p1
-
-    invoke-direct {p2, p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw p2
-
-    :goto_1
-    new-instance p2, Ljava/lang/RuntimeException;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "A "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p0, " cannot be instantiated."
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {p2, p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw p2
-
-    :goto_2
-    new-instance p2, Ljava/lang/RuntimeException;
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "Failed to access "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {p2, p0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    throw p2
+    return-void
 .end method

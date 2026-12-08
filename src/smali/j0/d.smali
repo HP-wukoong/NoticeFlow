@@ -1,176 +1,192 @@
-.class public final Lj0/d;
-.super Lj0/a;
+.class public Lj0/d;
+.super Lq3/d;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic k:I
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lq3/d<",
+        "TK;TV;>;"
+    }
+.end annotation
 
-.field public final l:Ljava/lang/Object;
+
+# static fields
+.field public static final f:Lj0/d;
+
+
+# instance fields
+.field public final d:Lj0/t;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lj0/t<",
+            "TK;TV;>;"
+        }
+    .end annotation
+.end field
+
+.field public final e:I
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/Object;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
-    const/4 v0, 0x1
+    new-instance v0, Lj0/d;
 
-    iput v0, p0, Lj0/d;->k:I
+    sget-object v1, Lj0/t;->e:Lj0/t;
 
-    .line 3
-    invoke-direct {p0, p1, v0}, Lj0/a;-><init>(II)V
+    const/4 v2, 0x0
 
-    iput-object p2, p0, Lj0/d;->l:Ljava/lang/Object;
+    invoke-direct {v0, v1, v2}, Lj0/d;-><init>(Lj0/t;I)V
+
+    sput-object v0, Lj0/d;->f:Lj0/d;
 
     return-void
 .end method
 
-.method public constructor <init>([Ljava/lang/Object;II)V
-    .locals 1
+.method public constructor <init>(Lj0/t;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lj0/t<",
+            "TK;TV;>;I)V"
+        }
+    .end annotation
 
-    const/4 v0, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput v0, p0, Lj0/d;->k:I
+    iput-object p1, p0, Lj0/d;->d:Lj0/t;
 
-    .line 1
-    invoke-direct {p0, p2, p3}, Lj0/a;-><init>(II)V
-
-    .line 2
-    iput-object p1, p0, Lj0/d;->l:Ljava/lang/Object;
+    iput p2, p0, Lj0/d;->e:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final next()Ljava/lang/Object;
-    .locals 3
+.method public b()Lj0/f;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lj0/f<",
+            "TK;TV;>;"
+        }
+    .end annotation
 
-    iget v0, p0, Lj0/d;->k:I
+    new-instance v0, Lj0/f;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {v0, p0}, Lj0/f;-><init>(Lj0/d;)V
 
-    invoke-virtual {p0}, Lj0/a;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    iget v0, p0, Lj0/a;->i:I
-
-    add-int/lit8 v0, v0, 0x1
-
-    iput v0, p0, Lj0/a;->i:I
-
-    iget-object p0, p0, Lj0/d;->l:Ljava/lang/Object;
-
-    return-object p0
-
-    :cond_0
-    new-instance p0, Ljava/util/NoSuchElementException;
-
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    throw p0
-
-    :pswitch_0
-    invoke-virtual {p0}, Lj0/a;->hasNext()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, p0, Lj0/d;->l:Ljava/lang/Object;
-
-    check-cast v0, [Ljava/lang/Object;
-
-    iget v1, p0, Lj0/a;->i:I
-
-    add-int/lit8 v2, v1, 0x1
-
-    iput v2, p0, Lj0/a;->i:I
-
-    aget-object p0, v0, v1
-
-    return-object p0
-
-    :cond_1
-    new-instance p0, Ljava/util/NoSuchElementException;
-
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    throw p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method
 
-.method public final previous()Ljava/lang/Object;
-    .locals 2
+.method public final c(Ljava/lang/Object;Lk0/a;)Lj0/d;
+    .locals 3
 
-    iget v0, p0, Lj0/d;->k:I
+    const/4 v0, 0x0
 
-    packed-switch v0, :pswitch_data_0
+    if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lj0/a;->hasPrevious()Z
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
 
-    move-result v0
+    move-result v1
 
-    if-eqz v0, :cond_0
-
-    iget v0, p0, Lj0/a;->i:I
-
-    add-int/lit8 v0, v0, -0x1
-
-    iput v0, p0, Lj0/a;->i:I
-
-    iget-object p0, p0, Lj0/d;->l:Ljava/lang/Object;
-
-    return-object p0
+    goto :goto_0
 
     :cond_0
-    new-instance p0, Ljava/util/NoSuchElementException;
+    move v1, v0
 
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
+    :goto_0
+    iget-object v2, p0, Lj0/d;->d:Lj0/t;
 
-    throw p0
+    invoke-virtual {v2, v1, v0, p1, p2}, Lj0/t;->u(IILjava/lang/Object;Ljava/lang/Object;)Lj0/t$a;
 
-    :pswitch_0
-    invoke-virtual {p0}, Lj0/a;->hasPrevious()Z
+    move-result-object p1
 
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, p0, Lj0/d;->l:Ljava/lang/Object;
-
-    check-cast v0, [Ljava/lang/Object;
-
-    iget v1, p0, Lj0/a;->i:I
-
-    add-int/lit8 v1, v1, -0x1
-
-    iput v1, p0, Lj0/a;->i:I
-
-    aget-object p0, v0, v1
+    if-nez p1, :cond_1
 
     return-object p0
 
     :cond_1
-    new-instance p0, Ljava/util/NoSuchElementException;
+    new-instance p2, Lj0/d;
 
-    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
+    iget-object v0, p1, Lj0/t$a;->a:Lj0/t;
 
-    throw p0
+    iget p0, p0, Lj0/d;->e:I
 
-    nop
+    iget p1, p1, Lj0/t$a;->b:I
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    add-int/2addr p0, p1
+
+    invoke-direct {p2, v0, p0}, Lj0/d;-><init>(Lj0/t;I)V
+
+    return-object p2
+.end method
+
+.method public containsKey(Ljava/lang/Object;)Z
+    .locals 2
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    goto :goto_0
+
+    :cond_0
+    move v1, v0
+
+    :goto_0
+    iget-object p0, p0, Lj0/d;->d:Lj0/t;
+
+    invoke-virtual {p0, v1, v0, p1}, Lj0/t;->d(IILjava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public get(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            ")TV;"
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    goto :goto_0
+
+    :cond_0
+    move v1, v0
+
+    :goto_0
+    iget-object p0, p0, Lj0/d;->d:Lj0/t;
+
+    invoke-virtual {p0, v1, v0, p1}, Lj0/t;->g(IILjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method

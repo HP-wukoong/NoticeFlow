@@ -1,84 +1,40 @@
-.class public final Lu0/b;
-.super Lkotlin/jvm/internal/n;
+.class public final synthetic Lu0/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/g;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic j:Lu0/c;
+.field public final synthetic d:Lu0/a;
 
-.field public final synthetic k:LS0/G;
+.field public final synthetic e:Landroid/util/LongSparseArray;
 
 
 # direct methods
-.method public constructor <init>(Lu0/c;LS0/G;)V
+.method public synthetic constructor <init>(Lu0/a;Landroid/util/LongSparseArray;)V
     .locals 0
 
-    iput-object p1, p0, Lu0/b;->j:Lu0/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lu0/b;->k:LS0/G;
+    iput-object p1, p0, Lu0/b;->d:Lu0/a;
 
-    const/4 p1, 0x4
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    iput-object p2, p0, Lu0/b;->e:Landroid/util/LongSparseArray;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final run()V
+    .locals 1
 
-    check-cast p1, Ljava/lang/Number;
+    iget-object v0, p0, Lu0/b;->d:Lu0/a;
 
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    iget-object p0, p0, Lu0/b;->e:Landroid/util/LongSparseArray;
 
-    move-result p1
+    invoke-static {v0, p0}, Lu0/a$b;->a(Lu0/a;Landroid/util/LongSparseArray;)V
 
-    check-cast p2, Ljava/lang/Number;
-
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
-
-    move-result p2
-
-    check-cast p3, Ljava/lang/Number;
-
-    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
-
-    move-result p3
-
-    check-cast p4, Ljava/lang/Number;
-
-    invoke-virtual {p4}, Ljava/lang/Number;->intValue()I
-
-    move-result p4
-
-    iget-object v0, p0, Lu0/b;->j:Lu0/c;
-
-    iget-object v1, v0, Lu0/c;->n:Landroid/graphics/Rect;
-
-    invoke-virtual {v1, p1, p2, p3, p4}, Landroid/graphics/Rect;->set(IIII)V
-
-    iget-object p1, v0, Lu0/c;->i:Lb2/d;
-
-    iget-object p2, v0, Lu0/c;->k:LT0/x;
-
-    iget-object p0, p0, Lu0/b;->k:LS0/G;
-
-    iget p0, p0, LS0/G;->j:I
-
-    iget-object p3, v0, Lu0/c;->n:Landroid/graphics/Rect;
-
-    iget-object p1, p1, Lb2/d;->j:Ljava/lang/Object;
-
-    check-cast p1, Landroid/view/autofill/AutofillManager;
-
-    invoke-virtual {p1, p2, p0, p3}, Landroid/view/autofill/AutofillManager;->requestAutofill(Landroid/view/View;ILandroid/graphics/Rect;)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
+    return-void
 .end method

@@ -1,19 +1,9 @@
 .class public final Landroidx/graphics/path/PathIteratorPreApi34Impl;
-.super Ljava/lang/Object;
+.super LT1/a;
 .source "SourceFile"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    const-string v0, "androidx.graphics.path"
-
-    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
-
-    return-void
-.end method
-
 .method private final native createInternalPathIterator(Landroid/graphics/Path;IF)J
 .end method
 

@@ -3,74 +3,110 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/appcompat/widget/Toolbar$f;,
+        Landroidx/appcompat/widget/Toolbar$g;,
+        Landroidx/appcompat/widget/Toolbar$h;,
+        Landroidx/appcompat/widget/Toolbar$i;,
+        Landroidx/appcompat/widget/Toolbar$e;
+    }
+.end annotation
+
+
 # instance fields
-.field public A:I
+.field public A:Ljava/lang/CharSequence;
 
-.field public B:Ln/m0;
+.field public B:Ljava/lang/CharSequence;
 
-.field public C:I
+.field public C:Landroid/content/res/ColorStateList;
 
-.field public D:I
+.field public D:Landroid/content/res/ColorStateList;
 
-.field public final E:I
+.field public E:Z
 
-.field public F:Ljava/lang/CharSequence;
+.field public F:Z
 
-.field public G:Ljava/lang/CharSequence;
+.field public final G:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Landroid/view/View;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public H:Landroid/content/res/ColorStateList;
+.field public final H:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Landroid/view/View;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public I:Landroid/content/res/ColorStateList;
+.field public final I:[I
 
-.field public J:Z
+.field public final J:LG1/h;
 
-.field public K:Z
+.field public K:Ljava/util/ArrayList;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/ArrayList<",
+            "Landroid/view/MenuItem;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final L:Ljava/util/ArrayList;
+.field public final L:Landroidx/appcompat/widget/Toolbar$a;
 
-.field public final M:Ljava/util/ArrayList;
+.field public M:Landroidx/appcompat/widget/d;
 
-.field public final N:[I
+.field public N:Landroidx/appcompat/widget/Toolbar$f;
 
-.field public final O:LO1/i;
+.field public O:Z
 
-.field public P:Ljava/util/ArrayList;
+.field public P:Landroid/window/OnBackInvokedCallback;
 
-.field public final Q:Ln/u0;
+.field public Q:Landroid/window/OnBackInvokedDispatcher;
 
-.field public R:Ln/B0;
+.field public R:Z
 
-.field public S:Ln/x0;
+.field public final S:Landroidx/appcompat/widget/Toolbar$b;
 
-.field public T:Z
+.field public d:Landroidx/appcompat/widget/ActionMenuView;
 
-.field public U:Landroid/window/OnBackInvokedCallback;
+.field public e:Lo/o;
 
-.field public V:Landroid/window/OnBackInvokedDispatcher;
+.field public f:Lo/o;
 
-.field public W:Z
+.field public g:Lo/i;
 
-.field public final a0:LD2/g;
+.field public h:Lo/k;
 
-.field public i:Landroidx/appcompat/widget/ActionMenuView;
+.field public final i:Landroid/graphics/drawable/Drawable;
 
-.field public j:Ln/E;
+.field public final j:Ljava/lang/CharSequence;
 
-.field public k:Ln/E;
+.field public k:Lo/i;
 
-.field public l:Ln/u;
+.field public l:Landroid/view/View;
 
-.field public m:Ln/v;
+.field public m:Landroid/content/Context;
 
-.field public final n:Landroid/graphics/drawable/Drawable;
+.field public n:I
 
-.field public final o:Ljava/lang/CharSequence;
+.field public o:I
 
-.field public p:Ln/u;
+.field public p:I
 
-.field public q:Landroid/view/View;
+.field public final q:I
 
-.field public r:Landroid/content/Context;
+.field public final r:I
 
 .field public s:I
 
@@ -78,119 +114,88 @@
 
 .field public u:I
 
-.field public final v:I
+.field public v:I
 
-.field public final w:I
+.field public w:Lo/C;
 
 .field public x:I
 
 .field public y:I
 
-.field public z:I
+.field public final z:I
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    .line 1
-    invoke-direct {p0, p1, p2, v0}, Landroidx/appcompat/widget/Toolbar;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
     .locals 10
 
-    const v5, 0x7f030480
+    const v5, 0x7f030141
 
-    .line 2
     invoke-direct {p0, p1, p2, v5}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    const p3, 0x800013
+    const v7, 0x800013
 
-    .line 3
-    iput p3, p0, Landroidx/appcompat/widget/Toolbar;->E:I
+    iput v7, p0, Landroidx/appcompat/widget/Toolbar;->z:I
 
-    .line 4
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->L:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->G:Ljava/util/ArrayList;
 
-    .line 5
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
-    const/4 v7, 0x2
+    const/4 v8, 0x2
 
-    .line 6
-    new-array v0, v7, [I
+    new-array v0, v8, [I
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->N:[I
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->I:[I
 
-    .line 7
-    new-instance v0, LO1/i;
+    new-instance v0, LG1/h;
 
-    new-instance v1, Ln/t0;
+    new-instance v1, Lo/J;
 
-    const/4 v2, 0x1
+    invoke-direct {v1, p0}, Lo/J;-><init>(Landroidx/appcompat/widget/Toolbar;)V
 
-    invoke-direct {v1, p0, v2}, Ln/t0;-><init>(Landroidx/appcompat/widget/Toolbar;I)V
+    invoke-direct {v0, v1}, LG1/h;-><init>(Ljava/lang/Runnable;)V
 
-    invoke-direct {v0, v1}, LO1/i;-><init>(Ljava/lang/Runnable;)V
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->J:LG1/h;
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->O:LO1/i;
-
-    .line 8
     new-instance v0, Ljava/util/ArrayList;
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->P:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->K:Ljava/util/ArrayList;
 
-    .line 9
-    new-instance v0, Ln/u0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$a;
 
-    invoke-direct {v0, p0}, Ln/u0;-><init>(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-direct {v0, p0}, Landroidx/appcompat/widget/Toolbar$a;-><init>(Landroidx/appcompat/widget/Toolbar;)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->Q:Ln/u0;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->L:Landroidx/appcompat/widget/Toolbar$a;
 
-    .line 10
-    new-instance v0, LD2/g;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$b;
 
-    const/16 v8, 0xe
+    invoke-direct {v0, p0}, Landroidx/appcompat/widget/Toolbar$b;-><init>(Landroidx/appcompat/widget/Toolbar;)V
 
-    invoke-direct {v0, v8, p0}, LD2/g;-><init>(ILjava/lang/Object;)V
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->S:Landroidx/appcompat/widget/Toolbar$b;
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->a0:LD2/g;
-
-    .line 11
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v0
 
-    sget-object v2, Lj/a;->s:[I
+    sget-object v2, Lj/a;->r:[I
 
-    invoke-static {v0, p2, v2, v5}, LC0/b;->D(Landroid/content/Context;Landroid/util/AttributeSet;[II)LC0/b;
+    invoke-static {v0, p2, v2, v5}, Lo/I;->d(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lo/I;
 
     move-result-object v9
 
-    .line 12
-    iget-object v0, v9, LC0/b;->c:Ljava/lang/Object;
+    iget-object v4, v9, Lo/I;->b:Landroid/content/res/TypedArray;
 
-    move-object v4, v0
-
-    check-cast v4, Landroid/content/res/TypedArray;
-
-    .line 13
-    sget-object v0, LO1/G;->a:[I
+    sget-object v0, LG1/u;->a:LG1/u$a;
 
     const/4 v6, 0x0
 
@@ -200,13 +205,9 @@
 
     move-object v3, p2
 
-    .line 14
-    invoke-static/range {v0 .. v6}, LO1/E;->b(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
+    invoke-static/range {v0 .. v6}, LG1/u$f;->b(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;II)V
 
-    .line 15
-    iget-object p0, v9, LC0/b;->c:Ljava/lang/Object;
-
-    check-cast p0, Landroid/content/res/TypedArray;
+    iget-object p0, v9, Lo/I;->b:Landroid/content/res/TypedArray;
 
     const/16 p1, 0x1c
 
@@ -216,361 +217,302 @@
 
     move-result p1
 
-    .line 16
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->t:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->o:I
 
     const/16 p1, 0x13
 
-    .line 17
     invoke-virtual {p0, p1, p2}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p1
 
-    .line 18
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->u:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->p:I
 
-    .line 19
-    invoke-virtual {p0, p2, p3}, Landroid/content/res/TypedArray;->getInteger(II)I
+    invoke-virtual {p0, p2, v7}, Landroid/content/res/TypedArray;->getInteger(II)I
 
     move-result p1
 
-    .line 20
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->E:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->z:I
 
     const/16 p1, 0x30
 
-    .line 21
-    invoke-virtual {p0, v7, p1}, Landroid/content/res/TypedArray;->getInteger(II)I
+    invoke-virtual {p0, v8, p1}, Landroid/content/res/TypedArray;->getInteger(II)I
 
     move-result p1
 
-    .line 22
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->v:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->q:I
 
     const/16 p1, 0x16
 
-    .line 23
     invoke-virtual {p0, p1, p2}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
-    const/16 p3, 0x1b
+    const/16 v1, 0x1b
 
-    .line 24
-    invoke-virtual {p0, p3}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p0, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result v1
+    move-result v2
 
-    if-eqz v1, :cond_0
+    if-eqz v2, :cond_0
 
-    .line 25
-    invoke-virtual {p0, p3, p1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, v1, p1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
-    .line 26
     :cond_0
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->v:I
 
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->u:I
 
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->t:I
 
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->s:I
 
     const/16 p1, 0x19
 
-    const/4 p3, -0x1
+    const/4 v1, -0x1
 
-    .line 27
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
     if-ltz p1, :cond_1
 
-    .line 28
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->s:I
 
     :cond_1
     const/16 p1, 0x18
 
-    .line 29
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
     if-ltz p1, :cond_2
 
-    .line 30
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     :cond_2
     const/16 p1, 0x1a
 
-    .line 31
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
     if-ltz p1, :cond_3
 
-    .line 32
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->u:I
 
     :cond_3
     const/16 p1, 0x17
 
-    .line 33
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
     if-ltz p1, :cond_4
 
-    .line 34
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->v:I
 
     :cond_4
     const/16 p1, 0xd
 
-    .line 35
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result p1
 
-    .line 36
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->w:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->r:I
 
     const/16 p1, 0x9
 
-    const/high16 p3, -0x80000000
+    const/high16 v1, -0x80000000
 
-    .line 37
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
-    const/4 v1, 0x5
+    const/4 v2, 0x5
 
-    .line 38
-    invoke-virtual {p0, v1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
-
-    move-result v1
-
-    const/4 v2, 0x7
-
-    .line 39
-    invoke-virtual {p0, v2, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+    invoke-virtual {p0, v2, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result v2
 
-    const/16 v3, 0x8
+    const/4 v3, 0x7
 
-    .line 40
     invoke-virtual {p0, v3, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
 
     move-result v3
 
-    .line 41
+    const/16 v4, 0x8
+
+    invoke-virtual {p0, v4, p2}, Landroid/content/res/TypedArray;->getDimensionPixelSize(II)I
+
+    move-result v4
+
     invoke-virtual {v0}, Landroidx/appcompat/widget/Toolbar;->d()V
 
-    .line 42
-    iget-object v4, v0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
-    .line 43
-    iput-boolean p2, v4, Ln/m0;->h:Z
+    iput-boolean p2, v5, Lo/C;->h:Z
 
-    if-eq v2, p3, :cond_5
+    if-eq v3, v1, :cond_5
 
-    .line 44
-    iput v2, v4, Ln/m0;->e:I
+    iput v3, v5, Lo/C;->e:I
 
-    iput v2, v4, Ln/m0;->a:I
+    iput v3, v5, Lo/C;->a:I
 
     :cond_5
-    if-eq v3, p3, :cond_6
+    if-eq v4, v1, :cond_6
 
-    .line 45
-    iput v3, v4, Ln/m0;->f:I
+    iput v4, v5, Lo/C;->f:I
 
-    iput v3, v4, Ln/m0;->b:I
+    iput v4, v5, Lo/C;->b:I
 
     :cond_6
-    if-ne p1, p3, :cond_7
+    if-ne p1, v1, :cond_7
 
-    if-eq v1, p3, :cond_8
+    if-eq v2, v1, :cond_8
 
-    .line 46
     :cond_7
-    invoke-virtual {v4, p1, v1}, Ln/m0;->a(II)V
+    invoke-virtual {v5, p1, v2}, Lo/C;->a(II)V
 
     :cond_8
     const/16 p1, 0xa
 
-    .line 47
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
-    .line 48
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->C:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->x:I
 
     const/4 p1, 0x6
 
-    .line 49
-    invoke-virtual {p0, p1, p3}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
+    invoke-virtual {p0, p1, v1}, Landroid/content/res/TypedArray;->getDimensionPixelOffset(II)I
 
     move-result p1
 
-    .line 50
-    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->D:I
+    iput p1, v0, Landroidx/appcompat/widget/Toolbar;->y:I
 
     const/4 p1, 0x4
 
-    .line 51
-    invoke-virtual {v9, p1}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v9, p1}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
-    iput-object p1, v0, Landroidx/appcompat/widget/Toolbar;->n:Landroid/graphics/drawable/Drawable;
+    iput-object p1, v0, Landroidx/appcompat/widget/Toolbar;->i:Landroid/graphics/drawable/Drawable;
 
     const/4 p1, 0x3
 
-    .line 52
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object p1
 
-    .line 53
-    iput-object p1, v0, Landroidx/appcompat/widget/Toolbar;->o:Ljava/lang/CharSequence;
+    iput-object p1, v0, Landroidx/appcompat/widget/Toolbar;->j:Ljava/lang/CharSequence;
 
     const/16 p1, 0x15
 
-    .line 54
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object p1
 
-    .line 55
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result p3
+    move-result v1
 
-    if-nez p3, :cond_9
+    if-nez v1, :cond_9
 
-    .line 56
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
 
     :cond_9
     const/16 p1, 0x12
 
-    .line 57
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object p1
 
-    .line 58
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result p3
+    move-result v1
 
-    if-nez p3, :cond_a
+    if-nez v1, :cond_a
 
-    .line 59
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setSubtitle(Ljava/lang/CharSequence;)V
 
-    .line 60
     :cond_a
     invoke-virtual {v0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p1
 
-    iput-object p1, v0, Landroidx/appcompat/widget/Toolbar;->r:Landroid/content/Context;
+    iput-object p1, v0, Landroidx/appcompat/widget/Toolbar;->m:Landroid/content/Context;
 
     const/16 p1, 0x11
 
-    .line 61
     invoke-virtual {p0, p1, p2}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p1
 
-    .line 62
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setPopupTheme(I)V
 
     const/16 p1, 0x10
 
-    .line 63
-    invoke-virtual {v9, p1}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v9, p1}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
     if-eqz p1, :cond_b
 
-    .line 64
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setNavigationIcon(Landroid/graphics/drawable/Drawable;)V
 
     :cond_b
     const/16 p1, 0xf
 
-    .line 65
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object p1
 
-    .line 66
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result p3
+    move-result v1
 
-    if-nez p3, :cond_c
+    if-nez v1, :cond_c
 
-    .line 67
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setNavigationContentDescription(Ljava/lang/CharSequence;)V
 
     :cond_c
     const/16 p1, 0xb
 
-    .line 68
-    invoke-virtual {v9, p1}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v9, p1}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
     if-eqz p1, :cond_d
 
-    .line 69
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setLogo(Landroid/graphics/drawable/Drawable;)V
 
     :cond_d
     const/16 p1, 0xc
 
-    .line 70
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->getText(I)Ljava/lang/CharSequence;
 
     move-result-object p1
 
-    .line 71
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    move-result p3
+    move-result v1
 
-    if-nez p3, :cond_e
+    if-nez v1, :cond_e
 
-    .line 72
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setLogoDescription(Ljava/lang/CharSequence;)V
 
     :cond_e
     const/16 p1, 0x1d
 
-    .line 73
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result p3
+    move-result v1
 
-    if-eqz p3, :cond_f
+    if-eqz v1, :cond_f
 
-    .line 74
-    invoke-virtual {v9, p1}, LC0/b;->g(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v9, p1}, Lo/I;->a(I)Landroid/content/res/ColorStateList;
 
     move-result-object p1
 
@@ -579,47 +521,51 @@
     :cond_f
     const/16 p1, 0x14
 
-    .line 75
     invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    move-result p3
+    move-result v1
 
-    if-eqz p3, :cond_10
+    if-eqz v1, :cond_10
 
-    .line 76
-    invoke-virtual {v9, p1}, LC0/b;->g(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v9, p1}, Lo/I;->a(I)Landroid/content/res/ColorStateList;
 
     move-result-object p1
 
     invoke-virtual {v0, p1}, Landroidx/appcompat/widget/Toolbar;->setSubtitleTextColor(Landroid/content/res/ColorStateList;)V
 
-    .line 77
     :cond_10
-    invoke-virtual {p0, v8}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    const/16 p1, 0xe
 
-    move-result p1
+    invoke-virtual {p0, p1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
-    if-eqz p1, :cond_11
+    move-result v1
 
-    .line 78
-    invoke-virtual {p0, v8, p2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    if-eqz v1, :cond_11
+
+    invoke-virtual {p0, p1, p2}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
     move-result p0
 
-    .line 79
-    invoke-virtual {v0, p0}, Landroidx/appcompat/widget/Toolbar;->l(I)V
+    invoke-direct {v0}, Landroidx/appcompat/widget/Toolbar;->getMenuInflater()Landroid/view/MenuInflater;
 
-    .line 80
+    move-result-object p1
+
+    invoke-virtual {v0}, Landroidx/appcompat/widget/Toolbar;->getMenu()Landroid/view/Menu;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p0, p2}, Landroid/view/MenuInflater;->inflate(ILandroid/view/Menu;)V
+
     :cond_11
-    invoke-virtual {v9}, LC0/b;->F()V
+    invoke-virtual {v9}, Lo/I;->e()V
 
     return-void
 .end method
 
-.method public static g()Ln/y0;
+.method public static g()Landroidx/appcompat/widget/Toolbar$g;
     .locals 2
 
-    new-instance v0, Ln/y0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$g;
 
     const/4 v1, -0x2
 
@@ -627,11 +573,11 @@
 
     const/4 v1, 0x0
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     const v1, 0x800013
 
-    iput v1, v0, Ln/y0;->a:I
+    iput v1, v0, Landroidx/appcompat/app/a$a;->a:I
 
     return-object v0
 .end method
@@ -681,50 +627,52 @@
 .method private getMenuInflater()Landroid/view/MenuInflater;
     .locals 1
 
-    new-instance v0, Ll/d;
+    new-instance v0, Lm/b;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object p0
 
-    invoke-direct {v0, p0}, Ll/d;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Lm/b;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
-.method public static h(Landroid/view/ViewGroup$LayoutParams;)Ln/y0;
+.method public static h(Landroid/view/ViewGroup$LayoutParams;)Landroidx/appcompat/widget/Toolbar$g;
     .locals 2
 
-    instance-of v0, p0, Ln/y0;
+    instance-of v0, p0, Landroidx/appcompat/widget/Toolbar$g;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Ln/y0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$g;
 
-    check-cast p0, Ln/y0;
+    check-cast p0, Landroidx/appcompat/widget/Toolbar$g;
 
-    invoke-direct {v0, p0}, Ln/y0;-><init>(Ln/y0;)V
+    invoke-direct {v0, p0}, Landroidx/appcompat/app/a$a;-><init>(Landroidx/appcompat/app/a$a;)V
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
-    iget p0, p0, Ln/y0;->b:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
-    iput p0, v0, Ln/y0;->b:I
+    iput p0, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     return-object v0
 
     :cond_0
+    instance-of v0, p0, Landroidx/appcompat/app/a$a;
+
     if-eqz v0, :cond_1
 
-    new-instance v0, Ln/y0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$g;
 
-    check-cast p0, Ln/y0;
+    check-cast p0, Landroidx/appcompat/app/a$a;
 
-    invoke-direct {v0, p0}, Ln/y0;-><init>(Ln/y0;)V
+    invoke-direct {v0, p0}, Landroidx/appcompat/app/a$a;-><init>(Landroidx/appcompat/app/a$a;)V
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     return-object v0
 
@@ -733,13 +681,13 @@
 
     if-eqz v0, :cond_2
 
-    new-instance v0, Ln/y0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$g;
 
     check-cast p0, Landroid/view/ViewGroup$MarginLayoutParams;
 
-    invoke-direct {v0, p0}, Ln/y0;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-direct {v0, p0}, Landroidx/appcompat/app/a$a;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     iget v1, p0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
@@ -760,11 +708,11 @@
     return-object v0
 
     :cond_2
-    new-instance v0, Ln/y0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$g;
 
-    invoke-direct {v0, p0}, Ln/y0;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-direct {v0, p0}, Landroidx/appcompat/app/a$a;-><init>(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     return-object v0
 .end method
@@ -865,19 +813,19 @@
 
     move-result-object v1
 
-    check-cast v1, Ln/y0;
+    check-cast v1, Landroidx/appcompat/widget/Toolbar$g;
 
-    iget v6, v1, Ln/y0;->b:I
+    iget v6, v1, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     if-nez v6, :cond_3
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v6
 
     if-eqz v6, :cond_3
 
-    iget v1, v1, Ln/y0;->a:I
+    iget v1, v1, Landroidx/appcompat/app/a$a;->a:I
 
     invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
 
@@ -927,19 +875,19 @@
 
     move-result-object v6
 
-    check-cast v6, Ln/y0;
+    check-cast v6, Landroidx/appcompat/widget/Toolbar$g;
 
-    iget v7, v6, Ln/y0;->b:I
+    iget v7, v6, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     if-nez v7, :cond_7
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v7
 
     if-eqz v7, :cond_7
 
-    iget v6, v6, Ln/y0;->a:I
+    iget v6, v6, Landroidx/appcompat/app/a$a;->a:I
 
     invoke-virtual {p0}, Landroid/view/View;->getLayoutDirection()I
 
@@ -990,7 +938,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Ln/y0;
+    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object v0
 
@@ -1003,29 +951,29 @@
 
     if-nez v1, :cond_1
 
-    invoke-static {v0}, Landroidx/appcompat/widget/Toolbar;->h(Landroid/view/ViewGroup$LayoutParams;)Ln/y0;
+    invoke-static {v0}, Landroidx/appcompat/widget/Toolbar;->h(Landroid/view/ViewGroup$LayoutParams;)Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object v0
 
     goto :goto_0
 
     :cond_1
-    check-cast v0, Ln/y0;
+    check-cast v0, Landroidx/appcompat/widget/Toolbar$g;
 
     :goto_0
     const/4 v1, 0x1
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     if-eqz p2, :cond_2
 
-    iget-object p2, p0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object p2, p0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
     if-eqz p2, :cond_2
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
@@ -1040,11 +988,11 @@
 .method public final c()V
     .locals 4
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Ln/u;
+    new-instance v0, Lo/i;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -1052,27 +1000,27 @@
 
     const/4 v2, 0x0
 
-    const v3, 0x7f03047f
+    const v3, 0x7f030140
 
-    invoke-direct {v0, v1, v2, v3}, Ln/u;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v0, v1, v2, v3}, Lo/i;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->n:Landroid/graphics/drawable/Drawable;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {v0, v1}, Ln/u;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v1}, Lo/i;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->o:Ljava/lang/CharSequence;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ljava/lang/CharSequence;
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
-    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Ln/y0;
+    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object v0
 
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->v:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->q:I
 
     and-int/lit8 v1, v1, 0x70
 
@@ -1080,21 +1028,21 @@
 
     or-int/2addr v1, v2
 
-    iput v1, v0, Ln/y0;->a:I
+    iput v1, v0, Landroidx/appcompat/app/a$a;->a:I
 
     const/4 v1, 0x2
 
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    new-instance v1, Ln/v0;
+    new-instance v1, Landroidx/appcompat/widget/Toolbar$d;
 
-    invoke-direct {v1, p0}, Ln/v0;-><init>(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-direct {v1, p0}, Landroidx/appcompat/widget/Toolbar$d;-><init>(Landroidx/appcompat/widget/Toolbar;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1111,7 +1059,7 @@
 
     if-eqz p0, :cond_0
 
-    instance-of p0, p1, Ln/y0;
+    instance-of p0, p1, Landroidx/appcompat/widget/Toolbar$g;
 
     if-eqz p0, :cond_0
 
@@ -1128,35 +1076,35 @@
 .method public final d()V
     .locals 3
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Ln/m0;
+    new-instance v0, Lo/C;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const/4 v1, 0x0
 
-    iput v1, v0, Ln/m0;->a:I
+    iput v1, v0, Lo/C;->a:I
 
-    iput v1, v0, Ln/m0;->b:I
+    iput v1, v0, Lo/C;->b:I
 
     const/high16 v2, -0x80000000
 
-    iput v2, v0, Ln/m0;->c:I
+    iput v2, v0, Lo/C;->c:I
 
-    iput v2, v0, Ln/m0;->d:I
+    iput v2, v0, Lo/C;->d:I
 
-    iput v1, v0, Ln/m0;->e:I
+    iput v1, v0, Lo/C;->e:I
 
-    iput v1, v0, Ln/m0;->f:I
+    iput v1, v0, Lo/C;->f:I
 
-    iput-boolean v1, v0, Ln/m0;->g:Z
+    iput-boolean v1, v0, Lo/C;->g:Z
 
-    iput-boolean v1, v0, Ln/m0;->h:Z
+    iput-boolean v1, v0, Lo/C;->h:Z
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     :cond_0
     return-void
@@ -1165,7 +1113,7 @@
 .method public final e()V
     .locals 3
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     if-nez v0, :cond_0
 
@@ -1179,33 +1127,33 @@
 
     invoke-direct {v0, v1, v2}, Landroidx/appcompat/widget/ActionMenuView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->s:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->n:I
 
     invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionMenuView;->setPopupTheme(I)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->Q:Ln/u0;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->L:Landroidx/appcompat/widget/Toolbar$a;
 
-    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionMenuView;->setOnMenuItemClickListener(Ln/l;)V
+    invoke-virtual {v0, v1}, Landroidx/appcompat/widget/ActionMenuView;->setOnMenuItemClickListener(Landroidx/appcompat/widget/ActionMenuView$e;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    new-instance v1, Ln/u0;
+    new-instance v1, Landroidx/appcompat/widget/Toolbar$c;
 
-    invoke-direct {v1, p0}, Ln/u0;-><init>(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-direct {v1, p0}, Landroidx/appcompat/widget/Toolbar$c;-><init>(Landroidx/appcompat/widget/Toolbar;)V
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iput-object v1, v0, Landroidx/appcompat/widget/ActionMenuView;->B:Ln/u0;
+    iput-object v1, v0, Landroidx/appcompat/widget/ActionMenuView;->w:Landroidx/appcompat/widget/Toolbar$c;
 
-    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Ln/y0;
+    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object v0
 
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->v:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->q:I
 
     and-int/lit8 v1, v1, 0x70
 
@@ -1213,22 +1161,22 @@
 
     or-int/2addr v1, v2
 
-    iput v1, v0, Ln/y0;->a:I
+    iput v1, v0, Landroidx/appcompat/app/a$a;->a:I
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {v1, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     const/4 v1, 0x0
 
     invoke-virtual {p0, v0, v1}, Landroidx/appcompat/widget/Toolbar;->b(Landroid/view/View;Z)V
 
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    iget-object v1, v0, Landroidx/appcompat/widget/ActionMenuView;->x:Lm/i;
+    iget-object v1, v0, Landroidx/appcompat/widget/ActionMenuView;->s:Landroidx/appcompat/view/menu/e;
 
     if-nez v1, :cond_2
 
@@ -1236,32 +1184,32 @@
 
     move-result-object v0
 
-    check-cast v0, Lm/i;
+    check-cast v0, Landroidx/appcompat/view/menu/e;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->S:Ln/x0;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->N:Landroidx/appcompat/widget/Toolbar$f;
 
     if-nez v1, :cond_1
 
-    new-instance v1, Ln/x0;
+    new-instance v1, Landroidx/appcompat/widget/Toolbar$f;
 
-    invoke-direct {v1, p0}, Ln/x0;-><init>(Landroidx/appcompat/widget/Toolbar;)V
+    invoke-direct {v1, p0}, Landroidx/appcompat/widget/Toolbar$f;-><init>(Landroidx/appcompat/widget/Toolbar;)V
 
-    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->S:Ln/x0;
+    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->N:Landroidx/appcompat/widget/Toolbar$f;
 
     :cond_1
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     const/4 v2, 0x1
 
     invoke-virtual {v1, v2}, Landroidx/appcompat/widget/ActionMenuView;->setExpandedActionViewsExclusive(Z)V
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->S:Ln/x0;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->N:Landroidx/appcompat/widget/Toolbar$f;
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->r:Landroid/content/Context;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->m:Landroid/content/Context;
 
-    invoke-virtual {v0, v1, v2}, Lm/i;->b(Lm/o;Landroid/content/Context;)V
+    invoke-virtual {v0, v1, v2}, Landroidx/appcompat/view/menu/e;->b(Landroidx/appcompat/view/menu/h;Landroid/content/Context;)V
 
-    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->t()V
+    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->s()V
 
     :cond_2
     return-void
@@ -1270,11 +1218,11 @@
 .method public final f()V
     .locals 4
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Ln/u;
+    new-instance v0, Lo/i;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -1282,17 +1230,17 @@
 
     const/4 v2, 0x0
 
-    const v3, 0x7f03047f
+    const v3, 0x7f030140
 
-    invoke-direct {v0, v1, v2, v3}, Ln/u;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {v0, v1, v2, v3}, Lo/i;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Ln/y0;
+    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object v0
 
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->v:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->q:I
 
     and-int/lit8 v1, v1, 0x70
 
@@ -1300,9 +1248,9 @@
 
     or-int/2addr v1, v2
 
-    iput v1, v0, Ln/y0;->a:I
+    iput v1, v0, Landroidx/appcompat/app/a$a;->a:I
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
@@ -1313,7 +1261,7 @@
 .method public final bridge synthetic generateDefaultLayoutParams()Landroid/view/ViewGroup$LayoutParams;
     .locals 0
 
-    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Ln/y0;
+    invoke-static {}, Landroidx/appcompat/widget/Toolbar;->g()Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object p0
 
@@ -1324,7 +1272,7 @@
     .locals 3
 
     .line 2
-    new-instance v0, Ln/y0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$g;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -1336,7 +1284,7 @@
     const/4 v1, 0x0
 
     .line 4
-    iput v1, v0, Ln/y0;->a:I
+    iput v1, v0, Landroidx/appcompat/app/a$a;->a:I
 
     .line 5
     sget-object v2, Lj/a;->b:[I
@@ -1350,13 +1298,13 @@
 
     move-result p1
 
-    iput p1, v0, Ln/y0;->a:I
+    iput p1, v0, Landroidx/appcompat/app/a$a;->a:I
 
     .line 7
     invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 8
-    iput v1, v0, Ln/y0;->b:I
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     return-object v0
 .end method
@@ -1365,7 +1313,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1}, Landroidx/appcompat/widget/Toolbar;->h(Landroid/view/ViewGroup$LayoutParams;)Ln/y0;
+    invoke-static {p1}, Landroidx/appcompat/widget/Toolbar;->h(Landroid/view/ViewGroup$LayoutParams;)Landroidx/appcompat/widget/Toolbar$g;
 
     move-result-object p0
 
@@ -1375,7 +1323,7 @@
 .method public getCollapseContentDescription()Ljava/lang/CharSequence;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     if-eqz p0, :cond_0
 
@@ -1394,7 +1342,7 @@
 .method public getCollapseIcon()Landroid/graphics/drawable/Drawable;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     if-eqz p0, :cond_0
 
@@ -1413,20 +1361,20 @@
 .method public getContentInsetEnd()I
     .locals 1
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     if-eqz p0, :cond_1
 
-    iget-boolean v0, p0, Ln/m0;->g:Z
+    iget-boolean v0, p0, Lo/C;->g:Z
 
     if-eqz v0, :cond_0
 
-    iget p0, p0, Ln/m0;->a:I
+    iget p0, p0, Lo/C;->a:I
 
     return p0
 
     :cond_0
-    iget p0, p0, Ln/m0;->b:I
+    iget p0, p0, Lo/C;->b:I
 
     return p0
 
@@ -1439,7 +1387,7 @@
 .method public getContentInsetEndWithActions()I
     .locals 2
 
-    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->D:I
+    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->y:I
 
     const/high16 v1, -0x80000000
 
@@ -1458,11 +1406,11 @@
 .method public getContentInsetLeft()I
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     if-eqz p0, :cond_0
 
-    iget p0, p0, Ln/m0;->a:I
+    iget p0, p0, Lo/C;->a:I
 
     return p0
 
@@ -1475,11 +1423,11 @@
 .method public getContentInsetRight()I
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     if-eqz p0, :cond_0
 
-    iget p0, p0, Ln/m0;->b:I
+    iget p0, p0, Lo/C;->b:I
 
     return p0
 
@@ -1492,20 +1440,20 @@
 .method public getContentInsetStart()I
     .locals 1
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     if-eqz p0, :cond_1
 
-    iget-boolean v0, p0, Ln/m0;->g:Z
+    iget-boolean v0, p0, Lo/C;->g:Z
 
     if-eqz v0, :cond_0
 
-    iget p0, p0, Ln/m0;->b:I
+    iget p0, p0, Lo/C;->b:I
 
     return p0
 
     :cond_0
-    iget p0, p0, Ln/m0;->a:I
+    iget p0, p0, Lo/C;->a:I
 
     return p0
 
@@ -1518,7 +1466,7 @@
 .method public getContentInsetStartWithNavigation()I
     .locals 2
 
-    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->C:I
+    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->x:I
 
     const/high16 v1, -0x80000000
 
@@ -1537,15 +1485,15 @@
 .method public getCurrentContentInsetEnd()I
     .locals 2
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->x:Lm/i;
+    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->s:Landroidx/appcompat/view/menu/e;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lm/i;->hasVisibleItems()Z
+    invoke-virtual {v0}, Landroidx/appcompat/view/menu/e;->hasVisibleItems()Z
 
     move-result v0
 
@@ -1555,7 +1503,7 @@
 
     move-result v0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->D:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->y:I
 
     const/4 v1, 0x0
 
@@ -1640,7 +1588,7 @@
 
     move-result v0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->C:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->x:I
 
     const/4 v1, 0x0
 
@@ -1665,7 +1613,7 @@
 .method public getLogo()Landroid/graphics/drawable/Drawable;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-eqz p0, :cond_0
 
@@ -1684,7 +1632,7 @@
 .method public getLogoDescription()Ljava/lang/CharSequence;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-eqz p0, :cond_0
 
@@ -1705,7 +1653,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->e()V
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/ActionMenuView;->getMenu()Landroid/view/Menu;
 
@@ -1717,7 +1665,7 @@
 .method public getNavButtonView()Landroid/view/View;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     return-object p0
 .end method
@@ -1725,7 +1673,7 @@
 .method public getNavigationContentDescription()Ljava/lang/CharSequence;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     if-eqz p0, :cond_0
 
@@ -1744,7 +1692,7 @@
 .method public getNavigationIcon()Landroid/graphics/drawable/Drawable;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     if-eqz p0, :cond_0
 
@@ -1760,7 +1708,7 @@
     return-object p0
 .end method
 
-.method public getOuterActionMenuPresenter()Ln/i;
+.method public getOuterActionMenuPresenter()Landroidx/appcompat/widget/a;
     .locals 0
 
     const/4 p0, 0x0
@@ -1773,7 +1721,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->e()V
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/ActionMenuView;->getOverflowIcon()Landroid/graphics/drawable/Drawable;
 
@@ -1785,7 +1733,7 @@
 .method public getPopupContext()Landroid/content/Context;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->r:Landroid/content/Context;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->m:Landroid/content/Context;
 
     return-object p0
 .end method
@@ -1793,7 +1741,7 @@
 .method public getPopupTheme()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->s:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->n:I
 
     return p0
 .end method
@@ -1801,7 +1749,7 @@
 .method public getSubtitle()Ljava/lang/CharSequence;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->G:Ljava/lang/CharSequence;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ljava/lang/CharSequence;
 
     return-object p0
 .end method
@@ -1809,7 +1757,7 @@
 .method public final getSubtitleTextView()Landroid/widget/TextView;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     return-object p0
 .end method
@@ -1817,7 +1765,7 @@
 .method public getTitle()Ljava/lang/CharSequence;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->F:Ljava/lang/CharSequence;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->A:Ljava/lang/CharSequence;
 
     return-object p0
 .end method
@@ -1825,7 +1773,7 @@
 .method public getTitleMarginBottom()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->v:I
 
     return p0
 .end method
@@ -1833,7 +1781,7 @@
 .method public getTitleMarginEnd()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     return p0
 .end method
@@ -1841,7 +1789,7 @@
 .method public getTitleMarginStart()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->s:I
 
     return p0
 .end method
@@ -1849,7 +1797,7 @@
 .method public getTitleMarginTop()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iget p0, p0, Landroidx/appcompat/widget/Toolbar;->u:I
 
     return p0
 .end method
@@ -1857,41 +1805,41 @@
 .method public final getTitleTextView()Landroid/widget/TextView;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     return-object p0
 .end method
 
-.method public getWrapper()Ln/K;
+.method public getWrapper()Lo/r;
     .locals 8
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->R:Ln/B0;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Landroidx/appcompat/widget/d;
 
     if-nez v0, :cond_13
 
-    new-instance v0, Ln/B0;
+    new-instance v0, Landroidx/appcompat/widget/d;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     const/4 v1, 0x0
 
-    iput v1, v0, Ln/B0;->l:I
+    iput v1, v0, Landroidx/appcompat/widget/d;->l:I
 
-    iput-object p0, v0, Ln/B0;->a:Landroidx/appcompat/widget/Toolbar;
+    iput-object p0, v0, Landroidx/appcompat/widget/d;->a:Landroidx/appcompat/widget/Toolbar;
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getTitle()Ljava/lang/CharSequence;
 
     move-result-object v2
 
-    iput-object v2, v0, Ln/B0;->h:Ljava/lang/CharSequence;
+    iput-object v2, v0, Landroidx/appcompat/widget/d;->h:Ljava/lang/CharSequence;
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getSubtitle()Ljava/lang/CharSequence;
 
     move-result-object v2
 
-    iput-object v2, v0, Ln/B0;->i:Ljava/lang/CharSequence;
+    iput-object v2, v0, Landroidx/appcompat/widget/d;->i:Ljava/lang/CharSequence;
 
-    iget-object v2, v0, Ln/B0;->h:Ljava/lang/CharSequence;
+    iget-object v2, v0, Landroidx/appcompat/widget/d;->h:Ljava/lang/CharSequence;
 
     const/4 v3, 0x1
 
@@ -1905,13 +1853,13 @@
     move v2, v1
 
     :goto_0
-    iput-boolean v2, v0, Ln/B0;->g:Z
+    iput-boolean v2, v0, Landroidx/appcompat/widget/d;->g:Z
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
     move-result-object v2
 
-    iput-object v2, v0, Ln/B0;->f:Landroid/graphics/drawable/Drawable;
+    iput-object v2, v0, Landroidx/appcompat/widget/d;->f:Landroid/graphics/drawable/Drawable;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -1923,21 +1871,19 @@
 
     const/4 v6, 0x0
 
-    invoke-static {v2, v6, v4, v5}, LC0/b;->D(Landroid/content/Context;Landroid/util/AttributeSet;[II)LC0/b;
+    invoke-static {v2, v6, v4, v5}, Lo/I;->d(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lo/I;
 
     move-result-object v2
 
-    iget-object v4, v2, LC0/b;->c:Ljava/lang/Object;
-
-    check-cast v4, Landroid/content/res/TypedArray;
+    iget-object v4, v2, Lo/I;->b:Landroid/content/res/TypedArray;
 
     const/16 v5, 0xf
 
-    invoke-virtual {v2, v5}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v2, v5}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v5
 
-    iput-object v5, v0, Ln/B0;->m:Landroid/graphics/drawable/Drawable;
+    iput-object v5, v0, Landroidx/appcompat/widget/d;->m:Landroid/graphics/drawable/Drawable;
 
     const/16 v5, 0x1b
 
@@ -1951,11 +1897,11 @@
 
     if-nez v7, :cond_1
 
-    iput-boolean v3, v0, Ln/B0;->g:Z
+    iput-boolean v3, v0, Landroidx/appcompat/widget/d;->g:Z
 
-    iput-object v5, v0, Ln/B0;->h:Ljava/lang/CharSequence;
+    iput-object v5, v0, Landroidx/appcompat/widget/d;->h:Ljava/lang/CharSequence;
 
-    iget v3, v0, Ln/B0;->b:I
+    iget v3, v0, Landroidx/appcompat/widget/d;->b:I
 
     and-int/lit8 v3, v3, 0x8
 
@@ -1963,7 +1909,7 @@
 
     invoke-virtual {p0, v5}, Landroidx/appcompat/widget/Toolbar;->setTitle(Ljava/lang/CharSequence;)V
 
-    iget-boolean v3, v0, Ln/B0;->g:Z
+    iget-boolean v3, v0, Landroidx/appcompat/widget/d;->g:Z
 
     if-eqz v3, :cond_1
 
@@ -1971,7 +1917,7 @@
 
     move-result-object v3
 
-    invoke-static {v3, v5}, LO1/G;->g(Landroid/view/View;Ljava/lang/CharSequence;)V
+    invoke-static {v3, v5}, LG1/u;->b(Landroid/view/View;Ljava/lang/CharSequence;)V
 
     :cond_1
     const/16 v3, 0x19
@@ -1986,9 +1932,9 @@
 
     if-nez v5, :cond_2
 
-    iput-object v3, v0, Ln/B0;->i:Ljava/lang/CharSequence;
+    iput-object v3, v0, Landroidx/appcompat/widget/d;->i:Ljava/lang/CharSequence;
 
-    iget v5, v0, Ln/B0;->b:I
+    iget v5, v0, Landroidx/appcompat/widget/d;->b:I
 
     and-int/lit8 v5, v5, 0x8
 
@@ -1999,41 +1945,39 @@
     :cond_2
     const/16 v3, 0x14
 
-    invoke-virtual {v2, v3}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v2, v3}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v3
 
     if-eqz v3, :cond_3
 
-    iput-object v3, v0, Ln/B0;->e:Landroid/graphics/drawable/Drawable;
+    iput-object v3, v0, Landroidx/appcompat/widget/d;->e:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {v0}, Ln/B0;->c()V
+    invoke-virtual {v0}, Landroidx/appcompat/widget/d;->g()V
 
     :cond_3
     const/16 v3, 0x11
 
-    invoke-virtual {v2, v3}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v2, v3}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v3
 
     if-eqz v3, :cond_4
 
-    iput-object v3, v0, Ln/B0;->d:Landroid/graphics/drawable/Drawable;
-
-    invoke-virtual {v0}, Ln/B0;->c()V
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/d;->setIcon(Landroid/graphics/drawable/Drawable;)V
 
     :cond_4
-    iget-object v3, v0, Ln/B0;->f:Landroid/graphics/drawable/Drawable;
+    iget-object v3, v0, Landroidx/appcompat/widget/d;->f:Landroid/graphics/drawable/Drawable;
 
     if-nez v3, :cond_6
 
-    iget-object v3, v0, Ln/B0;->m:Landroid/graphics/drawable/Drawable;
+    iget-object v3, v0, Landroidx/appcompat/widget/d;->m:Landroid/graphics/drawable/Drawable;
 
     if-eqz v3, :cond_6
 
-    iput-object v3, v0, Ln/B0;->f:Landroid/graphics/drawable/Drawable;
+    iput-object v3, v0, Landroidx/appcompat/widget/d;->f:Landroid/graphics/drawable/Drawable;
 
-    iget v5, v0, Ln/B0;->b:I
+    iget v5, v0, Landroidx/appcompat/widget/d;->b:I
 
     and-int/lit8 v5, v5, 0x4
 
@@ -2054,7 +1998,7 @@
 
     move-result v3
 
-    invoke-virtual {v0, v3}, Ln/B0;->a(I)V
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/d;->e(I)V
 
     const/16 v3, 0x9
 
@@ -2076,11 +2020,11 @@
 
     move-result-object v3
 
-    iget-object v5, v0, Ln/B0;->c:Landroid/view/View;
+    iget-object v5, v0, Landroidx/appcompat/widget/d;->c:Landroid/view/View;
 
     if-eqz v5, :cond_7
 
-    iget v7, v0, Ln/B0;->b:I
+    iget v7, v0, Landroidx/appcompat/widget/d;->b:I
 
     and-int/lit8 v7, v7, 0x10
 
@@ -2089,11 +2033,11 @@
     invoke-virtual {p0, v5}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     :cond_7
-    iput-object v3, v0, Ln/B0;->c:Landroid/view/View;
+    iput-object v3, v0, Landroidx/appcompat/widget/d;->c:Landroid/view/View;
 
     if-eqz v3, :cond_8
 
-    iget v5, v0, Ln/B0;->b:I
+    iget v5, v0, Landroidx/appcompat/widget/d;->b:I
 
     and-int/lit8 v5, v5, 0x10
 
@@ -2102,11 +2046,11 @@
     invoke-virtual {p0, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
     :cond_8
-    iget v3, v0, Ln/B0;->b:I
+    iget v3, v0, Landroidx/appcompat/widget/d;->b:I
 
     or-int/lit8 v3, v3, 0x10
 
-    invoke-virtual {v0, v3}, Ln/B0;->a(I)V
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/d;->e(I)V
 
     :cond_9
     const/16 v3, 0xd
@@ -2155,9 +2099,9 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->d()V
 
-    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
-    invoke-virtual {v7, v3, v5}, Ln/m0;->a(II)V
+    invoke-virtual {v7, v3, v5}, Lo/C;->a(II)V
 
     :cond_c
     const/16 v3, 0x1c
@@ -2172,13 +2116,13 @@
 
     move-result-object v5
 
-    iput v3, p0, Landroidx/appcompat/widget/Toolbar;->t:I
+    iput v3, p0, Landroidx/appcompat/widget/Toolbar;->o:I
 
-    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     if-eqz v7, :cond_d
 
-    invoke-virtual {v7, v5, v3}, Ln/E;->setTextAppearance(Landroid/content/Context;I)V
+    invoke-virtual {v7, v5, v3}, Lo/o;->setTextAppearance(Landroid/content/Context;I)V
 
     :cond_d
     const/16 v3, 0x1a
@@ -2193,13 +2137,13 @@
 
     move-result-object v5
 
-    iput v3, p0, Landroidx/appcompat/widget/Toolbar;->u:I
+    iput v3, p0, Landroidx/appcompat/widget/Toolbar;->p:I
 
-    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v7, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     if-eqz v7, :cond_e
 
-    invoke-virtual {v7, v5, v3}, Ln/E;->setTextAppearance(Landroid/content/Context;I)V
+    invoke-virtual {v7, v5, v3}, Lo/o;->setTextAppearance(Landroid/content/Context;I)V
 
     :cond_e
     const/16 v3, 0x16
@@ -2213,18 +2157,18 @@
     invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->setPopupTheme(I)V
 
     :cond_f
-    invoke-virtual {v2}, LC0/b;->F()V
+    invoke-virtual {v2}, Lo/I;->e()V
 
-    iget v1, v0, Ln/B0;->l:I
+    iget v1, v0, Landroidx/appcompat/widget/d;->l:I
 
-    const v2, 0x7f100001
+    const v2, 0x7f0e0001
 
     if-ne v2, v1, :cond_10
 
     goto :goto_3
 
     :cond_10
-    iput v2, v0, Ln/B0;->l:I
+    iput v2, v0, Landroidx/appcompat/widget/d;->l:I
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getNavigationContentDescription()Ljava/lang/CharSequence;
 
@@ -2236,7 +2180,7 @@
 
     if-eqz v1, :cond_12
 
-    iget v1, v0, Ln/B0;->l:I
+    iget v1, v0, Landroidx/appcompat/widget/d;->l:I
 
     if-nez v1, :cond_11
 
@@ -2252,9 +2196,9 @@
     move-result-object v6
 
     :goto_2
-    iput-object v6, v0, Ln/B0;->j:Ljava/lang/CharSequence;
+    iput-object v6, v0, Landroidx/appcompat/widget/d;->j:Ljava/lang/CharSequence;
 
-    invoke-virtual {v0}, Ln/B0;->b()V
+    invoke-virtual {v0}, Landroidx/appcompat/widget/d;->f()V
 
     :cond_12
     :goto_3
@@ -2262,18 +2206,18 @@
 
     move-result-object v1
 
-    iput-object v1, v0, Ln/B0;->j:Ljava/lang/CharSequence;
+    iput-object v1, v0, Landroidx/appcompat/widget/d;->j:Ljava/lang/CharSequence;
 
-    new-instance v1, Ln/v0;
+    new-instance v1, Lo/L;
 
-    invoke-direct {v1, v0}, Ln/v0;-><init>(Ln/B0;)V
+    invoke-direct {v1, v0}, Lo/L;-><init>(Landroidx/appcompat/widget/d;)V
 
     invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->setNavigationOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->R:Ln/B0;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Landroidx/appcompat/widget/d;
 
     :cond_13
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->R:Ln/B0;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->M:Landroidx/appcompat/widget/d;
 
     return-object p0
 .end method
@@ -2285,7 +2229,7 @@
 
     move-result-object v0
 
-    check-cast v0, Ln/y0;
+    check-cast v0, Landroidx/appcompat/widget/Toolbar$g;
 
     invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -2305,7 +2249,7 @@
     move p2, v1
 
     :goto_0
-    iget v2, v0, Ln/y0;->a:I
+    iget v2, v0, Landroidx/appcompat/app/a$a;->a:I
 
     and-int/lit8 v2, v2, 0x70
 
@@ -2321,7 +2265,7 @@
 
     if-eq v2, v4, :cond_1
 
-    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->E:I
+    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->z:I
 
     and-int/lit8 v2, v2, 0x70
 
@@ -2416,26 +2360,10 @@
     return p0
 .end method
 
-.method public l(I)V
-    .locals 1
-
-    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->getMenuInflater()Landroid/view/MenuInflater;
-
-    move-result-object v0
-
-    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getMenu()Landroid/view/Menu;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p1, p0}, Landroid/view/MenuInflater;->inflate(ILandroid/view/Menu;)V
-
-    return-void
-.end method
-
-.method public final m()V
+.method public final l()V
     .locals 5
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->P:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->K:Ljava/util/ArrayList;
 
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
@@ -2469,54 +2397,54 @@
     :cond_0
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getMenu()Landroid/view/Menu;
 
-    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentMenuItems()Ljava/util/ArrayList;
-
     move-result-object v0
 
-    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->getMenuInflater()Landroid/view/MenuInflater;
-
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->O:LO1/i;
-
-    iget-object v1, v1, LO1/i;->b:Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    invoke-virtual {v1}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentMenuItems()Ljava/util/ArrayList;
 
     move-result-object v1
 
-    :goto_1
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->getMenuInflater()Landroid/view/MenuInflater;
 
     move-result-object v2
 
-    check-cast v2, LO1/j;
+    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->J:LG1/h;
 
-    check-cast v2, Lb2/h;
+    iget-object v3, v3, LG1/h;->b:Ljava/util/concurrent/CopyOnWriteArrayList;
 
-    iget-object v2, v2, Lb2/h;->a:Lb2/j;
+    invoke-virtual {v3}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
 
-    invoke-virtual {v2}, Lb2/j;->b()Z
+    move-result-object v3
+
+    :goto_1
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LG1/i;
+
+    invoke-interface {v4, v0, v2}, LG1/i;->c(Landroid/view/Menu;Landroid/view/MenuInflater;)V
 
     goto :goto_1
 
     :cond_1
     invoke-direct {p0}, Landroidx/appcompat/widget/Toolbar;->getCurrentMenuItems()Ljava/util/ArrayList;
 
-    move-result-object v1
+    move-result-object v0
 
-    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->removeAll(Ljava/util/Collection;)Z
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->removeAll(Ljava/util/Collection;)Z
 
-    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->P:Ljava/util/ArrayList;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->K:Ljava/util/ArrayList;
 
     return-void
 .end method
 
-.method public final n(Landroid/view/View;)Z
+.method public final m(Landroid/view/View;)Z
     .locals 1
 
     invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
@@ -2525,7 +2453,7 @@
 
     if-eq v0, p0, :cond_1
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
     invoke-virtual {p0, p1}, Ljava/util/ArrayList;->contains(Ljava/lang/Object;)Z
 
@@ -2547,14 +2475,14 @@
     return p0
 .end method
 
-.method public final o(Landroid/view/View;II[I)I
+.method public final n(Landroid/view/View;II[I)I
     .locals 4
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v0
 
-    check-cast v0, Ln/y0;
+    check-cast v0, Landroidx/appcompat/widget/Toolbar$g;
 
     iget v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
@@ -2605,12 +2533,72 @@
     return p2
 .end method
 
-.method public onAttachedToWindow()V
+.method public final o(Landroid/view/View;II[I)I
+    .locals 5
+
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v0
+
+    check-cast v0, Landroidx/appcompat/widget/Toolbar$g;
+
+    iget v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    const/4 v2, 0x1
+
+    aget v3, p4, v2
+
+    sub-int/2addr v1, v3
+
+    const/4 v3, 0x0
+
+    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v4
+
+    sub-int/2addr p2, v4
+
+    neg-int v1, v1
+
+    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
+
+    move-result v1
+
+    aput v1, p4, v2
+
+    invoke-virtual {p0, p1, p3}, Landroidx/appcompat/widget/Toolbar;->i(Landroid/view/View;I)I
+
+    move-result p0
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
+
+    move-result p3
+
+    sub-int p4, p2, p3
+
+    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
+
+    move-result v1
+
+    add-int/2addr v1, p0
+
+    invoke-virtual {p1, p4, p0, p2, v1}, Landroid/view/View;->layout(IIII)V
+
+    iget p0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    add-int/2addr p3, p0
+
+    sub-int/2addr p2, p3
+
+    return p2
+.end method
+
+.method public final onAttachedToWindow()V
     .locals 0
 
     invoke-super {p0}, Landroid/view/ViewGroup;->onAttachedToWindow()V
 
-    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->t()V
+    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->s()V
 
     return-void
 .end method
@@ -2620,11 +2608,11 @@
 
     invoke-super {p0}, Landroid/view/ViewGroup;->onDetachedFromWindow()V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->a0:LD2/g;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->S:Landroidx/appcompat/widget/Toolbar$b;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
-    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->t()V
+    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->s()V
 
     return-void
 .end method
@@ -2642,10 +2630,10 @@
 
     if-ne v0, v2, :cond_0
 
-    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->K:Z
+    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->F:Z
 
     :cond_0
-    iget-boolean v3, p0, Landroidx/appcompat/widget/Toolbar;->K:Z
+    iget-boolean v3, p0, Landroidx/appcompat/widget/Toolbar;->F:Z
 
     const/4 v4, 0x1
 
@@ -2659,7 +2647,7 @@
 
     if-nez p1, :cond_1
 
-    iput-boolean v4, p0, Landroidx/appcompat/widget/Toolbar;->K:Z
+    iput-boolean v4, p0, Landroidx/appcompat/widget/Toolbar;->F:Z
 
     :cond_1
     const/16 p1, 0xa
@@ -2677,12 +2665,12 @@
 
     :cond_3
     :goto_0
-    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->K:Z
+    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->F:Z
 
     return v4
 .end method
 
-.method public onLayout(ZIIII)V
+.method public final onLayout(ZIIII)V
     .locals 19
 
     move-object/from16 v0, p0
@@ -2731,13 +2719,13 @@
 
     sub-int v10, v4, v7
 
-    iget-object v11, v0, Landroidx/appcompat/widget/Toolbar;->N:[I
+    iget-object v11, v0, Landroidx/appcompat/widget/Toolbar;->I:[I
 
     aput v2, v11, v3
 
     aput v2, v11, v2
 
-    sget-object v12, LO1/G;->a:[I
+    sget-object v12, LG1/u;->a:LG1/u$a;
 
     invoke-virtual {v0}, Landroid/view/View;->getMinimumHeight()I
 
@@ -2757,9 +2745,9 @@
     move v12, v2
 
     :goto_1
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v13
 
@@ -2767,9 +2755,9 @@
 
     if-eqz v1, :cond_2
 
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    invoke-virtual {v0, v13, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v13, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
 
     move-result v13
 
@@ -2780,9 +2768,9 @@
     goto :goto_3
 
     :cond_2
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    invoke-virtual {v0, v13, v6, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v13, v6, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v13
 
@@ -2797,9 +2785,9 @@
     goto :goto_2
 
     :goto_3
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    invoke-virtual {v0, v15}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v15}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v15
 
@@ -2807,26 +2795,26 @@
 
     if-eqz v1, :cond_4
 
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    invoke-virtual {v0, v15, v14, v12, v11}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v15, v14, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
 
     move-result v14
 
     goto :goto_4
 
     :cond_4
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    invoke-virtual {v0, v15, v13, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v15, v13, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v13
 
     :cond_5
     :goto_4
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    invoke-virtual {v0, v15}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v15}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v15
 
@@ -2834,18 +2822,18 @@
 
     if-eqz v1, :cond_6
 
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    invoke-virtual {v0, v15, v13, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v15, v13, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v13
 
     goto :goto_5
 
     :cond_6
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    invoke-virtual {v0, v15, v14, v12, v11}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v15, v14, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
 
     move-result v14
 
@@ -2889,9 +2877,9 @@
 
     move-result v10
 
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
-    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v13
 
@@ -2899,26 +2887,26 @@
 
     if-eqz v1, :cond_8
 
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
-    invoke-virtual {v0, v13, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v13, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
 
     move-result v10
 
     goto :goto_6
 
     :cond_8
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
-    invoke-virtual {v0, v13, v3, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v13, v3, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v3
 
     :cond_9
     :goto_6
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
-    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v13
 
@@ -2926,50 +2914,50 @@
 
     if-eqz v1, :cond_a
 
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
-    invoke-virtual {v0, v13, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v13, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
 
     move-result v10
 
     goto :goto_7
 
     :cond_a
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
-    invoke-virtual {v0, v13, v3, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v13, v3, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v3
 
     :cond_b
     :goto_7
-    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v13, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
-    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v13}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v13
 
-    iget-object v14, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v14, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
-    invoke-virtual {v0, v14}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {v0, v14}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v14
 
     if-eqz v13, :cond_c
 
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v15}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v15
 
-    check-cast v15, Ln/y0;
+    check-cast v15, Landroidx/appcompat/widget/Toolbar$g;
 
     iget v2, v15, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
     move/from16 p4, v1
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -2991,19 +2979,19 @@
     :goto_8
     if-eqz v14, :cond_d
 
-    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v2
 
-    check-cast v2, Ln/y0;
+    check-cast v2, Landroidx/appcompat/widget/Toolbar$g;
 
     iget v15, v2, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
     move/from16 p3, v1
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -3030,41 +3018,41 @@
     :cond_e
     if-eqz v13, :cond_f
 
-    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     goto :goto_a
 
     :cond_f
-    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     :goto_a
     if-eqz v14, :cond_10
 
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     goto :goto_b
 
     :cond_10
-    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v15, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     :goto_b
     invoke-virtual {v2}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v2
 
-    check-cast v2, Ln/y0;
+    check-cast v2, Landroidx/appcompat/widget/Toolbar$g;
 
     invoke-virtual {v15}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v15
 
-    check-cast v15, Ln/y0;
+    check-cast v15, Landroidx/appcompat/widget/Toolbar$g;
 
     move/from16 p3, v1
 
     if-eqz v13, :cond_11
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -3075,7 +3063,7 @@
     :cond_11
     if-eqz v14, :cond_13
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -3092,7 +3080,7 @@
     const/16 p5, 0x0
 
     :goto_c
-    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->E:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->z:I
 
     and-int/lit8 v1, v1, 0x70
 
@@ -3118,7 +3106,7 @@
 
     move/from16 v17, v3
 
-    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->u:I
 
     add-int v3, v17, v3
 
@@ -3139,7 +3127,7 @@
 
     iget v2, v2, Landroid/view/ViewGroup$MarginLayoutParams;->bottomMargin:I
 
-    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iget v3, v0, Landroidx/appcompat/widget/Toolbar;->v:I
 
     add-int/2addr v2, v3
 
@@ -3172,7 +3160,7 @@
 
     sub-int/2addr v5, v1
 
-    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->v:I
 
     sub-int/2addr v5, v1
 
@@ -3189,7 +3177,7 @@
 
     add-int/2addr v1, v2
 
-    iget v2, v0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iget v2, v0, Landroidx/appcompat/widget/Toolbar;->u:I
 
     add-int v8, v1, v2
 
@@ -3198,7 +3186,7 @@
 
     if-eqz p5, :cond_18
 
-    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->s:I
 
     goto :goto_f
 
@@ -3228,15 +3216,15 @@
 
     if-eqz v13, :cond_19
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v1
 
-    check-cast v1, Ln/y0;
+    check-cast v1, Landroidx/appcompat/widget/Toolbar$g;
 
-    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -3244,7 +3232,7 @@
 
     sub-int v2, v10, v2
 
-    iget-object v3, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v3, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -3252,11 +3240,11 @@
 
     add-int/2addr v3, v8
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v5, v2, v8, v10, v3}, Landroid/view/View;->layout(IIII)V
 
-    iget v5, v0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iget v5, v0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     sub-int/2addr v2, v5
 
@@ -3272,19 +3260,19 @@
     :goto_10
     if-eqz v14, :cond_1a
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v1
 
-    check-cast v1, Ln/y0;
+    check-cast v1, Landroidx/appcompat/widget/Toolbar$g;
 
     iget v1, v1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
     add-int/2addr v8, v1
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -3292,7 +3280,7 @@
 
     sub-int v1, v10, v1
 
-    iget-object v3, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v3, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v3}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -3300,11 +3288,11 @@
 
     add-int/2addr v3, v8
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v5, v1, v8, v10, v3}, Landroid/view/View;->layout(IIII)V
 
-    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     sub-int v1, v10, v1
 
@@ -3330,7 +3318,7 @@
     :cond_1c
     if-eqz p5, :cond_1d
 
-    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iget v1, v0, Landroidx/appcompat/widget/Toolbar;->s:I
 
     :goto_12
     const/4 v2, 0x0
@@ -3363,15 +3351,15 @@
 
     if-eqz v13, :cond_1e
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v1
 
-    check-cast v1, Ln/y0;
+    check-cast v1, Landroidx/appcompat/widget/Toolbar$g;
 
-    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v2}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -3379,7 +3367,7 @@
 
     add-int/2addr v2, v3
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -3387,11 +3375,11 @@
 
     add-int/2addr v5, v8
 
-    iget-object v9, v0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v9, v0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v9, v3, v8, v2, v5}, Landroid/view/View;->layout(IIII)V
 
-    iget v8, v0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iget v8, v0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     add-int/2addr v2, v8
 
@@ -3407,19 +3395,19 @@
     :goto_14
     if-eqz v14, :cond_1f
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
     move-result-object v1
 
-    check-cast v1, Ln/y0;
+    check-cast v1, Landroidx/appcompat/widget/Toolbar$g;
 
     iget v1, v1, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
 
     add-int/2addr v8, v1
 
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
@@ -3427,7 +3415,7 @@
 
     add-int/2addr v1, v3
 
-    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v5, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v5}, Landroid/view/View;->getMeasuredHeight()I
 
@@ -3435,11 +3423,11 @@
 
     add-int/2addr v5, v8
 
-    iget-object v9, v0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v9, v0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v9, v3, v8, v1, v5}, Landroid/view/View;->layout(IIII)V
 
-    iget v5, v0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iget v5, v0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     add-int/2addr v1, v5
 
@@ -3459,7 +3447,7 @@
     :goto_16
     const/4 v1, 0x3
 
-    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->L:Ljava/util/ArrayList;
+    iget-object v2, v0, Landroidx/appcompat/widget/Toolbar;->G:Ljava/util/ArrayList;
 
     invoke-virtual {v0, v1, v2}, Landroidx/appcompat/widget/Toolbar;->a(ILjava/util/ArrayList;)V
 
@@ -3480,7 +3468,7 @@
 
     check-cast v8, Landroid/view/View;
 
-    invoke-virtual {v0, v8, v5, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v8, v5, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v5
 
@@ -3508,7 +3496,7 @@
 
     check-cast v8, Landroid/view/View;
 
-    invoke-virtual {v0, v8, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v8, v10, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
 
     move-result v10
 
@@ -3550,7 +3538,7 @@
 
     move-result-object v15
 
-    check-cast v15, Ln/y0;
+    check-cast v15, Landroidx/appcompat/widget/Toolbar$g;
 
     move/from16 p1, v1
 
@@ -3651,7 +3639,7 @@
 
     check-cast v3, Landroid/view/View;
 
-    invoke-virtual {v0, v3, v5, v12, v11}, Landroidx/appcompat/widget/Toolbar;->o(Landroid/view/View;II[I)I
+    invoke-virtual {v0, v3, v5, v12, v11}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;II[I)I
 
     move-result v5
 
@@ -3690,9 +3678,9 @@
     move v6, v7
 
     :goto_0
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
@@ -3700,9 +3688,9 @@
 
     if-eqz v1, :cond_1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    iget v5, p0, Landroidx/appcompat/widget/Toolbar;->w:I
+    iget v5, p0, Landroidx/appcompat/widget/Toolbar;->r:I
 
     move-object v0, p0
 
@@ -3710,15 +3698,15 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;IIII)V
+    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII)V
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->j(Landroid/view/View;)I
 
@@ -3726,13 +3714,13 @@
 
     add-int/2addr v2, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-static {v4}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -3744,7 +3732,7 @@
 
     move-result v1
 
-    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {v4}, Landroid/view/View;->getMeasuredState()I
 
@@ -3768,17 +3756,17 @@
     move v10, v9
 
     :goto_1
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    iget v5, p0, Landroidx/appcompat/widget/Toolbar;->w:I
+    iget v5, p0, Landroidx/appcompat/widget/Toolbar;->r:I
 
     move-object v0, p0
 
@@ -3786,15 +3774,15 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;IIII)V
+    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII)V
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->j(Landroid/view/View;)I
 
@@ -3802,13 +3790,13 @@
 
     add-int/2addr v2, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     invoke-static {v3}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -3820,7 +3808,7 @@
 
     move-result v9
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
 
@@ -3847,21 +3835,21 @@
 
     move v2, v6
 
-    iget-object v6, p0, Landroidx/appcompat/widget/Toolbar;->N:[I
+    iget-object v6, p0, Landroidx/appcompat/widget/Toolbar;->I:[I
 
     aput v1, v6, v2
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_3
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
-    iget v5, p0, Landroidx/appcompat/widget/Toolbar;->w:I
+    iget v5, p0, Landroidx/appcompat/widget/Toolbar;->r:I
 
     move-object v0, p0
 
@@ -3869,15 +3857,15 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;IIII)V
+    invoke-virtual/range {v0 .. v5}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII)V
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->j(Landroid/view/View;)I
 
@@ -3885,13 +3873,13 @@
 
     add-int/2addr v2, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v4, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-static {v4}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -3903,7 +3891,7 @@
 
     move-result v9
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
 
@@ -3937,15 +3925,15 @@
 
     aput v1, v6, v8
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_4
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
     const/4 v5, 0x0
 
@@ -3955,19 +3943,19 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;IIII[I)I
 
     move-result v1
 
     add-int/2addr v3, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -3979,7 +3967,7 @@
 
     move-result v9
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->q:Landroid/view/View;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Landroid/view/View;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
 
@@ -3990,15 +3978,15 @@
     move-result v10
 
     :cond_4
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_5
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     const/4 v5, 0x0
 
@@ -4008,19 +3996,19 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;IIII[I)I
 
     move-result v1
 
     add-int/2addr v3, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -4032,7 +4020,7 @@
 
     move-result v9
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
 
@@ -4060,13 +4048,13 @@
 
     move-result-object v2
 
-    check-cast v2, Ln/y0;
+    check-cast v2, Landroidx/appcompat/widget/Toolbar$g;
 
-    iget v2, v2, Ln/y0;->b:I
+    iget v2, v2, Landroidx/appcompat/widget/Toolbar$g;->b:I
 
     if-nez v2, :cond_6
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v2
 
@@ -4086,7 +4074,7 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;IIII[I)I
 
     move-result v5
 
@@ -4133,27 +4121,27 @@
     :cond_8
     move v12, v3
 
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->u:I
 
-    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->v:I
 
     add-int v5, v1, v2
 
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->s:I
 
-    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iget v2, p0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     add-int v8, v1, v2
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_9
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     add-int v3, v12, v8
 
@@ -4163,15 +4151,15 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;IIII[I)I
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredWidth()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->j(Landroid/view/View;)I
 
@@ -4179,13 +4167,13 @@
 
     add-int/2addr v2, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v3, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-static {v3}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -4193,7 +4181,7 @@
 
     add-int/2addr v3, v1
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
 
@@ -4219,15 +4207,15 @@
     move v10, v11
 
     :goto_6
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
-    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v1}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v1
 
     if-eqz v1, :cond_a
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     add-int v3, v12, v8
 
@@ -4239,7 +4227,7 @@
 
     move/from16 v4, p2
 
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->q(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->p(Landroid/view/View;IIII[I)I
 
     move-result v1
 
@@ -4247,13 +4235,13 @@
 
     move-result v10
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredHeight()I
 
     move-result v1
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
 
@@ -4263,7 +4251,7 @@
 
     add-int/2addr v11, v2
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1}, Landroid/view/View;->getMeasuredState()I
 
@@ -4336,7 +4324,7 @@
 
     move-result v2
 
-    iget-boolean v3, p0, Landroidx/appcompat/widget/Toolbar;->T:Z
+    iget-boolean v3, p0, Landroidx/appcompat/widget/Toolbar;->O:Z
 
     if-nez v3, :cond_b
 
@@ -4356,7 +4344,7 @@
 
     move-result-object v5
 
-    invoke-virtual {p0, v5}, Landroidx/appcompat/widget/Toolbar;->s(Landroid/view/View;)Z
+    invoke-virtual {p0, v5}, Landroidx/appcompat/widget/Toolbar;->r(Landroid/view/View;)Z
 
     move-result v6
 
@@ -4394,7 +4382,7 @@
 .method public final onRestoreInstanceState(Landroid/os/Parcelable;)V
     .locals 3
 
-    instance-of v0, p1, Ln/A0;
+    instance-of v0, p1, Landroidx/appcompat/widget/Toolbar$i;
 
     if-nez v0, :cond_0
 
@@ -4403,17 +4391,17 @@
     return-void
 
     :cond_0
-    check-cast p1, Ln/A0;
+    check-cast p1, Landroidx/appcompat/widget/Toolbar$i;
 
-    iget-object v0, p1, LV1/b;->i:Landroid/os/Parcelable;
+    iget-object v0, p1, LO1/a;->d:Landroid/os/Parcelable;
 
     invoke-super {p0, v0}, Landroid/view/View;->onRestoreInstanceState(Landroid/os/Parcelable;)V
 
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     if-eqz v0, :cond_1
 
-    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->x:Lm/i;
+    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->s:Landroidx/appcompat/view/menu/e;
 
     goto :goto_0
 
@@ -4421,17 +4409,17 @@
     const/4 v0, 0x0
 
     :goto_0
-    iget v1, p1, Ln/A0;->k:I
+    iget v1, p1, Landroidx/appcompat/widget/Toolbar$i;->f:I
 
     if-eqz v1, :cond_2
 
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->S:Ln/x0;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->N:Landroidx/appcompat/widget/Toolbar$f;
 
     if-eqz v2, :cond_2
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0, v1}, Lm/i;->findItem(I)Landroid/view/MenuItem;
+    invoke-virtual {v0, v1}, Landroidx/appcompat/view/menu/e;->findItem(I)Landroid/view/MenuItem;
 
     move-result-object v0
 
@@ -4440,11 +4428,11 @@
     invoke-interface {v0}, Landroid/view/MenuItem;->expandActionView()Z
 
     :cond_2
-    iget-boolean p1, p1, Ln/A0;->l:Z
+    iget-boolean p1, p1, Landroidx/appcompat/widget/Toolbar$i;->g:Z
 
     if-eqz p1, :cond_3
 
-    iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->a0:LD2/g;
+    iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->S:Landroidx/appcompat/widget/Toolbar$b;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
@@ -4461,7 +4449,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->d()V
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->B:Ln/m0;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->w:Lo/C;
 
     const/4 v0, 0x1
 
@@ -4473,16 +4461,16 @@
     const/4 v0, 0x0
 
     :goto_0
-    iget-boolean p1, p0, Ln/m0;->g:Z
+    iget-boolean p1, p0, Lo/C;->g:Z
 
     if-ne v0, p1, :cond_1
 
     return-void
 
     :cond_1
-    iput-boolean v0, p0, Ln/m0;->g:Z
+    iput-boolean v0, p0, Lo/C;->g:Z
 
-    iget-boolean p1, p0, Ln/m0;->h:Z
+    iget-boolean p1, p0, Lo/C;->h:Z
 
     if-eqz p1, :cond_7
 
@@ -4490,67 +4478,67 @@
 
     if-eqz v0, :cond_4
 
-    iget v0, p0, Ln/m0;->d:I
+    iget v0, p0, Lo/C;->d:I
 
     if-eq v0, p1, :cond_2
 
     goto :goto_1
 
     :cond_2
-    iget v0, p0, Ln/m0;->e:I
+    iget v0, p0, Lo/C;->e:I
 
     :goto_1
-    iput v0, p0, Ln/m0;->a:I
+    iput v0, p0, Lo/C;->a:I
 
-    iget v0, p0, Ln/m0;->c:I
+    iget v0, p0, Lo/C;->c:I
 
     if-eq v0, p1, :cond_3
 
     goto :goto_2
 
     :cond_3
-    iget v0, p0, Ln/m0;->f:I
+    iget v0, p0, Lo/C;->f:I
 
     :goto_2
-    iput v0, p0, Ln/m0;->b:I
+    iput v0, p0, Lo/C;->b:I
 
     return-void
 
     :cond_4
-    iget v0, p0, Ln/m0;->c:I
+    iget v0, p0, Lo/C;->c:I
 
     if-eq v0, p1, :cond_5
 
     goto :goto_3
 
     :cond_5
-    iget v0, p0, Ln/m0;->e:I
+    iget v0, p0, Lo/C;->e:I
 
     :goto_3
-    iput v0, p0, Ln/m0;->a:I
+    iput v0, p0, Lo/C;->a:I
 
-    iget v0, p0, Ln/m0;->d:I
+    iget v0, p0, Lo/C;->d:I
 
     if-eq v0, p1, :cond_6
 
     goto :goto_4
 
     :cond_6
-    iget v0, p0, Ln/m0;->f:I
+    iget v0, p0, Lo/C;->f:I
 
     :goto_4
-    iput v0, p0, Ln/m0;->b:I
+    iput v0, p0, Lo/C;->b:I
 
     return-void
 
     :cond_7
-    iget p1, p0, Ln/m0;->e:I
+    iget p1, p0, Lo/C;->e:I
 
-    iput p1, p0, Ln/m0;->a:I
+    iput p1, p0, Lo/C;->a:I
 
-    iget p1, p0, Ln/m0;->f:I
+    iget p1, p0, Lo/C;->f:I
 
-    iput p1, p0, Ln/m0;->b:I
+    iput p1, p0, Lo/C;->b:I
 
     return-void
 .end method
@@ -4558,40 +4546,36 @@
 .method public final onSaveInstanceState()Landroid/os/Parcelable;
     .locals 2
 
-    new-instance v0, Ln/A0;
+    new-instance v0, Landroidx/appcompat/widget/Toolbar$i;
 
     invoke-super {p0}, Landroid/view/View;->onSaveInstanceState()Landroid/os/Parcelable;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, LV1/b;-><init>(Landroid/os/Parcelable;)V
+    invoke-direct {v0, v1}, LO1/a;-><init>(Landroid/os/Parcelable;)V
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->S:Ln/x0;
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, v1, Ln/x0;->j:Lm/j;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->N:Landroidx/appcompat/widget/Toolbar$f;
 
     if-eqz v1, :cond_0
 
-    iget v1, v1, Lm/j;->a:I
+    iget-object v1, v1, Landroidx/appcompat/widget/Toolbar$f;->e:Landroidx/appcompat/view/menu/f;
 
-    iput v1, v0, Ln/A0;->k:I
+    if-eqz v1, :cond_0
+
+    iget v1, v1, Landroidx/appcompat/view/menu/f;->a:I
+
+    iput v1, v0, Landroidx/appcompat/widget/Toolbar$i;->f:I
 
     :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     if-eqz p0, :cond_1
 
-    iget-object p0, p0, Landroidx/appcompat/widget/ActionMenuView;->A:Ln/i;
+    iget-object p0, p0, Landroidx/appcompat/widget/ActionMenuView;->v:Landroidx/appcompat/widget/a;
 
     if-eqz p0, :cond_1
 
-    iget-object p0, p0, Ln/i;->z:Ln/f;
-
-    if-eqz p0, :cond_1
-
-    invoke-virtual {p0}, Lm/m;->b()Z
+    invoke-virtual {p0}, Landroidx/appcompat/widget/a;->i()Z
 
     move-result p0
 
@@ -4605,7 +4589,7 @@
     const/4 p0, 0x0
 
     :goto_0
-    iput-boolean p0, v0, Ln/A0;->l:Z
+    iput-boolean p0, v0, Landroidx/appcompat/widget/Toolbar$i;->g:Z
 
     return-object v0
 .end method
@@ -4621,10 +4605,10 @@
 
     if-nez v0, :cond_0
 
-    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->J:Z
+    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->E:Z
 
     :cond_0
-    iget-boolean v2, p0, Landroidx/appcompat/widget/Toolbar;->J:Z
+    iget-boolean v2, p0, Landroidx/appcompat/widget/Toolbar;->E:Z
 
     const/4 v3, 0x1
 
@@ -4638,7 +4622,7 @@
 
     if-nez p1, :cond_1
 
-    iput-boolean v3, p0, Landroidx/appcompat/widget/Toolbar;->J:Z
+    iput-boolean v3, p0, Landroidx/appcompat/widget/Toolbar;->E:Z
 
     :cond_1
     if-eq v0, v3, :cond_3
@@ -4654,72 +4638,12 @@
 
     :cond_3
     :goto_0
-    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->J:Z
+    iput-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->E:Z
 
     return v3
 .end method
 
-.method public final p(Landroid/view/View;II[I)I
-    .locals 5
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    move-result-object v0
-
-    check-cast v0, Ln/y0;
-
-    iget v1, v0, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    const/4 v2, 0x1
-
-    aget v3, p4, v2
-
-    sub-int/2addr v1, v3
-
-    const/4 v3, 0x0
-
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v4
-
-    sub-int/2addr p2, v4
-
-    neg-int v1, v1
-
-    invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    aput v1, p4, v2
-
-    invoke-virtual {p0, p1, p3}, Landroidx/appcompat/widget/Toolbar;->i(Landroid/view/View;I)I
-
-    move-result p0
-
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredWidth()I
-
-    move-result p3
-
-    sub-int p4, p2, p3
-
-    invoke-virtual {p1}, Landroid/view/View;->getMeasuredHeight()I
-
-    move-result v1
-
-    add-int/2addr v1, p0
-
-    invoke-virtual {p1, p4, p0, p2, v1}, Landroid/view/View;->layout(IIII)V
-
-    iget p0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    add-int/2addr p3, p0
-
-    sub-int/2addr p2, p3
-
-    return p2
-.end method
-
-.method public final q(Landroid/view/View;IIII[I)I
+.method public final p(Landroid/view/View;IIII[I)I
     .locals 7
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -4827,7 +4751,7 @@
     return p0
 .end method
 
-.method public final r(Landroid/view/View;IIII)V
+.method public final q(Landroid/view/View;IIII)V
     .locals 3
 
     invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
@@ -4917,7 +4841,7 @@
     return-void
 .end method
 
-.method public final s(Landroid/view/View;)Z
+.method public final r(Landroid/view/View;)Z
     .locals 1
 
     if-eqz p1, :cond_0
@@ -4946,16 +4870,107 @@
     return p0
 .end method
 
+.method public final s()V
+    .locals 3
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x21
+
+    if-lt v0, v1, :cond_3
+
+    invoke-static {p0}, Landroidx/appcompat/widget/Toolbar$e;->a(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
+
+    move-result-object v0
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->N:Landroidx/appcompat/widget/Toolbar$f;
+
+    if-eqz v1, :cond_0
+
+    iget-object v1, v1, Landroidx/appcompat/widget/Toolbar$f;->e:Landroidx/appcompat/view/menu/f;
+
+    if-eqz v1, :cond_0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    iget-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->R:Z
+
+    if-eqz v1, :cond_0
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    if-eqz v1, :cond_2
+
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->Q:Landroid/window/OnBackInvokedDispatcher;
+
+    if-nez v2, :cond_2
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->P:Landroid/window/OnBackInvokedCallback;
+
+    if-nez v1, :cond_1
+
+    new-instance v1, LS0/o;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v2, p0}, LS0/o;-><init>(ILjava/lang/Object;)V
+
+    invoke-static {v1}, Landroidx/appcompat/widget/Toolbar$e;->b(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
+
+    move-result-object v1
+
+    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->P:Landroid/window/OnBackInvokedCallback;
+
+    :cond_1
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->P:Landroid/window/OnBackInvokedCallback;
+
+    invoke-static {v0, v1}, Landroidx/appcompat/widget/Toolbar$e;->c(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->Q:Landroid/window/OnBackInvokedDispatcher;
+
+    return-void
+
+    :cond_2
+    if-nez v1, :cond_3
+
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->Q:Landroid/window/OnBackInvokedDispatcher;
+
+    if-eqz v0, :cond_3
+
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->P:Landroid/window/OnBackInvokedCallback;
+
+    invoke-static {v0, v1}, Landroidx/appcompat/widget/Toolbar$e;->d(Ljava/lang/Object;Ljava/lang/Object;)V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->Q:Landroid/window/OnBackInvokedDispatcher;
+
+    :cond_3
+    return-void
+.end method
+
 .method public setBackInvokedCallbackEnabled(Z)V
     .locals 1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/Toolbar;->W:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/Toolbar;->R:Z
 
     if-eq v0, p1, :cond_0
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/Toolbar;->W:Z
+    iput-boolean p1, p0, Landroidx/appcompat/widget/Toolbar;->R:Z
 
-    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->t()V
+    invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->s()V
 
     :cond_0
     return-void
@@ -5001,7 +5016,7 @@
 
     .line 4
     :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     if-eqz p0, :cond_1
 
@@ -5020,7 +5035,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1}, Lk/a;->D(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, LF/J;->d(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
@@ -5038,22 +5053,22 @@
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->c()V
 
     .line 3
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
-    invoke-virtual {p0, p1}, Ln/u;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lo/i;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     return-void
 
     .line 4
     :cond_0
-    iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->p:Ln/u;
+    iget-object p1, p0, Landroidx/appcompat/widget/Toolbar;->k:Lo/i;
 
     if-eqz p1, :cond_1
 
     .line 5
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->n:Landroid/graphics/drawable/Drawable;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroid/graphics/drawable/Drawable;
 
-    invoke-virtual {p1, p0}, Ln/u;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p1, p0}, Lo/i;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_1
     return-void
@@ -5062,7 +5077,7 @@
 .method public setCollapsible(Z)V
     .locals 0
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/Toolbar;->T:Z
+    iput-boolean p1, p0, Landroidx/appcompat/widget/Toolbar;->O:Z
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
@@ -5077,11 +5092,11 @@
     const/high16 p1, -0x80000000
 
     :cond_0
-    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->D:I
+    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->y:I
 
     if-eq p1, v0, :cond_1
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->D:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->y:I
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
@@ -5103,11 +5118,11 @@
     const/high16 p1, -0x80000000
 
     :cond_0
-    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->C:I
+    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->x:I
 
     if-eq p1, v0, :cond_1
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->C:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->x:I
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->getNavigationIcon()Landroid/graphics/drawable/Drawable;
 
@@ -5129,7 +5144,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1}, Lk/a;->D(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, LF/J;->d(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
@@ -5139,17 +5154,17 @@
 .end method
 
 .method public setLogo(Landroid/graphics/drawable/Drawable;)V
-    .locals 3
+    .locals 4
 
     if-eqz p1, :cond_1
 
     .line 2
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-nez v0, :cond_0
 
     .line 3
-    new-instance v0, Ln/v;
+    new-instance v0, Lo/k;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -5157,24 +5172,26 @@
 
     const/4 v2, 0x0
 
+    const/4 v3, 0x0
+
     .line 4
-    invoke-direct {v0, v1, v2}, Ln/v;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, v1, v2, v3}, Lo/k;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 5
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     .line 6
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
     .line 7
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     const/4 v1, 0x1
 
@@ -5184,37 +5201,37 @@
 
     .line 8
     :cond_1
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
     .line 9
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     .line 10
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 11
     :cond_2
     :goto_0
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-eqz p0, :cond_3
 
     .line 12
-    invoke-virtual {p0, p1}, Ln/v;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lo/k;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_3
     return-void
@@ -5238,7 +5255,7 @@
 .end method
 
 .method public setLogoDescription(Ljava/lang/CharSequence;)V
-    .locals 3
+    .locals 4
 
     .line 2
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -5248,12 +5265,12 @@
     if-nez v0, :cond_0
 
     .line 3
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-nez v0, :cond_0
 
     .line 4
-    new-instance v0, Ln/v;
+    new-instance v0, Lo/k;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -5261,15 +5278,17 @@
 
     const/4 v2, 0x0
 
+    const/4 v3, 0x0
+
     .line 5
-    invoke-direct {v0, v1, v2}, Ln/v;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v0, v1, v2, v3}, Lo/k;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 6
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     .line 7
     :cond_0
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->m:Ln/v;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->h:Lo/k;
 
     if-eqz p0, :cond_1
 
@@ -5320,7 +5339,7 @@
 
     .line 4
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     if-eqz v0, :cond_1
 
@@ -5328,10 +5347,10 @@
     invoke-virtual {v0, p1}, Landroid/view/View;->setContentDescription(Ljava/lang/CharSequence;)V
 
     .line 6
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     .line 7
-    invoke-static {p0, p1}, Ln/C0;->a(Landroid/view/View;Ljava/lang/CharSequence;)V
+    invoke-static {p0, p1}, Lo/M;->a(Landroid/view/View;Ljava/lang/CharSequence;)V
 
     :cond_1
     return-void
@@ -5345,7 +5364,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1}, Lk/a;->D(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, LF/J;->d(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
@@ -5363,16 +5382,16 @@
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->f()V
 
     .line 3
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
     .line 4
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     const/4 v1, 0x1
 
@@ -5382,37 +5401,37 @@
 
     .line 5
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
     .line 6
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     .line 7
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 8
     :cond_1
     :goto_0
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     if-eqz p0, :cond_2
 
     .line 9
-    invoke-virtual {p0, p1}, Ln/u;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {p0, p1}, Lo/i;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
 
     :cond_2
     return-void
@@ -5423,14 +5442,14 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->f()V
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->l:Ln/u;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->g:Lo/i;
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     return-void
 .end method
 
-.method public setOnMenuItemClickListener(Ln/z0;)V
+.method public setOnMenuItemClickListener(Landroidx/appcompat/widget/Toolbar$h;)V
     .locals 0
 
     return-void
@@ -5441,7 +5460,7 @@
 
     invoke-virtual {p0}, Landroidx/appcompat/widget/Toolbar;->e()V
 
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->d:Landroidx/appcompat/widget/ActionMenuView;
 
     invoke-virtual {p0, p1}, Landroidx/appcompat/widget/ActionMenuView;->setOverflowIcon(Landroid/graphics/drawable/Drawable;)V
 
@@ -5451,11 +5470,11 @@
 .method public setPopupTheme(I)V
     .locals 2
 
-    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->s:I
+    iget v0, p0, Landroidx/appcompat/widget/Toolbar;->n:I
 
     if-eq v0, p1, :cond_1
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->s:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->n:I
 
     if-nez p1, :cond_0
 
@@ -5463,7 +5482,7 @@
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->r:Landroid/content/Context;
+    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->m:Landroid/content/Context;
 
     return-void
 
@@ -5476,7 +5495,7 @@
 
     invoke-direct {v0, v1, p1}, Landroid/view/ContextThemeWrapper;-><init>(Landroid/content/Context;I)V
 
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->r:Landroid/content/Context;
+    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->m:Landroid/content/Context;
 
     :cond_1
     return-void
@@ -5510,7 +5529,7 @@
     if-nez v0, :cond_2
 
     .line 3
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     if-nez v0, :cond_1
 
@@ -5520,59 +5539,59 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Ln/E;
+    new-instance v1, Lo/o;
 
     const/4 v2, 0x0
 
     .line 6
-    invoke-direct {v1, v0, v2}, Ln/E;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {v1, v0, v2}, Lo/o;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 7
-    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     .line 8
     invoke-virtual {v1}, Landroid/widget/TextView;->setSingleLine()V
 
     .line 9
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     sget-object v2, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
     .line 10
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->u:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->p:I
 
     if-eqz v1, :cond_0
 
     .line 11
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
-    invoke-virtual {v2, v0, v1}, Ln/E;->setTextAppearance(Landroid/content/Context;I)V
+    invoke-virtual {v2, v0, v1}, Lo/o;->setTextAppearance(Landroid/content/Context;I)V
 
     .line 12
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->I:Landroid/content/res/ColorStateList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->D:Landroid/content/res/ColorStateList;
 
     if-eqz v0, :cond_1
 
     .line 13
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 14
     :cond_1
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-nez v0, :cond_3
 
     .line 15
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     const/4 v1, 0x1
 
@@ -5582,32 +5601,32 @@
 
     .line 16
     :cond_2
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
     .line 17
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     .line 18
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 19
     :cond_3
     :goto_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     if-eqz v0, :cond_4
 
@@ -5616,7 +5635,7 @@
 
     .line 21
     :cond_4
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->G:Ljava/lang/CharSequence;
+    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->B:Ljava/lang/CharSequence;
 
     return-void
 .end method
@@ -5638,10 +5657,10 @@
     .locals 0
 
     .line 2
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->I:Landroid/content/res/ColorStateList;
+    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->D:Landroid/content/res/ColorStateList;
 
     .line 3
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->k:Ln/E;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->f:Lo/o;
 
     if-eqz p0, :cond_0
 
@@ -5680,7 +5699,7 @@
     if-nez v0, :cond_2
 
     .line 3
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     if-nez v0, :cond_1
 
@@ -5690,59 +5709,59 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Ln/E;
+    new-instance v1, Lo/o;
 
     const/4 v2, 0x0
 
     .line 6
-    invoke-direct {v1, v0, v2}, Ln/E;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {v1, v0, v2}, Lo/o;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     .line 7
-    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     .line 8
     invoke-virtual {v1}, Landroid/widget/TextView;->setSingleLine()V
 
     .line 9
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     sget-object v2, Landroid/text/TextUtils$TruncateAt;->END:Landroid/text/TextUtils$TruncateAt;
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
     .line 10
-    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->t:I
+    iget v1, p0, Landroidx/appcompat/widget/Toolbar;->o:I
 
     if-eqz v1, :cond_0
 
     .line 11
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
-    invoke-virtual {v2, v0, v1}, Ln/E;->setTextAppearance(Landroid/content/Context;I)V
+    invoke-virtual {v2, v0, v1}, Lo/o;->setTextAppearance(Landroid/content/Context;I)V
 
     .line 12
     :cond_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->H:Landroid/content/res/ColorStateList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->C:Landroid/content/res/ColorStateList;
 
     if-eqz v0, :cond_1
 
     .line 13
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
 
     .line 14
     :cond_1
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-nez v0, :cond_3
 
     .line 15
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     const/4 v1, 0x1
 
@@ -5752,32 +5771,32 @@
 
     .line 16
     :cond_2
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->n(Landroid/view/View;)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/Toolbar;->m(Landroid/view/View;)Z
 
     move-result v0
 
     if-eqz v0, :cond_3
 
     .line 17
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {p0, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
 
     .line 18
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->M:Ljava/util/ArrayList;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->H:Ljava/util/ArrayList;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     invoke-virtual {v0, v1}, Ljava/util/ArrayList;->remove(Ljava/lang/Object;)Z
 
     .line 19
     :cond_3
     :goto_0
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     if-eqz v0, :cond_4
 
@@ -5786,7 +5805,7 @@
 
     .line 21
     :cond_4
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->F:Ljava/lang/CharSequence;
+    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->A:Ljava/lang/CharSequence;
 
     return-void
 .end method
@@ -5794,7 +5813,7 @@
 .method public setTitleMarginBottom(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->A:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->v:I
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
@@ -5804,7 +5823,7 @@
 .method public setTitleMarginEnd(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->y:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->t:I
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
@@ -5814,7 +5833,7 @@
 .method public setTitleMarginStart(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->x:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->s:I
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
@@ -5824,7 +5843,7 @@
 .method public setTitleMarginTop(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->z:I
+    iput p1, p0, Landroidx/appcompat/widget/Toolbar;->u:I
 
     invoke-virtual {p0}, Landroid/view/View;->requestLayout()V
 
@@ -5848,10 +5867,10 @@
     .locals 0
 
     .line 2
-    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->H:Landroid/content/res/ColorStateList;
+    iput-object p1, p0, Landroidx/appcompat/widget/Toolbar;->C:Landroid/content/res/ColorStateList;
 
     .line 3
-    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->j:Ln/E;
+    iget-object p0, p0, Landroidx/appcompat/widget/Toolbar;->e:Lo/o;
 
     if-eqz p0, :cond_0
 
@@ -5859,96 +5878,5 @@
     invoke-virtual {p0, p1}, Landroid/widget/TextView;->setTextColor(Landroid/content/res/ColorStateList;)V
 
     :cond_0
-    return-void
-.end method
-
-.method public final t()V
-    .locals 3
-
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x21
-
-    if-lt v0, v1, :cond_3
-
-    invoke-static {p0}, Ln/w0;->a(Landroid/view/View;)Landroid/window/OnBackInvokedDispatcher;
-
-    move-result-object v0
-
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->S:Ln/x0;
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, v1, Ln/x0;->j:Lm/j;
-
-    if-eqz v1, :cond_0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    iget-boolean v1, p0, Landroidx/appcompat/widget/Toolbar;->W:Z
-
-    if-eqz v1, :cond_0
-
-    const/4 v1, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v1, 0x0
-
-    :goto_0
-    if-eqz v1, :cond_2
-
-    iget-object v2, p0, Landroidx/appcompat/widget/Toolbar;->V:Landroid/window/OnBackInvokedDispatcher;
-
-    if-nez v2, :cond_2
-
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->U:Landroid/window/OnBackInvokedCallback;
-
-    if-nez v1, :cond_1
-
-    new-instance v1, Ln/t0;
-
-    const/4 v2, 0x0
-
-    invoke-direct {v1, p0, v2}, Ln/t0;-><init>(Landroidx/appcompat/widget/Toolbar;I)V
-
-    invoke-static {v1}, Ln/w0;->b(Ljava/lang/Runnable;)Landroid/window/OnBackInvokedCallback;
-
-    move-result-object v1
-
-    iput-object v1, p0, Landroidx/appcompat/widget/Toolbar;->U:Landroid/window/OnBackInvokedCallback;
-
-    :cond_1
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->U:Landroid/window/OnBackInvokedCallback;
-
-    invoke-static {v0, v1}, Ln/w0;->c(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->V:Landroid/window/OnBackInvokedDispatcher;
-
-    return-void
-
-    :cond_2
-    if-nez v1, :cond_3
-
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->V:Landroid/window/OnBackInvokedDispatcher;
-
-    if-eqz v0, :cond_3
-
-    iget-object v1, p0, Landroidx/appcompat/widget/Toolbar;->U:Landroid/window/OnBackInvokedCallback;
-
-    invoke-static {v0, v1}, Ln/w0;->d(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, Landroidx/appcompat/widget/Toolbar;->V:Landroid/window/OnBackInvokedDispatcher;
-
-    :cond_3
     return-void
 .end method

@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static read(Lu2/a;)Landroidx/core/graphics/drawable/IconCompat;
+.method public static read(Li2/a;)Landroidx/core/graphics/drawable/IconCompat;
     .locals 5
 
     new-instance v0, Landroidx/core/graphics/drawable/IconCompat;
@@ -23,7 +23,7 @@
 
     const/4 v2, 0x1
 
-    invoke-virtual {p0, v2}, Lu2/a;->e(I)Z
+    invoke-virtual {p0, v2}, Li2/a;->h(I)Z
 
     move-result v2
 
@@ -32,13 +32,7 @@
     goto :goto_0
 
     :cond_0
-    move-object v1, p0
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
+    invoke-virtual {p0}, Li2/a;->i()I
 
     move-result v1
 
@@ -49,7 +43,7 @@
 
     const/4 v2, 0x2
 
-    invoke-virtual {p0, v2}, Lu2/a;->e(I)Z
+    invoke-virtual {p0, v2}, Li2/a;->h(I)Z
 
     move-result v3
 
@@ -58,28 +52,9 @@
     goto :goto_1
 
     :cond_1
-    move-object v1, p0
+    invoke-virtual {p0}, Li2/a;->f()[B
 
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
-
-    move-result v3
-
-    if-gez v3, :cond_2
-
-    const/4 v1, 0x0
-
-    goto :goto_1
-
-    :cond_2
-    new-array v3, v3, [B
-
-    invoke-virtual {v1, v3}, Landroid/os/Parcel;->readByteArray([B)V
-
-    move-object v1, v3
+    move-result-object v1
 
     :goto_1
     iput-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->c:[B
@@ -88,72 +63,80 @@
 
     const/4 v3, 0x3
 
-    invoke-virtual {p0, v1, v3}, Lu2/a;->f(Landroid/os/Parcelable;I)Landroid/os/Parcelable;
+    invoke-virtual {p0, v3}, Li2/a;->h(I)Z
+
+    move-result v4
+
+    if-nez v4, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    invoke-virtual {p0}, Li2/a;->j()Landroid/os/Parcelable;
 
     move-result-object v1
 
+    :goto_2
     iput-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->d:Landroid/os/Parcelable;
 
     iget v1, v0, Landroidx/core/graphics/drawable/IconCompat;->e:I
 
     const/4 v4, 0x4
 
-    invoke-virtual {p0, v4}, Lu2/a;->e(I)Z
+    invoke-virtual {p0, v4}, Li2/a;->h(I)Z
 
     move-result v4
 
     if-nez v4, :cond_3
 
-    goto :goto_2
+    goto :goto_3
 
     :cond_3
-    move-object v1, p0
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
+    invoke-virtual {p0}, Li2/a;->i()I
 
     move-result v1
 
-    :goto_2
+    :goto_3
     iput v1, v0, Landroidx/core/graphics/drawable/IconCompat;->e:I
 
     iget v1, v0, Landroidx/core/graphics/drawable/IconCompat;->f:I
 
     const/4 v4, 0x5
 
-    invoke-virtual {p0, v4}, Lu2/a;->e(I)Z
+    invoke-virtual {p0, v4}, Li2/a;->h(I)Z
 
     move-result v4
 
     if-nez v4, :cond_4
 
-    goto :goto_3
+    goto :goto_4
 
     :cond_4
-    move-object v1, p0
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->readInt()I
+    invoke-virtual {p0}, Li2/a;->i()I
 
     move-result v1
 
-    :goto_3
+    :goto_4
     iput v1, v0, Landroidx/core/graphics/drawable/IconCompat;->f:I
 
     iget-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->g:Landroid/content/res/ColorStateList;
 
     const/4 v4, 0x6
 
-    invoke-virtual {p0, v1, v4}, Lu2/a;->f(Landroid/os/Parcelable;I)Landroid/os/Parcelable;
+    invoke-virtual {p0, v4}, Li2/a;->h(I)Z
+
+    move-result v4
+
+    if-nez v4, :cond_5
+
+    goto :goto_5
+
+    :cond_5
+    invoke-virtual {p0}, Li2/a;->j()Landroid/os/Parcelable;
 
     move-result-object v1
 
+    :goto_5
     check-cast v1, Landroid/content/res/ColorStateList;
 
     iput-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->g:Landroid/content/res/ColorStateList;
@@ -162,50 +145,40 @@
 
     const/4 v4, 0x7
 
-    invoke-virtual {p0, v4}, Lu2/a;->e(I)Z
+    invoke-virtual {p0, v4}, Li2/a;->h(I)Z
 
     move-result v4
 
-    if-nez v4, :cond_5
+    if-nez v4, :cond_6
 
-    goto :goto_4
+    goto :goto_6
 
-    :cond_5
-    move-object v1, p0
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    :cond_6
+    invoke-virtual {p0}, Li2/a;->k()Ljava/lang/String;
 
     move-result-object v1
 
-    :goto_4
+    :goto_6
     iput-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->i:Ljava/lang/String;
 
     iget-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->j:Ljava/lang/String;
 
     const/16 v4, 0x8
 
-    invoke-virtual {p0, v4}, Lu2/a;->e(I)Z
+    invoke-virtual {p0, v4}, Li2/a;->h(I)Z
 
     move-result v4
 
-    if-nez v4, :cond_6
+    if-nez v4, :cond_7
 
-    goto :goto_5
+    goto :goto_7
 
-    :cond_6
-    check-cast p0, Lu2/b;
-
-    iget-object p0, p0, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {p0}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    :cond_7
+    invoke-virtual {p0}, Li2/a;->k()Ljava/lang/String;
 
     move-result-object v1
 
-    :goto_5
+    :goto_7
     iput-object v1, v0, Landroidx/core/graphics/drawable/IconCompat;->j:Ljava/lang/String;
 
     iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->i:Ljava/lang/String;
@@ -223,7 +196,7 @@
     packed-switch p0, :pswitch_data_0
 
     :pswitch_0
-    goto :goto_6
+    goto :goto_8
 
     :pswitch_1
     iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->c:[B
@@ -249,11 +222,11 @@
 
     iget v3, v0, Landroidx/core/graphics/drawable/IconCompat;->a:I
 
-    if-ne v3, v2, :cond_7
+    if-ne v3, v2, :cond_8
 
     iget-object v2, v0, Landroidx/core/graphics/drawable/IconCompat;->j:Ljava/lang/String;
 
-    if-nez v2, :cond_7
+    if-nez v2, :cond_8
 
     const-string v2, ":"
 
@@ -267,20 +240,20 @@
 
     iput-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->j:Ljava/lang/String;
 
-    :cond_7
-    :goto_6
+    :cond_8
+    :goto_8
     return-object v0
 
     :pswitch_3
     iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->d:Landroid/os/Parcelable;
 
-    if-eqz p0, :cond_8
+    if-eqz p0, :cond_9
 
     iput-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
 
     return-object v0
 
-    :cond_8
+    :cond_9
     iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->c:[B
 
     iput-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
@@ -298,13 +271,13 @@
     :pswitch_4
     iget-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->d:Landroid/os/Parcelable;
 
-    if-eqz p0, :cond_9
+    if-eqz p0, :cond_a
 
     iput-object p0, v0, Landroidx/core/graphics/drawable/IconCompat;->b:Ljava/lang/Object;
 
     return-object v0
 
-    :cond_9
+    :cond_a
     new-instance p0, Ljava/lang/IllegalArgumentException;
 
     const-string v0, "Invalid icon"
@@ -312,6 +285,8 @@
     invoke-direct {p0, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     throw p0
+
+    nop
 
     :pswitch_data_0
     .packed-switch -0x1
@@ -326,8 +301,8 @@
     .end packed-switch
 .end method
 
-.method public static write(Landroidx/core/graphics/drawable/IconCompat;Lu2/a;)V
-    .locals 3
+.method public static write(Landroidx/core/graphics/drawable/IconCompat;Li2/a;)V
+    .locals 2
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -418,15 +393,9 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {p1, v1}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v1, p1
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p1, v0}, Li2/a;->q(I)V
 
     :cond_0
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->c:[B
@@ -435,89 +404,53 @@
 
     const/4 v1, 0x2
 
-    invoke-virtual {p1, v1}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v1, p1
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    array-length v2, v0
-
-    invoke-virtual {v1, v2}, Landroid/os/Parcel;->writeInt(I)V
-
-    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeByteArray([B)V
+    invoke-virtual {p1, v0}, Li2/a;->o([B)V
 
     :cond_1
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->d:Landroid/os/Parcelable;
 
-    const/4 v1, 0x0
-
     if-eqz v0, :cond_2
 
-    const/4 v2, 0x3
+    const/4 v1, 0x3
 
-    invoke-virtual {p1, v2}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v2, p1
-
-    check-cast v2, Lu2/b;
-
-    iget-object v2, v2, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v2, v0, v1}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    invoke-virtual {p1, v0}, Li2/a;->r(Landroid/os/Parcelable;)V
 
     :cond_2
     iget v0, p0, Landroidx/core/graphics/drawable/IconCompat;->e:I
 
     if-eqz v0, :cond_3
 
-    const/4 v2, 0x4
+    const/4 v1, 0x4
 
-    invoke-virtual {p1, v2}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v2, p1
-
-    check-cast v2, Lu2/b;
-
-    iget-object v2, v2, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v2, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p1, v0}, Li2/a;->q(I)V
 
     :cond_3
     iget v0, p0, Landroidx/core/graphics/drawable/IconCompat;->f:I
 
     if-eqz v0, :cond_4
 
-    const/4 v2, 0x5
+    const/4 v1, 0x5
 
-    invoke-virtual {p1, v2}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v2, p1
-
-    check-cast v2, Lu2/b;
-
-    iget-object v2, v2, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v2, v0}, Landroid/os/Parcel;->writeInt(I)V
+    invoke-virtual {p1, v0}, Li2/a;->q(I)V
 
     :cond_4
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->g:Landroid/content/res/ColorStateList;
 
     if-eqz v0, :cond_5
 
-    const/4 v2, 0x6
+    const/4 v1, 0x6
 
-    invoke-virtual {p1, v2}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v2, p1
-
-    check-cast v2, Lu2/b;
-
-    iget-object v2, v2, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v2, v0, v1}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    invoke-virtual {p1, v0}, Li2/a;->r(Landroid/os/Parcelable;)V
 
     :cond_5
     iget-object v0, p0, Landroidx/core/graphics/drawable/IconCompat;->i:Ljava/lang/String;
@@ -526,15 +459,9 @@
 
     const/4 v1, 0x7
 
-    invoke-virtual {p1, v1}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v1}, Li2/a;->m(I)V
 
-    move-object v1, p1
-
-    check-cast v1, Lu2/b;
-
-    iget-object v1, v1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {v1, v0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Li2/a;->s(Ljava/lang/String;)V
 
     :cond_6
     iget-object p0, p0, Landroidx/core/graphics/drawable/IconCompat;->j:Ljava/lang/String;
@@ -543,13 +470,9 @@
 
     const/16 v0, 0x8
 
-    invoke-virtual {p1, v0}, Lu2/a;->h(I)V
+    invoke-virtual {p1, v0}, Li2/a;->m(I)V
 
-    check-cast p1, Lu2/b;
-
-    iget-object p1, p1, Lu2/b;->e:Landroid/os/Parcel;
-
-    invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+    invoke-virtual {p1, p0}, Li2/a;->s(Ljava/lang/String;)V
 
     :cond_7
     return-void

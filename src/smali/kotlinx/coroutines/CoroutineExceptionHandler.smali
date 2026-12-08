@@ -3,9 +3,17 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lv3/f;
+.implements Lu3/g$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lkotlinx/coroutines/CoroutineExceptionHandler$a;
+    }
+.end annotation
 
 
 # virtual methods
-.method public abstract h(Ljava/lang/Throwable;Lv3/h;)V
+.method public abstract M(Ljava/lang/Throwable;Lu3/g;)V
 .end method

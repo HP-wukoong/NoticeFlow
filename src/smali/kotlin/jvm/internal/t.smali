@@ -1,22 +1,26 @@
-.class public final Lkotlin/jvm/internal/t;
-.super Ljava/lang/Object;
+.class public Lkotlin/jvm/internal/t;
+.super Lkotlin/jvm/internal/u;
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/io/Serializable;
-
-
-# instance fields
-.field public i:D
+.implements LK3/g;
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final computeReflected()LK3/b;
+    .locals 1
 
-    iget-wide v0, p0, Lkotlin/jvm/internal/t;->i:D
+    sget-object v0, Lkotlin/jvm/internal/A;->a:Lkotlin/jvm/internal/B;
 
-    invoke-static {v0, v1}, Ljava/lang/String;->valueOf(D)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-object p0
+.end method
+
+.method public final invoke()Ljava/lang/Object;
+    .locals 0
+
+    invoke-interface {p0}, LK3/g;->get()Ljava/lang/Object;
 
     move-result-object p0
 

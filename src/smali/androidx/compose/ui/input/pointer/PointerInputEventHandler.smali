@@ -4,13 +4,15 @@
 
 
 # virtual methods
-.method public abstract invoke(LM0/A;Lv3/c;)Ljava/lang/Object;
+.method public abstract invoke(LL0/E;Lu3/e;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LM0/A;",
-            "Lv3/c;",
-            ")",
+            "LL0/E;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation

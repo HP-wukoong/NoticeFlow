@@ -1,104 +1,111 @@
 .class public final Lb0/y;
-.super LS0/a0;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# annotations
-.annotation system Ldalvik/annotation/Signature;
-    value = {
-        "LS0/a0;"
-    }
-.end annotation
-
-
-# instance fields
-.field public final a:LB/I0;
-
-
 # direct methods
-.method public constructor <init>(LB/I0;)V
-    .locals 0
+.method public static final a(Lb0/V0;Lb0/Z0;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<T:",
+            "Ljava/lang/Object;",
+            ">(",
+            "Lb0/V0;",
+            "Lb0/Z0;",
+            ")TT;"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "null cannot be cast to non-null type androidx.compose.runtime.CompositionLocal<kotlin.Any?>"
 
-    iput-object p1, p0, Lb0/y;->a:LB/I0;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
+    invoke-interface {p0, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    invoke-virtual {p1}, Lb0/Z0;->b()Lb0/R1;
+
+    move-result-object v0
+
+    :cond_0
+    check-cast v0, Lb0/R1;
+
+    invoke-interface {v0, p0}, Lb0/R1;->a(Lb0/V0;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
+.method public static final b([Lb0/a1;Lb0/V0;Lb0/V0;)Lb0/V0;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([",
+            "Lb0/a1<",
+            "*>;",
+            "Lb0/V0;",
+            "Lb0/V0;",
+            ")",
+            "Lb0/V0;"
+        }
+    .end annotation
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+    sget-object v0, Lm0/l;->g:Lm0/l;
 
-    if-ne p0, p1, :cond_0
+    new-instance v1, Lm0/l$a;
+
+    invoke-direct {v1, v0}, Lj0/f;-><init>(Lj0/d;)V
+
+    iput-object v0, v1, Lm0/l$a;->j:Lm0/l;
+
+    array-length v0, p0
+
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v0, :cond_2
+
+    aget-object v3, p0, v2
+
+    iget-object v4, v3, Lb0/a1;->a:Lb0/Z0;
+
+    iget-boolean v5, v3, Lb0/a1;->f:Z
+
+    if-nez v5, :cond_0
+
+    invoke-interface {p1, v4}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v5
+
+    if-nez v5, :cond_1
+
+    :cond_0
+    invoke-interface {p2, v4}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, Lb0/R1;
+
+    invoke-virtual {v4, v3, v5}, Lb0/Z0;->c(Lb0/a1;Lb0/R1;)Lb0/R1;
+
+    move-result-object v3
+
+    invoke-virtual {v1, v4, v3}, Lj0/f;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_1
+    add-int/lit8 v2, v2, 0x1
 
     goto :goto_0
 
-    :cond_0
-    instance-of v0, p1, Lb0/y;
-
-    if-nez v0, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    check-cast p1, Lb0/y;
-
-    iget-object p1, p1, Lb0/y;->a:LB/I0;
-
-    iget-object p0, p0, Lb0/y;->a:LB/I0;
-
-    if-ne p0, p1, :cond_2
-
-    :goto_0
-    const/4 p0, 0x1
-
-    return p0
-
     :cond_2
-    :goto_1
-    const/4 p0, 0x0
+    invoke-virtual {v1}, Lm0/l$a;->c()Lm0/l;
 
-    return p0
-.end method
+    move-result-object p0
 
-.method public final f()Lt0/p;
-    .locals 1
-
-    new-instance v0, Lb0/x;
-
-    invoke-direct {v0}, Lt0/p;-><init>()V
-
-    iget-object p0, p0, Lb0/y;->a:LB/I0;
-
-    iput-object p0, v0, Lb0/x;->w:LB/I0;
-
-    return-object v0
-.end method
-
-.method public final g(Lt0/p;)V
-    .locals 0
-
-    check-cast p1, Lb0/x;
-
-    iget-object p0, p0, Lb0/y;->a:LB/I0;
-
-    iput-object p0, p1, Lb0/x;->w:LB/I0;
-
-    invoke-static {p1}, LS0/l;->n(LS0/B0;)V
-
-    return-void
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget-object p0, p0, Lb0/y;->a:LB/I0;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    return p0
+    return-object p0
 .end method

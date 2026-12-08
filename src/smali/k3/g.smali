@@ -1,104 +1,148 @@
-.class public final synthetic Lk3/g;
+.class public final Lk3/g;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
 
-
-# instance fields
-.field public final synthetic i:Ljava/lang/String;
-
-.field public final synthetic j:Ljava/util/List;
-
-.field public final synthetic k:J
-
-.field public final synthetic l:Ljava/util/List;
-
-.field public final synthetic m:LA0/w;
-
-.field public final synthetic n:Z
-
-.field public final synthetic o:Ljava/lang/String;
-
-.field public final synthetic p:Lt0/q;
-
-.field public final synthetic q:I
-
-.field public final synthetic r:I
+# static fields
+.field public static final a:Lk3/g;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/util/List;JLjava/util/List;LA0/w;ZLjava/lang/String;Lt0/q;II)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lk3/g;
 
-    iput-object p1, p0, Lk3/g;->i:Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lk3/g;->j:Ljava/util/List;
-
-    iput-wide p3, p0, Lk3/g;->k:J
-
-    iput-object p5, p0, Lk3/g;->l:Ljava/util/List;
-
-    iput-object p6, p0, Lk3/g;->m:LA0/w;
-
-    iput-boolean p7, p0, Lk3/g;->n:Z
-
-    iput-object p8, p0, Lk3/g;->o:Ljava/lang/String;
-
-    iput-object p9, p0, Lk3/g;->p:Lt0/q;
-
-    iput p10, p0, Lk3/g;->q:I
-
-    iput p11, p0, Lk3/g;->r:I
+    sput-object v0, Lk3/g;->a:Lk3/g;
 
     return-void
 .end method
 
+.method public static a(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 3
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 12
+    const-string v0, "context"
 
-    move-object v9, p1
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    check-cast v9, Ld0/k;
+    const-string v0, "text"
 
-    check-cast p2, Ljava/lang/Integer;
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {p2}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
-    iget p1, p0, Lk3/g;->q:I
+    move-result v0
 
-    or-int/lit8 p1, p1, 0x1
+    if-eqz v0, :cond_0
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    goto :goto_4
 
-    move-result v10
+    :cond_0
+    const/4 v0, 0x0
 
-    iget-object v0, p0, Lk3/g;->i:Ljava/lang/String;
+    :try_start_0
+    const-string v1, "clipboard"
 
-    iget-object v1, p0, Lk3/g;->j:Ljava/util/List;
+    invoke-virtual {p0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
 
-    iget-wide v2, p0, Lk3/g;->k:J
+    move-result-object v1
 
-    iget-object v4, p0, Lk3/g;->l:Ljava/util/List;
+    instance-of v2, v1, Landroid/content/ClipboardManager;
 
-    iget-object v5, p0, Lk3/g;->m:LA0/w;
+    if-eqz v2, :cond_1
 
-    iget-boolean v6, p0, Lk3/g;->n:Z
+    check-cast v1, Landroid/content/ClipboardManager;
 
-    iget-object v7, p0, Lk3/g;->o:Ljava/lang/String;
+    goto :goto_0
 
-    iget-object v8, p0, Lk3/g;->p:Lt0/q;
+    :catchall_0
+    move-exception p1
 
-    iget v11, p0, Lk3/g;->r:I
+    goto :goto_2
 
-    invoke-static/range {v0 .. v11}, Lj0/k;->f(Ljava/lang/String;Ljava/util/List;JLjava/util/List;LA0/w;ZLjava/lang/String;Lt0/q;Ld0/k;II)V
+    :cond_1
+    const/4 v1, 0x0
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    :goto_0
+    if-nez v1, :cond_2
 
-    return-object p0
+    move p1, v0
+
+    goto :goto_1
+
+    :cond_2
+    invoke-static {p1, p2}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Landroid/content/ClipboardManager;->setPrimaryClip(Landroid/content/ClipData;)V
+
+    const/4 p1, 0x1
+
+    :goto_1
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_3
+
+    :goto_2
+    invoke-static {p1}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    move-result-object p1
+
+    :goto_3
+    sget-object p2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    instance-of v1, p1, Lp3/n$a;
+
+    if-eqz v1, :cond_3
+
+    move-object p1, p2
+
+    :cond_3
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_5
+
+    if-eqz p3, :cond_5
+
+    invoke-static {p3}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_4
+
+    goto :goto_4
+
+    :cond_4
+    :try_start_1
+    invoke-static {p0, p3, v0}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_4
+
+    :catchall_1
+    move-exception p0
+
+    invoke-static {p0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    :cond_5
+    :goto_4
+    return-void
 .end method

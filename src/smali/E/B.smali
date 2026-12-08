@@ -1,248 +1,163 @@
-.class public final LE/B;
+.class public abstract LE/B;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ld0/y;
-
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:Lr/t;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lr/t<",
+            "Ljava/util/List<",
+            "LP0/r0;",
+            ">;>;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final b:LE/l;
+
+.field public final c:LF/X;
+
+.field public final d:J
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
-
-    iput p1, p0, LE/B;->a:I
-
-    iput-object p2, p0, LE/B;->b:Ljava/lang/Object;
+.method public constructor <init>(JLE/l;LF/X;)V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget-object v0, Lr/h;->a:Lr/t;
+
+    new-instance v0, Lr/t;
+
+    invoke-direct {v0}, Lr/t;-><init>()V
+
+    iput-object v0, p0, LE/B;->a:Lr/t;
+
+    iput-object p3, p0, LE/B;->b:LE/l;
+
+    iput-object p4, p0, LE/B;->c:LF/X;
+
+    invoke-static {p1, p2}, Lo1/a;->h(J)I
+
+    move-result p1
+
+    const p2, 0x7fffffff
+
+    const/4 p3, 0x5
+
+    const/4 p4, 0x0
+
+    invoke-static {p4, p1, p4, p2, p3}, Lo1/b;->b(IIIII)J
+
+    move-result-wide p1
+
+    iput-wide p1, p0, LE/B;->d:J
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final dispose()V
-    .locals 2
+.method public abstract a(ILjava/lang/Object;Ljava/lang/Object;Ljava/util/List;J)LE/A;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I",
+            "Ljava/lang/Object;",
+            "Ljava/lang/Object;",
+            "Ljava/util/List<",
+            "+",
+            "LP0/r0;",
+            ">;J)",
+            "LE/A;"
+        }
+    .end annotation
+.end method
 
-    iget v0, p0, LE/B;->a:I
+.method public final b(IJ)LE/A;
+    .locals 8
 
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, LE/B;->b:LE/l;
 
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
+    invoke-interface {v0, p1}, LF/K;->c(I)Ljava/lang/Object;
 
-    check-cast p0, Ls1/y;
+    move-result-object v3
 
-    invoke-virtual {p0}, LT0/b;->f()V
+    invoke-interface {v0, p1}, LF/K;->e(I)Ljava/lang/Object;
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object v4
 
-    const/4 v0, 0x0
+    iget-object v0, p0, LE/B;->a:Lr/t;
 
-    invoke-static {p0, v0}, Landroidx/lifecycle/I;->h(Landroid/view/View;Landroidx/lifecycle/u;)V
+    invoke-virtual {v0, p1}, Lr/g;->b(I)Ljava/lang/Object;
 
-    iget-object v0, p0, Ls1/y;->x:Landroid/view/WindowManager;
+    move-result-object v1
 
-    invoke-interface {v0, p0}, Landroid/view/WindowManager;->removeViewImmediate(Landroid/view/View;)V
+    check-cast v1, Ljava/util/List;
 
-    return-void
+    if-eqz v1, :cond_0
 
-    :pswitch_0
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
+    move-object v5, v1
 
-    check-cast p0, Ls1/w;
+    move v2, p1
 
-    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
+    move-wide v6, p2
 
-    iget-object p0, p0, Ls1/w;->p:Ls1/u;
+    move-object v1, p0
 
-    invoke-virtual {p0}, LT0/b;->f()V
-
-    return-void
-
-    :pswitch_1
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, Ld/a;
-
-    iget-object p0, p0, Ld/a;->a:Lg/g;
-
-    if-eqz p0, :cond_0
-
-    iget-object v0, p0, Lg/g;->a:Lg/h;
-
-    iget-object p0, p0, Lg/g;->b:Ljava/lang/String;
-
-    invoke-virtual {v0, p0}, Lg/h;->d(Ljava/lang/String;)V
-
-    return-void
+    goto :goto_1
 
     :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
+    iget-object v1, p0, LE/B;->c:LF/X;
 
-    const-string v0, "Launcher has not been initialized"
+    invoke-virtual {v1, p1}, LF/X;->c(I)Ljava/util/List;
 
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    move-result-object v1
 
-    throw p0
+    invoke-interface {v1}, Ljava/util/List;->size()I
 
-    :pswitch_2
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
+    move-result v2
 
-    check-cast p0, La0/t2;
+    new-instance v5, Ljava/util/ArrayList;
 
-    iget-object p0, p0, La0/t2;->c:LO3/l;
+    invoke-direct {v5, v2}, Ljava/util/ArrayList;-><init>(I)V
 
-    if-eqz p0, :cond_1
+    const/4 v6, 0x0
 
-    const/4 v0, 0x0
+    :goto_0
+    if-ge v6, v2, :cond_1
 
-    invoke-virtual {p0, v0}, LO3/l;->r(Ljava/lang/Throwable;)Z
+    invoke-interface {v1, v6}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v7
+
+    check-cast v7, LP0/U;
+
+    invoke-interface {v7, p2, p3}, LP0/U;->i(J)LP0/r0;
+
+    move-result-object v7
+
+    invoke-virtual {v5, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    add-int/lit8 v6, v6, 0x1
+
+    goto :goto_0
 
     :cond_1
-    return-void
+    invoke-virtual {v0, p1, v5}, Lr/t;->i(ILjava/lang/Object;)V
 
-    :pswitch_3
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
+    move-object v1, p0
 
-    check-cast p0, La0/y0;
+    move v2, p1
 
-    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
+    move-wide v6, p2
 
-    iget-object p0, p0, La0/y0;->q:La0/v0;
-
-    invoke-virtual {p0}, LT0/b;->f()V
-
-    return-void
-
-    :pswitch_4
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LT0/p0;
-
-    iget-object p0, p0, LT0/p0;->j:LT0/r0;
-
-    invoke-virtual {p0}, LT0/r0;->invoke()Ljava/lang/Object;
-
-    return-void
-
-    :pswitch_5
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LQ/c;
-
-    iget-object p0, p0, LQ/c;->c:Ld0/k0;
-
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    :goto_1
+    invoke-virtual/range {v1 .. v7}, LE/B;->a(ILjava/lang/Object;Ljava/lang/Object;Ljava/util/List;J)LE/A;
 
     move-result-object p0
 
-    check-cast p0, LQ/b;
-
-    if-eqz p0, :cond_2
-
-    invoke-virtual {p0}, LQ/b;->close()V
-
-    :cond_2
-    return-void
-
-    :pswitch_6
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LO/i;
-
-    iget-object v0, p0, LO/i;->e:Lr0/t;
-
-    iget-object v1, v0, Lr0/t;->h:LR1/e;
-
-    if-eqz v1, :cond_3
-
-    invoke-virtual {v1}, LR1/e;->a()V
-
-    :cond_3
-    invoke-virtual {v0}, Lr0/t;->a()V
-
-    iget-object v0, p0, LO/i;->h:Landroid/view/ActionMode;
-
-    if-eqz v0, :cond_4
-
-    invoke-virtual {v0}, Landroid/view/ActionMode;->finish()V
-
-    :cond_4
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LO/i;->h:Landroid/view/ActionMode;
-
-    return-void
-
-    :pswitch_7
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LU/d0;
-
-    invoke-virtual {p0}, LU/d0;->o()V
-
-    return-void
-
-    :pswitch_8
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LE/M;
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, LE/M;->f:Z
-
-    return-void
-
-    :pswitch_9
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LE/Q;
-
-    iget-object v0, p0, LE/Q;->c:LE/h0;
-
-    if-eqz v0, :cond_5
-
-    const/4 v1, 0x0
-
-    iput-boolean v1, v0, LE/h0;->a:Z
-
-    :cond_5
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LE/Q;->c:LE/h0;
-
-    return-void
-
-    :pswitch_a
-    iget-object p0, p0, LE/B;->b:Ljava/lang/Object;
-
-    check-cast p0, LE/C;
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LE/C;->d:Ln0/f;
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

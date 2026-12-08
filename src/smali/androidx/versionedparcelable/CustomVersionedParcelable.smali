@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lu2/c;
+.implements Li2/c;
 
 
 # direct methods

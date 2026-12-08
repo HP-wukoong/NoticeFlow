@@ -3,78 +3,50 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements LE3/q;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:Z
 
-.field public final synthetic j:LE3/c;
+.field public final synthetic e:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(LE3/c;I)V
+.method public synthetic constructor <init>(ZZ)V
     .locals 0
 
-    iput p2, p0, Lcom/spark/noticeflow/ui/screens/h1;->i:I
-
-    iput-object p1, p0, Lcom/spark/noticeflow/ui/screens/h1;->j:LE3/c;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-boolean p1, p0, Lcom/spark/noticeflow/ui/screens/h1;->d:Z
+
+    iput-boolean p2, p0, Lcom/spark/noticeflow/ui/screens/h1;->e:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iget v0, p0, Lcom/spark/noticeflow/ui/screens/h1;->i:I
+    check-cast p1, Lt/G;
 
-    iget-object p0, p0, Lcom/spark/noticeflow/ui/screens/h1;->j:LE3/c;
+    check-cast p2, Lb0/n;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p3, Ljava/lang/Integer;
 
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->K4(LE3/c;)Lq3/m;
+    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
 
-    move-result-object p0
+    move-result p3
 
-    return-object p0
+    iget-boolean v0, p0, Lcom/spark/noticeflow/ui/screens/h1;->d:Z
 
-    :pswitch_0
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->T5(LE3/c;)Lq3/m;
+    iget-boolean p0, p0, Lcom/spark/noticeflow/ui/screens/h1;->e:Z
 
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_1
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->D5(LE3/c;)Lq3/m;
+    invoke-static {v0, p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/FeaturesScreenKt;->C0(ZZLt/G;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
-
-    :pswitch_2
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->Q2(LE3/c;)Lq3/m;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_3
-    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->X2(LE3/c;)Lq3/m;
-
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

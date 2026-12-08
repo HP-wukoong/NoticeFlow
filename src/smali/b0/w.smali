@@ -2,95 +2,118 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
-
-
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:La0/t2;
-
 
 # direct methods
-.method public synthetic constructor <init>(La0/t2;I)V
-    .locals 0
+.method public static final a(Lb0/a1;LE3/p;Lb0/n;I)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lb0/a1<",
+            "*>;",
+            "LE3/p<",
+            "-",
+            "Lb0/n;",
+            "-",
+            "Ljava/lang/Integer;",
+            "Lp3/C;",
+            ">;",
+            "Lb0/n;",
+            "I)V"
+        }
+    .end annotation
 
-    iput p2, p0, Lb0/w;->a:I
+    const v0, -0x8ed3d8b
 
-    iput-object p1, p0, Lb0/w;->b:La0/t2;
+    invoke-interface {p2, v0}, Lb0/n;->E(I)Lb0/n;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object p2
 
+    invoke-interface {p2, p0}, Lb0/n;->h(Lb0/a1;)V
+
+    shr-int/lit8 v0, p3, 0x3
+
+    and-int/lit8 v0, v0, 0xe
+
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v0
+
+    invoke-interface {p1, p2, v0}, LE3/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    invoke-interface {p2}, Lb0/n;->N()V
+
+    invoke-interface {p2}, Lb0/n;->U()Lb0/d1;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_0
+
+    new-instance v0, LL/x;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, p1, p3, v1}, LL/x;-><init>(Ljava/lang/Object;LE3/p;II)V
+
+    iput-object v0, p2, Lb0/d1;->d:LE3/p;
+
+    :cond_0
     return-void
 .end method
 
+.method public static final b([Lb0/a1;LE3/p;Lb0/n;I)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "([",
+            "Lb0/a1<",
+            "*>;",
+            "LE3/p<",
+            "-",
+            "Lb0/n;",
+            "-",
+            "Ljava/lang/Integer;",
+            "Lp3/C;",
+            ">;",
+            "Lb0/n;",
+            "I)V"
+        }
+    .end annotation
 
-# virtual methods
-.method public final invoke(LM0/A;Lv3/c;)Ljava/lang/Object;
-    .locals 3
+    const v0, 0x18bf8a0a
 
-    iget v0, p0, Lb0/w;->a:I
+    invoke-interface {p2, v0}, Lb0/n;->E(I)Lb0/n;
 
-    packed-switch v0, :pswitch_data_0
+    move-result-object p2
 
-    new-instance v0, Lb0/v;
+    invoke-interface {p2, p0}, Lb0/n;->s([Lb0/a1;)V
 
-    const/4 v1, 0x0
+    shr-int/lit8 v0, p3, 0x3
 
-    const/4 v2, 0x1
+    and-int/lit8 v0, v0, 0xe
 
-    iget-object p0, p0, Lb0/w;->b:La0/t2;
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    invoke-direct {v0, p1, p0, v1, v2}, Lb0/v;-><init>(LM0/A;La0/t2;Lv3/c;I)V
+    move-result-object v0
 
-    invoke-static {v0, p2}, LO3/A;->e(LE3/e;Lv3/c;)Ljava/lang/Object;
+    invoke-interface {p1, p2, v0}, LE3/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object p0
+    invoke-interface {p2}, Lb0/n;->u()V
 
-    sget-object p1, Lw3/a;->i:Lw3/a;
+    invoke-interface {p2}, Lb0/n;->U()Lb0/d1;
 
-    if-ne p0, p1, :cond_0
+    move-result-object p2
 
-    goto :goto_0
+    if-eqz p2, :cond_0
+
+    new-instance v0, LL/v;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, p1, p3, v1}, LL/v;-><init>(Ljava/lang/Object;LE3/p;II)V
+
+    iput-object v0, p2, Lb0/d1;->d:LE3/p;
 
     :cond_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    :goto_0
-    return-object p0
-
-    :pswitch_0
-    new-instance v0, Lb0/v;
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x0
-
-    iget-object p0, p0, Lb0/w;->b:La0/t2;
-
-    invoke-direct {v0, p1, p0, v1, v2}, Lb0/v;-><init>(LM0/A;La0/t2;Lv3/c;I)V
-
-    invoke-static {v0, p2}, LO3/A;->e(LE3/e;Lv3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    sget-object p1, Lw3/a;->i:Lw3/a;
-
-    if-ne p0, p1, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    :goto_1
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

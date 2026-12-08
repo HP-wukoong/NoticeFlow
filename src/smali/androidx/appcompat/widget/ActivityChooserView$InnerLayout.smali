@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final i:[I
+.field public static final d:[I
 
 
 # direct methods
@@ -17,7 +17,7 @@
 
     move-result-object v0
 
-    sput-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->i:[I
+    sput-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->d:[I
 
     return-void
 .end method
@@ -27,7 +27,7 @@
 
     invoke-direct {p0, p1, p2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
-    sget-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->i:[I
+    sget-object v0, Landroidx/appcompat/widget/ActivityChooserView$InnerLayout;->d:[I
 
     invoke-virtual {p1, p2, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
 
@@ -47,7 +47,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {p1, v1}, Lk/a;->D(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1, v1}, LF/J;->d(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 

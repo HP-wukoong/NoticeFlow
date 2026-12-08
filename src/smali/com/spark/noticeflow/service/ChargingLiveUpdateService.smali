@@ -39,7 +39,7 @@
 
 .field private batteryReceiver:Landroid/content/BroadcastReceiver;
 
-.field private final featurePreferences$delegate:Lq3/d;
+.field private final featurePreferences$delegate:Lp3/h;
 
 .field private final fullDismissInFlight:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -51,11 +51,11 @@
 
 .field private lastValidVoltage:I
 
-.field private pollingJob:LO3/c0;
+.field private pollingJob:LP3/m0;
 
-.field private final publisher$delegate:Lq3/d;
+.field private final publisher$delegate:Lp3/h;
 
-.field private final serviceScope:LO3/y;
+.field private final serviceScope:LP3/C;
 
 .field private smoothedPowerW:Ljava/lang/Double;
 
@@ -68,7 +68,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$Companion;-><init>(Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$Companion;-><init>(Lkotlin/jvm/internal/h;)V
 
     sput-object v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->Companion:Lcom/spark/noticeflow/service/ChargingLiveUpdateService$Companion;
 
@@ -130,23 +130,23 @@
 
     invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
-    sget-object v0, LO3/J;->a:LV3/e;
+    sget-object v0, LP3/T;->a:LW3/c;
 
-    invoke-static {}, LO3/A;->b()LO3/s0;
+    invoke-static {}, LP3/G0;->b()LP3/F0;
 
     move-result-object v1
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {v0, v1}, Lj0/k;->X(Lv3/f;Lv3/h;)Lv3/h;
+    invoke-static {v0, v1}, Lu3/g$a$a;->c(Lu3/g$a;Lu3/g;)Lu3/g;
 
     move-result-object v0
 
-    invoke-static {v0}, LO3/A;->a(Lv3/h;)LT3/c;
+    invoke-static {v0}, LP3/D;->a(Lu3/g;)LU3/c;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LO3/y;
+    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LP3/C;
 
     new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -156,35 +156,37 @@
 
     iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->fullDismissInFlight:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    new-instance v0, Lcom/spark/noticeflow/service/a;
+    new-instance v0, LQ2/r;
 
-    invoke-direct {v0, p0, v1}, Lcom/spark/noticeflow/service/a;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;I)V
+    const/4 v1, 0x2
 
-    invoke-static {v0}, Lk/a;->G(LE3/a;)Lq3/j;
+    invoke-direct {v0, p0, v1}, LQ2/r;-><init>(Landroid/content/Context;I)V
+
+    invoke-static {v0}, LS3/G;->c(LE3/a;)Lp3/q;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->featurePreferences$delegate:Lq3/d;
+    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->featurePreferences$delegate:Lp3/h;
 
-    new-instance v0, Lcom/spark/noticeflow/service/a;
+    new-instance v0, LY2/c;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p0, v1}, Lcom/spark/noticeflow/service/a;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;I)V
+    invoke-direct {v0, v1, p0}, LY2/c;-><init>(ILjava/lang/Object;)V
 
-    invoke-static {v0}, Lk/a;->G(LE3/a;)Lq3/j;
+    invoke-static {v0}, LS3/G;->c(LE3/a;)Lp3/q;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publisher$delegate:Lq3/d;
+    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publisher$delegate:Lp3/h;
 
     return-void
 .end method
 
-.method public static synthetic a(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lg3/o;
+.method public static synthetic a(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
     .locals 0
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publisher_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lg3/o;
+    invoke-static {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publisher_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object p0
 
@@ -199,20 +201,20 @@
     return-void
 .end method
 
-.method public static final synthetic access$getPublisher(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lg3/o;
+.method public static final synthetic access$getPublisher(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
     .locals 0
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getPublisher()Lg3/o;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getPublisher()Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static final synthetic access$publishUpdate(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lv3/c;)Ljava/lang/Object;
+.method public static final synthetic access$publishUpdate(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lu3/e;)Ljava/lang/Object;
     .locals 0
 
-    invoke-direct {p0, p1}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publishUpdate(Lv3/c;)Ljava/lang/Object;
+    invoke-direct {p0, p1}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publishUpdate(Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -227,18 +229,18 @@
     return-void
 .end method
 
-.method public static synthetic b(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)LX2/a;
+.method public static synthetic b(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 0
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->featurePreferences_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)LX2/a;
+    invoke-static {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->featurePreferences_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private final calculatePower(JI)Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
-    .locals 26
+.method private final calculatePower(JIZ)Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
+    .locals 25
 
     move-object/from16 v0, p0
 
@@ -246,11 +248,11 @@
 
     move/from16 v3, p3
 
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v4
 
-    invoke-virtual {v4}, LX2/a;->f()D
+    invoke-virtual {v4}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingVirtualVoltage()D
 
     move-result-wide v4
 
@@ -260,140 +262,158 @@
 
     div-double/2addr v6, v8
 
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v8
 
-    const/4 v9, 0x0
-
-    const-string v10, "charging_reverse_current"
-
-    const-string v11, "reverse_current"
-
-    invoke-virtual {v8, v9, v10, v11}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
+    invoke-virtual {v8}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingPowerCalibration()Z
 
     move-result v8
 
-    const-wide/high16 v10, 0x3ff0000000000000L    # 1.0
-
-    if-eqz v8, :cond_0
-
-    const-wide/high16 v12, -0x4010000000000000L    # -1.0
-
-    goto :goto_0
-
-    :cond_0
-    move-wide v12, v10
-
-    :goto_0
-    mul-double v24, v6, v12
-
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v8
-
-    const-string v12, "charging_virtual_voltage_enabled"
-
-    const-string v13, "use_virtual_voltage"
-
-    invoke-virtual {v8, v9, v12, v13}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v8
-
-    const-wide/16 v12, 0x0
-
-    const-wide/16 v14, 0x0
-
-    const-wide v16, 0x408f400000000000L    # 1000.0
+    const-wide/high16 v9, 0x3ff0000000000000L    # 1.0
 
     if-eqz v8, :cond_1
 
+    invoke-static {v6, v7}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide v11
+
+    if-eqz p4, :cond_0
+
+    :goto_0
+    move-wide/from16 v23, v11
+
     goto :goto_2
 
+    :cond_0
+    neg-double v11, v11
+
+    goto :goto_0
+
     :cond_1
-    if-lez v3, :cond_2
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    int-to-double v3, v3
+    move-result-object v8
 
-    div-double v4, v3, v16
+    invoke-virtual {v8}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingReverseCurrent()Z
 
-    :goto_1
-    move-wide/from16 v20, v4
+    move-result v8
 
-    goto :goto_3
+    if-eqz v8, :cond_2
 
-    :cond_2
-    cmp-long v3, v1, v14
+    const-wide/high16 v11, -0x4010000000000000L    # -1.0
 
-    if-eqz v3, :cond_3
-
-    :goto_2
     goto :goto_1
 
-    :cond_3
-    move-wide/from16 v20, v12
+    :cond_2
+    move-wide v11, v9
 
-    :goto_3
-    cmp-long v1, v1, v14
+    :goto_1
+    mul-double/2addr v11, v6
 
-    if-nez v1, :cond_4
+    goto :goto_0
 
-    cmpg-double v1, v20, v12
+    :goto_2
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    if-gtz v1, :cond_4
+    move-result-object v8
 
-    new-instance v14, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
+    invoke-virtual {v8}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingUseVirtualVoltage()Z
 
-    const-wide/16 v18, 0x0
+    move-result v8
 
-    mul-double v22, v20, v6
+    const-wide/16 v11, 0x0
 
-    const-string v15, "---"
+    const-wide/16 v13, 0x0
 
-    const-wide/16 v16, 0x0
+    const-wide v15, 0x408f400000000000L    # 1000.0
 
-    invoke-direct/range {v14 .. v25}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;-><init>(Ljava/lang/String;DDDDD)V
-
-    return-object v14
-
-    :cond_4
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v1
-
-    const-string v2, "charging_dual_cell"
-
-    const-string v3, "dual_cell"
-
-    invoke-virtual {v1, v9, v2, v3}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_5
-
-    const-wide/high16 v1, 0x4000000000000000L    # 2.0
-
-    mul-double v1, v1, v20
-
-    move-wide/from16 v4, v20
-
-    move-wide/from16 v20, v1
+    if-eqz v8, :cond_3
 
     goto :goto_4
 
-    :cond_5
-    move-wide/from16 v4, v20
+    :cond_3
+    if-lez v3, :cond_4
+
+    int-to-double v3, v3
+
+    div-double v4, v3, v15
+
+    :goto_3
+    move-wide/from16 v19, v4
+
+    goto :goto_5
+
+    :cond_4
+    cmp-long v3, v1, v13
+
+    if-eqz v3, :cond_5
 
     :goto_4
-    mul-double v1, v20, v24
+    goto :goto_3
 
-    mul-double v22, v4, v6
+    :cond_5
+    move-wide/from16 v19, v11
+
+    :goto_5
+    cmp-long v1, v1, v13
+
+    if-nez v1, :cond_6
+
+    cmpg-double v1, v19, v11
+
+    if-gtz v1, :cond_6
+
+    new-instance v13, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
+
+    const-wide/16 v17, 0x0
+
+    mul-double v21, v19, v6
+
+    const-string v14, "---"
+
+    const-wide/16 v15, 0x0
+
+    invoke-direct/range {v13 .. v24}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;-><init>(Ljava/lang/String;DDDDD)V
+
+    return-object v13
+
+    :cond_6
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingDualCell()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_7
+
+    const-wide/high16 v1, 0x4000000000000000L    # 2.0
+
+    mul-double v1, v1, v19
+
+    move-wide/from16 v4, v19
+
+    move-wide/from16 v19, v1
+
+    goto :goto_6
+
+    :cond_7
+    move-wide/from16 v4, v19
+
+    :goto_6
+    mul-double v1, v19, v23
+
+    mul-double v21, v4, v6
 
     iget-object v3, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->smoothedPowerW:Ljava/lang/Double;
 
     const/4 v4, 0x1
 
-    if-eqz v3, :cond_7
+    if-eqz v3, :cond_9
+
+    invoke-static {v3}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
     invoke-virtual {v3}, Ljava/lang/Double;->doubleValue()D
 
@@ -409,11 +429,11 @@
 
     cmpl-double v3, v5, v7
 
-    if-lez v3, :cond_6
+    if-lez v3, :cond_8
 
-    goto :goto_5
+    goto :goto_7
 
-    :cond_6
+    :cond_8
     const-wide v5, 0x3fd3333333333333L    # 0.3
 
     mul-double/2addr v1, v5
@@ -424,7 +444,7 @@
 
     iget-object v3, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->smoothedPowerW:Ljava/lang/Double;
 
-    invoke-static {v3}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    invoke-static {v3}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
     invoke-virtual {v3}, Ljava/lang/Double;->doubleValue()D
 
@@ -438,22 +458,22 @@
 
     move-result-object v1
 
-    goto :goto_6
+    goto :goto_8
 
-    :cond_7
-    :goto_5
+    :cond_9
+    :goto_7
     invoke-static {v1, v2}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
     move-result-object v1
 
-    :goto_6
+    :goto_8
     iput-object v1, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->smoothedPowerW:Ljava/lang/Double;
 
     invoke-virtual {v1}, Ljava/lang/Double;->doubleValue()D
 
-    move-result-wide v18
+    move-result-wide v17
 
-    invoke-static/range {v18 .. v19}, Ljava/lang/Math;->abs(D)D
+    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v2
 
@@ -461,7 +481,7 @@
 
     cmpl-double v0, v2, v5
 
-    if-ltz v0, :cond_8
+    if-ltz v0, :cond_a
 
     filled-new-array {v1}, [Ljava/lang/Object;
 
@@ -477,13 +497,13 @@
 
     move-result-object v0
 
-    :goto_7
-    move-object v15, v0
+    :goto_9
+    move-object v14, v0
 
-    goto :goto_8
+    goto :goto_a
 
-    :cond_8
-    invoke-static/range {v18 .. v19}, Ljava/lang/Math;->abs(D)D
+    :cond_a
+    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v2
 
@@ -491,7 +511,7 @@
 
     cmpl-double v0, v2, v5
 
-    if-ltz v0, :cond_9
+    if-ltz v0, :cond_b
 
     filled-new-array {v1}, [Ljava/lang/Object;
 
@@ -507,16 +527,16 @@
 
     move-result-object v0
 
-    goto :goto_7
+    goto :goto_9
 
-    :cond_9
-    invoke-static/range {v18 .. v19}, Ljava/lang/Math;->abs(D)D
+    :cond_b
+    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v2
 
-    cmpl-double v0, v2, v10
+    cmpl-double v0, v2, v9
 
-    if-ltz v0, :cond_a
+    if-ltz v0, :cond_c
 
     filled-new-array {v1}, [Ljava/lang/Object;
 
@@ -532,10 +552,10 @@
 
     move-result-object v0
 
-    goto :goto_7
+    goto :goto_9
 
-    :cond_a
-    invoke-static/range {v18 .. v19}, Ljava/lang/Math;->abs(D)D
+    :cond_c
+    invoke-static/range {v17 .. v18}, Ljava/lang/Math;->abs(D)D
 
     move-result-wide v2
 
@@ -543,7 +563,7 @@
 
     cmpl-double v0, v2, v5
 
-    if-ltz v0, :cond_b
+    if-ltz v0, :cond_d
 
     filled-new-array {v1}, [Ljava/lang/Object;
 
@@ -559,9 +579,9 @@
 
     move-result-object v0
 
-    goto :goto_7
+    goto :goto_9
 
-    :cond_b
+    :cond_d
     filled-new-array {v1}, [Ljava/lang/Object;
 
     move-result-object v0
@@ -576,20 +596,20 @@
 
     move-result-object v0
 
-    goto :goto_7
+    goto :goto_9
 
-    :goto_8
-    new-instance v14, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
+    :goto_a
+    new-instance v13, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
 
-    mul-double v16, v16, v24
+    mul-double v15, v15, v23
 
-    invoke-direct/range {v14 .. v25}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;-><init>(Ljava/lang/String;DDDDD)V
+    invoke-direct/range {v13 .. v24}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;-><init>(Ljava/lang/String;DDDDD)V
 
-    return-object v14
+    return-object v13
 .end method
 
 .method private final dismissAndStopAfterPublish()V
-    .locals 8
+    .locals 12
 
     iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->fullDismissInFlight:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -606,53 +626,55 @@
     return-void
 
     :cond_0
-    new-instance v1, Lg3/d;
+    new-instance v1, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v2
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "charging:power:dismiss:"
 
-    const-string v4, "charging:power:dismiss:"
-
-    invoke-direct {v0, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v2, v3, v0}, LS1/a;->a(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
-    sget-object v4, Lg3/h;->k:Lg3/h;
+    sget-object v4, Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;->CHARGING:Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;
 
-    sget-object v5, Lg3/b;->k:Lg3/b;
+    sget-object v5, Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;->DISMISS:Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;
 
-    const/4 v6, 0x0
+    const/16 v10, 0x70
 
-    const/16 v7, 0x30
+    const/4 v11, 0x0
 
     const-string v3, "charging:power"
 
-    invoke-direct/range {v1 .. v7}, Lg3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Lg3/h;Lg3/b;Lg3/a;I)V
+    const/4 v6, 0x0
 
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LO3/y;
+    const-wide/16 v7, 0x0
+
+    const/4 v9, 0x0
+
+    invoke-direct/range {v1 .. v11}, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;JLjava/lang/String;ILkotlin/jvm/internal/h;)V
+
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LP3/C;
 
     new-instance v2, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$dismissAndStopAfterPublish$1;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v1, v3}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$dismissAndStopAfterPublish$1;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lg3/d;Lv3/c;)V
+    invoke-direct {v2, p0, v1, v3}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$dismissAndStopAfterPublish$1;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;Lu3/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v0, v3, v2, p0}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-static {v0, v3, v2, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
     return-void
 .end method
 
 .method private final evaluateAndPoll()V
-    .locals 8
+    .locals 9
+
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->refreshBatteryIntent()V
 
     iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastBatteryIntent:Landroid/content/Intent;
 
@@ -667,141 +689,168 @@
 
     invoke-virtual {v0, v1, v2}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    move-result v0
+    move-result v1
 
-    const/4 v1, 0x2
-
-    const/4 v3, 0x0
+    const/4 v3, 0x2
 
     const/4 v4, 0x5
 
-    if-eq v0, v1, :cond_2
+    const/4 v5, 0x0
 
-    if-ne v0, v4, :cond_1
+    if-eq v1, v3, :cond_2
+
+    if-ne v1, v4, :cond_1
 
     goto :goto_0
 
     :cond_1
-    move v1, v3
+    move v3, v5
 
     goto :goto_1
 
     :cond_2
     :goto_0
-    move v1, v2
+    move v3, v2
 
     :goto_1
-    if-ne v0, v4, :cond_3
+    const-string v6, "level"
 
-    move v0, v2
+    const/4 v7, -0x1
+
+    invoke-virtual {v0, v6, v7}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v6
+
+    const-string v7, "scale"
+
+    const/16 v8, 0x64
+
+    invoke-virtual {v0, v7, v8}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+
+    move-result v0
+
+    if-lez v0, :cond_3
+
+    mul-int/2addr v6, v8
+
+    div-int/2addr v6, v0
+
+    invoke-static {v6, v5, v8}, LJ3/h;->e(III)I
+
+    move-result v0
 
     goto :goto_2
 
     :cond_3
-    move v0, v3
+    move v0, v5
 
     :goto_2
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    if-eq v1, v4, :cond_5
+
+    if-lt v0, v8, :cond_4
+
+    goto :goto_3
+
+    :cond_4
+    move v2, v5
+
+    :cond_5
+    :goto_3
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingOnlyWhenPlugged()Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_7
+
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v4
 
-    const-string v5, "charging_only_when_plugged"
+    invoke-virtual {v4}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingAutoCloseWhenFull()Z
 
-    invoke-virtual {v4, v2, v5, v5}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
+    move-result v4
 
-    move-result v2
+    if-eqz v4, :cond_7
 
-    const/4 v4, 0x0
+    if-eqz v2, :cond_7
 
-    if-eqz v2, :cond_5
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    if-eqz v0, :cond_6
 
-    move-result-object v5
+    invoke-interface {v0, v1}, LP3/m0;->c(Ljava/util/concurrent/CancellationException;)V
 
-    const-string v6, "charging_auto_close_when_full"
-
-    const-string v7, "auto_close_when_full"
-
-    invoke-virtual {v5, v3, v6, v7}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_5
-
-    if-eqz v0, :cond_5
-
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
-
-    if-eqz v0, :cond_4
-
-    invoke-interface {v0, v4}, LO3/c0;->b(Ljava/util/concurrent/CancellationException;)V
-
-    :cond_4
-    iput-object v4, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
+    :cond_6
+    iput-object v1, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
     invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->dismissAndStopAfterPublish()V
 
     return-void
 
-    :cond_5
-    if-eqz v2, :cond_7
+    :cond_7
+    if-eqz v0, :cond_9
 
-    if-nez v1, :cond_7
+    if-nez v3, :cond_9
 
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
-    if-eqz v0, :cond_6
+    if-eqz v0, :cond_8
 
-    invoke-interface {v0, v4}, LO3/c0;->b(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, LP3/m0;->c(Ljava/util/concurrent/CancellationException;)V
 
-    :cond_6
-    iput-object v4, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
+    :cond_8
+    iput-object v1, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
     invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publishDismiss()V
 
     return-void
 
-    :cond_7
+    :cond_9
     invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->startPolling()V
 
     return-void
 .end method
 
-.method private static final featurePreferences_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)LX2/a;
+.method private static final featurePreferences_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 1
 
-    new-instance v0, LX2/a;
+    new-instance v0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-direct {v0, p0}, LX2/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Lcom/spark/noticeflow/feature/FeaturePreferences;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
-.method private final getFeaturePreferences()LX2/a;
+.method private final getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->featurePreferences$delegate:Lq3/d;
+    iget-object p0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->featurePreferences$delegate:Lp3/h;
 
-    invoke-interface {p0}, Lq3/d;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lp3/h;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, LX2/a;
+    check-cast p0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     return-object p0
 .end method
 
-.method private final getPublisher()Lg3/o;
+.method private final getPublisher()Lcom/spark/noticeflow/liveupdate/IslandRouter;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publisher$delegate:Lq3/d;
+    iget-object p0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publisher$delegate:Lp3/h;
 
-    invoke-interface {p0}, Lq3/d;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lp3/h;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lg3/o;
+    check-cast p0, Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     return-object p0
 .end method
@@ -836,60 +885,62 @@
 .end method
 
 .method private final publishDismiss()V
-    .locals 7
+    .locals 11
 
-    new-instance v0, Lg3/d;
+    new-instance v0, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v1
 
-    new-instance v3, Ljava/lang/StringBuilder;
+    const-string v3, "charging:power:dismiss:"
 
-    const-string v4, "charging:power:dismiss:"
-
-    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v3, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v1, v2, v3}, LS1/a;->a(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    sget-object v3, Lg3/h;->k:Lg3/h;
+    sget-object v3, Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;->CHARGING:Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;
 
-    sget-object v4, Lg3/b;->k:Lg3/b;
+    sget-object v4, Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;->DISMISS:Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;
 
-    const/4 v5, 0x0
+    const/16 v9, 0x70
 
-    const/16 v6, 0x30
+    const/4 v10, 0x0
 
     const-string v2, "charging:power"
 
-    invoke-direct/range {v0 .. v6}, Lg3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Lg3/h;Lg3/b;Lg3/a;I)V
+    const/4 v5, 0x0
 
-    iget-object v1, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LO3/y;
+    const-wide/16 v6, 0x0
+
+    const/4 v8, 0x0
+
+    invoke-direct/range {v0 .. v10}, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;JLjava/lang/String;ILkotlin/jvm/internal/h;)V
+
+    iget-object v1, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LP3/C;
 
     new-instance v2, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$publishDismiss$1;
 
     const/4 v3, 0x0
 
-    invoke-direct {v2, p0, v0, v3}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$publishDismiss$1;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lg3/d;Lv3/c;)V
+    invoke-direct {v2, p0, v0, v3}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$publishDismiss$1;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;Lu3/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v1, v3, v2, p0}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-static {v1, v3, v2, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
     return-void
 .end method
 
-.method private final publishUpdate(Lv3/c;)Ljava/lang/Object;
-    .locals 41
+.method private final publishUpdate(Lu3/e;)Ljava/lang/Object;
+    .locals 47
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lv3/c;",
-            ")",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
@@ -898,506 +949,525 @@
 
     iget-object v1, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastBatteryIntent:Landroid/content/Intent;
 
-    sget-object v2, Lq3/m;->a:Lq3/m;
-
     if-nez v1, :cond_0
 
-    goto/16 :goto_6
+    sget-object v0, Lp3/C;->a:Lp3/C;
+
+    return-object v0
 
     :cond_0
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    move-result-object v3
+    move-result-object v2
 
-    invoke-virtual {v3}, LX2/a;->e()Z
+    invoke-virtual {v2}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingEnabled()Z
 
-    move-result v3
+    move-result v2
 
-    if-nez v3, :cond_1
+    if-nez v2, :cond_1
 
     invoke-virtual {v0}, Landroid/app/Service;->stopSelf()V
 
-    return-object v2
+    sget-object v0, Lp3/C;->a:Lp3/C;
+
+    return-object v0
 
     :cond_1
-    const-string v3, "status"
+    const-string v2, "status"
 
-    const/4 v4, 0x1
+    const/4 v3, 0x1
 
-    invoke-virtual {v1, v3, v4}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    move-result v5
+    move-result v4
 
-    const/4 v6, 0x2
-
-    const/4 v7, 0x0
-
-    if-eq v5, v6, :cond_3
+    const/4 v5, 0x2
 
     const/4 v6, 0x5
 
-    if-ne v5, v6, :cond_2
+    const/4 v7, 0x0
+
+    if-eq v4, v5, :cond_3
+
+    if-ne v4, v6, :cond_2
 
     goto :goto_0
 
     :cond_2
-    move v5, v7
+    move v4, v7
 
     goto :goto_1
 
     :cond_3
     :goto_0
-    move v5, v4
+    move v4, v3
 
     :goto_1
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    move-result-object v6
+    move-result-object v8
 
-    const-string v8, "charging_only_when_plugged"
+    invoke-virtual {v8}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingOnlyWhenPlugged()Z
 
-    invoke-virtual {v6, v4, v8, v8}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
+    move-result v8
 
-    move-result v6
+    if-eqz v8, :cond_4
 
-    if-eqz v6, :cond_4
-
-    if-nez v5, :cond_4
+    if-nez v4, :cond_4
 
     invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publishDismiss()V
 
-    return-object v2
+    sget-object v0, Lp3/C;->a:Lp3/C;
+
+    return-object v0
 
     :cond_4
-    invoke-virtual {v1, v3, v4}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    invoke-virtual {v1, v2, v3}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    const-string v3, "level"
+    move-result v2
 
-    const/4 v5, -0x1
+    const-string v4, "level"
 
-    invoke-virtual {v1, v3, v5}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    const/4 v8, -0x1
 
-    move-result v3
+    invoke-virtual {v1, v4, v8}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    const-string v6, "scale"
+    move-result v4
 
-    const/16 v8, 0x64
+    const-string v9, "scale"
 
-    invoke-virtual {v1, v6, v8}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    const/16 v10, 0x64
 
-    move-result v6
+    invoke-virtual {v1, v9, v10}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    const-string v9, "plugged"
+    move-result v9
 
-    invoke-virtual {v1, v9, v5}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    const-string v11, "plugged"
 
-    const-string v5, "temperature"
+    invoke-virtual {v1, v11, v8}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    invoke-virtual {v1, v5, v7}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
+    const-string v8, "temperature"
 
-    move-result v5
+    invoke-virtual {v1, v8, v7}, Landroid/content/Intent;->getIntExtra(Ljava/lang/String;I)I
 
-    int-to-double v9, v5
+    move-result v8
 
-    const-wide/high16 v11, 0x4024000000000000L    # 10.0
+    int-to-double v11, v8
 
-    div-double/2addr v9, v11
+    const-wide/high16 v13, 0x4024000000000000L    # 10.0
 
-    if-lez v6, :cond_5
+    div-double/2addr v11, v13
 
-    mul-int/2addr v3, v8
+    if-ne v2, v5, :cond_5
 
-    div-int/2addr v3, v6
-
-    invoke-static {v3, v7, v8}, La/a;->u(III)I
-
-    move-result v3
+    move v5, v3
 
     goto :goto_2
 
     :cond_5
-    move v3, v7
+    move v5, v7
 
     :goto_2
+    if-ne v2, v6, :cond_6
+
+    move v8, v3
+
+    goto :goto_3
+
+    :cond_6
+    move v8, v7
+
+    :goto_3
+    if-lez v9, :cond_7
+
+    mul-int/2addr v4, v10
+
+    div-int/2addr v4, v9
+
+    invoke-static {v4, v7, v10}, LJ3/h;->e(III)I
+
+    move-result v4
+
+    goto :goto_4
+
+    :cond_7
+    move v4, v7
+
+    :goto_4
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingOnlyWhenPlugged()Z
+
+    move-result v9
+
+    const/4 v13, 0x0
+
+    if-eqz v9, :cond_a
+
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v9
+
+    invoke-virtual {v9}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingAutoCloseWhenFull()Z
+
+    move-result v9
+
+    if-eqz v9, :cond_a
+
+    if-nez v8, :cond_8
+
+    if-lt v4, v10, :cond_a
+
+    :cond_8
+    iget-object v1, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
+
+    if-eqz v1, :cond_9
+
+    invoke-interface {v1, v13}, LP3/m0;->c(Ljava/util/concurrent/CancellationException;)V
+
+    :cond_9
+    iput-object v13, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
+
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->dismissAndStopAfterPublish()V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
+
+    return-object v0
+
+    :cond_a
     invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->readCurrent()J
 
-    move-result-wide v5
+    move-result-wide v8
 
     invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->readVoltage(Landroid/content/Intent;)I
 
     move-result v1
 
-    const-wide/16 v11, 0x0
+    const-wide/16 v14, 0x0
 
-    cmp-long v13, v5, v11
+    cmp-long v14, v8, v14
 
-    if-eqz v13, :cond_6
+    if-eqz v14, :cond_b
 
-    iput-wide v5, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastValidCurrent:J
+    iput-wide v8, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastValidCurrent:J
 
-    :cond_6
-    if-lez v1, :cond_7
+    :cond_b
+    if-lez v1, :cond_c
 
     iput v1, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastValidVoltage:I
 
-    :cond_7
-    if-nez v13, :cond_8
+    :cond_c
+    if-nez v14, :cond_d
 
-    iget-wide v5, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastValidCurrent:J
+    iget-wide v8, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastValidCurrent:J
 
-    :cond_8
-    if-gtz v1, :cond_9
+    :cond_d
+    if-gtz v1, :cond_e
 
     iget v1, v0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastValidVoltage:I
 
-    :cond_9
-    invoke-direct {v0, v5, v6, v1}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->calculatePower(JI)Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
-
-    move-result-object v13
-
-    const-string v14, "noticeflow_prefs"
-
-    invoke-virtual {v0, v14, v7}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-
-    move-result-object v7
-
-    const-string v14, "battery_monitor_enabled"
-
-    invoke-interface {v7, v14, v4}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_a
-
-    sget-object v7, LW2/c;->a:Ljava/util/ArrayList;
-
-    int-to-double v14, v3
-
-    invoke-static {v14, v15}, LW2/c;->i(D)V
-
-    invoke-static {v9, v10}, LW2/c;->k(D)V
-
-    invoke-virtual {v13}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getPowerW()D
-
-    move-result-wide v14
-
-    invoke-static {v14, v15}, Ljava/lang/Math;->abs(D)D
-
-    move-result-wide v14
-
-    const-wide v16, 0x7fefffffffffffffL    # Double.MAX_VALUE
-
-    cmpg-double v7, v14, v16
-
-    if-gtz v7, :cond_a
-
-    invoke-virtual {v13}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getRawPowerW()D
-
-    move-result-wide v14
-
-    move-wide/from16 v16, v11
-
-    invoke-virtual {v13}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getVoltageV()D
-
-    move-result-wide v11
-
-    new-instance v7, Ljava/lang/Double;
-
-    invoke-direct {v7, v11, v12}, Ljava/lang/Double;-><init>(D)V
-
-    invoke-virtual {v13}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getCurrentA()D
-
-    move-result-wide v11
-
-    new-instance v8, Ljava/lang/Double;
-
-    invoke-direct {v8, v11, v12}, Ljava/lang/Double;-><init>(D)V
-
-    invoke-static {v14, v15, v7, v8}, LW2/c;->j(DLjava/lang/Double;Ljava/lang/Double;)V
-
-    goto :goto_3
-
-    :cond_a
-    move-wide/from16 v16, v11
-
-    :goto_3
-    invoke-virtual {v13}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getDisplay()Ljava/lang/String;
-
-    move-result-object v19
-
-    invoke-static {}, Lj0/k;->z()Ls3/b;
-
-    move-result-object v7
-
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v8
-
-    const-string v11, "charging_show_percent"
-
-    const-string v12, "show_battery_percent"
-
-    invoke-virtual {v8, v4, v11, v12}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v8
-
-    if-eqz v8, :cond_b
-
-    new-instance v8, Ljava/lang/StringBuilder;
-
-    const-string v11, "Pin "
-
-    invoke-direct {v8, v11}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v8, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v11, "%"
-
-    invoke-virtual {v8, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v8}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v8
-
-    invoke-virtual {v7, v8}, Ls3/b;->add(Ljava/lang/Object;)Z
-
-    :cond_b
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v8
-
-    const-string v11, "charging_show_voltage"
-
-    const-string v12, "show_voltage"
-
-    invoke-virtual {v8, v4, v11, v12}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v8
-
-    const-wide v11, 0x408f400000000000L    # 1000.0
-
-    if-eqz v8, :cond_c
-
-    if-lez v1, :cond_c
-
-    int-to-double v13, v1
-
-    div-double/2addr v13, v11
-
-    new-instance v1, Ljava/lang/Double;
-
-    invoke-direct {v1, v13, v14}, Ljava/lang/Double;-><init>(D)V
-
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-static {v1, v4}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object v1
-
-    const-string v8, "%.2fV"
-
-    invoke-static {v8, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v7, v1}, Ls3/b;->add(Ljava/lang/Object;)Z
-
-    :cond_c
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v1
-
-    const-string v8, "charging_show_current"
-
-    const-string v13, "show_current"
-
-    invoke-virtual {v1, v4, v8, v13}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_d
-
-    cmp-long v1, v5, v16
-
-    if-eqz v1, :cond_d
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->abs(J)J
-
-    move-result-wide v5
-
-    long-to-double v5, v5
-
-    div-double/2addr v5, v11
-
-    new-instance v1, Ljava/lang/Double;
-
-    invoke-direct {v1, v5, v6}, Ljava/lang/Double;-><init>(D)V
-
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-static {v1, v4}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object v1
-
-    const-string v5, "%.0fmA"
-
-    invoke-static {v5, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v7, v1}, Ls3/b;->add(Ljava/lang/Object;)Z
-
-    :cond_d
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v1
-
-    const-string v5, "charging_show_temperature"
-
-    const-string v6, "show_temperature"
-
-    invoke-virtual {v1, v4, v5, v6}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_e
-
-    const-wide/16 v5, 0x0
-
-    cmpl-double v1, v9, v5
-
-    if-lez v1, :cond_e
-
-    new-instance v1, Ljava/lang/Double;
-
-    invoke-direct {v1, v9, v10}, Ljava/lang/Double;-><init>(D)V
-
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-static {v1, v4}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object v1
-
-    const-string v5, "%.1f\u00b0C"
-
-    invoke-static {v5, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v7, v1}, Ls3/b;->add(Ljava/lang/Object;)Z
-
     :cond_e
-    invoke-static {v7}, Lj0/k;->r(Ls3/b;)Ls3/b;
+    if-nez v5, :cond_f
 
-    move-result-object v8
-
-    const/4 v12, 0x0
-
-    const/16 v13, 0x3e
-
-    const-string v9, "  "
-
-    const/4 v10, 0x0
-
-    const/4 v11, 0x0
-
-    invoke-static/range {v8 .. v13}, Lr3/l;->y0(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LE3/c;I)Ljava/lang/String;
-
-    move-result-object v20
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v5
-
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v7, "charging:power:"
-
-    invoke-direct {v1, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, v5, v6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object v9
-
-    sget-object v11, Lg3/h;->k:Lg3/h;
-
-    sget-object v12, Lg3/b;->i:Lg3/b;
-
-    new-instance v1, Ljava/lang/Integer;
-
-    invoke-direct {v1, v3}, Ljava/lang/Integer;-><init>(I)V
-
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
-
-    move-result-object v3
-
-    const-string v5, "charging_show_progress"
-
-    const-string v6, "show_charging_progress"
-
-    invoke-virtual {v3, v4, v5, v6}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
-
-    move-result v3
-
-    const/4 v7, 0x0
-
-    if-eqz v3, :cond_f
-
-    move-object/from16 v22, v1
-
-    goto :goto_4
+    if-ne v2, v6, :cond_10
 
     :cond_f
-    move-object/from16 v22, v7
+    move v7, v3
 
-    :goto_4
-    new-instance v1, Ljava/lang/Integer;
+    :cond_10
+    invoke-direct {v0, v8, v9, v1, v7}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->calculatePower(JIZ)Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;
 
-    const/16 v3, 0x64
+    move-result-object v2
 
-    invoke-direct {v1, v3}, Ljava/lang/Integer;-><init>(I)V
+    invoke-virtual {v2}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getDisplay()Ljava/lang/String;
 
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    move-result-object v15
 
-    move-result-object v3
+    sget-object v5, Lcom/spark/noticeflow/monitor/DeviceIslandReadings;->INSTANCE:Lcom/spark/noticeflow/monitor/DeviceIslandReadings;
 
-    invoke-virtual {v3, v4, v5, v6}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
+    sget-object v6, Lcom/spark/noticeflow/monitor/DeviceIslandConfig$Metric;->POWER:Lcom/spark/noticeflow/monitor/DeviceIslandConfig$Metric;
 
-    move-result v3
+    new-instance v7, Ljava/lang/Integer;
 
-    if-eqz v3, :cond_10
+    invoke-direct {v7, v4}, Ljava/lang/Integer;-><init>(I)V
 
-    move-object/from16 v23, v1
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v8
+
+    invoke-virtual {v8}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowProgress()Z
+
+    move-result v8
+
+    if-eqz v8, :cond_11
 
     goto :goto_5
 
-    :cond_10
-    move-object/from16 v23, v7
+    :cond_11
+    move-object v7, v13
 
     :goto_5
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()LX2/a;
+    invoke-virtual {v5, v6, v15, v7}, Lcom/spark/noticeflow/monitor/DeviceIslandReadings;->update(Lcom/spark/noticeflow/monitor/DeviceIslandConfig$Metric;Ljava/lang/String;Ljava/lang/Integer;)V
+
+    invoke-static {}, Lq3/o;->d()Lr3/b;
+
+    move-result-object v5
+
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowPercent()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_12
+
+    new-instance v6, Ljava/lang/StringBuilder;
+
+    const-string v7, "Pin "
+
+    invoke-direct {v6, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v6, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    const-string v7, "%"
+
+    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Lr3/b;->add(Ljava/lang/Object;)Z
+
+    :cond_12
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v6
+
+    invoke-virtual {v6}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowVoltage()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_13
+
+    if-lez v1, :cond_13
+
+    int-to-double v6, v1
+
+    const-wide v8, 0x408f400000000000L    # 1000.0
+
+    div-double/2addr v6, v8
+
+    new-instance v1, Ljava/lang/Double;
+
+    invoke-direct {v1, v6, v7}, Ljava/lang/Double;-><init>(D)V
+
+    filled-new-array {v1}, [Ljava/lang/Object;
 
     move-result-object v1
 
-    const-string v3, "charging_show_dismiss"
+    invoke-static {v1, v3}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
 
-    const-string v5, "show_dismiss_action"
+    move-result-object v1
 
-    invoke-virtual {v1, v4, v3, v5}, LX2/a;->a(ZLjava/lang/String;Ljava/lang/String;)Z
+    const-string v6, "%.2fV"
+
+    invoke-static {v6, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v5, v1}, Lr3/b;->add(Ljava/lang/Object;)Z
+
+    :cond_13
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowCurrent()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_14
+
+    invoke-virtual {v2}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getCurrentMa()D
+
+    move-result-wide v6
+
+    invoke-static {v6, v7}, Ljava/lang/Math;->abs(D)D
+
+    move-result-wide v6
+
+    const-wide/high16 v8, 0x3fe0000000000000L    # 0.5
+
+    cmpl-double v1, v6, v8
+
+    if-ltz v1, :cond_14
+
+    invoke-virtual {v2}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$PowerResult;->getCurrentMa()D
+
+    move-result-wide v1
+
+    new-instance v6, Ljava/lang/Double;
+
+    invoke-direct {v6, v1, v2}, Ljava/lang/Double;-><init>(D)V
+
+    filled-new-array {v6}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v1, v3}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string v2, "%.0fmA"
+
+    invoke-static {v2, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v5, v1}, Lr3/b;->add(Ljava/lang/Object;)Z
+
+    :cond_14
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowTemperature()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_15
+
+    const-wide/16 v1, 0x0
+
+    cmpl-double v1, v11, v1
+
+    if-lez v1, :cond_15
+
+    new-instance v1, Ljava/lang/Double;
+
+    invoke-direct {v1, v11, v12}, Ljava/lang/Double;-><init>(D)V
+
+    filled-new-array {v1}, [Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v1, v3}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string v2, "%.1f\u00b0C"
+
+    invoke-static {v2, v1}, Ljava/lang/String;->format(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v5, v1}, Lr3/b;->add(Ljava/lang/Object;)Z
+
+    :cond_15
+    invoke-static {v5}, Lq3/o;->c(Lr3/b;)Lr3/b;
+
+    move-result-object v16
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x3e
+
+    const-string v17, "  "
+
+    const/16 v18, 0x0
+
+    const/16 v19, 0x0
+
+    invoke-static/range {v16 .. v21}, Lq3/u;->E(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LE3/l;I)Ljava/lang/String;
+
+    move-result-object v16
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    const-string v3, "charging:power:"
+
+    invoke-static {v1, v2, v3}, LS1/a;->a(JLjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;->CHARGING:Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;
+
+    sget-object v3, Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;->PUBLISH:Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;
+
+    new-instance v5, Ljava/lang/Integer;
+
+    invoke-direct {v5, v4}, Ljava/lang/Integer;-><init>(I)V
+
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowProgress()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_16
+
+    move-object/from16 v18, v5
+
+    goto :goto_6
+
+    :cond_16
+    move-object/from16 v18, v13
+
+    :goto_6
+    new-instance v4, Ljava/lang/Integer;
+
+    invoke-direct {v4, v10}, Ljava/lang/Integer;-><init>(I)V
+
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowProgress()Z
+
+    move-result v5
+
+    if-eqz v5, :cond_17
+
+    move-object/from16 v19, v4
+
+    goto :goto_7
+
+    :cond_17
+    move-object/from16 v19, v13
+
+    :goto_7
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getFeaturePreferences()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v4
+
+    invoke-virtual {v4}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getChargingShowDismissAction()Z
 
     move-result v29
 
-    new-instance v18, Lg3/a;
+    new-instance v14, Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;
 
-    const-string v21, "\u0110o c\u00f4ng su\u1ea5t"
+    const v45, 0x3f7fbfe0
+
+    const/16 v46, 0x0
+
+    const-string v17, "\u0110o c\u00f4ng su\u1ea5t"
+
+    const/16 v20, 0x0
+
+    const/16 v21, 0x0
+
+    const/16 v22, 0x0
+
+    const/16 v23, 0x0
 
     const/16 v24, 0x0
 
@@ -1425,51 +1495,70 @@
 
     const/16 v37, 0x0
 
-    const/16 v38, 0x0
-
     const/16 v39, 0x0
 
-    const v40, 0x7ffbe0
+    const/16 v40, 0x0
 
-    invoke-direct/range {v18 .. v40}, Lg3/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;ZZILjava/lang/Long;ZLjava/lang/String;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Ljava/util/List;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Ljava/lang/String;Ljava/lang/Integer;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;I)V
+    const/16 v41, 0x0
 
-    new-instance v8, Lg3/d;
+    const/16 v42, 0x0
 
-    const-string v10, "charging:power"
+    const/16 v43, 0x0
 
-    const/16 v14, 0x20
+    const/16 v44, 0x0
 
-    move-object/from16 v13, v18
+    move-object/from16 v38, v15
 
-    invoke-direct/range {v8 .. v14}, Lg3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Lg3/h;Lg3/b;Lg3/a;I)V
+    invoke-direct/range {v14 .. v46}, Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/String;ZZILjava/lang/String;Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/Boolean;Ljava/lang/Long;ZLjava/lang/String;Ljava/lang/String;Landroid/app/PendingIntent;Ljava/lang/String;Landroid/app/PendingIntent;Ljava/util/List;Landroid/app/PendingIntent;Landroid/app/PendingIntent;Ljava/lang/String;Ljava/lang/Integer;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;Landroid/graphics/Bitmap;Ljava/lang/Long;ILkotlin/jvm/internal/h;)V
 
-    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getPublisher()Lg3/o;
+    new-instance v17, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;
+
+    const-string v19, "charging:power"
+
+    const-wide/16 v23, 0x0
+
+    const/16 v26, 0x60
+
+    move-object/from16 v18, v1
+
+    move-object/from16 v20, v2
+
+    move-object/from16 v21, v3
+
+    move-object/from16 v22, v14
+
+    invoke-direct/range {v17 .. v27}, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;JLjava/lang/String;ILkotlin/jvm/internal/h;)V
+
+    move-object/from16 v1, v17
+
+    invoke-direct {v0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->getPublisher()Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object v0
 
-    move-object/from16 v1, p1
+    move-object/from16 v2, p1
 
-    invoke-virtual {v0, v8, v1}, Lg3/o;->q(Lg3/d;Lv3/c;)Ljava/lang/Object;
+    invoke-virtual {v0, v1, v2}, Lcom/spark/noticeflow/liveupdate/IslandRouter;->submit(Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;Lu3/e;)Ljava/lang/Object;
 
     move-result-object v0
 
-    sget-object v1, Lw3/a;->i:Lw3/a;
+    sget-object v1, Lv3/a;->d:Lv3/a;
 
-    if-ne v0, v1, :cond_11
+    if-ne v0, v1, :cond_18
 
     return-object v0
 
-    :cond_11
-    :goto_6
-    return-object v2
+    :cond_18
+    sget-object v0, Lp3/C;->a:Lp3/C;
+
+    return-object v0
 .end method
 
-.method private static final publisher_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lg3/o;
+.method private static final publisher_delegate$lambda$0(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
     .locals 1
 
-    sget-object v0, Lg3/o;->q:LP2/e;
+    sget-object v0, Lcom/spark/noticeflow/liveupdate/IslandRouter;->Companion:Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;
 
-    invoke-virtual {v0, p0}, LP2/e;->c(Landroid/content/Context;)Lg3/o;
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;->get(Landroid/content/Context;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object p0
 
@@ -1592,7 +1681,7 @@
 
     if-eqz v5, :cond_5
 
-    invoke-static {v5}, LM3/i;->Q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v5}, LM3/v;->a0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v4
 
@@ -1614,7 +1703,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-static {v4}, LM3/p;->s0(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-static {v4}, LM3/q;->n(Ljava/lang/String;)Ljava/lang/Long;
 
     move-result-object v4
 
@@ -1695,7 +1784,7 @@
     move-exception v3
 
     :try_start_4
-    invoke-static {v4, v2}, La/a;->r(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v4, v2}, LB3/b;->a(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v3
     :try_end_4
@@ -1743,7 +1832,7 @@
     return-wide p0
 
     :cond_0
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkotlin/jvm/internal/n;->j(Ljava/lang/String;)V
 
     throw v1
     :try_end_0
@@ -1779,7 +1868,7 @@
     return-wide p0
 
     :cond_2
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->k(Ljava/lang/String;)V
+    invoke-static {v0}, Lkotlin/jvm/internal/n;->j(Ljava/lang/String;)V
 
     throw v1
     :try_end_1
@@ -1907,7 +1996,7 @@
 
     if-eqz v4, :cond_5
 
-    invoke-static {v4}, LM3/i;->Q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v4}, LM3/v;->a0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v3
 
@@ -1929,7 +2018,7 @@
     goto :goto_3
 
     :cond_2
-    invoke-static {v3}, LM3/p;->s0(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-static {v3}, LM3/q;->n(Ljava/lang/String;)Ljava/lang/Long;
 
     move-result-object v3
 
@@ -2019,7 +2108,7 @@
     move-exception v5
 
     :try_start_4
-    invoke-static {v3, v4}, La/a;->r(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v3, v4}, LB3/b;->a(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v5
     :try_end_4
@@ -2034,6 +2123,43 @@
 
     :cond_6
     return v1
+.end method
+
+.method private final refreshBatteryIntent()V
+    .locals 3
+
+    :try_start_0
+    new-instance v0, Landroid/content/IntentFilter;
+
+    const-string v1, "android.intent.action.BATTERY_CHANGED"
+
+    invoke-direct {v0, v1}, Landroid/content/IntentFilter;-><init>(Ljava/lang/String;)V
+
+    const/4 v1, 0x4
+
+    const/4 v2, 0x0
+
+    invoke-virtual {p0, v2, v0, v1}, Landroid/content/Context;->registerReceiver(Landroid/content/BroadcastReceiver;Landroid/content/IntentFilter;I)Landroid/content/Intent;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->lastBatteryIntent:Landroid/content/Intent;
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    :cond_0
+    return-void
+
+    :catchall_0
+    move-exception p0
+
+    invoke-static {p0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    return-void
 .end method
 
 .method private final registerBatteryReceiver()V
@@ -2072,7 +2198,7 @@
 .method private final startForegroundCompat()V
     .locals 4
 
-    invoke-static {p0}, Lo3/d;->d(Landroid/app/Service;)Landroid/app/Notification;
+    invoke-static {p0}, Lk3/i;->a(Landroid/app/Service;)Landroid/app/Notification;
 
     move-result-object v0
 
@@ -2099,11 +2225,11 @@
 .method private final startPolling()V
     .locals 4
 
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, LO3/c0;->a()Z
+    invoke-interface {v0}, LP3/m0;->a()Z
 
     move-result v0
 
@@ -2114,21 +2240,21 @@
     return-void
 
     :cond_0
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LO3/y;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LP3/C;
 
     new-instance v1, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$startPolling$1;
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$startPolling$1;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lv3/c;)V
+    invoke-direct {v1, p0, v2}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService$startPolling$1;-><init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;Lu3/e;)V
 
     const/4 v3, 0x3
 
-    invoke-static {v0, v2, v1, v3}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-static {v0, v2, v1, v3}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
+    iput-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
     return-void
 .end method
@@ -2181,7 +2307,7 @@
 
     const-string v1, "null cannot be cast to non-null type android.os.BatteryManager"
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast v0, Landroid/os/BatteryManager;
 
@@ -2217,19 +2343,21 @@
 .method public onDestroy()V
     .locals 2
 
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LO3/c0;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->pollingJob:LP3/m0;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0, v1}, LO3/c0;->b(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, LP3/m0;->c(Ljava/util/concurrent/CancellationException;)V
 
     :cond_0
     const/4 v0, 0x2
 
     :try_start_0
     invoke-virtual {p0, v0}, Landroid/app/Service;->stopForeground(I)V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2238,16 +2366,16 @@
     :catchall_0
     move-exception v0
 
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {v0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     :goto_0
     invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->unregisterBatteryReceiver()V
 
     invoke-direct {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->publishDismiss()V
 
-    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LO3/y;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->serviceScope:LP3/C;
 
-    invoke-static {v0, v1}, LO3/A;->d(LO3/y;Ljava/util/concurrent/CancellationException;)V
+    invoke-static {v0, v1}, LP3/D;->b(LP3/C;Ls0/i;)V
 
     const-string v0, "ChargingLiveUpdate"
 
@@ -2277,7 +2405,7 @@
     :goto_0
     const-string p2, "DISMISS_CHARGING"
 
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p1
 

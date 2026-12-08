@@ -1,35 +1,63 @@
 .class public final Ly0/d;
-.super Lt0/p;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ly0/g;
 
+# direct methods
+.method public static final a(JJ)Ly0/c;
+    .locals 8
 
-# instance fields
-.field public w:LE3/c;
+    new-instance v0, Ly0/c;
 
-.field public x:Ly0/x;
+    const/16 v1, 0x20
 
+    shr-long v2, p0, v1
 
-# virtual methods
-.method public final f0(Ly0/x;)V
-    .locals 1
+    long-to-int v2, v2
 
-    iget-object v0, p0, Ly0/d;->x:Ly0/x;
+    invoke-static {v2}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    invoke-static {v0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    move-result v3
 
-    move-result v0
+    const-wide v4, 0xffffffffL
 
-    if-nez v0, :cond_0
+    and-long/2addr p0, v4
 
-    iput-object p1, p0, Ly0/d;->x:Ly0/x;
+    long-to-int p0, p0
 
-    iget-object p0, p0, Ly0/d;->w:LE3/c;
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result p1
 
-    :cond_0
-    return-void
+    invoke-static {v2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v2
+
+    shr-long v6, p2, v1
+
+    long-to-int v1, v6
+
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    add-float/2addr v1, v2
+
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p0
+
+    and-long/2addr p2, v4
+
+    long-to-int p2, p2
+
+    invoke-static {p2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p2
+
+    add-float/2addr p2, p0
+
+    invoke-direct {v0, v3, p1, v1, p2}, Ly0/c;-><init>(FFFF)V
+
+    return-object v0
 .end method

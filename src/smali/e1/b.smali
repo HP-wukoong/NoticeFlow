@@ -3,221 +3,188 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/text/CharacterIterator;
+.implements Le1/c;
 
 
 # instance fields
-.field public final i:Ljava/lang/CharSequence;
+.field public final a:Ljava/lang/CharSequence;
 
-.field public final j:I
-
-.field public k:I
+.field public final b:Landroid/text/TextPaint;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/CharSequence;I)V
+.method public constructor <init>(Ljava/lang/CharSequence;Landroid/text/TextPaint;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Le1/b;->i:Ljava/lang/CharSequence;
+    iput-object p1, p0, Le1/b;->a:Ljava/lang/CharSequence;
 
-    iput p2, p0, Le1/b;->j:I
-
-    const/4 p1, 0x0
-
-    iput p1, p0, Le1/b;->k:I
+    iput-object p2, p0, Le1/b;->b:Landroid/text/TextPaint;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final clone()Ljava/lang/Object;
-    .locals 0
+.method public final a(I)I
+    .locals 7
 
-    :try_start_0
-    invoke-super {p0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    iget-object v1, p0, Le1/b;->a:Ljava/lang/CharSequence;
 
-    move-result-object p0
-    :try_end_0
-    .catch Ljava/lang/CloneNotSupportedException; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
 
-    return-object p0
+    move-result v3
 
-    :catch_0
-    new-instance p0, Ljava/lang/InternalError;
+    const/4 v4, 0x0
 
-    invoke-direct {p0}, Ljava/lang/InternalError;-><init>()V
+    const/4 v6, 0x2
 
-    throw p0
-.end method
+    iget-object v0, p0, Le1/b;->b:Landroid/text/TextPaint;
 
-.method public final current()C
-    .locals 2
+    const/4 v2, 0x0
 
-    iget v0, p0, Le1/b;->k:I
+    move v5, p1
 
-    iget v1, p0, Le1/b;->j:I
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Paint;->getTextRunCursor(Ljava/lang/CharSequence;IIZII)I
 
-    if-ne v0, v1, :cond_0
-
-    const p0, 0xffff
+    move-result p0
 
     return p0
+.end method
+
+.method public final b(I)I
+    .locals 7
+
+    iget-object v1, p0, Le1/b;->a:Ljava/lang/CharSequence;
+
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x0
+
+    iget-object v0, p0, Le1/b;->b:Landroid/text/TextPaint;
+
+    const/4 v2, 0x0
+
+    move v5, p1
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Paint;->getTextRunCursor(Ljava/lang/CharSequence;IIZII)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final c(I)I
+    .locals 7
+
+    iget-object v1, p0, Le1/b;->a:Ljava/lang/CharSequence;
+
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
+
+    move-result v3
+
+    const/4 v4, 0x0
+
+    const/4 v6, 0x0
+
+    iget-object v0, p0, Le1/b;->b:Landroid/text/TextPaint;
+
+    const/4 v2, 0x0
+
+    move v5, p1
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Paint;->getTextRunCursor(Ljava/lang/CharSequence;IIZII)I
+
+    move-result v5
+
+    const/4 p1, -0x1
+
+    if-ne v5, p1, :cond_0
+
+    goto :goto_0
 
     :cond_0
-    iget-object p0, p0, Le1/b;->i:Ljava/lang/CharSequence;
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
 
-    invoke-interface {p0, v0}, Ljava/lang/CharSequence;->charAt(I)C
+    move-result v3
 
-    move-result p0
+    const/4 v4, 0x0
 
-    return p0
-.end method
+    const/4 v6, 0x0
 
-.method public final first()C
-    .locals 1
+    iget-object v0, p0, Le1/b;->b:Landroid/text/TextPaint;
 
-    const/4 v0, 0x0
+    const/4 v2, 0x0
 
-    iput v0, p0, Le1/b;->k:I
-
-    invoke-virtual {p0}, Le1/b;->current()C
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Paint;->getTextRunCursor(Ljava/lang/CharSequence;IIZII)I
 
     move-result p0
 
-    return p0
+    if-ne p0, p1, :cond_1
+
+    :goto_0
+    return p1
+
+    :cond_1
+    return v5
 .end method
 
-.method public final getBeginIndex()I
-    .locals 0
+.method public final d(I)I
+    .locals 7
 
-    const/4 p0, 0x0
+    iget-object v1, p0, Le1/b;->a:Ljava/lang/CharSequence;
 
-    return p0
-.end method
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
 
-.method public final getEndIndex()I
-    .locals 0
+    move-result v3
 
-    iget p0, p0, Le1/b;->j:I
+    const/4 v4, 0x0
 
-    return p0
-.end method
+    const/4 v6, 0x2
 
-.method public final getIndex()I
-    .locals 0
+    iget-object v0, p0, Le1/b;->b:Landroid/text/TextPaint;
 
-    iget p0, p0, Le1/b;->k:I
+    const/4 v2, 0x0
 
-    return p0
-.end method
+    move v5, p1
 
-.method public final last()C
-    .locals 1
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Paint;->getTextRunCursor(Ljava/lang/CharSequence;IIZII)I
 
-    iget v0, p0, Le1/b;->j:I
+    move-result v5
 
-    if-nez v0, :cond_0
+    const/4 p1, -0x1
 
-    iput v0, p0, Le1/b;->k:I
+    if-ne v5, p1, :cond_0
 
-    const p0, 0xffff
-
-    return p0
+    goto :goto_0
 
     :cond_0
-    add-int/lit8 v0, v0, -0x1
+    invoke-interface {v1}, Ljava/lang/CharSequence;->length()I
 
-    iput v0, p0, Le1/b;->k:I
+    move-result v3
 
-    iget-object p0, p0, Le1/b;->i:Ljava/lang/CharSequence;
+    const/4 v4, 0x0
 
-    invoke-interface {p0, v0}, Ljava/lang/CharSequence;->charAt(I)C
+    const/4 v6, 0x2
 
-    move-result p0
+    iget-object v0, p0, Le1/b;->b:Landroid/text/TextPaint;
 
-    return p0
-.end method
+    const/4 v2, 0x0
 
-.method public final next()C
-    .locals 2
-
-    iget v0, p0, Le1/b;->k:I
-
-    add-int/lit8 v0, v0, 0x1
-
-    iput v0, p0, Le1/b;->k:I
-
-    iget v1, p0, Le1/b;->j:I
-
-    if-lt v0, v1, :cond_0
-
-    iput v1, p0, Le1/b;->k:I
-
-    const p0, 0xffff
-
-    return p0
-
-    :cond_0
-    iget-object p0, p0, Le1/b;->i:Ljava/lang/CharSequence;
-
-    invoke-interface {p0, v0}, Ljava/lang/CharSequence;->charAt(I)C
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Paint;->getTextRunCursor(Ljava/lang/CharSequence;IIZII)I
 
     move-result p0
 
-    return p0
-.end method
+    if-ne p0, p1, :cond_1
 
-.method public final previous()C
-    .locals 1
+    :goto_0
+    return p1
 
-    iget v0, p0, Le1/b;->k:I
-
-    if-gtz v0, :cond_0
-
-    const p0, 0xffff
-
-    return p0
-
-    :cond_0
-    add-int/lit8 v0, v0, -0x1
-
-    iput v0, p0, Le1/b;->k:I
-
-    iget-object p0, p0, Le1/b;->i:Ljava/lang/CharSequence;
-
-    invoke-interface {p0, v0}, Ljava/lang/CharSequence;->charAt(I)C
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final setIndex(I)C
-    .locals 1
-
-    iget v0, p0, Le1/b;->j:I
-
-    if-gt p1, v0, :cond_0
-
-    if-ltz p1, :cond_0
-
-    iput p1, p0, Le1/b;->k:I
-
-    invoke-virtual {p0}, Le1/b;->current()C
-
-    move-result p0
-
-    return p0
-
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-string p1, "invalid position"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
+    :cond_1
+    return v5
 .end method

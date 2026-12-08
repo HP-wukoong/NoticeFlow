@@ -1,97 +1,117 @@
-.class public final LZ/d;
-.super Landroid/view/ViewGroup;
+.class public final synthetic LZ/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
 
 
 # instance fields
-.field public final i:I
-
-.field public final j:Ljava/util/ArrayList;
-
-.field public final k:Ljava/util/ArrayList;
-
-.field public final l:LS/l;
-
-.field public m:I
+.field public final synthetic d:I
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;)V
-    .locals 4
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
-    invoke-direct {p0, p1}, Landroid/view/ViewGroup;-><init>(Landroid/content/Context;)V
+    iput p1, p0, LZ/d;->d:I
 
-    const/4 v0, 0x5
-
-    iput v0, p0, LZ/d;->i:I
-
-    new-instance v0, Ljava/util/ArrayList;
-
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v0, p0, LZ/d;->j:Ljava/util/ArrayList;
-
-    new-instance v1, Ljava/util/ArrayList;
-
-    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object v1, p0, LZ/d;->k:Ljava/util/ArrayList;
-
-    new-instance v2, LS/l;
-
-    const/16 v3, 0x17
-
-    invoke-direct {v2, v3}, LS/l;-><init>(I)V
-
-    iput-object v2, p0, LZ/d;->l:LS/l;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->setClipChildren(Z)V
-
-    new-instance v2, LZ/e;
-
-    invoke-direct {v2, p1}, Landroid/view/View;-><init>(Landroid/content/Context;)V
-
-    invoke-virtual {p0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    const/4 p1, 0x1
-
-    iput p1, p0, LZ/d;->m:I
-
-    const p1, 0x7f0800c7
-
-    sget-object v0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    invoke-virtual {p0, p1, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onLayout(ZIIII)V
-    .locals 0
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
-    return-void
-.end method
+    iget p0, p0, LZ/d;->d:I
 
-.method public final onMeasure(II)V
-    .locals 0
+    packed-switch p0, :pswitch_data_0
 
-    const/4 p1, 0x0
+    const-string p0, "null cannot be cast to non-null type kotlin.collections.List<kotlin.Any>"
 
-    invoke-virtual {p0, p1, p1}, Landroid/view/View;->setMeasuredDimension(II)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
-.end method
+    check-cast p1, Ljava/util/List;
 
-.method public final requestLayout()V
-    .locals 0
+    new-instance p0, Ln1/n;
 
-    return-void
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    sget-object v1, Lo1/p;->b:[Lo1/q;
+
+    sget-object v1, Lc1/s0;->v:Lc1/t0;
+
+    iget-object v1, v1, Lc1/t0;->b:LE3/l;
+
+    sget-object v2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    const/4 v3, 0x0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v1, v0}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lo1/p;
+
+    goto :goto_0
+
+    :cond_0
+    move-object v0, v3
+
+    :goto_0
+    invoke-static {v0}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    iget-wide v4, v0, Lo1/p;->a:J
+
+    const/4 v0, 0x1
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    invoke-static {p1, v2}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    if-eqz p1, :cond_1
+
+    invoke-interface {v1, p1}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    move-object v3, p1
+
+    check-cast v3, Lo1/p;
+
+    :cond_1
+    invoke-static {v3}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    iget-wide v0, v3, Lo1/p;->a:J
+
+    invoke-direct {p0, v4, v5, v0, v1}, Ln1/n;-><init>(JJ)V
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p1, LZ0/J;
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

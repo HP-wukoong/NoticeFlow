@@ -3,50 +3,23 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public a:I
-
-.field public b:LE/P;
-
-.field public c:Z
-
-.field public d:I
-
-.field public e:F
-
-
 # direct methods
-.method public static a(LD/t;Z)I
-    .locals 0
+.method public static final a(Ljava/lang/String;)V
+    .locals 1
 
-    if-eqz p1, :cond_0
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    iget-object p0, p0, LD/t;->k:Ljava/lang/Object;
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0}, Lr3/l;->z0(Ljava/util/List;)Ljava/lang/Object;
+    throw v0
+.end method
 
-    move-result-object p0
+.method public static final b(Ljava/lang/String;)V
+    .locals 1
 
-    check-cast p0, LD/u;
+    new-instance v0, Ljava/lang/IllegalStateException;
 
-    iget p0, p0, LD/u;->a:I
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    add-int/lit8 p0, p0, 0x1
-
-    return p0
-
-    :cond_0
-    iget-object p0, p0, LD/t;->k:Ljava/lang/Object;
-
-    invoke-static {p0}, Lr3/l;->s0(Ljava/util/List;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, LD/u;
-
-    iget p0, p0, LD/u;->a:I
-
-    add-int/lit8 p0, p0, -0x1
-
-    return p0
+    throw v0
 .end method

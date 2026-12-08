@@ -3,56 +3,40 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements LE3/l;
 
 
 # instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Lcom/spark/noticeflow/service/InterceptNotificationService;
+.field public final synthetic d:J
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/spark/noticeflow/service/InterceptNotificationService;I)V
+.method public synthetic constructor <init>(J)V
     .locals 0
 
-    iput p2, p0, Lcom/spark/noticeflow/service/d;->i:I
-
-    iput-object p1, p0, Lcom/spark/noticeflow/service/d;->j:Lcom/spark/noticeflow/service/InterceptNotificationService;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide p1, p0, Lcom/spark/noticeflow/service/d;->d:J
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 1
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-    iget v0, p0, Lcom/spark/noticeflow/service/d;->i:I
+    iget-wide v0, p0, Lcom/spark/noticeflow/service/d;->d:J
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/d;->j:Lcom/spark/noticeflow/service/InterceptNotificationService;
+    check-cast p1, Ljava/util/Map$Entry;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-static {v0, v1, p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->e(JLjava/util/Map$Entry;)Z
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/InterceptNotificationService;->c(Lcom/spark/noticeflow/service/InterceptNotificationService;)LX2/a;
+    move-result p0
 
-    move-result-object p0
-
-    return-object p0
-
-    :pswitch_0
-    invoke-static {p0}, Lcom/spark/noticeflow/service/InterceptNotificationService;->e(Lcom/spark/noticeflow/service/InterceptNotificationService;)Lg3/o;
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p0
 
     return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

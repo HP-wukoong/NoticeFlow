@@ -1,266 +1,93 @@
 .class public final Ls2/w;
-.super Landroid/animation/AnimatorListenerAdapter;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements Ls2/k;
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Ls2/f$b;",
+        "Ls2/f$b;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:Landroid/view/View;
+.field public final synthetic e:LD0/c;
 
-.field public final b:I
-
-.field public final c:Landroid/view/ViewGroup;
-
-.field public final d:Z
-
-.field public e:Z
-
-.field public f:Z
+.field public final synthetic f:LD0/c;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;I)V
-    .locals 1
+.method public constructor <init>(LD0/a;LD0/a;)V
+    .locals 0
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    iput-object p1, p0, Ls2/w;->e:LD0/c;
 
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Ls2/w;->f:Z
-
-    iput-object p1, p0, Ls2/w;->a:Landroid/view/View;
-
-    iput p2, p0, Ls2/w;->b:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/view/ViewGroup;
-
-    iput-object p1, p0, Ls2/w;->c:Landroid/view/ViewGroup;
+    iput-object p2, p0, Ls2/w;->f:LD0/c;
 
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Ls2/w;->d:Z
-
-    invoke-virtual {p0, p1}, Ls2/w;->g(Z)V
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-    const/4 v0, 0x0
+    check-cast p1, Ls2/f$b;
 
-    invoke-virtual {p0, v0}, Ls2/w;->g(Z)V
-
-    iget-boolean v0, p0, Ls2/w;->f:Z
-
-    if-nez v0, :cond_0
-
-    sget-object v0, Ls2/t;->a:Ls2/b;
-
-    iget-object v0, p0, Ls2/w;->a:Landroid/view/View;
-
-    iget p0, p0, Ls2/w;->b:I
-
-    invoke-virtual {v0, p0}, Landroid/view/View;->setTransitionVisibility(I)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final b(Ls2/m;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final c()V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, Ls2/w;->g(Z)V
-
-    iget-boolean v0, p0, Ls2/w;->f:Z
-
-    if-nez v0, :cond_0
-
-    sget-object v0, Ls2/t;->a:Ls2/b;
-
-    iget-object p0, p0, Ls2/w;->a:Landroid/view/View;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, v0}, Landroid/view/View;->setTransitionVisibility(I)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final d(Ls2/m;)V
-    .locals 0
-
-    invoke-virtual {p1, p0}, Ls2/m;->x(Ls2/k;)Ls2/m;
-
-    return-void
-.end method
-
-.method public final e(Ls2/m;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final g(Z)V
-    .locals 1
-
-    iget-boolean v0, p0, Ls2/w;->d:Z
+    instance-of v0, p1, Ls2/f$b$c;
 
     if-eqz v0, :cond_0
 
-    iget-boolean v0, p0, Ls2/w;->e:Z
+    check-cast p1, Ls2/f$b$c;
 
-    if-eq v0, p1, :cond_0
-
-    iget-object v0, p0, Ls2/w;->c:Landroid/view/ViewGroup;
-
-    if-eqz v0, :cond_0
-
-    iput-boolean p1, p0, Ls2/w;->e:Z
-
-    invoke-virtual {v0, p1}, Landroid/view/ViewGroup;->suppressLayout(Z)V
+    return-object p1
 
     :cond_0
-    return-void
-.end method
+    instance-of v0, p1, Ls2/f$b$b;
 
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 0
+    if-eqz v0, :cond_2
 
-    const/4 p1, 0x1
+    check-cast p1, Ls2/f$b$b;
 
-    iput-boolean p1, p0, Ls2/w;->f:Z
+    iget-object v0, p1, Ls2/f$b$b;->b:LB2/e;
 
-    return-void
-.end method
+    iget-object v1, v0, LB2/e;->c:Ljava/lang/Throwable;
 
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
+    instance-of v1, v1, LB2/j;
 
-    .line 1
-    iget-boolean p1, p0, Ls2/w;->f:Z
+    if-eqz v1, :cond_1
 
-    if-nez p1, :cond_0
+    iget-object p0, p0, Ls2/w;->e:LD0/c;
 
-    .line 2
-    sget-object p1, Ls2/t;->a:Ls2/b;
+    if-eqz p0, :cond_2
 
-    .line 3
-    iget-object p1, p0, Ls2/w;->a:Landroid/view/View;
+    new-instance p1, Ls2/f$b$b;
 
-    iget v0, p0, Ls2/w;->b:I
+    invoke-direct {p1, p0, v0}, Ls2/f$b$b;-><init>(LD0/c;LB2/e;)V
 
-    invoke-virtual {p1, v0}, Landroid/view/View;->setTransitionVisibility(I)V
-
-    .line 4
-    iget-object p1, p0, Ls2/w;->c:Landroid/view/ViewGroup;
-
-    if-eqz p1, :cond_0
-
-    .line 5
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 6
-    invoke-virtual {p0, p1}, Ls2/w;->g(Z)V
-
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;Z)V
-    .locals 0
-
-    if-nez p2, :cond_1
-
-    .line 7
-    iget-boolean p1, p0, Ls2/w;->f:Z
-
-    if-nez p1, :cond_0
-
-    .line 8
-    sget-object p1, Ls2/t;->a:Ls2/b;
-
-    .line 9
-    iget-object p1, p0, Ls2/w;->a:Landroid/view/View;
-
-    iget p2, p0, Ls2/w;->b:I
-
-    invoke-virtual {p1, p2}, Landroid/view/View;->setTransitionVisibility(I)V
-
-    .line 10
-    iget-object p1, p0, Ls2/w;->c:Landroid/view/ViewGroup;
-
-    if-eqz p1, :cond_0
-
-    .line 11
-    invoke-virtual {p1}, Landroid/view/View;->invalidate()V
-
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 12
-    invoke-virtual {p0, p1}, Ls2/w;->g(Z)V
+    return-object p1
 
     :cond_1
-    return-void
-.end method
+    iget-object p0, p0, Ls2/w;->f:LD0/c;
 
-.method public final onAnimationRepeat(Landroid/animation/Animator;)V
-    .locals 0
+    if-eqz p0, :cond_2
 
-    return-void
-.end method
+    new-instance p1, Ls2/f$b$b;
 
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 0
+    invoke-direct {p1, p0, v0}, Ls2/f$b$b;-><init>(LD0/c;LB2/e;)V
 
-    .line 1
-    return-void
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;Z)V
-    .locals 0
-
-    if-eqz p2, :cond_0
-
-    .line 2
-    sget-object p1, Ls2/t;->a:Ls2/b;
-
-    .line 3
-    iget-object p1, p0, Ls2/w;->a:Landroid/view/View;
-
-    const/4 p2, 0x0
-
-    invoke-virtual {p1, p2}, Landroid/view/View;->setTransitionVisibility(I)V
-
-    .line 4
-    iget-object p0, p0, Ls2/w;->c:Landroid/view/ViewGroup;
-
-    if-eqz p0, :cond_0
-
-    .line 5
-    invoke-virtual {p0}, Landroid/view/View;->invalidate()V
-
-    :cond_0
-    return-void
+    :cond_2
+    return-object p1
 .end method

@@ -1,69 +1,81 @@
 .class public final Lf1/a;
-.super Landroid/text/SegmentFinder;
+.super Landroid/text/style/MetricAffectingSpan;
 .source "SourceFile"
 
 
 # instance fields
-.field public final synthetic a:LS/l;
+.field public final d:F
 
 
 # direct methods
-.method public constructor <init>(LS/l;)V
+.method public constructor <init>(F)V
     .locals 0
 
-    iput-object p1, p0, Lf1/a;->a:LS/l;
+    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
 
-    invoke-direct {p0}, Landroid/text/SegmentFinder;-><init>()V
+    iput p1, p0, Lf1/a;->d:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final nextEndBoundary(I)I
-    .locals 0
+.method public final updateDrawState(Landroid/text/TextPaint;)V
+    .locals 3
 
-    iget-object p0, p0, Lf1/a;->a:LS/l;
+    iget v0, p1, Landroid/text/TextPaint;->baselineShift:I
 
-    invoke-virtual {p0, p1}, LS/l;->o(I)I
+    invoke-virtual {p1}, Landroid/graphics/Paint;->ascent()F
 
-    move-result p0
+    move-result v1
 
-    return p0
+    iget p0, p0, Lf1/a;->d:F
+
+    mul-float/2addr v1, p0
+
+    float-to-double v1, v1
+
+    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
+
+    move-result-wide v1
+
+    double-to-float p0, v1
+
+    float-to-int p0, p0
+
+    add-int/2addr v0, p0
+
+    iput v0, p1, Landroid/text/TextPaint;->baselineShift:I
+
+    return-void
 .end method
 
-.method public final nextStartBoundary(I)I
-    .locals 0
+.method public final updateMeasureState(Landroid/text/TextPaint;)V
+    .locals 3
 
-    iget-object p0, p0, Lf1/a;->a:LS/l;
+    iget v0, p1, Landroid/text/TextPaint;->baselineShift:I
 
-    invoke-virtual {p0, p1}, LS/l;->p(I)I
+    invoke-virtual {p1}, Landroid/graphics/Paint;->ascent()F
 
-    move-result p0
+    move-result v1
 
-    return p0
-.end method
+    iget p0, p0, Lf1/a;->d:F
 
-.method public final previousEndBoundary(I)I
-    .locals 0
+    mul-float/2addr v1, p0
 
-    iget-object p0, p0, Lf1/a;->a:LS/l;
+    float-to-double v1, v1
 
-    invoke-virtual {p0, p1}, LS/l;->r(I)I
+    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
 
-    move-result p0
+    move-result-wide v1
 
-    return p0
-.end method
+    double-to-float p0, v1
 
-.method public final previousStartBoundary(I)I
-    .locals 0
+    float-to-int p0, p0
 
-    iget-object p0, p0, Lf1/a;->a:LS/l;
+    add-int/2addr v0, p0
 
-    invoke-virtual {p0, p1}, LS/l;->s(I)I
+    iput v0, p1, Landroid/text/TextPaint;->baselineShift:I
 
-    move-result p0
-
-    return p0
+    return-void
 .end method

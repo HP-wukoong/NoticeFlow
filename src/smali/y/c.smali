@@ -1,93 +1,83 @@
-.class public final synthetic Ly/c;
+.class public interface abstract Ly/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/c;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Ly/c$a;
+    }
+.end annotation
 
 
-# instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Lkotlin/jvm/internal/u;
-
-.field public final synthetic k:LE3/c;
+# static fields
+.field public static final a:Ly/c$a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/u;LE3/c;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    iput p3, p0, Ly/c;->i:I
+    sget-object v0, Ly/c$a;->a:Ly/c$a;
 
-    iput-object p1, p0, Ly/c;->j:Lkotlin/jvm/internal/u;
-
-    iput-object p2, p0, Ly/c;->k:LE3/c;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Ly/c;->a:Ly/c$a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public a(FFF)F
+    .locals 1
 
-    iget v0, p0, Ly/c;->i:I
+    sget-object p0, Ly/c;->a:Ly/c$a;
 
-    check-cast p1, Ljava/lang/Float;
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    add-float/2addr p2, p1
 
-    move-result p1
+    const/4 p0, 0x0
 
-    packed-switch v0, :pswitch_data_0
+    cmpl-float v0, p1, p0
 
-    iget-object v0, p0, Ly/c;->j:Lkotlin/jvm/internal/u;
+    if-ltz v0, :cond_0
 
-    iget v1, v0, Lkotlin/jvm/internal/u;->i:F
+    cmpg-float v0, p2, p3
 
-    sub-float/2addr v1, p1
-
-    iput v1, v0, Lkotlin/jvm/internal/u;->i:F
-
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    iget-object p0, p0, Ly/c;->k:LE3/c;
-
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_0
-    iget-object v0, p0, Ly/c;->j:Lkotlin/jvm/internal/u;
-
-    iget v1, v0, Lkotlin/jvm/internal/u;->i:F
-
-    sub-float/2addr v1, p1
-
-    iput v1, v0, Lkotlin/jvm/internal/u;->i:F
-
-    invoke-static {v1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    iget-object p0, p0, Ly/c;->k:LE3/c;
-
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    if-gtz v0, :cond_0
 
     goto :goto_0
 
-    nop
+    :cond_0
+    cmpg-float v0, p1, p0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    if-gez v0, :cond_1
+
+    cmpl-float v0, p2, p3
+
+    if-lez v0, :cond_1
+
+    :goto_0
+    return p0
+
+    :cond_1
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    move-result p0
+
+    sub-float/2addr p2, p3
+
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+
+    move-result p3
+
+    cmpg-float p0, p0, p3
+
+    if-gez p0, :cond_2
+
+    return p1
+
+    :cond_2
+    return p2
 .end method

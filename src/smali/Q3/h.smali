@@ -1,45 +1,42 @@
-.class public final LQ3/h;
+.class public final synthetic LQ3/h;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/Choreographer$FrameCallback;
 
-# static fields
-.field public static final synthetic a:LQ3/h;
 
-.field public static final b:I
+# instance fields
+.field public final synthetic d:LP3/j;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 8
+.method public synthetic constructor <init>(LP3/j;)V
+    .locals 0
 
-    new-instance v0, LQ3/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LQ3/h;->d:LP3/j;
 
-    sput-object v0, LQ3/h;->a:LQ3/h;
+    return-void
+.end method
 
-    const/16 v0, 0x40
 
-    int-to-long v2, v0
+# virtual methods
+.method public final doFrame(J)V
+    .locals 1
 
-    const/4 v0, 0x1
+    sget-object v0, LP3/T;->a:LW3/c;
 
-    int-to-long v4, v0
+    sget-object v0, LU3/p;->a:LQ3/g;
 
-    const v0, 0x7ffffffe
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
-    int-to-long v6, v0
+    move-result-object p1
 
-    const-string v1, "kotlinx.coroutines.channels.defaultBuffer"
+    iget-object p0, p0, LQ3/h;->d:LP3/j;
 
-    invoke-static/range {v1 .. v7}, LT3/a;->i(Ljava/lang/String;JJJ)J
-
-    move-result-wide v0
-
-    long-to-int v0, v0
-
-    sput v0, LQ3/h;->b:I
+    invoke-virtual {p0, v0, p1}, LP3/j;->C(LP3/A;Ljava/lang/Object;)V
 
     return-void
 .end method

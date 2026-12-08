@@ -3,90 +3,46 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/l;
 
 
 # instance fields
-.field public final synthetic i:Lm3/o;
+.field public final synthetic d:Lm3/I;
 
-.field public final synthetic j:LE3/c;
-
-.field public final synthetic k:Ljava/lang/String;
-
-.field public final synthetic l:Ljava/lang/String;
-
-.field public final synthetic m:Z
-
-.field public final synthetic n:Z
-
-.field public final synthetic o:Z
-
-.field public final synthetic p:Ln0/f;
+.field public final synthetic e:LC0/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lm3/o;LE3/c;Ljava/lang/String;Ljava/lang/String;ZZZLn0/f;I)V
+.method public synthetic constructor <init>(Lm3/I;LC0/d;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lm3/d;->i:Lm3/o;
+    iput-object p1, p0, Lm3/d;->d:Lm3/I;
 
-    iput-object p2, p0, Lm3/d;->j:LE3/c;
-
-    iput-object p3, p0, Lm3/d;->k:Ljava/lang/String;
-
-    iput-object p4, p0, Lm3/d;->l:Ljava/lang/String;
-
-    iput-boolean p5, p0, Lm3/d;->m:Z
-
-    iput-boolean p6, p0, Lm3/d;->n:Z
-
-    iput-boolean p7, p0, Lm3/d;->o:Z
-
-    iput-object p8, p0, Lm3/d;->p:Ln0/f;
+    iput-object p2, p0, Lm3/d;->e:LC0/d;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    move-object v8, p1
+    check-cast p1, LB0/e;
 
-    check-cast v8, Ld0/k;
+    const-string v0, "$this$drawScaledContent"
 
-    check-cast p2, Ljava/lang/Integer;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v0, p0, Lm3/d;->d:Lm3/I;
 
-    const p1, 0x6030001
+    iget-object p0, p0, Lm3/d;->e:LC0/d;
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    invoke-virtual {v0, p1, p0}, Lm3/I;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result v9
-
-    iget-object v0, p0, Lm3/d;->i:Lm3/o;
-
-    iget-object v1, p0, Lm3/d;->j:LE3/c;
-
-    iget-object v2, p0, Lm3/d;->k:Ljava/lang/String;
-
-    iget-object v3, p0, Lm3/d;->l:Ljava/lang/String;
-
-    iget-boolean v4, p0, Lm3/d;->m:Z
-
-    iget-boolean v5, p0, Lm3/d;->n:Z
-
-    iget-boolean v6, p0, Lm3/d;->o:Z
-
-    iget-object v7, p0, Lm3/d;->p:Ln0/f;
-
-    invoke-static/range {v0 .. v9}, Lm3/e;->b(Lm3/o;LE3/c;Ljava/lang/String;Ljava/lang/String;ZZZLn0/f;Ld0/k;I)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

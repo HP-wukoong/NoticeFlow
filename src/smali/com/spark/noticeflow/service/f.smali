@@ -3,14 +3,34 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lrikka/shizuku/Shizuku$OnBinderReceivedListener;
+.implements Ljava/util/function/Predicate;
+
+
+# instance fields
+.field public final synthetic a:LE/G;
+
+
+# direct methods
+.method public synthetic constructor <init>(LE/G;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/spark/noticeflow/service/f;->a:LE/G;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final onBinderReceived()V
+.method public final test(Ljava/lang/Object;)Z
     .locals 0
 
-    invoke-static {}, Lcom/spark/noticeflow/service/KeepAliveShizukuManager;->b()V
+    iget-object p0, p0, Lcom/spark/noticeflow/service/f;->a:LE/G;
 
-    return-void
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->b(LE/G;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
 .end method

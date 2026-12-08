@@ -4,87 +4,39 @@
 
 
 # instance fields
-.field public final a:I
+.field public final a:Ljava/util/ArrayList;
+
+.field public final b:I
+
+.field public final c:Landroid/view/MotionEvent;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public constructor <init>(Ljava/util/ArrayList;ILandroid/view/MotionEvent;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LI0/a;->a:I
+    iput-object p1, p0, LI0/a;->a:Ljava/util/ArrayList;
 
-    return-void
-.end method
+    iput p2, p0, LI0/a;->b:I
 
+    iput-object p3, p0, LI0/a;->c:Landroid/view/MotionEvent;
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    instance-of v0, p1, LI0/a;
-
-    if-nez v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    check-cast p1, LI0/a;
-
-    iget p1, p1, LI0/a;->a:I
-
-    iget p0, p0, LI0/a;->a:I
-
-    if-eq p0, p1, :cond_1
-
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_1
-    const/4 p0, 0x1
-
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget p0, p0, LI0/a;->a:I
-
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-virtual {p1}, Ljava/util/ArrayList;->isEmpty()Z
 
     move-result p0
 
-    return p0
-.end method
+    if-nez p0, :cond_0
 
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iget p0, p0, LI0/a;->a:I
-
-    if-ne p0, v0, :cond_0
-
-    const-string p0, "Touch"
-
-    return-object p0
+    return-void
 
     :cond_0
-    const/4 v0, 0x2
+    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    if-ne p0, v0, :cond_1
+    const-string p1, "changes cannot be empty"
 
-    const-string p0, "Keyboard"
+    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    return-object p0
-
-    :cond_1
-    const-string p0, "Error"
-
-    return-object p0
+    throw p0
 .end method

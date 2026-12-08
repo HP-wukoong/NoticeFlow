@@ -1,195 +1,23 @@
-.class public abstract LT3/q;
-.super LT3/b;
+.class public final LT3/q;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements LO3/o0;
 
 
 # static fields
-.field public static final synthetic d:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-
-# instance fields
-.field public final c:J
-
-.field private volatile synthetic cleanedAndPointers$volatile:I
+.field public static final a:LU3/v;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 2
 
-    const-class v0, LT3/q;
+    new-instance v0, LU3/v;
 
-    const-string v1, "cleanedAndPointers$volatile"
+    const-string v1, "NULL"
 
-    invoke-static {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+    invoke-direct {v0, v1}, LU3/v;-><init>(Ljava/lang/String;)V
 
-    move-result-object v0
-
-    sput-object v0, LT3/q;->d:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+    sput-object v0, LT3/q;->a:LU3/v;
 
     return-void
-.end method
-
-.method public constructor <init>(JLT3/q;I)V
-    .locals 0
-
-    invoke-direct {p0, p3}, LT3/b;-><init>(LT3/q;)V
-
-    iput-wide p1, p0, LT3/q;->c:J
-
-    shl-int/lit8 p1, p4, 0x10
-
-    iput p1, p0, LT3/q;->cleanedAndPointers$volatile:I
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final d()Z
-    .locals 2
-
-    sget-object v0, LT3/q;->d:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v0
-
-    invoke-virtual {p0}, LT3/q;->g()I
-
-    move-result v1
-
-    if-ne v0, v1, :cond_1
-
-    invoke-virtual {p0}, LT3/b;->c()LT3/b;
-
-    move-result-object p0
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final f()Z
-    .locals 2
-
-    sget-object v0, LT3/q;->d:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    const/high16 v1, -0x10000
-
-    invoke-virtual {v0, p0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->addAndGet(Ljava/lang/Object;I)I
-
-    move-result v0
-
-    invoke-virtual {p0}, LT3/q;->g()I
-
-    move-result v1
-
-    if-ne v0, v1, :cond_1
-
-    invoke-virtual {p0}, LT3/b;->c()LT3/b;
-
-    move-result-object p0
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public abstract g()I
-.end method
-
-.method public abstract h(ILv3/h;)V
-.end method
-
-.method public final i()V
-    .locals 2
-
-    sget-object v0, LT3/q;->d:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->incrementAndGet(Ljava/lang/Object;)I
-
-    move-result v0
-
-    invoke-virtual {p0}, LT3/q;->g()I
-
-    move-result v1
-
-    if-ne v0, v1, :cond_0
-
-    invoke-virtual {p0}, LT3/b;->e()V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final j()Z
-    .locals 3
-
-    :cond_0
-    sget-object v0, LT3/q;->d:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v1
-
-    invoke-virtual {p0}, LT3/q;->g()I
-
-    move-result v2
-
-    if-ne v1, v2, :cond_2
-
-    invoke-virtual {p0}, LT3/b;->c()LT3/b;
-
-    move-result-object v2
-
-    if-nez v2, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_2
-    :goto_0
-    const/high16 v2, 0x10000
-
-    add-int/2addr v2, v1
-
-    invoke-virtual {v0, p0, v1, v2}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->compareAndSet(Ljava/lang/Object;II)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    const/4 p0, 0x1
-
-    return p0
 .end method

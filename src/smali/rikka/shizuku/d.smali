@@ -3,38 +3,36 @@
 .source "SourceFile"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements Ljava/util/function/Predicate;
 
 
 # instance fields
-.field public final synthetic i:Lrikka/shizuku/ShizukuServiceConnection;
-
-.field public final synthetic j:Landroid/os/IBinder;
+.field public final synthetic a:Lrikka/shizuku/Shizuku$OnBinderDeadListener;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lrikka/shizuku/ShizukuServiceConnection;Landroid/os/IBinder;)V
+.method public synthetic constructor <init>(Lrikka/shizuku/Shizuku$OnBinderDeadListener;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lrikka/shizuku/d;->i:Lrikka/shizuku/ShizukuServiceConnection;
-
-    iput-object p2, p0, Lrikka/shizuku/d;->j:Landroid/os/IBinder;
+    iput-object p1, p0, Lrikka/shizuku/d;->a:Lrikka/shizuku/Shizuku$OnBinderDeadListener;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 1
+.method public final test(Ljava/lang/Object;)Z
+    .locals 0
 
-    iget-object v0, p0, Lrikka/shizuku/d;->i:Lrikka/shizuku/ShizukuServiceConnection;
+    iget-object p0, p0, Lrikka/shizuku/d;->a:Lrikka/shizuku/Shizuku$OnBinderDeadListener;
 
-    iget-object p0, p0, Lrikka/shizuku/d;->j:Landroid/os/IBinder;
+    check-cast p1, Lrikka/shizuku/Shizuku$ListenerHolder;
 
-    invoke-static {v0, p0}, Lrikka/shizuku/ShizukuServiceConnection;->b(Lrikka/shizuku/ShizukuServiceConnection;Landroid/os/IBinder;)V
+    invoke-static {p0, p1}, Lrikka/shizuku/Shizuku;->f(Lrikka/shizuku/Shizuku$OnBinderDeadListener;Lrikka/shizuku/Shizuku$ListenerHolder;)Z
 
-    return-void
+    move-result p0
+
+    return p0
 .end method

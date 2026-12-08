@@ -4,14 +4,21 @@
 
 
 # annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/core/app/JobIntentService$b;,
+        Landroidx/core/app/JobIntentService$a;
+    }
+.end annotation
+
 .annotation runtime Ljava/lang/Deprecated;
 .end annotation
 
 
 # instance fields
-.field public i:LC1/d;
+.field public d:Landroidx/core/app/JobIntentService$b;
 
-.field public j:LC1/c;
+.field public e:Landroidx/core/app/JobIntentService$a;
 
 
 # direct methods
@@ -41,7 +48,7 @@
 .method public final onBind(Landroid/content/Intent;)Landroid/os/IBinder;
     .locals 0
 
-    iget-object p0, p0, Landroidx/core/app/JobIntentService;->i:LC1/d;
+    iget-object p0, p0, Landroidx/core/app/JobIntentService;->d:Landroidx/core/app/JobIntentService$b;
 
     if-eqz p0, :cond_0
 
@@ -62,11 +69,11 @@
 
     invoke-super {p0}, Landroid/app/Service;->onCreate()V
 
-    new-instance v0, LC1/d;
+    new-instance v0, Landroidx/core/app/JobIntentService$b;
 
-    invoke-direct {v0, p0}, LC1/d;-><init>(Landroidx/core/app/JobIntentService;)V
+    invoke-direct {v0, p0}, Landroidx/core/app/JobIntentService$b;-><init>(Landroidx/core/app/JobIntentService;)V
 
-    iput-object v0, p0, Landroidx/core/app/JobIntentService;->i:LC1/d;
+    iput-object v0, p0, Landroidx/core/app/JobIntentService;->d:Landroidx/core/app/JobIntentService$b;
 
     return-void
 .end method

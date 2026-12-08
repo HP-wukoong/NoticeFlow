@@ -1,24 +1,55 @@
 .class public final Lx0/e;
-.super Lt0/p;
+.super Ls0/h$c;
 .source "SourceFile"
 
 # interfaces
-.implements LS0/k;
+.implements Lx0/i;
 
 
 # instance fields
-.field public w:LE3/c;
+.field public r:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "-",
+            "Lx0/F;",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public s:Lx0/G;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
 
 
 # virtual methods
-.method public final W0(LS0/J;)V
-    .locals 0
+.method public final T1(Lx0/G;)V
+    .locals 1
 
-    iget-object p0, p0, Lx0/e;->w:LE3/c;
+    iget-object v0, p0, Lx0/e;->s:Lx0/G;
 
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    invoke-virtual {p1}, LS0/J;->b()V
+    move-result v0
 
+    if-nez v0, :cond_0
+
+    iput-object p1, p0, Lx0/e;->s:Lx0/G;
+
+    iget-object p0, p0, Lx0/e;->r:LE3/l;
+
+    invoke-interface {p0, p1}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    :cond_0
     return-void
 .end method

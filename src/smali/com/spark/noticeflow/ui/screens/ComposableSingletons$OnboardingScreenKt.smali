@@ -6,10 +6,15 @@
 # static fields
 .field public static final INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;
 
-.field private static lambda$2069544422:LE3/f;
+.field private static lambda$2069544422:LE3/q;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LE3/f;"
+            "LE3/q<",
+            "LC/I0;",
+            "Lb0/n;",
+            "Ljava/lang/Integer;",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 .end field
@@ -25,21 +30,21 @@
 
     sput-object v0, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;
 
-    new-instance v0, Lb0/a;
+    new-instance v0, LZ/a;
 
-    const/16 v1, 0x8
+    const/4 v1, 0x1
 
-    invoke-direct {v0, v1}, Lb0/a;-><init>(I)V
+    invoke-direct {v0, v1}, LZ/a;-><init>(I)V
 
-    new-instance v1, Ln0/f;
+    new-instance v1, Lm0/h;
 
     const v2, 0x7b5abde6
 
     const/4 v3, 0x0
 
-    invoke-direct {v1, v2, v3, v0}, Ln0/f;-><init>(IZLq3/c;)V
+    invoke-direct {v1, v2, v3, v0}, Lm0/h;-><init>(IZLp3/f;)V
 
-    sput-object v1, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->lambda$2069544422:LE3/f;
+    sput-object v1, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->lambda$2069544422:LE3/q;
 
     return-void
 .end method
@@ -52,24 +57,24 @@
     return-void
 .end method
 
-.method public static synthetic a(LB/s0;Ld0/k;I)Lq3/m;
+.method public static synthetic a(LC/I0;Lb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->lambda_2069544422$lambda$0(LB/s0;Ld0/k;I)Lq3/m;
+    invoke-static {p0, p1, p2}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->lambda_2069544422$lambda$0(LC/I0;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static final lambda_2069544422$lambda$0(LB/s0;Ld0/k;I)Lq3/m;
+.method private static final lambda_2069544422$lambda$0(LC/I0;Lb0/n;I)Lp3/C;
     .locals 23
 
     const-string v0, "$this$OutlinedButton"
 
     move-object/from16 v1, p0
 
-    invoke-static {v1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     and-int/lit8 v0, p2, 0x11
 
@@ -91,9 +96,7 @@
 
     move-object/from16 v2, p1
 
-    check-cast v2, Ld0/G;
-
-    invoke-virtual {v2, v1, v0}, Ld0/G;->P(IZ)Z
+    invoke-interface {v2, v1, v0}, Lb0/n;->C(IZ)Z
 
     move-result v0
 
@@ -103,17 +106,19 @@
 
     const v22, 0x3fffe
 
-    const-string v3, "B\u1ecf qua"
+    const-string v2, "B\u1ecf qua"
 
-    const/4 v4, 0x0
+    const/4 v3, 0x0
 
-    const-wide/16 v5, 0x0
+    const-wide/16 v4, 0x0
 
-    const-wide/16 v7, 0x0
+    const-wide/16 v6, 0x0
 
-    const/4 v9, 0x0
+    const/4 v8, 0x0
 
-    const-wide/16 v10, 0x0
+    const-wide/16 v9, 0x0
+
+    const/4 v11, 0x0
 
     const-wide/16 v12, 0x0
 
@@ -131,31 +136,36 @@
 
     move-object/from16 v19, p1
 
-    invoke-static/range {v3 .. v22}, La0/i2;->b(Ljava/lang/String;Lt0/q;JJLh1/l;JJIZIILd1/O;Ld0/k;III)V
+    invoke-static/range {v2 .. v22}, LY/l2;->b(Ljava/lang/String;Ls0/h;JJLg1/l;JLn1/h;JIZIILc1/K0;Lb0/n;III)V
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v2}, Ld0/G;->S()V
+    invoke-interface/range {p1 .. p1}, Lb0/n;->g()V
 
     :goto_1
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
     return-object v0
 .end method
 
 
 # virtual methods
-.method public final getLambda$2069544422$app_release()LE3/f;
+.method public final getLambda$2069544422$app_release()LE3/q;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LE3/f;"
+            "LE3/q<",
+            "LC/I0;",
+            "Lb0/n;",
+            "Ljava/lang/Integer;",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 
-    sget-object p0, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->lambda$2069544422:LE3/f;
+    sget-object p0, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OnboardingScreenKt;->lambda$2069544422:LE3/q;
 
     return-object p0
 .end method

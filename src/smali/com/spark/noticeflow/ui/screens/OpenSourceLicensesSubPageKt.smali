@@ -4,28 +4,28 @@
 
 
 # direct methods
-.method public static final OpenSourceLicensesSubPage(LE3/a;Ld0/k;I)V
+.method public static final OpenSourceLicensesSubPage(LE3/a;Lb0/n;I)V
     .locals 11
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LE3/a;",
-            "Ld0/k;",
+            "LE3/a<",
+            "Lp3/C;",
+            ">;",
+            "Lb0/n;",
             "I)V"
         }
     .end annotation
 
     const-string v0, "onBack"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-object v8, p1
+    const v0, 0x18a0fcdb
 
-    check-cast v8, Ld0/G;
+    invoke-interface {p1, v0}, Lb0/n;->E(I)Lb0/n;
 
-    const p1, 0x18a0fcdb
-
-    invoke-virtual {v8, p1}, Ld0/G;->Y(I)Ld0/k;
+    move-result-object v8
 
     and-int/lit8 p1, p2, 0x6
 
@@ -33,7 +33,7 @@
 
     if-nez p1, :cond_1
 
-    invoke-virtual {v8, p0}, Ld0/G;->i(Ljava/lang/Object;)Z
+    invoke-interface {v8, p0}, Lb0/n;->p(Ljava/lang/Object;)Z
 
     move-result p1
 
@@ -69,7 +69,7 @@
     :goto_2
     and-int/lit8 v1, p1, 0x1
 
-    invoke-virtual {v8, v1, v0}, Ld0/G;->P(IZ)Z
+    invoke-interface {v8, v1, v0}, Lb0/n;->C(IZ)Z
 
     move-result v0
 
@@ -77,7 +77,7 @@
 
     sget-object v0, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OpenSourceLicensesSubPageKt;->INSTANCE:Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OpenSourceLicensesSubPageKt;
 
-    invoke-virtual {v0}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OpenSourceLicensesSubPageKt;->getLambda$1788433864$app_release()LE3/f;
+    invoke-virtual {v0}, Lcom/spark/noticeflow/ui/screens/ComposableSingletons$OpenSourceLicensesSubPageKt;->getLambda$1788433864$app_release()LE3/q;
 
     move-result-object v7
 
@@ -103,54 +103,52 @@
 
     move-object v2, p0
 
-    invoke-static/range {v1 .. v10}, Lm3/e;->c(Ljava/lang/String;LE3/a;LB/j0;ZZZLE3/f;Ld0/k;II)V
+    invoke-static/range {v1 .. v10}, Lh3/e0;->a(Ljava/lang/String;LE3/a;LC/w0;ZZZLE3/q;Lb0/n;II)V
 
     goto :goto_3
 
     :cond_3
     move-object v2, p0
 
-    invoke-virtual {v8}, Ld0/G;->S()V
+    invoke-interface {v8}, Lb0/n;->g()V
 
     :goto_3
-    invoke-virtual {v8}, Ld0/G;->s()Ld0/t0;
+    invoke-interface {v8}, Lb0/n;->U()Lb0/d1;
 
     move-result-object p0
 
     if-eqz p0, :cond_4
 
-    new-instance p1, Lcom/spark/noticeflow/ui/screens/t;
+    new-instance p1, Lcom/spark/noticeflow/ui/screens/h2;
 
-    const/4 v0, 0x2
+    invoke-direct {p1, v2, p2}, Lcom/spark/noticeflow/ui/screens/h2;-><init>(LE3/a;I)V
 
-    invoke-direct {p1, v2, p2, v0}, Lcom/spark/noticeflow/ui/screens/t;-><init>(LE3/a;II)V
-
-    iput-object p1, p0, Ld0/t0;->d:LE3/e;
+    iput-object p1, p0, Lb0/d1;->d:LE3/p;
 
     :cond_4
     return-void
 .end method
 
-.method private static final OpenSourceLicensesSubPage$lambda$0(LE3/a;ILd0/k;I)Lq3/m;
+.method private static final OpenSourceLicensesSubPage$lambda$0(LE3/a;ILb0/n;I)Lp3/C;
     .locals 0
 
     or-int/lit8 p1, p1, 0x1
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    invoke-static {p1}, LU3/i;->b(I)I
 
     move-result p1
 
-    invoke-static {p0, p2, p1}, Lcom/spark/noticeflow/ui/screens/OpenSourceLicensesSubPageKt;->OpenSourceLicensesSubPage(LE3/a;Ld0/k;I)V
+    invoke-static {p0, p2, p1}, Lcom/spark/noticeflow/ui/screens/OpenSourceLicensesSubPageKt;->OpenSourceLicensesSubPage(LE3/a;Lb0/n;I)V
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method
 
-.method public static synthetic a(LE3/a;ILd0/k;I)Lq3/m;
+.method public static synthetic a(LE3/a;ILb0/n;I)Lp3/C;
     .locals 0
 
-    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/OpenSourceLicensesSubPageKt;->OpenSourceLicensesSubPage$lambda$0(LE3/a;ILd0/k;I)Lq3/m;
+    invoke-static {p0, p1, p2, p3}, Lcom/spark/noticeflow/ui/screens/OpenSourceLicensesSubPageKt;->OpenSourceLicensesSubPage$lambda$0(LE3/a;ILb0/n;I)Lp3/C;
 
     move-result-object p0
 

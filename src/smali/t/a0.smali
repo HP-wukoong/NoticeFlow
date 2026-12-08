@@ -1,49 +1,54 @@
 .class public final Lt/a0;
-.super Lx3/c;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
 
-# instance fields
-.field public i:Lt/k;
 
-.field public j:Lt/f;
-
-.field public k:LE3/c;
-
-.field public l:Lkotlin/jvm/internal/x;
-
-.field public synthetic m:Ljava/lang/Object;
-
-.field public n:I
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lo1/m;",
+        "Lo1/m;",
+        ">;"
+    }
+.end annotation
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    iput-object p1, p0, Lt/a0;->m:Ljava/lang/Object;
+    check-cast p1, Lo1/m;
 
-    iget p1, p0, Lt/a0;->n:I
+    iget-wide p0, p1, Lo1/m;->a:J
 
-    const/high16 v0, -0x80000000
+    const-wide v0, 0xffffffffL
 
-    or-int/2addr p1, v0
+    and-long/2addr p0, v0
 
-    iput p1, p0, Lt/a0;->n:I
+    long-to-int p0, p0
 
-    const-wide/16 v2, 0x0
+    const/4 p1, 0x0
 
-    const/4 v4, 0x0
+    int-to-long v2, p1
 
-    const/4 v0, 0x0
+    const/16 p1, 0x20
 
-    const/4 v1, 0x0
+    shl-long/2addr v2, p1
 
-    move-object v5, p0
+    int-to-long p0, p0
 
-    invoke-static/range {v0 .. v5}, Lt/d;->e(Lt/k;Lt/f;JLE3/c;Lx3/c;)Ljava/lang/Object;
+    and-long/2addr p0, v0
 
-    move-result-object p0
+    or-long/2addr p0, v2
 
-    return-object p0
+    new-instance v0, Lo1/m;
+
+    invoke-direct {v0, p0, p1}, Lo1/m;-><init>(J)V
+
+    return-object v0
 .end method

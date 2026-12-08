@@ -1,181 +1,21 @@
-.class public final Ln/f;
-.super Lm/m;
+.class public final synthetic Ln/f;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic l:I
-
-.field public final synthetic m:Ln/i;
-
-
 # direct methods
-.method public constructor <init>(Ln/i;Landroid/content/Context;Lm/i;Landroid/view/View;)V
-    .locals 8
+.method public static a(ILjava/lang/String;)Ljava/lang/String;
+    .locals 1
 
-    const/4 v0, 0x1
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    iput v0, p0, Ln/f;->l:I
+    invoke-direct {v0, p1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 1
-    iput-object p1, p0, Ln/f;->m:Ln/i;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    const v6, 0x7f030021
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const/4 v7, 0x0
+    move-result-object p0
 
-    const/4 v5, 0x1
-
-    move-object v1, p0
-
-    move-object v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    .line 2
-    invoke-direct/range {v1 .. v7}, Lm/m;-><init>(Landroid/content/Context;Lm/i;Landroid/view/View;ZII)V
-
-    const p0, 0x800005
-
-    .line 3
-    iput p0, v1, Lm/m;->f:I
-
-    .line 4
-    iget-object p0, p1, Ln/i;->D:Lb2/d;
-
-    .line 5
-    iput-object p0, v1, Lm/m;->h:Lm/n;
-
-    .line 6
-    iget-object p1, v1, Lm/m;->i:Lm/k;
-
-    if-eqz p1, :cond_0
-
-    .line 7
-    invoke-interface {p1, p0}, Lm/o;->j(Lm/n;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public constructor <init>(Ln/i;Landroid/content/Context;Lm/s;Landroid/view/View;)V
-    .locals 8
-
-    const/4 v0, 0x0
-
-    iput v0, p0, Ln/f;->l:I
-
-    .line 8
-    iput-object p1, p0, Ln/f;->m:Ln/i;
-
-    const v6, 0x7f030021
-
-    const/4 v7, 0x0
-
-    const/4 v5, 0x0
-
-    move-object v1, p0
-
-    move-object v2, p2
-
-    move-object v3, p3
-
-    move-object v4, p4
-
-    .line 9
-    invoke-direct/range {v1 .. v7}, Lm/m;-><init>(Landroid/content/Context;Lm/i;Landroid/view/View;ZII)V
-
-    .line 10
-    iget-object p0, v3, Lm/s;->w:Lm/j;
-
-    .line 11
-    iget p0, p0, Lm/j;->x:I
-
-    const/16 p2, 0x20
-
-    and-int/2addr p0, p2
-
-    if-ne p0, p2, :cond_0
-
-    goto :goto_0
-
-    .line 12
-    :cond_0
-    iget-object p0, p1, Ln/i;->p:Ln/h;
-
-    if-nez p0, :cond_1
-
-    .line 13
-    iget-object p0, p1, Ln/i;->o:Landroidx/appcompat/widget/ActionMenuView;
-
-    .line 14
-    :cond_1
-    iput-object p0, v1, Lm/m;->e:Landroid/view/View;
-
-    .line 15
-    :goto_0
-    iget-object p0, p1, Ln/i;->D:Lb2/d;
-
-    .line 16
-    iput-object p0, v1, Lm/m;->h:Lm/n;
-
-    .line 17
-    iget-object p1, v1, Lm/m;->i:Lm/k;
-
-    if-eqz p1, :cond_2
-
-    .line 18
-    invoke-interface {p1, p0}, Lm/o;->j(Lm/n;)V
-
-    :cond_2
-    return-void
-.end method
-
-
-# virtual methods
-.method public final c()V
-    .locals 3
-
-    iget v0, p0, Ln/f;->l:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, Ln/f;->m:Ln/i;
-
-    iget-object v1, v0, Ln/i;->k:Lm/i;
-
-    if-eqz v1, :cond_0
-
-    const/4 v2, 0x1
-
-    invoke-virtual {v1, v2}, Lm/i;->c(Z)V
-
-    :cond_0
-    const/4 v1, 0x0
-
-    iput-object v1, v0, Ln/i;->z:Ln/f;
-
-    invoke-super {p0}, Lm/m;->c()V
-
-    return-void
-
-    :pswitch_0
-    const/4 v0, 0x0
-
-    iget-object v1, p0, Ln/f;->m:Ln/i;
-
-    iput-object v0, v1, Ln/i;->A:Ln/f;
-
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-super {p0}, Lm/m;->c()V
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

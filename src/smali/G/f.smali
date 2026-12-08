@@ -1,5 +1,5 @@
 .class public final synthetic LG/f;
-.super Lkotlin/jvm/internal/k;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
@@ -7,36 +7,20 @@
 
 
 # instance fields
-.field public final synthetic i:LG/i;
+.field public final synthetic d:I
 
-.field public final synthetic j:LS0/j0;
-
-.field public final synthetic k:LM0/d;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(LG/i;LS0/j0;LM0/d;)V
-    .locals 6
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
-    iput-object p1, p0, LG/f;->i:LG/i;
+    iput p1, p0, LG/f;->d:I
 
-    iput-object p2, p0, LG/f;->j:LS0/j0;
+    iput-object p2, p0, LG/f;->e:Ljava/lang/Object;
 
-    iput-object p3, p0, LG/f;->k:LM0/d;
-
-    const-string v4, "bringIntoView$localRect(Landroidx/compose/foundation/relocation/BringIntoViewResponderNode;Landroidx/compose/ui/layout/LayoutCoordinates;Lkotlin/jvm/functions/Function0;)Landroidx/compose/ui/geometry/Rect;"
-
-    const/4 v5, 0x0
-
-    const/4 v1, 0x0
-
-    const-class v2, Lkotlin/jvm/internal/l;
-
-    const-string v3, "localRect"
-
-    move-object v0, p0
-
-    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/k;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
@@ -44,17 +28,89 @@
 
 # virtual methods
 .method public final invoke()Ljava/lang/Object;
-    .locals 2
+    .locals 4
 
-    iget-object v0, p0, LG/f;->j:LS0/j0;
+    iget v0, p0, LG/f;->d:I
 
-    iget-object v1, p0, LG/f;->k:LM0/d;
+    iget-object p0, p0, LG/f;->e:Ljava/lang/Object;
 
-    iget-object p0, p0, LG/f;->i:LG/i;
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {p0, v0, v1}, LG/i;->n1(LG/i;LS0/j0;LM0/d;)Lz0/c;
+    check-cast p0, LE3/l;
+
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->J5(LE3/l;)Lp3/C;
 
     move-result-object p0
 
     return-object p0
+
+    :pswitch_0
+    check-cast p0, Landroid/content/Context;
+
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->S6(Landroid/content/Context;)Lp3/C;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    check-cast p0, Lb0/C0;
+
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/FeaturesScreenKt;->v(Lb0/C0;)Lp3/C;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    check-cast p0, LW/s;
+
+    invoke-interface {p0}, LW/s;->a()J
+
+    move-result-wide v0
+
+    const-wide v2, 0x7fffffff7fffffffL
+
+    and-long/2addr v0, v2
+
+    const-wide v2, 0x7fc000007fc00000L    # 2.247117487993712E307
+
+    cmp-long p0, v0, v2
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_3
+    check-cast p0, LG/m0;
+
+    invoke-virtual {p0}, LG/m0;->o()I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

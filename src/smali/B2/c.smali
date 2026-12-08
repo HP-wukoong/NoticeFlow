@@ -2,330 +2,313 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/lang/Runnable;
-
 
 # instance fields
-.field public final synthetic i:I
+.field public final a:LQ3/g;
 
-.field public j:Ljava/lang/Object;
+.field public final b:LP3/A;
 
-.field public final k:Ljava/lang/Object;
+.field public final c:LP3/A;
+
+.field public final d:LP3/A;
+
+.field public final e:LF2/b$a;
+
+.field public final f:LC2/c;
+
+.field public final g:Landroid/graphics/Bitmap$Config;
+
+.field public final h:Z
+
+.field public final i:LB2/b;
+
+.field public final j:LB2/b;
+
+.field public final k:LB2/b;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(I)V
+    .locals 4
 
-    .line 1
-    iput p1, p0, LB2/c;->i:I
+    sget-object p1, LP3/T;->a:LW3/c;
 
-    iput-object p2, p0, LB2/c;->j:Ljava/lang/Object;
+    sget-object p1, LU3/p;->a:LQ3/g;
 
-    iput-object p3, p0, LB2/c;->k:Ljava/lang/Object;
+    invoke-virtual {p1}, LQ3/g;->V()LQ3/g;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    move-result-object p1
 
-    return-void
-.end method
+    sget-object v0, LW3/b;->f:LW3/b;
 
-.method public synthetic constructor <init>(ILjava/lang/Object;Ljava/lang/Object;Z)V
-    .locals 0
+    sget-object v1, LC2/c;->f:LC2/c;
 
-    .line 2
-    iput p1, p0, LB2/c;->i:I
+    sget-object v2, LG2/h;->b:Landroid/graphics/Bitmap$Config;
 
-    iput-object p2, p0, LB2/c;->k:Ljava/lang/Object;
-
-    iput-object p3, p0, LB2/c;->j:Ljava/lang/Object;
+    sget-object v3, LB2/b;->f:LB2/b;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    return-void
-.end method
+    iput-object p1, p0, LB2/c;->a:LQ3/g;
 
-.method public constructor <init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;Landroid/view/View;Z)V
-    .locals 0
+    iput-object v0, p0, LB2/c;->b:LP3/A;
 
-    const/4 p3, 0x0
+    iput-object v0, p0, LB2/c;->c:LP3/A;
 
-    iput p3, p0, LB2/c;->i:I
+    iput-object v0, p0, LB2/c;->d:LP3/A;
 
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object p1, LF2/c;->a:LF2/b$a;
 
-    iput-object p1, p0, LB2/c;->k:Ljava/lang/Object;
+    iput-object p1, p0, LB2/c;->e:LF2/b$a;
 
-    .line 4
-    iput-object p2, p0, LB2/c;->j:Ljava/lang/Object;
+    iput-object v1, p0, LB2/c;->f:LC2/c;
+
+    iput-object v2, p0, LB2/c;->g:Landroid/graphics/Bitmap$Config;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, LB2/c;->h:Z
+
+    iput-object v3, p0, LB2/c;->i:LB2/b;
+
+    iput-object v3, p0, LB2/c;->j:LB2/b;
+
+    iput-object v3, p0, LB2/c;->k:LB2/b;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 5
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
 
-    iget v0, p0, LB2/c;->i:I
-
-    sget-object v1, Lq3/m;->a:Lq3/m;
-
-    const/4 v2, 0x0
-
-    iget-object v3, p0, LB2/c;->k:Ljava/lang/Object;
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object p0, p0, LB2/c;->j:Ljava/lang/Object;
-
-    check-cast p0, Ln/f;
-
-    check-cast v3, Ln/i;
-
-    iget-object v0, v3, Ln/i;->k:Lm/i;
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, v0, Lm/i;->e:Lb2/d;
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, v0, Lb2/d;->j:Ljava/lang/Object;
-
-    check-cast v0, Landroidx/appcompat/widget/ActionMenuView;
-
-    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->B:Ln/u0;
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, v0, Ln/u0;->a:Landroidx/appcompat/widget/Toolbar;
-
-    iget-object v1, v0, Landroidx/appcompat/widget/Toolbar;->i:Landroidx/appcompat/widget/ActionMenuView;
-
-    iget-object v1, v1, Landroidx/appcompat/widget/ActionMenuView;->A:Ln/i;
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, v1, Ln/i;->z:Ln/f;
-
-    if-eqz v1, :cond_0
-
-    invoke-virtual {v1}, Lm/m;->b()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    goto :goto_1
-
-    :cond_0
-    iget-object v0, v0, Landroidx/appcompat/widget/Toolbar;->O:LO1/i;
-
-    iget-object v0, v0, LO1/i;->b:Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v1
-
-    if-eqz v1, :cond_1
-
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, LO1/j;
-
-    check-cast v1, Lb2/h;
-
-    iget-object v1, v1, Lb2/h;->a:Lb2/j;
-
-    invoke-virtual {v1}, Lb2/j;->h()Z
+    if-ne p0, p1, :cond_0
 
     goto :goto_0
 
-    :cond_1
-    :goto_1
-    iget-object v0, v3, Ln/i;->o:Landroidx/appcompat/widget/ActionMenuView;
+    :cond_0
+    instance-of v0, p1, LB2/c;
 
-    if-eqz v0, :cond_4
+    if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Landroid/view/View;->getWindowToken()Landroid/os/IBinder;
+    check-cast p1, LB2/c;
 
-    move-result-object v0
+    iget-object v0, p1, LB2/c;->a:LQ3/g;
 
-    if-eqz v0, :cond_4
+    iget-object v1, p0, LB2/c;->a:LQ3/g;
 
-    invoke-virtual {p0}, Lm/m;->b()Z
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
-    if-eqz v0, :cond_2
+    if-eqz v0, :cond_1
 
-    goto :goto_2
+    iget-object v0, p0, LB2/c;->b:LP3/A;
 
-    :cond_2
-    iget-object v0, p0, Lm/m;->e:Landroid/view/View;
+    iget-object v1, p1, LB2/c;->b:LP3/A;
 
-    if-nez v0, :cond_3
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    goto :goto_3
+    move-result v0
 
-    :cond_3
-    invoke-virtual {p0, v2, v2, v2, v2}, Lm/m;->d(IIZZ)V
+    if-eqz v0, :cond_1
 
-    :goto_2
-    iput-object p0, v3, Ln/i;->z:Ln/f;
+    iget-object v0, p0, LB2/c;->c:LP3/A;
 
-    :cond_4
-    :goto_3
+    iget-object v1, p1, LB2/c;->c:LP3/A;
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LB2/c;->d:LP3/A;
+
+    iget-object v1, p1, LB2/c;->d:LP3/A;
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LB2/c;->e:LF2/b$a;
+
+    iget-object v1, p1, LB2/c;->e:LF2/b$a;
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, LB2/c;->f:LC2/c;
+
+    iget-object v1, p1, LB2/c;->f:LC2/c;
+
+    if-ne v0, v1, :cond_1
+
+    iget-object v0, p0, LB2/c;->g:Landroid/graphics/Bitmap$Config;
+
+    iget-object v1, p1, LB2/c;->g:Landroid/graphics/Bitmap$Config;
+
+    if-ne v0, v1, :cond_1
+
+    iget-boolean v0, p0, LB2/c;->h:Z
+
+    iget-boolean v1, p1, LB2/c;->h:Z
+
+    if-ne v0, v1, :cond_1
+
+    iget-object v0, p0, LB2/c;->i:LB2/b;
+
+    iget-object v1, p1, LB2/c;->i:LB2/b;
+
+    if-ne v0, v1, :cond_1
+
+    iget-object v0, p0, LB2/c;->j:LB2/b;
+
+    iget-object v1, p1, LB2/c;->j:LB2/b;
+
+    if-ne v0, v1, :cond_1
+
+    iget-object p0, p0, LB2/c;->k:LB2/b;
+
+    iget-object p1, p1, LB2/c;->k:LB2/b;
+
+    if-ne p0, p1, :cond_1
+
+    :goto_0
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
     const/4 p0, 0x0
 
-    iput-object p0, v3, Ln/i;->B:LB2/c;
+    return p0
+.end method
 
-    return-void
+.method public final hashCode()I
+    .locals 4
 
-    :pswitch_0
-    move-object v0, v3
+    iget-object v0, p0, LB2/c;->a:LQ3/g;
 
-    check-cast v0, LT3/g;
-
-    iget-object v4, v0, LT3/g;->l:LO3/v;
-
-    :cond_5
-    :try_start_0
-    iget-object v1, p0, LB2/c;->j:Ljava/lang/Object;
-
-    check-cast v1, Ljava/lang/Runnable;
-
-    invoke-interface {v1}, Ljava/lang/Runnable;->run()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    goto :goto_4
-
-    :catchall_0
-    move-exception v1
-
-    sget-object v3, Lv3/i;->i:Lv3/i;
-
-    invoke-static {v1, v3}, LO3/A;->m(Ljava/lang/Throwable;Lv3/h;)V
-
-    :goto_4
-    invoke-virtual {v0}, LT3/g;->q()Ljava/lang/Runnable;
-
-    move-result-object v1
-
-    if-nez v1, :cond_6
-
-    goto :goto_5
-
-    :cond_6
-    iput-object v1, p0, LB2/c;->j:Ljava/lang/Object;
-
-    add-int/lit8 v2, v2, 0x1
-
-    const/16 v1, 0x10
-
-    if-lt v2, v1, :cond_5
-
-    invoke-virtual {v4, v0}, LO3/v;->n(Lv3/h;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_5
-
-    invoke-virtual {v4, v0, p0}, LO3/v;->i(Lv3/h;Ljava/lang/Runnable;)V
-
-    :goto_5
-    return-void
-
-    :pswitch_1
-    iget-object p0, p0, LB2/c;->j:Ljava/lang/Object;
-
-    check-cast p0, LO3/l;
-
-    check-cast v3, LP3/d;
-
-    invoke-virtual {p0, v3, v1}, LO3/l;->B(LO3/v;Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_2
-    check-cast v3, LO3/l;
-
-    iget-object p0, p0, LB2/c;->j:Ljava/lang/Object;
-
-    check-cast p0, LO3/W;
-
-    invoke-virtual {v3, p0, v1}, LO3/l;->B(LO3/v;Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_3
-    iget-object p0, p0, LB2/c;->j:Ljava/lang/Object;
-
-    check-cast p0, LL1/f;
-
-    invoke-virtual {p0, v3}, LL1/f;->accept(Ljava/lang/Object;)V
-
-    return-void
-
-    :pswitch_4
-    iget-object p0, p0, LB2/c;->j:Ljava/lang/Object;
-
-    check-cast p0, LA0/v;
-
-    check-cast v3, Landroid/graphics/Typeface;
-
-    iget-object p0, p0, LA0/v;->j:Ljava/lang/Object;
-
-    check-cast p0, LF1/b;
-
-    if-eqz p0, :cond_7
-
-    invoke-virtual {p0, v3}, LF1/b;->h(Landroid/graphics/Typeface;)V
-
-    :cond_7
-    return-void
-
-    :pswitch_5
-    check-cast v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    iget-object v0, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:LW1/d;
-
-    if-eqz v0, :cond_8
-
-    invoke-virtual {v0}, LW1/d;->f()Z
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     move-result v0
 
-    if-eqz v0, :cond_8
+    const/16 v1, 0x1f
 
-    iget-object v0, p0, LB2/c;->j:Ljava/lang/Object;
+    mul-int/2addr v0, v1
 
-    check-cast v0, Landroid/view/View;
+    iget-object v2, p0, LB2/c;->b:LP3/A;
 
-    sget-object v1, LO1/G;->a:[I
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
 
-    invoke-virtual {v0, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
+    move-result v2
 
-    :cond_8
-    return-void
+    add-int/2addr v2, v0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    mul-int/2addr v2, v1
+
+    iget-object v0, p0, LB2/c;->c:LP3/A;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v2
+
+    mul-int/2addr v0, v1
+
+    iget-object v2, p0, LB2/c;->d:LP3/A;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
+
+    iget-object v0, p0, LB2/c;->e:LF2/b$a;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const-class v0, LF2/b$a;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v2
+
+    mul-int/2addr v0, v1
+
+    iget-object v2, p0, LB2/c;->f:LC2/c;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
+
+    iget-object v0, p0, LB2/c;->g:Landroid/graphics/Bitmap$Config;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v2
+
+    mul-int/2addr v0, v1
+
+    iget-boolean v2, p0, LB2/c;->h:Z
+
+    invoke-static {v0, v1, v2}, Lt/y0;->a(IIZ)I
+
+    move-result v0
+
+    const/4 v2, 0x0
+
+    const v3, 0xe1781
+
+    invoke-static {v0, v3, v2}, Lt/y0;->a(IIZ)I
+
+    move-result v0
+
+    iget-object v2, p0, LB2/c;->i:LB2/b;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
+
+    iget-object v0, p0, LB2/c;->j:LB2/b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v2
+
+    mul-int/2addr v0, v1
+
+    iget-object p0, p0, LB2/c;->k:LB2/b;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
 .end method

@@ -1,35 +1,46 @@
 .class public final LR3/o;
-.super Lx3/c;
+.super Lw3/c;
 .source "SourceFile"
 
 
+# annotations
+.annotation runtime Lw3/e;
+    c = "kotlinx.coroutines.channels.ProduceKt"
+    f = "Produce.kt"
+    l = {
+        0x12e
+    }
+    m = "awaitClose"
+.end annotation
+
+
 # instance fields
-.field public i:Lkotlin/jvm/internal/x;
+.field public d:LR3/s;
 
-.field public j:LR3/m;
+.field public e:LE3/a;
 
-.field public synthetic k:Ljava/lang/Object;
+.field public synthetic f:Ljava/lang/Object;
 
-.field public l:I
+.field public g:I
 
 
 # virtual methods
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iput-object p1, p0, LR3/o;->k:Ljava/lang/Object;
+    iput-object p1, p0, LR3/o;->f:Ljava/lang/Object;
 
-    iget p1, p0, LR3/o;->l:I
+    iget p1, p0, LR3/o;->g:I
 
     const/high16 v0, -0x80000000
 
     or-int/2addr p1, v0
 
-    iput p1, p0, LR3/o;->l:I
+    iput p1, p0, LR3/o;->g:I
 
     const/4 p1, 0x0
 
-    invoke-static {p1, p0}, LR3/y;->h(Lf3/f;Lx3/c;)Ljava/lang/Object;
+    invoke-static {p1, p1, p0}, LR3/q;->a(LR3/s;LE3/a;Lw3/c;)Ljava/lang/Object;
 
     move-result-object p0
 

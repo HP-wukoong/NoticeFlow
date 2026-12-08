@@ -1,57 +1,22 @@
-.class public abstract LA/c;
-.super Ljava/util/concurrent/CancellationException;
+.class public final LA/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LA/j;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final a:LA/b;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;I)V
+.method public constructor <init>(LA/b;)V
     .locals 0
 
-    iput p2, p0, LA/c;->i:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
+    iput-object p1, p0, LA/c;->a:LA/b;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final fillInStackTrace()Ljava/lang/Throwable;
-    .locals 1
-
-    iget v0, p0, LA/c;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    sget-object v0, Ln0/k;->a:[Ljava/lang/StackTraceElement;
-
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
-
-    return-object p0
-
-    :pswitch_0
-    sget-object v0, LP0/b;->a:[Ljava/lang/StackTraceElement;
-
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
-
-    return-object p0
-
-    :pswitch_1
-    sget-object v0, LA/d;->a:[Ljava/lang/StackTraceElement;
-
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -19,11 +19,13 @@
 
 
 # instance fields
-.field public final i:I
+.field private final code:I
 
-.field public final j:Ljava/lang/String;
+.field private final islandMode:Ljava/lang/String;
 
-.field public final k:Ljava/lang/String;
+.field private final message:Ljava/lang/String;
+
+.field private final sessionId:Ljava/lang/String;
 
 
 # direct methods
@@ -39,45 +41,75 @@
     return-void
 .end method
 
-.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
+    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    .line 2
+    iput p1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
-    iput-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    .line 3
+    iput-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
-    iput-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    .line 4
+    iput-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
+
+    .line 5
+    iput-object p4, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
 
     return-void
 .end method
 
-.method public static synthetic copy$default(Lcom/spark/noticeflow/sdk/SdkPostResult;ILjava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/spark/noticeflow/sdk/SdkPostResult;
+.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ILkotlin/jvm/internal/h;)V
     .locals 0
 
-    and-int/lit8 p5, p4, 0x1
+    and-int/lit8 p5, p5, 0x8
 
     if-eqz p5, :cond_0
 
-    iget p1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    const/4 p4, 0x0
+
+    .line 6
+    :cond_0
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/sdk/SdkPostResult;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public static synthetic copy$default(Lcom/spark/noticeflow/sdk/SdkPostResult;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)Lcom/spark/noticeflow/sdk/SdkPostResult;
+    .locals 0
+
+    and-int/lit8 p6, p5, 0x1
+
+    if-eqz p6, :cond_0
+
+    iget p1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
     :cond_0
-    and-int/lit8 p5, p4, 0x2
+    and-int/lit8 p6, p5, 0x2
 
-    if-eqz p5, :cond_1
+    if-eqz p6, :cond_1
 
-    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
     :cond_1
-    and-int/lit8 p4, p4, 0x4
+    and-int/lit8 p6, p5, 0x4
 
-    if-eqz p4, :cond_2
+    if-eqz p6, :cond_2
 
-    iget-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
     :cond_2
-    invoke-virtual {p0, p1, p2, p3}, Lcom/spark/noticeflow/sdk/SdkPostResult;->copy(ILjava/lang/String;Ljava/lang/String;)Lcom/spark/noticeflow/sdk/SdkPostResult;
+    and-int/lit8 p5, p5, 0x8
+
+    if-eqz p5, :cond_3
+
+    iget-object p4, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
+
+    :cond_3
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/sdk/SdkPostResult;->copy(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/spark/noticeflow/sdk/SdkPostResult;
 
     move-result-object p0
 
@@ -89,7 +121,7 @@
 .method public final component1()I
     .locals 0
 
-    iget p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
     return p0
 .end method
@@ -97,7 +129,7 @@
 .method public final component2()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -105,17 +137,25 @@
 .method public final component3()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
     return-object p0
 .end method
 
-.method public final copy(ILjava/lang/String;Ljava/lang/String;)Lcom/spark/noticeflow/sdk/SdkPostResult;
+.method public final component4()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method public final copy(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Lcom/spark/noticeflow/sdk/SdkPostResult;
     .locals 0
 
     new-instance p0, Lcom/spark/noticeflow/sdk/SdkPostResult;
 
-    invoke-direct {p0, p1, p2, p3}, Lcom/spark/noticeflow/sdk/SdkPostResult;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/spark/noticeflow/sdk/SdkPostResult;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     return-object p0
 .end method
@@ -149,20 +189,20 @@
     :cond_1
     check-cast p1, Lcom/spark/noticeflow/sdk/SdkPostResult;
 
-    iget v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
-    iget v3, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget v3, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
     if-eq v1, v3, :cond_2
 
     return v2
 
     :cond_2
-    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
-    iget-object v3, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    iget-object v3, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -171,34 +211,55 @@
     return v2
 
     :cond_3
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
-    iget-object p1, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object v3, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    move-result p0
+    move-result v1
 
-    if-nez p0, :cond_4
+    if-nez v1, :cond_4
 
     return v2
 
     :cond_4
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
+
+    iget-object p1, p1, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_5
+
+    return v2
+
+    :cond_5
     return v0
 .end method
 
 .method public final getCode()I
     .locals 0
 
-    iget p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
     return p0
+.end method
+
+.method public final getIslandMode()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
+
+    return-object p0
 .end method
 
 .method public final getMessage()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -206,7 +267,7 @@
 .method public final getSessionId()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -214,7 +275,7 @@
 .method public hashCode()I
     .locals 3
 
-    iget v0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget v0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
     invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
 
@@ -222,73 +283,103 @@
 
     mul-int/lit8 v0, v0, 0x1f
 
-    const/4 v1, 0x0
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
-    iget-object v2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    const/4 v2, 0x0
 
-    if-nez v2, :cond_0
+    if-nez v1, :cond_0
 
-    move v2, v1
+    move v1, v2
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
 
-    move-result v2
+    move-result v1
 
     :goto_0
-    add-int/2addr v0, v2
+    add-int/2addr v0, v1
 
     mul-int/lit8 v0, v0, 0x1f
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
-    if-nez p0, :cond_1
+    if-nez v1, :cond_1
+
+    move v1, v2
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
 
     move-result v1
 
     :goto_1
     add-int/2addr v0, v1
 
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
+
+    if-nez p0, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
+
+    move-result v2
+
+    :goto_2
+    add-int/2addr v0, v2
+
     return v0
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 2
+    .locals 5
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget v0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
-    const-string v1, "SdkPostResult(code="
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object v2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
 
-    iget v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance v3, Ljava/lang/StringBuilder;
 
-    const-string v1, ", sessionId="
+    const-string v4, "SdkPostResult(code="
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v0, ", sessionId="
 
-    const-string v1, ", message="
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v3, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ")"
+    const-string v0, ", message="
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {v0, p0, v1}, LB/a;->r(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", islandMode="
+
+    invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string p0, ")"
+
+    invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
@@ -300,17 +391,21 @@
 
     const-string p2, "dest"
 
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->i:I
+    iget p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->code:I
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->j:Ljava/lang/String;
+    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->sessionId:Ljava/lang/String;
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->k:Ljava/lang/String;
+    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->message:Ljava/lang/String;
+
+    invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPostResult;->islandMode:Ljava/lang/String;
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 

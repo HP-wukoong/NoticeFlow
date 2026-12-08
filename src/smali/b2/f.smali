@@ -3,99 +3,64 @@
 .source "SourceFile"
 
 # interfaces
-.implements LN1/a;
+.implements Landroid/view/Choreographer$FrameCallback;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lb2/j;
+.field public final synthetic d:Landroid/content/Context;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lb2/j;I)V
+.method public synthetic constructor <init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
     .locals 0
 
-    iput p2, p0, Lb2/f;->a:I
-
-    iput-object p1, p0, Lb2/f;->b:Lb2/j;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lb2/f;->d:Landroid/content/Context;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final accept(Ljava/lang/Object;)V
-    .locals 1
+.method public final doFrame(J)V
+    .locals 3
 
-    iget v0, p0, Lb2/f;->a:I
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
-    packed-switch v0, :pswitch_data_0
+    move-result-object p1
 
-    check-cast p1, LC1/o;
+    invoke-static {p1}, Landroid/os/Handler;->createAsync(Landroid/os/Looper;)Landroid/os/Handler;
 
-    iget-boolean p1, p1, LC1/o;->a:Z
+    move-result-object p1
 
-    const/4 p1, 0x0
+    new-instance p2, Ljava/util/Random;
 
-    iget-object p0, p0, Lb2/f;->b:Lb2/j;
+    invoke-direct {p2}, Ljava/util/Random;-><init>()V
 
-    invoke-virtual {p0, p1}, Lb2/j;->g(Z)V
+    const/16 v0, 0x3e8
 
-    return-void
+    const/4 v1, 0x1
 
-    :pswitch_0
-    check-cast p1, LC1/e;
+    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
 
-    iget-boolean p1, p1, LC1/e;->a:Z
+    move-result v0
 
-    const/4 p1, 0x0
+    invoke-virtual {p2, v0}, Ljava/util/Random;->nextInt(I)I
 
-    iget-object p0, p0, Lb2/f;->b:Lb2/j;
+    move-result p2
 
-    invoke-virtual {p0, p1}, Lb2/j;->d(Z)V
+    new-instance v0, Lb2/g;
 
-    return-void
+    iget-object p0, p0, Lb2/f;->d:Landroid/content/Context;
 
-    :pswitch_1
-    check-cast p1, Ljava/lang/Integer;
+    invoke-direct {v0, p0}, Lb2/g;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+    add-int/lit16 p2, p2, 0x1388
 
-    move-result p1
+    int-to-long v1, p2
 
-    const/16 v0, 0x50
-
-    if-ne p1, v0, :cond_0
-
-    const/4 p1, 0x0
-
-    iget-object p0, p0, Lb2/f;->b:Lb2/j;
-
-    invoke-virtual {p0, p1}, Lb2/j;->c(Z)V
-
-    :cond_0
-    return-void
-
-    :pswitch_2
-    check-cast p1, Landroid/content/res/Configuration;
-
-    const/4 p1, 0x0
-
-    iget-object p0, p0, Lb2/f;->b:Lb2/j;
-
-    invoke-virtual {p0, p1}, Lb2/j;->a(Z)V
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
 
     return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

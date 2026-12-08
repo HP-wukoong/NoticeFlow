@@ -1,257 +1,196 @@
-.class public abstract LS3/b;
-.super Ljava/lang/Object;
+.class public final LS3/b;
+.super LS3/c;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LS3/c<",
+        "TT;>;"
+    }
+.end annotation
+
+
 # instance fields
-.field public i:[LS3/d;
+.field public final h:Lw3/i;
 
-.field public j:I
 
-.field public k:I
+# direct methods
+.method public constructor <init>(LE3/p;Lu3/g;ILR3/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LE3/p<",
+            "-",
+            "LR3/s<",
+            "-TT;>;-",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;+",
+            "Ljava/lang/Object;",
+            ">;",
+            "Lu3/g;",
+            "I",
+            "LR3/a;",
+            ")V"
+        }
+    .end annotation
 
-.field public l:LS3/y;
+    invoke-direct {p0, p1, p2, p3, p4}, LS3/c;-><init>(LE3/p;Lu3/g;ILR3/a;)V
+
+    check-cast p1, Lw3/i;
+
+    iput-object p1, p0, LS3/b;->h:Lw3/i;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a()LS3/d;
+.method public final c(LR3/s;Lu3/e;)Ljava/lang/Object;
     .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LR3/s<",
+            "-TT;>;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
 
-    monitor-enter p0
+    instance-of v0, p2, LS3/b$a;
 
-    :try_start_0
-    iget-object v0, p0, LS3/b;->i:[LS3/d;
+    if-eqz v0, :cond_0
 
-    if-nez v0, :cond_0
+    move-object v0, p2
 
-    invoke-virtual {p0}, LS3/b;->c()[LS3/d;
+    check-cast v0, LS3/b$a;
 
-    move-result-object v0
+    iget v1, v0, LS3/b$a;->g:I
 
-    iput-object v0, p0, LS3/b;->i:[LS3/d;
+    const/high16 v2, -0x80000000
 
-    goto :goto_0
+    and-int v3, v1, v2
 
-    :catchall_0
-    move-exception v0
+    if-eqz v3, :cond_0
 
-    goto :goto_1
+    sub-int/2addr v1, v2
 
-    :cond_0
-    iget v1, p0, LS3/b;->j:I
-
-    array-length v2, v0
-
-    if-lt v1, v2, :cond_1
-
-    array-length v1, v0
-
-    mul-int/lit8 v1, v1, 0x2
-
-    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    move-result-object v0
-
-    const-string v1, "copyOf(...)"
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    move-object v1, v0
-
-    check-cast v1, [LS3/d;
-
-    iput-object v1, p0, LS3/b;->i:[LS3/d;
-
-    check-cast v0, [LS3/d;
-
-    :cond_1
-    :goto_0
-    iget v1, p0, LS3/b;->k:I
-
-    :cond_2
-    aget-object v2, v0, v1
-
-    if-nez v2, :cond_3
-
-    invoke-virtual {p0}, LS3/b;->b()LS3/d;
-
-    move-result-object v2
-
-    aput-object v2, v0, v1
-
-    :cond_3
-    add-int/lit8 v1, v1, 0x1
-
-    array-length v3, v0
-
-    if-lt v1, v3, :cond_4
-
-    const/4 v1, 0x0
-
-    :cond_4
-    invoke-virtual {v2, p0}, LS3/d;->a(LS3/b;)Z
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    iput v1, p0, LS3/b;->k:I
-
-    iget v0, p0, LS3/b;->j:I
-
-    const/4 v1, 0x1
-
-    add-int/2addr v0, v1
-
-    iput v0, p0, LS3/b;->j:I
-
-    iget-object v0, p0, LS3/b;->l:LS3/y;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit p0
-
-    if-eqz v0, :cond_5
-
-    invoke-virtual {v0, v1}, LS3/y;->w(I)V
-
-    :cond_5
-    return-object v2
-
-    :goto_1
-    monitor-exit p0
-
-    throw v0
-.end method
-
-.method public abstract b()LS3/d;
-.end method
-
-.method public abstract c()[LS3/d;
-.end method
-
-.method public final g(LS3/d;)V
-    .locals 5
-
-    monitor-enter p0
-
-    :try_start_0
-    iget v0, p0, LS3/b;->j:I
-
-    const/4 v1, -0x1
-
-    add-int/2addr v0, v1
-
-    iput v0, p0, LS3/b;->j:I
-
-    iget-object v2, p0, LS3/b;->l:LS3/y;
-
-    const/4 v3, 0x0
-
-    if-nez v0, :cond_0
-
-    iput v3, p0, LS3/b;->k:I
+    iput v1, v0, LS3/b$a;->g:I
 
     goto :goto_0
 
-    :catchall_0
-    move-exception p1
-
-    goto :goto_2
-
     :cond_0
+    new-instance v0, LS3/b$a;
+
+    check-cast p2, Lw3/c;
+
+    invoke-direct {v0, p0, p2}, LS3/b$a;-><init>(LS3/b;Lw3/c;)V
+
     :goto_0
-    const-string v0, "null cannot be cast to non-null type kotlinx.coroutines.flow.internal.AbstractSharedFlowSlot<kotlin.Any>"
+    iget-object p2, v0, LS3/b$a;->e:Ljava/lang/Object;
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    sget-object v1, Lv3/a;->d:Lv3/a;
 
-    invoke-virtual {p1, p0}, LS3/d;->b(LS3/b;)[Lv3/c;
-
-    move-result-object p1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit p0
-
-    array-length p0, p1
-
-    :goto_1
-    if-ge v3, p0, :cond_2
-
-    aget-object v0, p1, v3
-
-    if-eqz v0, :cond_1
-
-    sget-object v4, Lq3/m;->a:Lq3/m;
-
-    invoke-interface {v0, v4}, Lv3/c;->resumeWith(Ljava/lang/Object;)V
-
-    :cond_1
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_1
-
-    :cond_2
-    if-eqz v2, :cond_3
-
-    invoke-virtual {v2, v1}, LS3/y;->w(I)V
-
-    :cond_3
-    return-void
-
-    :goto_2
-    monitor-exit p0
-
-    throw p1
-.end method
-
-.method public final h()LS3/y;
-    .locals 5
-
-    monitor-enter p0
-
-    :try_start_0
-    iget-object v0, p0, LS3/b;->l:LS3/y;
-
-    if-nez v0, :cond_0
-
-    new-instance v0, LS3/y;
-
-    iget v1, p0, LS3/b;->j:I
-
-    sget-object v2, LQ3/a;->j:LQ3/a;
+    iget v2, v0, LS3/b$a;->g:I
 
     const/4 v3, 0x1
 
-    const v4, 0x7fffffff
+    if-eqz v2, :cond_2
 
-    invoke-direct {v0, v3, v4, v2}, LR3/x;-><init>(IILQ3/a;)V
+    if-ne v2, v3, :cond_1
 
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-object p1, v0, LS3/b$a;->d:LR3/s;
 
-    move-result-object v1
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    invoke-virtual {v0, v1}, LR3/x;->q(Ljava/lang/Object;)Z
+    goto :goto_2
 
-    iput-object v0, p0, LS3/b;->l:LS3/y;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :cond_1
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    goto :goto_0
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
 
-    :catchall_0
-    move-exception v0
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_2
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    iput-object p1, v0, LS3/b$a;->d:LR3/s;
+
+    iput v3, v0, LS3/b$a;->g:I
+
+    iget-object p0, p0, LS3/c;->g:Lw3/i;
+
+    invoke-interface {p0, p1, v0}, LE3/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v1, :cond_3
 
     goto :goto_1
 
-    :cond_0
-    :goto_0
-    monitor-exit p0
-
-    return-object v0
+    :cond_3
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     :goto_1
-    monitor-exit p0
+    if-ne p0, v1, :cond_4
 
-    throw v0
+    return-object v1
+
+    :cond_4
+    :goto_2
+    invoke-interface {p1}, LR3/v;->m()Z
+
+    move-result p0
+
+    if-eqz p0, :cond_5
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    :cond_5
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "\'awaitClose { yourCallbackOrListener.cancel() }\' should be used in the end of callbackFlow block.\nOtherwise, a callback/listener may leak in case of external cancellation.\nSee callbackFlow API documentation for the details."
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public final d(Lu3/g;ILR3/a;)LT3/g;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/g;",
+            "I",
+            "LR3/a;",
+            ")",
+            "LT3/g<",
+            "TT;>;"
+        }
+    .end annotation
+
+    new-instance v0, LS3/b;
+
+    iget-object p0, p0, LS3/b;->h:Lw3/i;
+
+    invoke-direct {v0, p0, p1, p2, p3}, LS3/b;-><init>(LE3/p;Lu3/g;ILR3/a;)V
+
+    return-object v0
 .end method

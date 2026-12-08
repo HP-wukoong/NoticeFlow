@@ -1,123 +1,92 @@
-.class public abstract synthetic Landroidx/lifecycle/f;
+.class public Landroidx/lifecycle/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final synthetic a:[I
+# interfaces
+.implements Landroid/app/Application$ActivityLifecycleCallbacks;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>()V
+    .locals 0
 
-    invoke-static {}, Landroidx/lifecycle/n;->values()[Landroidx/lifecycle/n;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    move-result-object v0
+    return-void
+.end method
 
-    array-length v0, v0
 
-    new-array v0, v0, [I
+# virtual methods
+.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
 
-    :try_start_0
-    sget-object v1, Landroidx/lifecycle/n;->ON_CREATE:Landroidx/lifecycle/n;
+    const-string p0, "activity"
 
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result v1
+    return-void
+.end method
 
-    const/4 v2, 0x1
+.method public onActivityDestroyed(Landroid/app/Activity;)V
+    .locals 0
 
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    const-string p0, "activity"
 
-    :catch_0
-    :try_start_1
-    sget-object v1, Landroidx/lifecycle/n;->ON_START:Landroidx/lifecycle/n;
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    return-void
+.end method
 
-    move-result v1
+.method public onActivityPaused(Landroid/app/Activity;)V
+    .locals 0
 
-    const/4 v2, 0x2
+    const-string p0, "activity"
 
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :catch_1
-    :try_start_2
-    sget-object v1, Landroidx/lifecycle/n;->ON_RESUME:Landroidx/lifecycle/n;
+    return-void
+.end method
 
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+.method public onActivityResumed(Landroid/app/Activity;)V
+    .locals 0
 
-    move-result v1
+    const-string p0, "activity"
 
-    const/4 v2, 0x3
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    return-void
+.end method
 
-    :catch_2
-    :try_start_3
-    sget-object v1, Landroidx/lifecycle/n;->ON_PAUSE:Landroidx/lifecycle/n;
+.method public onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
 
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    const-string p0, "activity"
 
-    move-result v1
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const/4 v2, 0x4
+    const-string p0, "outState"
 
-    aput v2, v0, v1
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :catch_3
-    :try_start_4
-    sget-object v1, Landroidx/lifecycle/n;->ON_STOP:Landroidx/lifecycle/n;
+    return-void
+.end method
 
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+.method public onActivityStarted(Landroid/app/Activity;)V
+    .locals 0
 
-    move-result v1
+    const-string p0, "activity"
 
-    const/4 v2, 0x5
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    aput v2, v0, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+    return-void
+.end method
 
-    :catch_4
-    :try_start_5
-    sget-object v1, Landroidx/lifecycle/n;->ON_DESTROY:Landroidx/lifecycle/n;
+.method public onActivityStopped(Landroid/app/Activity;)V
+    .locals 0
 
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+    const-string p0, "activity"
 
-    move-result v1
-
-    const/4 v2, 0x6
-
-    aput v2, v0, v1
-    :try_end_5
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
-
-    :catch_5
-    :try_start_6
-    sget-object v1, Landroidx/lifecycle/n;->ON_ANY:Landroidx/lifecycle/n;
-
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    move-result v1
-
-    const/4 v2, 0x7
-
-    aput v2, v0, v1
-    :try_end_6
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
-
-    :catch_6
-    sput-object v0, Landroidx/lifecycle/f;->a:[I
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method

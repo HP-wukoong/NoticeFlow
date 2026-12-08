@@ -1,301 +1,804 @@
-.class public abstract Ly1/d;
+.class public final Ly1/d;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Landroid/util/SparseIntArray;
+# instance fields
+.field public final a:Landroid/graphics/Shader;
+
+.field public final b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 11
+.method public constructor <init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
+    .locals 0
 
-    new-instance v0, Landroid/util/SparseIntArray;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Landroid/util/SparseIntArray;-><init>()V
+    iput-object p1, p0, Ly1/d;->a:Landroid/graphics/Shader;
 
-    sput-object v0, Ly1/d;->a:Landroid/util/SparseIntArray;
+    iput p3, p0, Ly1/d;->b:I
 
-    const/16 v1, 0x3f
+    return-void
+.end method
 
-    const/16 v2, 0x8
+.method public static a(Landroid/content/res/Resources;ILandroid/content/res/Resources$Theme;)Ly1/d;
+    .locals 30
 
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
+    move-object/from16 v0, p0
 
-    const/16 v1, 0x40
+    move-object/from16 v1, p2
 
-    const/16 v2, 0x9
+    invoke-virtual/range {p0 .. p1}, Landroid/content/res/Resources;->getXml(I)Landroid/content/res/XmlResourceParser;
 
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
+    move-result-object v2
 
-    const/16 v1, 0x42
+    invoke-static {v2}, Landroid/util/Xml;->asAttributeSet(Lorg/xmlpull/v1/XmlPullParser;)Landroid/util/AttributeSet;
 
-    const/16 v2, 0xa
+    move-result-object v3
 
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
+    :goto_0
+    invoke-interface {v2}, Lorg/xmlpull/v1/XmlPullParser;->next()I
 
-    const/16 v1, 0x43
+    move-result v4
 
-    const/16 v2, 0xb
+    const/4 v5, 0x1
 
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
+    const/4 v6, 0x2
 
-    const/16 v1, 0x49
+    if-eq v4, v6, :cond_0
 
-    const/16 v2, 0xc
+    if-eq v4, v5, :cond_0
 
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
+    goto :goto_0
 
-    const/16 v1, 0x48
+    :cond_0
+    if-ne v4, v6, :cond_22
 
-    const/16 v2, 0xd
+    invoke-interface {v2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
 
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
+    move-result-object v4
 
-    const/16 v1, 0xe
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    const/16 v2, 0x2d
+    const-string v7, "gradient"
 
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseIntArray;->append(II)V
+    invoke-virtual {v4, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    const/16 v1, 0xf
+    move-result v8
 
-    const/16 v3, 0x2c
+    const/4 v9, 0x0
 
-    invoke-virtual {v0, v3, v1}, Landroid/util/SparseIntArray;->append(II)V
+    if-nez v8, :cond_2
 
-    const/16 v1, 0x10
+    const-string v5, "selector"
 
-    const/16 v4, 0x2a
+    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    invoke-virtual {v0, v4, v1}, Landroid/util/SparseIntArray;->append(II)V
+    move-result v5
 
-    const/4 v1, 0x2
+    if-eqz v5, :cond_1
 
-    const/16 v5, 0x2e
+    invoke-static {v0, v2, v3, v1}, Ly1/c;->b(Landroid/content/res/Resources;Lorg/xmlpull/v1/XmlPullParser;Landroid/util/AttributeSet;Landroid/content/res/Resources$Theme;)Landroid/content/res/ColorStateList;
 
-    invoke-virtual {v0, v5, v1}, Landroid/util/SparseIntArray;->append(II)V
+    move-result-object v0
 
-    const/4 v1, 0x3
+    new-instance v1, Ly1/d;
 
-    const/16 v6, 0x30
+    invoke-virtual {v0}, Landroid/content/res/ColorStateList;->getDefaultColor()I
 
-    invoke-virtual {v0, v6, v1}, Landroid/util/SparseIntArray;->append(II)V
+    move-result v2
 
-    const/4 v1, 0x4
+    invoke-direct {v1, v9, v0, v2}, Ly1/d;-><init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
 
-    const/16 v7, 0x2f
+    return-object v1
 
-    invoke-virtual {v0, v7, v1}, Landroid/util/SparseIntArray;->append(II)V
+    :cond_1
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
 
-    const/16 v1, 0x51
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    const/16 v8, 0x31
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v0, v1, v8}, Landroid/util/SparseIntArray;->append(II)V
+    invoke-interface {v2}, Lorg/xmlpull/v1/XmlPullParser;->getPositionDescription()Ljava/lang/String;
 
-    const/16 v1, 0x52
+    move-result-object v2
 
-    const/16 v9, 0x32
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
+    const-string v2, ": unsupported complex color tag "
 
-    const/16 v1, 0x34
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/4 v10, 0x5
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const/16 v1, 0x35
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_2
+    invoke-interface {v2}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_21
+
+    sget-object v4, Lu1/a;->e:[I
+
+    invoke-static {v0, v1, v3, v4}, Ly1/i;->c(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object v4
+
+    const-string v7, "http://schemas.android.com/apk/res/android"
+
+    const-string v8, "startX"
+
+    invoke-interface {v2, v7, v8}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v10, 0x0
+
+    if-eqz v8, :cond_3
+
+    const/16 v8, 0x8
+
+    invoke-virtual {v4, v8, v10}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v8
+
+    move v12, v8
+
+    goto :goto_1
+
+    :cond_3
+    move v12, v10
+
+    :goto_1
+    const-string v8, "startY"
+
+    invoke-interface {v2, v7, v8}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    if-eqz v8, :cond_4
+
+    const/16 v8, 0x9
+
+    invoke-virtual {v4, v8, v10}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v8
+
+    move v13, v8
+
+    goto :goto_2
+
+    :cond_4
+    move v13, v10
+
+    :goto_2
+    const-string v8, "endX"
+
+    invoke-interface {v2, v7, v8}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    if-eqz v8, :cond_5
+
+    const/16 v8, 0xa
+
+    invoke-virtual {v4, v8, v10}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v8
+
+    move v14, v8
+
+    goto :goto_3
+
+    :cond_5
+    move v14, v10
+
+    :goto_3
+    const-string v8, "endY"
+
+    invoke-interface {v2, v7, v8}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    if-eqz v8, :cond_6
+
+    const/16 v8, 0xb
+
+    invoke-virtual {v4, v8, v10}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v8
+
+    move v15, v8
+
+    goto :goto_4
+
+    :cond_6
+    move v15, v10
+
+    :goto_4
+    const-string v8, "centerX"
+
+    invoke-interface {v2, v7, v8}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    const/4 v11, 0x3
+
+    if-eqz v8, :cond_7
+
+    invoke-virtual {v4, v11, v10}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v8
+
+    goto :goto_5
+
+    :cond_7
+    move v8, v10
+
+    :goto_5
+    const-string v9, "centerY"
+
+    invoke-interface {v2, v7, v9}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    if-eqz v9, :cond_8
+
+    const/4 v9, 0x4
+
+    invoke-virtual {v4, v9, v10}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v9
+
+    goto :goto_6
+
+    :cond_8
+    move v9, v10
+
+    :goto_6
+    const-string v11, "type"
+
+    invoke-interface {v2, v7, v11}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const/4 v10, 0x0
+
+    if-eqz v11, :cond_9
+
+    invoke-virtual {v4, v6, v10}, Landroid/content/res/TypedArray;->getInt(II)I
+
+    move-result v11
+
+    goto :goto_7
+
+    :cond_9
+    move v11, v10
+
+    :goto_7
+    const-string v6, "startColor"
+
+    invoke-interface {v2, v7, v6}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_a
+
+    invoke-virtual {v4, v10, v10}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    move-result v6
+
+    goto :goto_8
+
+    :cond_a
+    move v6, v10
+
+    :goto_8
+    const-string v5, "centerColor"
+
+    invoke-interface {v2, v7, v5}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v20
+
+    if-eqz v20, :cond_b
+
+    const/16 v20, 0x1
+
+    goto :goto_9
+
+    :cond_b
+    move/from16 v20, v10
+
+    :goto_9
+    invoke-interface {v2, v7, v5}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    if-eqz v5, :cond_c
+
+    const/4 v5, 0x7
+
+    invoke-virtual {v4, v5, v10}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    move-result v5
+
+    goto :goto_a
+
+    :cond_c
+    move v5, v10
+
+    :goto_a
+    const-string v10, "endColor"
+
+    invoke-interface {v2, v7, v10}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    if-eqz v10, :cond_d
+
+    move/from16 v21, v12
+
+    const/4 v10, 0x0
+
+    const/4 v12, 0x1
+
+    invoke-virtual {v4, v12, v10}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    move-result v23
+
+    move/from16 v12, v23
+
+    goto :goto_b
+
+    :cond_d
+    move/from16 v21, v12
+
+    const/4 v10, 0x0
+
+    move v12, v10
+
+    :goto_b
+    const-string v10, "tileMode"
+
+    invoke-interface {v2, v7, v10}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v10
+
+    if-eqz v10, :cond_e
 
     const/4 v10, 0x6
 
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
+    move/from16 v22, v13
 
-    const/16 v1, 0x36
+    const/4 v13, 0x0
 
-    const/4 v10, 0x7
+    invoke-virtual {v4, v10, v13}, Landroid/content/res/TypedArray;->getInt(II)I
 
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
+    move-result v10
+
+    goto :goto_c
+
+    :cond_e
+    move/from16 v22, v13
+
+    const/4 v10, 0x0
+
+    :goto_c
+    const-string v13, "gradientRadius"
+
+    invoke-interface {v2, v7, v13}, Lorg/xmlpull/v1/XmlPullParser;->getAttributeValue(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v7
+
+    if-eqz v7, :cond_f
+
+    const/4 v7, 0x5
+
+    const/4 v13, 0x0
+
+    invoke-virtual {v4, v7, v13}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v7
+
+    move v13, v7
+
+    goto :goto_d
+
+    :cond_f
+    const/4 v13, 0x0
+
+    :goto_d
+    invoke-virtual {v4}, Landroid/content/res/TypedArray;->recycle()V
+
+    invoke-interface {v2}, Lorg/xmlpull/v1/XmlPullParser;->getDepth()I
+
+    move-result v4
+
+    const/4 v7, 0x1
+
+    add-int/2addr v4, v7
+
+    new-instance v7, Ljava/util/ArrayList;
+
+    move-object/from16 v24, v2
+
+    const/16 v2, 0x14
+
+    invoke-direct {v7, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    move/from16 v25, v13
+
+    new-instance v13, Ljava/util/ArrayList;
+
+    invoke-direct {v13, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    :goto_e
+    invoke-interface/range {v24 .. v24}, Lorg/xmlpull/v1/XmlPullParser;->next()I
+
+    move-result v2
+
+    move/from16 v26, v14
+
+    const/4 v14, 0x1
+
+    if-eq v2, v14, :cond_15
+
+    invoke-interface/range {v24 .. v24}, Lorg/xmlpull/v1/XmlPullParser;->getDepth()I
+
+    move-result v14
+
+    move/from16 v27, v15
+
+    if-ge v14, v4, :cond_10
+
+    const/4 v15, 0x3
+
+    if-eq v2, v15, :cond_16
+
+    :cond_10
+    const/4 v15, 0x2
+
+    if-eq v2, v15, :cond_12
+
+    :cond_11
+    :goto_f
+    move/from16 v14, v26
+
+    move/from16 v15, v27
+
+    goto :goto_e
+
+    :cond_12
+    if-gt v14, v4, :cond_11
+
+    invoke-interface/range {v24 .. v24}, Lorg/xmlpull/v1/XmlPullParser;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    const-string v14, "item"
+
+    invoke-virtual {v2, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v2
+
+    if-nez v2, :cond_13
+
+    goto :goto_f
+
+    :cond_13
+    sget-object v2, Lu1/a;->f:[I
+
+    invoke-static {v0, v1, v3, v2}, Ly1/i;->c(Landroid/content/res/Resources;Landroid/content/res/Resources$Theme;Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object v2
+
+    const/4 v14, 0x0
+
+    invoke-virtual {v2, v14}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v15
+
+    const/4 v14, 0x1
+
+    invoke-virtual {v2, v14}, Landroid/content/res/TypedArray;->hasValue(I)Z
+
+    move-result v19
+
+    if-eqz v15, :cond_14
+
+    if-eqz v19, :cond_14
+
+    const/4 v15, 0x0
+
+    invoke-virtual {v2, v15, v15}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    move-result v28
+
+    const/4 v15, 0x0
+
+    invoke-virtual {v2, v14, v15}, Landroid/content/res/TypedArray;->getFloat(IF)F
+
+    move-result v29
+
+    invoke-virtual {v2}, Landroid/content/res/TypedArray;->recycle()V
+
+    invoke-static/range {v28 .. v28}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v2
+
+    invoke-virtual {v13, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-static/range {v29 .. v29}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    move-result-object v2
+
+    invoke-virtual {v7, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    goto :goto_f
+
+    :cond_14
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-interface/range {v24 .. v24}, Lorg/xmlpull/v1/XmlPullParser;->getPositionDescription()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ": <item> tag requires a \'color\' attribute and a \'offset\' attribute!"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_15
+    move/from16 v27, v15
+
+    :cond_16
+    invoke-virtual {v13}, Ljava/util/ArrayList;->size()I
+
+    move-result v0
+
+    if-lez v0, :cond_17
+
+    new-instance v0, Lf0/g;
+
+    invoke-direct {v0, v13, v7}, Lf0/g;-><init>(Ljava/util/ArrayList;Ljava/util/ArrayList;)V
+
+    goto :goto_10
+
+    :cond_17
+    const/4 v0, 0x0
+
+    :goto_10
+    if-eqz v0, :cond_18
+
+    :goto_11
+    const/4 v14, 0x1
+
+    goto :goto_12
+
+    :cond_18
+    if-eqz v20, :cond_19
+
+    new-instance v0, Lf0/g;
+
+    invoke-direct {v0, v6, v5, v12}, Lf0/g;-><init>(III)V
+
+    goto :goto_11
+
+    :cond_19
+    new-instance v0, Lf0/g;
+
+    invoke-direct {v0, v6, v12}, Lf0/g;-><init>(II)V
+
+    goto :goto_11
+
+    :goto_12
+    if-eq v11, v14, :cond_1d
+
+    const/4 v15, 0x2
+
+    if-eq v11, v15, :cond_1c
+
+    new-instance v11, Landroid/graphics/LinearGradient;
+
+    iget-object v1, v0, Lf0/g;->d:Ljava/lang/Object;
+
+    move-object/from16 v16, v1
+
+    check-cast v16, [I
+
+    iget-object v0, v0, Lf0/g;->e:Ljava/lang/Object;
+
+    move-object/from16 v17, v0
+
+    check-cast v17, [F
+
+    if-eq v10, v14, :cond_1b
+
+    if-eq v10, v15, :cond_1a
+
+    sget-object v0, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+
+    :goto_13
+    move-object/from16 v18, v0
+
+    move/from16 v12, v21
+
+    move/from16 v13, v22
+
+    move/from16 v14, v26
+
+    move/from16 v15, v27
+
+    goto :goto_14
+
+    :cond_1a
+    sget-object v0, Landroid/graphics/Shader$TileMode;->MIRROR:Landroid/graphics/Shader$TileMode;
+
+    goto :goto_13
+
+    :cond_1b
+    sget-object v0, Landroid/graphics/Shader$TileMode;->REPEAT:Landroid/graphics/Shader$TileMode;
+
+    goto :goto_13
+
+    :goto_14
+    invoke-direct/range {v11 .. v18}, Landroid/graphics/LinearGradient;-><init>(FFFF[I[FLandroid/graphics/Shader$TileMode;)V
+
+    goto :goto_17
+
+    :cond_1c
+    new-instance v11, Landroid/graphics/SweepGradient;
+
+    iget-object v1, v0, Lf0/g;->d:Ljava/lang/Object;
+
+    check-cast v1, [I
+
+    iget-object v0, v0, Lf0/g;->e:Ljava/lang/Object;
+
+    check-cast v0, [F
+
+    invoke-direct {v11, v8, v9, v1, v0}, Landroid/graphics/SweepGradient;-><init>(FF[I[F)V
+
+    goto :goto_17
+
+    :cond_1d
+    const/16 v17, 0x0
+
+    cmpg-float v1, v25, v17
+
+    if-lez v1, :cond_20
+
+    new-instance v16, Landroid/graphics/RadialGradient;
+
+    iget-object v1, v0, Lf0/g;->d:Ljava/lang/Object;
+
+    move-object/from16 v20, v1
+
+    check-cast v20, [I
+
+    iget-object v0, v0, Lf0/g;->e:Ljava/lang/Object;
+
+    move-object/from16 v21, v0
+
+    check-cast v21, [F
+
+    const/4 v14, 0x1
+
+    if-eq v10, v14, :cond_1f
+
+    const/4 v15, 0x2
+
+    if-eq v10, v15, :cond_1e
+
+    sget-object v0, Landroid/graphics/Shader$TileMode;->CLAMP:Landroid/graphics/Shader$TileMode;
+
+    :goto_15
+    move-object/from16 v22, v0
+
+    move/from16 v17, v8
+
+    move/from16 v18, v9
+
+    move/from16 v19, v25
+
+    goto :goto_16
+
+    :cond_1e
+    sget-object v0, Landroid/graphics/Shader$TileMode;->MIRROR:Landroid/graphics/Shader$TileMode;
+
+    goto :goto_15
+
+    :cond_1f
+    sget-object v0, Landroid/graphics/Shader$TileMode;->REPEAT:Landroid/graphics/Shader$TileMode;
+
+    goto :goto_15
+
+    :goto_16
+    invoke-direct/range {v16 .. v22}, Landroid/graphics/RadialGradient;-><init>(FFF[I[FLandroid/graphics/Shader$TileMode;)V
+
+    move-object/from16 v11, v16
+
+    :goto_17
+    new-instance v0, Ly1/d;
 
     const/4 v1, 0x0
 
-    const/4 v10, 0x1
+    const/4 v13, 0x0
 
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
+    invoke-direct {v0, v11, v1, v13}, Ly1/d;-><init>(Landroid/graphics/Shader;Landroid/content/res/ColorStateList;I)V
 
-    const/16 v1, 0x44
+    return-object v0
 
-    const/16 v10, 0x11
+    :cond_20
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
 
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
+    const-string v1, "<gradient> tag requires \'gradientRadius\' attribute with radial type"
 
-    const/16 v1, 0x45
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
 
-    const/16 v10, 0x12
+    throw v0
 
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
+    :cond_21
+    move-object/from16 v24, v2
 
-    const/16 v1, 0x13
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
 
-    const/16 v10, 0x33
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v10, v1}, Landroid/util/SparseIntArray;->append(II)V
+    invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const/16 v1, 0x14
+    invoke-interface/range {v24 .. v24}, Lorg/xmlpull/v1/XmlPullParser;->getPositionDescription()Ljava/lang/String;
 
-    invoke-virtual {v0, v9, v1}, Landroid/util/SparseIntArray;->append(II)V
+    move-result-object v2
 
-    const/16 v1, 0x55
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v9, 0x15
+    const-string v2, ": invalid gradient color tag "
 
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v1, 0x58
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const/16 v9, 0x16
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
+    move-result-object v1
 
-    const/16 v1, 0x56
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
 
-    const/16 v9, 0x17
+    throw v0
 
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
+    :cond_22
+    new-instance v0, Lorg/xmlpull/v1/XmlPullParserException;
 
-    const/16 v1, 0x53
+    const-string v1, "No start tag found"
 
-    const/16 v9, 0x18
+    invoke-direct {v0, v1}, Lorg/xmlpull/v1/XmlPullParserException;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x57
-
-    const/16 v9, 0x19
-
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x54
-
-    const/16 v9, 0x1a
-
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x3b
-
-    const/16 v9, 0x1d
-
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x4a
-
-    const/16 v9, 0x1e
-
-    invoke-virtual {v0, v1, v9}, Landroid/util/SparseIntArray;->append(II)V
-
-    invoke-virtual {v0, v8, v3}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x3d
-
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x4c
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x3c
-
-    invoke-virtual {v0, v1, v7}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x4b
-
-    invoke-virtual {v0, v1, v6}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x1b
-
-    const/16 v2, 0x28
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x1c
-
-    const/16 v3, 0x27
-
-    invoke-virtual {v0, v3, v1}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x4d
-
-    const/16 v5, 0x1f
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x37
-
-    const/16 v5, 0x20
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x4f
-
-    const/16 v5, 0x21
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x4e
-
-    const/16 v5, 0x22
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x50
-
-    const/16 v5, 0x23
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x39
-
-    const/16 v5, 0x24
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x38
-
-    const/16 v5, 0x25
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x3a
-
-    const/16 v5, 0x26
-
-    invoke-virtual {v0, v1, v5}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x3e
-
-    invoke-virtual {v0, v1, v3}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x47
-
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x41
-
-    const/16 v2, 0x29
-
-    invoke-virtual {v0, v1, v2}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x2b
-
-    invoke-virtual {v0, v1, v4}, Landroid/util/SparseIntArray;->append(II)V
-
-    invoke-virtual {v0, v2, v1}, Landroid/util/SparseIntArray;->append(II)V
-
-    const/16 v1, 0x46
-
-    invoke-virtual {v0, v1, v10}, Landroid/util/SparseIntArray;->append(II)V
-
-    return-void
+    throw v0
 .end method

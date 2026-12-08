@@ -1,71 +1,49 @@
-.class public final LB/e;
-.super Ljava/lang/Object;
+.class public abstract LB/e;
+.super Ljava/util/concurrent/CancellationException;
 .source "SourceFile"
-
-# interfaces
-.implements LB/i;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic d:I
 
 
 # direct methods
-.method public synthetic constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/String;I)V
+    .locals 0
 
-    const/4 v0, 0x1
+    iput p2, p0, LB/e;->d:I
 
-    iput v0, p0, LB/e;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1}, Ljava/util/concurrent/CancellationException;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(ILQ0/S;[I[I)V
-    .locals 0
+.method public final fillInStackTrace()Ljava/lang/Throwable;
+    .locals 1
 
-    iget p0, p0, LB/e;->a:I
+    iget v0, p0, LB/e;->d:I
 
-    packed-switch p0, :pswitch_data_0
+    packed-switch v0, :pswitch_data_0
 
-    const/4 p0, 0x0
+    sget-object v0, Lm0/m;->a:[Ljava/lang/StackTraceElement;
 
-    invoke-static {p3, p4, p0}, LB/j;->b([I[IZ)V
-
-    return-void
-
-    :pswitch_0
-    const/4 p0, 0x0
-
-    invoke-static {p1, p3, p4, p0}, LB/j;->c(I[I[IZ)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 0
-
-    iget p0, p0, LB/e;->a:I
-
-    packed-switch p0, :pswitch_data_0
-
-    const-string p0, "Arrangement#Top"
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
 
     return-object p0
 
     :pswitch_0
-    const-string p0, "Arrangement#Bottom"
+    sget-object v0, LO0/b;->a:[Ljava/lang/StackTraceElement;
+
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
+
+    return-object p0
+
+    :pswitch_1
+    sget-object v0, LB/f;->a:[Ljava/lang/StackTraceElement;
+
+    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
 
     return-object p0
 
@@ -73,6 +51,7 @@
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

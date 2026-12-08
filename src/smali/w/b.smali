@@ -1,117 +1,166 @@
-.class public abstract Lw/b;
-.super Ljava/lang/Object;
+.class public final Lw/b;
+.super Lw3/i;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/p;
 
-# static fields
-.field public static final a:Ln0/f;
 
-.field public static final b:Ln0/f;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.AbstractClickableNode$emitHoverEnter$1$1"
+    f = "Clickable.kt"
+    l = {
+        0x8f5
+    }
+    m = "invokeSuspend"
+    v = 0x1
+.end annotation
+
+
+# instance fields
+.field public d:I
+
+.field public final synthetic e:LA/l;
+
+.field public final synthetic f:LA/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(LA/l;LA/h;Lu3/e;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LA/l;",
+            "LA/h;",
+            "Lu3/e<",
+            "-",
+            "Lw/b;",
+            ">;)V"
+        }
+    .end annotation
 
-    new-instance v0, Lw/a;
+    iput-object p1, p0, Lw/b;->e:LA/l;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lw/b;->f:LA/h;
 
-    new-instance v1, Ln0/f;
+    const/4 p1, 0x2
 
-    const v2, -0x5da563b0
-
-    const/4 v3, 0x0
-
-    invoke-direct {v1, v2, v3, v0}, Ln0/f;-><init>(IZLq3/c;)V
-
-    sput-object v1, Lw/b;->a:Ln0/f;
-
-    new-instance v0, Lcom/spark/noticeflow/ui/screens/r;
-
-    const/4 v1, 0x2
-
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/ui/screens/r;-><init>(I)V
-
-    new-instance v1, Ln0/f;
-
-    const v2, -0x56bfabc5
-
-    invoke-direct {v1, v2, v3, v0}, Ln0/f;-><init>(IZLq3/c;)V
-
-    sput-object v1, Lw/b;->b:Ln0/f;
+    invoke-direct {p0, p1, p3}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
-.method public static final a(IIIZ)I
-    .locals 2
 
-    const/4 v0, 0x0
+# virtual methods
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
 
-    if-lt p1, p2, :cond_1
+    new-instance p1, Lw/b;
 
-    if-eqz p3, :cond_0
+    iget-object v0, p0, Lw/b;->e:LA/l;
 
-    return v0
+    iget-object p0, p0, Lw/b;->f:LA/h;
 
-    :cond_0
-    sub-int/2addr p2, p1
+    invoke-direct {p1, v0, p0, p2}, Lw/b;-><init>(LA/l;LA/h;Lu3/e;)V
 
-    return p2
+    return-object p1
+.end method
 
-    :cond_1
-    if-nez p3, :cond_2
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    if-gt p1, p0, :cond_4
+    check-cast p1, LP3/C;
+
+    check-cast p2, Lu3/e;
+
+    invoke-virtual {p0, p1, p2}, Lw/b;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+
+    move-result-object p0
+
+    check-cast p0, Lw/b;
+
+    sget-object p1, Lp3/C;->a:Lp3/C;
+
+    invoke-virtual {p0, p1}, Lw/b;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
+
+    sget-object v0, Lv3/a;->d:Lv3/a;
+
+    iget v1, p0, Lw/b;->d:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    iput v2, p0, Lw/b;->d:I
+
+    iget-object p1, p0, Lw/b;->e:LA/l;
+
+    iget-object v1, p0, Lw/b;->f:LA/h;
+
+    invoke-interface {p1, v1, p0}, LA/l;->b(LA/j;Lu3/e;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_2
+
+    return-object v0
+
     :cond_2
-    sub-int v1, p2, p1
-
-    if-le v1, p0, :cond_4
-
     :goto_0
-    if-eqz p3, :cond_3
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    goto :goto_2
-
-    :cond_3
-    sub-int/2addr p0, p1
-
-    return p0
-
-    :cond_4
-    if-eqz p3, :cond_5
-
-    if-gt p1, p0, :cond_7
-
-    goto :goto_1
-
-    :cond_5
-    sub-int v1, p2, p1
-
-    if-le v1, p0, :cond_7
-
-    :goto_1
-    if-nez p3, :cond_6
-
-    :goto_2
-    return p0
-
-    :cond_6
-    sub-int/2addr p0, p1
-
-    return p0
-
-    :cond_7
-    if-nez p3, :cond_8
-
-    return v0
-
-    :cond_8
-    sub-int/2addr p2, p1
-
-    return p2
+    return-object p0
 .end method

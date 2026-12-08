@@ -14,11 +14,7 @@
 # static fields
 .field public static final $stable:I
 
-.field private static final CHANNEL_ID:Ljava/lang/String; = "noticeflow_keep_alive"
-
 .field public static final Companion:Lcom/spark/noticeflow/service/KeepAliveStatusService$Companion;
-
-.field private static final NOTIFICATION_ID:I = 0x1900
 
 
 # direct methods
@@ -29,7 +25,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/KeepAliveStatusService$Companion;-><init>(Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/KeepAliveStatusService$Companion;-><init>(Lkotlin/jvm/internal/h;)V
 
     sput-object v0, Lcom/spark/noticeflow/service/KeepAliveStatusService;->Companion:Lcom/spark/noticeflow/service/KeepAliveStatusService$Companion;
 
@@ -51,7 +47,7 @@
 .method private final startForegroundCompat()V
     .locals 4
 
-    invoke-static {p0}, Lo3/d;->d(Landroid/app/Service;)Landroid/app/Notification;
+    invoke-static {p0}, Lk3/i;->a(Landroid/app/Service;)Landroid/app/Notification;
 
     move-result-object v0
 
@@ -93,6 +89,37 @@
     sget-object v0, Lcom/spark/noticeflow/service/KeepAliveShizukuManager;->INSTANCE:Lcom/spark/noticeflow/service/KeepAliveShizukuManager;
 
     invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/KeepAliveShizukuManager;->init(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+.method public onDestroy()V
+    .locals 2
+
+    sget-object v0, Lcom/spark/noticeflow/monitor/MonitorController;->INSTANCE:Lcom/spark/noticeflow/monitor/MonitorController;
+
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/monitor/MonitorController;->isAnyIslandServiceRunning(Landroid/content/Context;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-class v0, Landroid/app/NotificationManager;
+
+    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/app/NotificationManager;
+
+    if-eqz v0, :cond_0
+
+    const/16 v1, 0x189c
+
+    invoke-virtual {v0, v1}, Landroid/app/NotificationManager;->cancel(I)V
+
+    :cond_0
+    invoke-super {p0}, Landroid/app/Service;->onDestroy()V
 
     return-void
 .end method

@@ -1,89 +1,149 @@
 .class public final LY2/f;
-.super Ljava/lang/Object;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements LY2/h;
-.implements Lp1/c;
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "com.spark.noticeflow.liquid.tabs.utils.DampedDragAnimation$press$1"
+    f = "DampedDragAnimation.kt"
+    l = {}
+    m = "invokeSuspend"
+    v = 0x2
+.end annotation
 
 
 # instance fields
-.field public i:F
+.field public synthetic d:Ljava/lang/Object;
 
-.field public j:F
-
-.field public k:J
-
-.field public l:Lp1/m;
-
-.field public m:F
-
-.field public n:LA0/U;
-
-.field public final o:LY2/i;
-
-.field public final synthetic p:LY2/g;
+.field public final synthetic e:LY2/j;
 
 
 # direct methods
-.method public constructor <init>(LY2/g;)V
-    .locals 2
+.method public constructor <init>(LY2/j;Lu3/e;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LY2/j;",
+            "Lu3/e<",
+            "-",
+            "LY2/f;",
+            ">;)V"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LY2/f;->e:LY2/j;
 
-    iput-object p1, p0, LY2/f;->p:LY2/g;
+    const/4 p1, 0x2
 
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    iput p1, p0, LY2/f;->i:F
-
-    iput p1, p0, LY2/f;->j:F
-
-    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
-
-    iput-wide v0, p0, LY2/f;->k:J
-
-    sget-object p1, Lp1/m;->i:Lp1/m;
-
-    iput-object p1, p0, LY2/f;->l:Lp1/m;
-
-    new-instance p1, LY2/i;
-
-    const/4 v0, 0x0
-
-    invoke-direct {p1, v0}, LY2/i;-><init>(I)V
-
-    iput-object p1, p0, LY2/f;->o:LY2/i;
+    invoke-direct {p0, p1, p2}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/String;Ljava/lang/String;)LY2/a;
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, LY2/f;
+
+    iget-object p0, p0, LY2/f;->e:LY2/j;
+
+    invoke-direct {v0, p0, p2}, LY2/f;-><init>(LY2/j;Lu3/e;)V
+
+    iput-object p1, v0, LY2/f;->d:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
-    iget-object p0, p0, LY2/f;->o:LY2/i;
+    check-cast p1, LP3/C;
 
-    invoke-virtual {p0, p1, p2}, LY2/i;->b(Ljava/lang/String;Ljava/lang/String;)LY2/a;
+    check-cast p2, Lu3/e;
+
+    invoke-virtual {p0, p1, p2}, LY2/f;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+
+    move-result-object p0
+
+    check-cast p0, LY2/f;
+
+    sget-object p1, Lp3/C;->a:Lp3/C;
+
+    invoke-virtual {p0, p1}, LY2/f;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final c()F
-    .locals 0
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
-    iget p0, p0, LY2/f;->i:F
+    iget-object v0, p0, LY2/f;->d:Ljava/lang/Object;
 
-    return p0
-.end method
+    check-cast v0, LP3/C;
 
-.method public final s()F
-    .locals 0
+    sget-object v1, Lv3/a;->d:Lv3/a;
 
-    iget p0, p0, LY2/f;->j:F
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    return p0
+    new-instance p1, LY2/f$a;
+
+    iget-object p0, p0, LY2/f;->e:LY2/j;
+
+    const/4 v1, 0x0
+
+    invoke-direct {p1, p0, v1}, LY2/f$a;-><init>(LY2/j;Lu3/e;)V
+
+    const/4 v2, 0x3
+
+    invoke-static {v0, v1, p1, v2}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
+
+    new-instance p1, LY2/f$b;
+
+    invoke-direct {p1, p0, v1}, LY2/f$b;-><init>(LY2/j;Lu3/e;)V
+
+    invoke-static {v0, v1, p1, v2}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
+
+    new-instance p1, LY2/f$c;
+
+    invoke-direct {p1, p0, v1}, LY2/f$c;-><init>(LY2/j;Lu3/e;)V
+
+    invoke-static {v0, v1, p1, v2}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

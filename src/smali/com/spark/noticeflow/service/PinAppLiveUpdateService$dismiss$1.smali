@@ -1,9 +1,9 @@
 .class final Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;
-.super Lx3/i;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/p;
 
 
 # annotations
@@ -18,16 +18,23 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lx3/i;",
-        "LE3/e;"
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
     }
 .end annotation
 
-.annotation runtime Lx3/e;
+.annotation runtime Lw3/e;
     c = "com.spark.noticeflow.service.PinAppLiveUpdateService$dismiss$1"
     f = "PinAppLiveUpdateService.kt"
     l = {
-        0x67
+        0x15f
     }
     m = "invokeSuspend"
     v = 0x2
@@ -41,14 +48,16 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/spark/noticeflow/service/PinAppLiveUpdateService;Lv3/c;)V
+.method public constructor <init>(Lcom/spark/noticeflow/service/PinAppLiveUpdateService;Lu3/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/spark/noticeflow/service/PinAppLiveUpdateService;",
-            "Lv3/c;",
-            ")V"
+            "Lu3/e<",
+            "-",
+            "Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;",
+            ">;)V"
         }
     .end annotation
 
@@ -56,22 +65,24 @@
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p2}, Lx3/i;-><init>(ILv3/c;)V
+    invoke-direct {p0, p1, p2}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/Object;",
-            "Lv3/c;",
-            ")",
-            "Lv3/c;"
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 
@@ -79,31 +90,33 @@
 
     iget-object p0, p0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->this$0:Lcom/spark/noticeflow/service/PinAppLiveUpdateService;
 
-    invoke-direct {p1, p0, p2}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;-><init>(Lcom/spark/noticeflow/service/PinAppLiveUpdateService;Lv3/c;)V
+    invoke-direct {p1, p0, p2}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;-><init>(Lcom/spark/noticeflow/service/PinAppLiveUpdateService;Lu3/e;)V
 
     return-object p1
 .end method
 
-.method public final invoke(LO3/y;Lv3/c;)Ljava/lang/Object;
+.method public final invoke(LP3/C;Lu3/e;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LO3/y;",
-            "Lv3/c;",
-            ")",
+            "LP3/C;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
             "Ljava/lang/Object;"
         }
     .end annotation
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
     move-result-object p0
 
     check-cast p0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;
 
-    sget-object p1, Lq3/m;->a:Lq3/m;
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
     invoke-virtual {p0, p1}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -116,11 +129,11 @@
     .locals 0
 
     .line 2
-    check-cast p1, LO3/y;
+    check-cast p1, LP3/C;
 
-    check-cast p2, Lv3/c;
+    check-cast p2, Lu3/e;
 
-    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->invoke(LO3/y;Lv3/c;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->invoke(LP3/C;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -128,9 +141,9 @@
 .end method
 
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+    .locals 14
 
-    sget-object v0, Lw3/a;->i:Lw3/a;
+    sget-object v0, Lv3/a;->d:Lv3/a;
 
     iget v1, p0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->label:I
 
@@ -140,7 +153,7 @@
 
     if-ne v1, v2, :cond_0
 
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
@@ -154,47 +167,47 @@
     throw p0
 
     :cond_1
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     iget-object p1, p0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->this$0:Lcom/spark/noticeflow/service/PinAppLiveUpdateService;
 
-    invoke-static {p1}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService;->access$getPublisher(Lcom/spark/noticeflow/service/PinAppLiveUpdateService;)Lg3/o;
+    invoke-static {p1}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService;->access$getPublisher(Lcom/spark/noticeflow/service/PinAppLiveUpdateService;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object p1
 
-    new-instance v3, Lg3/d;
+    new-instance v3, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;
 
     invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
 
     move-result-wide v4
 
-    new-instance v1, Ljava/lang/StringBuilder;
+    const-string v1, "noticeflow:pin_app:dismiss:"
 
-    const-string v6, "noticeflow:pin_app:dismiss:"
-
-    invoke-direct {v1, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v1, v4, v5}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {v4, v5, v1}, LS1/a;->a(JLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v4
 
-    sget-object v6, Lg3/h;->l:Lg3/h;
+    sget-object v6, Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;->INTERNAL:Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;
 
-    sget-object v7, Lg3/b;->k:Lg3/b;
+    sget-object v7, Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;->DISMISS:Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;
 
-    const/4 v8, 0x0
+    const/16 v12, 0x70
 
-    const/16 v9, 0x30
+    const/4 v13, 0x0
 
     const-string v5, "noticeflow:pin_app"
 
-    invoke-direct/range {v3 .. v9}, Lg3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Lg3/h;Lg3/b;Lg3/a;I)V
+    const/4 v8, 0x0
+
+    const-wide/16 v9, 0x0
+
+    const/4 v11, 0x0
+
+    invoke-direct/range {v3 .. v13}, Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/spark/noticeflow/liveupdate/LiveUpdateSource;Lcom/spark/noticeflow/liveupdate/LiveUpdateOperation;Lcom/spark/noticeflow/liveupdate/LiveUpdateContent;JLjava/lang/String;ILkotlin/jvm/internal/h;)V
 
     iput v2, p0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$dismiss$1;->label:I
 
-    invoke-virtual {p1, v3, p0}, Lg3/o;->q(Lg3/d;Lv3/c;)Ljava/lang/Object;
+    invoke-virtual {p1, v3, p0}, Lcom/spark/noticeflow/liveupdate/IslandRouter;->submit(Lcom/spark/noticeflow/liveupdate/LiveUpdateRequest;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -204,7 +217,7 @@
 
     :cond_2
     :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

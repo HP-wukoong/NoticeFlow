@@ -1,302 +1,157 @@
 .class public final Lb4/a;
-.super Lx3/i;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements LE3/e;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final a:Ljava/lang/String;
 
-.field public j:I
+.field public b:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "+",
+            "Ljava/lang/annotation/Annotation;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic k:Lb4/b;
+.field public final c:Ljava/util/ArrayList;
 
-.field public final synthetic l:F
+.field public final d:Ljava/util/HashSet;
 
-.field public final synthetic m:Lt/U;
+.field public final e:Ljava/util/ArrayList;
+
+.field public final f:Ljava/util/ArrayList;
+
+.field public final g:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lb4/b;FLt/U;Lv3/c;I)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
 
-    iput p5, p0, Lb4/a;->i:I
+    const-string v0, "serialName"
 
-    iput-object p1, p0, Lb4/a;->k:Lb4/b;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput p2, p0, Lb4/a;->l:F
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p3, p0, Lb4/a;->m:Lt/U;
+    iput-object p1, p0, Lb4/a;->a:Ljava/lang/String;
 
-    const/4 p1, 0x2
+    sget-object p1, Lq3/w;->d:Lq3/w;
 
-    invoke-direct {p0, p1, p4}, Lx3/i;-><init>(ILv3/c;)V
+    iput-object p1, p0, Lb4/a;->b:Ljava/util/List;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lb4/a;->c:Ljava/util/ArrayList;
+
+    new-instance p1, Ljava/util/HashSet;
+
+    invoke-direct {p1}, Ljava/util/HashSet;-><init>()V
+
+    iput-object p1, p0, Lb4/a;->d:Ljava/util/HashSet;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lb4/a;->e:Ljava/util/ArrayList;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lb4/a;->f:Ljava/util/ArrayList;
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object p1, p0, Lb4/a;->g:Ljava/util/ArrayList;
 
     return-void
 .end method
 
-
-# virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-    .locals 7
-
-    iget p1, p0, Lb4/a;->i:I
-
-    packed-switch p1, :pswitch_data_0
-
-    new-instance v0, Lb4/a;
-
-    iget-object v3, p0, Lb4/a;->m:Lt/U;
-
-    const/4 v5, 0x1
-
-    iget-object v1, p0, Lb4/a;->k:Lb4/b;
-
-    iget v2, p0, Lb4/a;->l:F
-
-    move-object v4, p2
-
-    invoke-direct/range {v0 .. v5}, Lb4/a;-><init>(Lb4/b;FLt/U;Lv3/c;I)V
-
-    return-object v0
-
-    :pswitch_0
-    move-object v4, p2
-
-    new-instance v1, Lb4/a;
-
-    move-object v5, v4
-
-    iget-object v4, p0, Lb4/a;->m:Lt/U;
-
-    const/4 v6, 0x0
-
-    iget-object v2, p0, Lb4/a;->k:Lb4/b;
-
-    iget v3, p0, Lb4/a;->l:F
-
-    invoke-direct/range {v1 .. v6}, Lb4/a;-><init>(Lb4/b;FLt/U;Lv3/c;I)V
-
-    return-object v1
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public static a(Lb4/a;Ljava/lang/String;Lb4/f;)V
     .locals 1
 
-    iget v0, p0, Lb4/a;->i:I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    check-cast p1, LO3/y;
+    const-string v0, "elementName"
 
-    check-cast p2, Lv3/c;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    packed-switch v0, :pswitch_data_0
+    const-string v0, "descriptor"
 
-    invoke-virtual {p0, p1, p2}, Lb4/a;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object p0
+    iget-object v0, p0, Lb4/a;->d:Ljava/util/HashSet;
 
-    check-cast p0, Lb4/a;
+    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    sget-object p1, Lq3/m;->a:Lq3/m;
+    move-result v0
 
-    invoke-virtual {p0, p1}, Lb4/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    if-eqz v0, :cond_0
 
-    move-result-object p0
+    iget-object v0, p0, Lb4/a;->c:Ljava/util/ArrayList;
 
-    return-object p0
+    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    :pswitch_0
-    invoke-virtual {p0, p1, p2}, Lb4/a;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+    iget-object p1, p0, Lb4/a;->e:Ljava/util/ArrayList;
 
-    move-result-object p0
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    check-cast p0, Lb4/a;
+    iget-object p1, p0, Lb4/a;->f:Ljava/util/ArrayList;
 
-    sget-object p1, Lq3/m;->a:Lq3/m;
+    sget-object p2, Lq3/w;->d:Lq3/w;
 
-    invoke-virtual {p0, p1}, Lb4/a;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move-result-object p0
+    iget-object p0, p0, Lb4/a;->g:Ljava/util/ArrayList;
 
-    return-object p0
+    const/4 p1, 0x0
 
-    nop
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    move-result-object p1
 
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 9
+    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    iget v0, p0, Lb4/a;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    iget v1, p0, Lb4/a;->j:I
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_1
-
-    if-ne v1, v2, :cond_0
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    goto :goto_0
+    return-void
 
     :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
+    new-instance p2, Ljava/lang/StringBuilder;
 
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+    const-string v0, "Element with name \'"
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    throw p0
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    :cond_1
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    const-string p1, "\' is already registered in "
 
-    iget-object p1, p0, Lb4/a;->k:Lb4/b;
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v3, p1, Lb4/b;->B:Lt/c;
+    iget-object p0, p0, Lb4/a;->a:Ljava/lang/String;
 
-    new-instance v4, Ljava/lang/Float;
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget p1, p0, Lb4/a;->l:F
-
-    invoke-direct {v4, p1}, Ljava/lang/Float;-><init>(F)V
-
-    iput v2, p0, Lb4/a;->j:I
-
-    iget-object v5, p0, Lb4/a;->m:Lt/U;
-
-    const/4 v6, 0x0
-
-    const/16 v8, 0xc
-
-    move-object v7, p0
-
-    invoke-static/range {v3 .. v8}, Lt/c;->c(Lt/c;Ljava/lang/Object;Lt/j;LE3/c;Lv3/c;I)Ljava/lang/Object;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 
-    if-ne p0, v0, :cond_2
+    new-instance p1, Ljava/lang/IllegalArgumentException;
 
-    goto :goto_1
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    :cond_2
-    :goto_0
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    move-result-object p0
 
-    :goto_1
-    return-object v0
+    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    :pswitch_0
-    move-object v5, p0
-
-    sget-object p0, Lw3/a;->i:Lw3/a;
-
-    iget v0, v5, Lb4/a;->j:I
-
-    iget-object v1, v5, Lb4/a;->k:Lb4/b;
-
-    const/4 v2, 0x2
-
-    const/4 v3, 0x1
-
-    if-eqz v0, :cond_5
-
-    if-eq v0, v3, :cond_4
-
-    if-ne v0, v2, :cond_3
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    goto :goto_3
-
-    :cond_3
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_4
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :cond_5
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    iget-object p1, v1, Lb4/b;->C:LO3/q0;
-
-    if-eqz p1, :cond_7
-
-    iput v3, v5, Lb4/a;->j:I
-
-    invoke-virtual {p1, v5}, LO3/j0;->c(Lx3/c;)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-ne p1, p0, :cond_6
-
-    goto :goto_4
-
-    :cond_6
-    :goto_2
-    check-cast p1, Lq3/m;
-
-    :cond_7
-    iget-object v1, v1, Lb4/b;->B:Lt/c;
-
-    move p1, v2
-
-    new-instance v2, Ljava/lang/Float;
-
-    iget v0, v5, Lb4/a;->l:F
-
-    invoke-direct {v2, v0}, Ljava/lang/Float;-><init>(F)V
-
-    iput p1, v5, Lb4/a;->j:I
-
-    iget-object v3, v5, Lb4/a;->m:Lt/U;
-
-    const/4 v4, 0x0
-
-    const/16 v6, 0xc
-
-    invoke-static/range {v1 .. v6}, Lt/c;->c(Lt/c;Ljava/lang/Object;Lt/j;LE3/c;Lv3/c;I)Ljava/lang/Object;
-
-    move-result-object p1
-
-    if-ne p1, p0, :cond_8
-
-    goto :goto_4
-
-    :cond_8
-    :goto_3
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    :goto_4
-    return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw p1
 .end method

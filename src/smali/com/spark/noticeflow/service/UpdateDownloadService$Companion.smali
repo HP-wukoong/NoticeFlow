@@ -24,7 +24,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/g;)V
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/h;)V
     .locals 0
 
     .line 1
@@ -36,31 +36,31 @@
 
 # virtual methods
 .method public final startDownload(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 3
+    .locals 1
 
     const-string p0, "context"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "url"
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "version"
+    const-string p0, "version"
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v1, Landroid/content/Intent;
+    sget-object p0, Lcom/spark/noticeflow/service/UpdateDownloadTracker;->INSTANCE:Lcom/spark/noticeflow/service/UpdateDownloadTracker;
 
-    const-class v2, Lcom/spark/noticeflow/service/UpdateDownloadService;
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    invoke-direct {v1, p1, v2}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+    move-result-object p1
 
-    invoke-virtual {v1, p0, p2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    const-string v0, "getApplicationContext(...)"
 
-    invoke-virtual {v1, v0, p3}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p1, v1}, Landroid/content/Context;->startService(Landroid/content/Intent;)Landroid/content/ComponentName;
+    invoke-virtual {p0, p1, p2, p3}, Lcom/spark/noticeflow/service/UpdateDownloadTracker;->start(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method

@@ -1,32 +1,34 @@
 .class public final LP3/b;
-.super Lv3/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lkotlinx/coroutines/CoroutineExceptionHandler;
+.implements LP3/y0;
 
 
-# instance fields
-.field private volatile _preHandler:Ljava/lang/Object;
+# static fields
+.field public static final d:LP3/b;
 
 
 # direct methods
-.method public constructor <init>()V
+.method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, LO3/w;->i:LO3/w;
+    new-instance v0, LP3/b;
 
-    invoke-direct {p0, v0}, Lv3/a;-><init>(Lv3/g;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p0, p0, LP3/b;->_preHandler:Ljava/lang/Object;
+    sput-object v0, LP3/b;->d:LP3/b;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final h(Ljava/lang/Throwable;Lv3/h;)V
+.method public final toString()Ljava/lang/String;
     .locals 0
 
-    return-void
+    const-string p0, "Active"
+
+    return-object p0
 .end method

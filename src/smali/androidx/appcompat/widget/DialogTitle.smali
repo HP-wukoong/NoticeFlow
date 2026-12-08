@@ -1,5 +1,5 @@
 .class public Landroidx/appcompat/widget/DialogTitle;
-.super Ln/E;
+.super Lo/o;
 .source "SourceFile"
 
 
@@ -7,7 +7,7 @@
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
     .locals 0
 
-    invoke-direct {p0, p1, p2}, Ln/E;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    invoke-direct {p0, p1, p2}, Lo/o;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     return-void
 .end method
@@ -17,7 +17,7 @@
 .method public final onMeasure(II)V
     .locals 6
 
-    invoke-super {p0, p1, p2}, Ln/E;->onMeasure(II)V
+    invoke-super {p0, p1, p2}, Lo/o;->onMeasure(II)V
 
     invoke-virtual {p0}, Landroid/widget/TextView;->getLayout()Landroid/text/Layout;
 
@@ -57,7 +57,7 @@
 
     const/4 v4, 0x0
 
-    sget-object v5, Lj/a;->r:[I
+    sget-object v5, Lj/a;->q:[I
 
     invoke-virtual {v1, v4, v5, v2, v3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -76,7 +76,7 @@
     :cond_0
     invoke-virtual {v1}, Landroid/content/res/TypedArray;->recycle()V
 
-    invoke-super {p0, p1, p2}, Ln/E;->onMeasure(II)V
+    invoke-super {p0, p1, p2}, Lo/o;->onMeasure(II)V
 
     :cond_1
     return-void

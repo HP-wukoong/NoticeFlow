@@ -1,139 +1,111 @@
-.class public abstract LV1/b;
+.class public final LV1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/os/Parcelable;
-
-
-# static fields
-.field public static final CREATOR:Landroid/os/Parcelable$Creator;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Landroid/os/Parcelable$Creator<",
-            "LV1/b;",
-            ">;"
-        }
-    .end annotation
-.end field
-
-.field public static final j:LV1/a;
-
 
 # instance fields
-.field public final i:Landroid/os/Parcelable;
+.field public final a:Ljava/util/LinkedHashMap;
+
+.field public final b:Ljava/util/LinkedHashMap;
+
+.field public final c:Ljava/util/LinkedHashMap;
+
+.field public final d:Ljava/util/LinkedHashMap;
+
+.field public final e:LV1/a;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    new-instance v0, LV1/a;
-
-    invoke-direct {v0}, LV1/b;-><init>()V
-
-    sput-object v0, LV1/b;->j:LV1/a;
-
-    new-instance v0, Lr0/p;
-
-    const/4 v1, 0x7
-
-    invoke-direct {v0, v1}, Lr0/p;-><init>(I)V
-
-    sput-object v0, LV1/b;->CREATOR:Landroid/os/Parcelable$Creator;
-
-    return-void
-.end method
-
-.method public constructor <init>()V
+.method public constructor <init>(Ljava/util/Map;)V
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "+",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
 
-    .line 1
+    const-string v0, "initialState"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x0
-
-    .line 2
-    iput-object v0, p0, LV1/b;->i:Landroid/os/Parcelable;
-
-    return-void
-.end method
-
-.method public constructor <init>(Landroid/os/Parcel;Ljava/lang/ClassLoader;)V
-    .locals 0
-
-    .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 7
-    invoke-virtual {p1, p2}, Landroid/os/Parcel;->readParcelable(Ljava/lang/ClassLoader;)Landroid/os/Parcelable;
+    invoke-static {p1}, Lq3/G;->n(Ljava/util/Map;)Ljava/util/LinkedHashMap;
 
     move-result-object p1
 
-    if-eqz p1, :cond_0
+    iput-object p1, p0, LV1/b;->a:Ljava/util/LinkedHashMap;
 
-    goto :goto_0
+    new-instance p1, Ljava/util/LinkedHashMap;
 
-    .line 8
-    :cond_0
-    sget-object p1, LV1/b;->j:LV1/a;
+    invoke-direct {p1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    :goto_0
-    iput-object p1, p0, LV1/b;->i:Landroid/os/Parcelable;
+    iput-object p1, p0, LV1/b;->b:Ljava/util/LinkedHashMap;
 
-    return-void
-.end method
+    new-instance p1, Ljava/util/LinkedHashMap;
 
-.method public constructor <init>(Landroid/os/Parcelable;)V
-    .locals 1
+    invoke-direct {p1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LV1/b;->c:Ljava/util/LinkedHashMap;
 
-    if-eqz p1, :cond_1
+    new-instance p1, Ljava/util/LinkedHashMap;
 
-    .line 4
-    sget-object v0, LV1/b;->j:LV1/a;
+    invoke-direct {p1}, Ljava/util/LinkedHashMap;-><init>()V
 
-    if-eq p1, v0, :cond_0
+    iput-object p1, p0, LV1/b;->d:Ljava/util/LinkedHashMap;
 
-    goto :goto_0
+    new-instance p1, LV1/a;
 
-    :cond_0
-    const/4 p1, 0x0
+    invoke-direct {p1, p0}, LV1/a;-><init>(LV1/b;)V
 
-    :goto_0
-    iput-object p1, p0, LV1/b;->i:Landroid/os/Parcelable;
+    iput-object p1, p0, LV1/b;->e:LV1/a;
 
     return-void
-
-    .line 5
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalArgumentException;
-
-    const-string p1, "superState must not be null"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
 .end method
 
 
 # virtual methods
-.method public final describeContents()I
-    .locals 0
+.method public final a(Ljava/lang/Object;Ljava/lang/String;)V
+    .locals 1
 
-    const/4 p0, 0x0
+    const-string v0, "key"
 
-    return p0
-.end method
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-.method public writeToParcel(Landroid/os/Parcel;I)V
-    .locals 0
+    iget-object v0, p0, LV1/b;->a:Ljava/util/LinkedHashMap;
 
-    iget-object p0, p0, LV1/b;->i:Landroid/os/Parcelable;
+    invoke-interface {v0, p2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p1, p0, p2}, Landroid/os/Parcel;->writeParcelable(Landroid/os/Parcelable;I)V
+    iget-object v0, p0, LV1/b;->c:Ljava/util/LinkedHashMap;
 
+    invoke-virtual {v0, p2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, LS3/w;
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1}, LS3/w;->setValue(Ljava/lang/Object;)V
+
+    :cond_0
+    iget-object p0, p0, LV1/b;->d:Ljava/util/LinkedHashMap;
+
+    invoke-virtual {p0, p2}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, LS3/w;
+
+    if-eqz p0, :cond_1
+
+    invoke-interface {p0, p1}, LS3/w;->setValue(Ljava/lang/Object;)V
+
+    :cond_1
     return-void
 .end method

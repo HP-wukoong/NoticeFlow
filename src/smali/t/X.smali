@@ -1,46 +1,44 @@
-.class public final synthetic Lt/X;
-.super Ljava/lang/Object;
+.class public final Lt/X;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lt/M;",
+        "Lz0/g0;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:Lkotlin/jvm/internal/x;
+.field public final synthetic e:Lz0/g0;
 
-.field public final synthetic j:Ljava/lang/Object;
+.field public final synthetic f:Lt/i0;
 
-.field public final synthetic k:Lt/f;
-
-.field public final synthetic l:Lt/p;
-
-.field public final synthetic m:Lt/k;
-
-.field public final synthetic n:F
-
-.field public final synthetic o:LE3/c;
+.field public final synthetic g:Lt/k0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lkotlin/jvm/internal/x;Ljava/lang/Object;Lt/f;Lt/p;Lt/k;FLE3/c;)V
+.method public constructor <init>(Lz0/g0;Lt/i0;Lt/k0;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt/X;->e:Lz0/g0;
 
-    iput-object p1, p0, Lt/X;->i:Lkotlin/jvm/internal/x;
+    iput-object p2, p0, Lt/X;->f:Lt/i0;
 
-    iput-object p2, p0, Lt/X;->j:Ljava/lang/Object;
+    iput-object p3, p0, Lt/X;->g:Lt/k0;
 
-    iput-object p3, p0, Lt/X;->k:Lt/f;
+    const/4 p1, 0x1
 
-    iput-object p4, p0, Lt/X;->l:Lt/p;
-
-    iput-object p5, p0, Lt/X;->m:Lt/k;
-
-    iput p6, p0, Lt/X;->n:F
-
-    iput-object p7, p0, Lt/X;->o:LE3/c;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
@@ -48,61 +46,122 @@
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 11
+    .locals 4
 
-    check-cast p1, Ljava/lang/Long;
+    check-cast p1, Lt/M;
 
-    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
 
-    move-result-wide v1
+    move-result p1
 
-    new-instance v0, Lt/i;
+    const/4 v0, 0x0
 
-    iget-object p1, p0, Lt/X;->k:Lt/f;
+    iget-object v1, p0, Lt/X;->f:Lt/i0;
 
-    move-wide v4, v1
+    iget-object v2, p0, Lt/X;->g:Lt/k0;
 
-    invoke-interface {p1}, Lt/f;->d()Lt/p0;
+    if-eqz p1, :cond_3
 
-    move-result-object v2
+    const/4 v3, 0x1
 
-    invoke-interface {p1}, Lt/f;->e()Ljava/lang/Object;
+    if-eq p1, v3, :cond_2
 
-    move-result-object v6
+    const/4 p0, 0x2
 
-    new-instance v9, Lt/Y;
+    if-ne p1, p0, :cond_1
 
-    const/4 v1, 0x1
+    invoke-virtual {v2}, Lt/k0;->a()Lt/z0;
 
-    iget-object v10, p0, Lt/X;->m:Lt/k;
+    move-result-object p0
 
-    invoke-direct {v9, v10, v1}, Lt/Y;-><init>(Lt/k;I)V
+    iget-object p0, p0, Lt/z0;->d:Lt/r0;
 
-    iget-object v1, p0, Lt/X;->j:Ljava/lang/Object;
+    if-eqz p0, :cond_0
 
-    iget-object v3, p0, Lt/X;->l:Lt/p;
+    iget-wide p0, p0, Lt/r0;->b:J
 
-    move-wide v7, v4
+    new-instance v0, Lz0/g0;
 
-    invoke-direct/range {v0 .. v9}, Lt/i;-><init>(Ljava/lang/Object;Lt/p0;Lt/p;JLjava/lang/Object;JLE3/a;)V
+    invoke-direct {v0, p0, p1}, Lz0/g0;-><init>(J)V
 
-    iget v3, p0, Lt/X;->n:F
+    goto :goto_0
 
-    iget-object v6, p0, Lt/X;->o:LE3/c;
+    :cond_0
+    invoke-virtual {v1}, Lt/i0;->a()Lt/z0;
 
-    move-wide v1, v4
+    move-result-object p0
 
-    move-object v5, v10
+    iget-object p0, p0, Lt/z0;->d:Lt/r0;
 
-    move-object v4, p1
+    if-eqz p0, :cond_5
 
-    invoke-static/range {v0 .. v6}, Lt/d;->m(Lt/i;JFLt/f;Lt/k;LE3/c;)V
+    iget-wide p0, p0, Lt/r0;->b:J
 
-    iget-object p0, p0, Lt/X;->i:Lkotlin/jvm/internal/x;
+    new-instance v0, Lz0/g0;
 
-    iput-object v0, p0, Lkotlin/jvm/internal/x;->i:Ljava/lang/Object;
+    invoke-direct {v0, p0, p1}, Lz0/g0;-><init>(J)V
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    goto :goto_0
 
-    return-object p0
+    :cond_1
+    new-instance p0, Lp3/j;
+
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+
+    throw p0
+
+    :cond_2
+    iget-object v0, p0, Lt/X;->e:Lz0/g0;
+
+    goto :goto_0
+
+    :cond_3
+    invoke-virtual {v1}, Lt/i0;->a()Lt/z0;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lt/z0;->d:Lt/r0;
+
+    if-eqz p0, :cond_4
+
+    iget-wide p0, p0, Lt/r0;->b:J
+
+    new-instance v0, Lz0/g0;
+
+    invoke-direct {v0, p0, p1}, Lz0/g0;-><init>(J)V
+
+    goto :goto_0
+
+    :cond_4
+    invoke-virtual {v2}, Lt/k0;->a()Lt/z0;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lt/z0;->d:Lt/r0;
+
+    if-eqz p0, :cond_5
+
+    iget-wide p0, p0, Lt/r0;->b:J
+
+    new-instance v0, Lz0/g0;
+
+    invoke-direct {v0, p0, p1}, Lz0/g0;-><init>(J)V
+
+    :cond_5
+    :goto_0
+    if-eqz v0, :cond_6
+
+    iget-wide p0, v0, Lz0/g0;->a:J
+
+    goto :goto_1
+
+    :cond_6
+    sget-wide p0, Lz0/g0;->b:J
+
+    :goto_1
+    new-instance v0, Lz0/g0;
+
+    invoke-direct {v0, p0, p1}, Lz0/g0;-><init>(J)V
+
+    return-object v0
 .end method

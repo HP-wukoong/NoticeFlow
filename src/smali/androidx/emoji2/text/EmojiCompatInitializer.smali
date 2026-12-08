@@ -3,14 +3,24 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq2/b;
+.implements Lf2/b;
 
 
 # annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/emoji2/text/EmojiCompatInitializer$a;,
+        Landroidx/emoji2/text/EmojiCompatInitializer$c;,
+        Landroidx/emoji2/text/EmojiCompatInitializer$b;
+    }
+.end annotation
+
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lq2/b;"
+        "Lf2/b<",
+        "Ljava/lang/Boolean;",
+        ">;"
     }
 .end annotation
 
@@ -28,6 +38,16 @@
 # virtual methods
 .method public final a()Ljava/util/List;
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/Class<",
+            "+",
+            "Lf2/b<",
+            "*>;>;>;"
+        }
+    .end annotation
 
     const-class p0, Landroidx/lifecycle/ProcessLifecycleInitializer;
 
@@ -41,36 +61,36 @@
 .method public final b(Landroid/content/Context;)Ljava/lang/Object;
     .locals 3
 
-    new-instance v0, LX1/r;
+    new-instance v0, Landroidx/emoji2/text/EmojiCompatInitializer$a;
 
-    new-instance v1, LA0/v;
+    new-instance v1, Landroidx/emoji2/text/EmojiCompatInitializer$b;
 
-    invoke-direct {v1, p1}, LA0/v;-><init>(Landroid/content/Context;)V
+    invoke-direct {v1, p1}, Landroidx/emoji2/text/EmojiCompatInitializer$b;-><init>(Landroid/content/Context;)V
 
-    invoke-direct {v0, v1}, LX1/r;-><init>(LX1/h;)V
+    invoke-direct {v0, v1}, Landroidx/emoji2/text/d$c;-><init>(Landroidx/emoji2/text/d$h;)V
 
     const/4 v1, 0x1
 
-    iput v1, v0, LX1/r;->b:I
+    iput v1, v0, Landroidx/emoji2/text/d$c;->b:I
 
-    sget-object v1, LX1/i;->k:LX1/i;
+    sget-object v1, Landroidx/emoji2/text/d;->k:Landroidx/emoji2/text/d;
 
     if-nez v1, :cond_1
 
-    sget-object v1, LX1/i;->j:Ljava/lang/Object;
+    sget-object v1, Landroidx/emoji2/text/d;->j:Ljava/lang/Object;
 
     monitor-enter v1
 
     :try_start_0
-    sget-object v2, LX1/i;->k:LX1/i;
+    sget-object v2, Landroidx/emoji2/text/d;->k:Landroidx/emoji2/text/d;
 
     if-nez v2, :cond_0
 
-    new-instance v2, LX1/i;
+    new-instance v2, Landroidx/emoji2/text/d;
 
-    invoke-direct {v2, v0}, LX1/i;-><init>(LX1/r;)V
+    invoke-direct {v2, v0}, Landroidx/emoji2/text/d;-><init>(Landroidx/emoji2/text/EmojiCompatInitializer$a;)V
 
-    sput-object v2, LX1/i;->k:LX1/i;
+    sput-object v2, Landroidx/emoji2/text/d;->k:Landroidx/emoji2/text/d;
 
     goto :goto_0
 
@@ -94,7 +114,7 @@
 
     :cond_1
     :goto_2
-    invoke-static {p1}, Lq2/a;->c(Landroid/content/Context;)Lq2/a;
+    invoke-static {p1}, Lf2/a;->c(Landroid/content/Context;)Lf2/a;
 
     move-result-object p1
 
@@ -102,12 +122,12 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    sget-object v1, Lq2/a;->e:Ljava/lang/Object;
+    sget-object v1, Lf2/a;->e:Ljava/lang/Object;
 
     monitor-enter v1
 
     :try_start_1
-    iget-object v2, p1, Lq2/a;->a:Ljava/util/HashMap;
+    iget-object v2, p1, Lf2/a;->a:Ljava/util/HashMap;
 
     invoke-virtual {v2, v0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -119,7 +139,7 @@
 
     invoke-direct {v2}, Ljava/util/HashSet;-><init>()V
 
-    invoke-virtual {p1, v0, v2}, Lq2/a;->b(Ljava/lang/Class;Ljava/util/HashSet;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v2}, Lf2/a;->b(Ljava/lang/Class;Ljava/util/HashSet;)Ljava/lang/Object;
 
     move-result-object v2
 
@@ -136,17 +156,17 @@
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    check-cast v2, Landroidx/lifecycle/u;
+    check-cast v2, Landroidx/lifecycle/p;
 
-    invoke-interface {v2}, Landroidx/lifecycle/u;->getLifecycle()Landroidx/lifecycle/p;
+    invoke-interface {v2}, Landroidx/lifecycle/p;->getLifecycle()Landroidx/lifecycle/l;
 
     move-result-object p1
 
-    new-instance v0, LX1/j;
+    new-instance v0, LP1/c;
 
-    invoke-direct {v0, p0, p1}, LX1/j;-><init>(Landroidx/emoji2/text/EmojiCompatInitializer;Landroidx/lifecycle/p;)V
+    invoke-direct {v0, p0, p1}, LP1/c;-><init>(Landroidx/emoji2/text/EmojiCompatInitializer;Landroidx/lifecycle/l;)V
 
-    invoke-virtual {p1, v0}, Landroidx/lifecycle/p;->a(Landroidx/lifecycle/t;)V
+    invoke-virtual {p1, v0}, Landroidx/lifecycle/l;->a(Landroidx/lifecycle/o;)V
 
     sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 

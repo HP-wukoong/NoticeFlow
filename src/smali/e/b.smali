@@ -1,39 +1,63 @@
 .class public final Le/b;
-.super Ljava/lang/Object;
+.super Lc/B;
 .source "SourceFile"
 
 
 # instance fields
-.field public final a:Lh2/c;
-
-.field public final b:Lc/A;
+.field public final synthetic a:Ld/m;
 
 
 # direct methods
-.method public constructor <init>(Lh2/c;Lc/A;)V
+.method public constructor <init>(Ld/m;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Le/b;->a:Ld/m;
 
-    iput-object p1, p0, Le/b;->a:Lh2/c;
+    const/4 p1, 0x0
 
-    iput-object p2, p0, Le/b;->b:Lc/A;
-
-    if-nez p1, :cond_0
-
-    move-object p1, p2
-
-    :cond_0
-    if-eqz p1, :cond_1
+    invoke-direct {p0, p1}, Lc/B;-><init>(Z)V
 
     return-void
+.end method
 
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalArgumentException;
 
-    const-string p1, "At least one dispatcher (NavigationEventDispatcher or OnBackPressedDispatcher) must be non-null."
+# virtual methods
+.method public final handleOnBackCancelled()V
+    .locals 0
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    iget-object p0, p0, Le/b;->a:Ld/m;
 
-    throw p0
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method
+
+.method public final handleOnBackPressed()V
+    .locals 0
+
+    iget-object p0, p0, Le/b;->a:Ld/m;
+
+    invoke-virtual {p0}, Ld/m;->a()V
+
+    return-void
+.end method
+
+.method public final handleOnBackProgressed(Lc/a;)V
+    .locals 0
+
+    iget-object p0, p0, Le/b;->a:Ld/m;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
+.end method
+
+.method public final handleOnBackStarted(Lc/a;)V
+    .locals 0
+
+    iget-object p0, p0, Le/b;->a:Ld/m;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    return-void
 .end method

@@ -1,132 +1,107 @@
-.class public final synthetic LS2/a;
+.class public final LS2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements LR2/f;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final a:LR2/f;
 
-.field public final synthetic j:LS2/p;
+.field public final b:LR2/f;
+
+.field public final c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(LS2/p;I)V
-    .locals 0
+.method public constructor <init>(LR2/f;LR2/f;)V
+    .locals 1
 
-    iput p2, p0, LS2/a;->i:I
+    const-string v0, "backdrop1"
 
-    iput-object p1, p0, LS2/a;->j:LS2/p;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "backdrop2"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LS2/a;->a:LR2/f;
+
+    iput-object p2, p0, LS2/a;->b:LR2/f;
+
+    invoke-interface {p1}, LR2/f;->a()Z
+
+    move-result p1
+
+    if-nez p1, :cond_1
+
+    invoke-interface {p2}, LR2/f;->a()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    const/4 p1, 0x1
+
+    :goto_1
+    iput-boolean p1, p0, LS2/a;->c:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 2
+.method public final a()Z
+    .locals 0
 
-    iget p1, p0, LS2/a;->i:I
+    iget-boolean p0, p0, LS2/a;->c:Z
 
-    iget-object p0, p0, LS2/a;->j:LS2/p;
+    return p0
+.end method
 
-    packed-switch p1, :pswitch_data_0
+.method public final b(LB0/e;Lo1/c;LP0/z;LE3/l;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LB0/e;",
+            "Lo1/c;",
+            "LP0/z;",
+            "LE3/l<",
+            "-",
+            "Lz0/K;",
+            "Lp3/C;",
+            ">;)V"
+        }
+    .end annotation
 
-    check-cast p0, LS2/t;
+    const-string v0, "<this>"
 
-    iget-object p1, p0, LS2/t;->f:Landroid/widget/EditText;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    if-nez p1, :cond_0
+    const-string v0, "density"
 
-    goto :goto_1
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    :cond_0
-    invoke-virtual {p1}, Landroid/widget/TextView;->getSelectionEnd()I
+    iget-object v0, p0, LS2/a;->a:LR2/f;
 
-    move-result p1
+    invoke-interface {v0, p1, p2, p3, p4}, LR2/f;->b(LB0/e;Lo1/c;LP0/z;LE3/l;)V
 
-    iget-object v0, p0, LS2/t;->f:Landroid/widget/EditText;
+    iget-object p0, p0, LS2/a;->b:LR2/f;
 
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;
-
-    move-result-object v0
-
-    instance-of v0, v0, Landroid/text/method/PasswordTransformationMethod;
-
-    if-eqz v0, :cond_1
-
-    iget-object v0, p0, LS2/t;->f:Landroid/widget/EditText;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTransformationMethod(Landroid/text/method/TransformationMethod;)V
-
-    goto :goto_0
-
-    :cond_1
-    iget-object v0, p0, LS2/t;->f:Landroid/widget/EditText;
-
-    invoke-static {}, Landroid/text/method/PasswordTransformationMethod;->getInstance()Landroid/text/method/PasswordTransformationMethod;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setTransformationMethod(Landroid/text/method/TransformationMethod;)V
-
-    :goto_0
-    if-ltz p1, :cond_2
-
-    iget-object v0, p0, LS2/t;->f:Landroid/widget/EditText;
-
-    invoke-virtual {v0, p1}, Landroid/widget/EditText;->setSelection(I)V
-
-    :cond_2
-    invoke-virtual {p0}, LS2/p;->p()V
-
-    :goto_1
-    return-void
-
-    :pswitch_0
-    check-cast p0, LS2/k;
-
-    invoke-virtual {p0}, LS2/k;->t()V
+    invoke-interface {p0, p1, p2, p3, p4}, LR2/f;->b(LB0/e;Lo1/c;LP0/z;LE3/l;)V
 
     return-void
-
-    :pswitch_1
-    check-cast p0, LS2/e;
-
-    iget-object p1, p0, LS2/e;->i:Landroid/widget/EditText;
-
-    if-nez p1, :cond_3
-
-    goto :goto_2
-
-    :cond_3
-    invoke-virtual {p1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_4
-
-    invoke-interface {p1}, Landroid/text/Editable;->clear()V
-
-    :cond_4
-    invoke-virtual {p0}, LS2/p;->p()V
-
-    :goto_2
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

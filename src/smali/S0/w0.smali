@@ -1,44 +1,82 @@
 .class public final LS0/w0;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LS0/t0;
+.implements LE3/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/a<",
+        "LS0/B0;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public i:LQ0/Q;
-
-.field public final j:LS0/P;
+.field public final synthetic e:LS0/v0;
 
 
 # direct methods
-.method public constructor <init>(LQ0/Q;LS0/P;)V
+.method public constructor <init>(LS0/v0;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LS0/w0;->e:LS0/v0;
 
-    iput-object p1, p0, LS0/w0;->i:LQ0/Q;
+    const/4 p1, 0x0
 
-    iput-object p2, p0, LS0/w0;->j:LS0/P;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final F()Z
-    .locals 0
+.method public final invoke()Ljava/lang/Object;
+    .locals 4
 
-    iget-object p0, p0, LS0/w0;->j:LS0/P;
+    iget-object p0, p0, LS0/w0;->e:LS0/v0;
 
-    invoke-virtual {p0}, LS0/P;->W0()LQ0/u;
+    iget-object p0, p0, LS0/v0;->a:Landroid/view/View;
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {v0, v1, v0, v1}, Lo1/m;->b(JJ)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_0
+
+    invoke-static {p0}, LS0/d0;->a(Landroid/view/View;)LS0/B0;
 
     move-result-object p0
 
-    invoke-interface {p0}, LQ0/u;->W()Z
+    return-object p0
 
-    move-result p0
+    :cond_0
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    return p0
+    move-result-object p0
+
+    invoke-static {p0}, LP1/i;->a(Landroid/content/Context;)Lo1/e;
+
+    move-result-object p0
+
+    invoke-static {v0, v1}, LG/I;->e(J)J
+
+    move-result-wide v2
+
+    invoke-interface {p0, v2, v3}, Lo1/c;->W(J)J
+
+    move-result-wide v2
+
+    new-instance p0, LS0/B0;
+
+    invoke-direct {p0, v0, v1, v2, v3}, LS0/B0;-><init>(JJ)V
+
+    return-object p0
 .end method

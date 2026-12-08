@@ -1,140 +1,110 @@
-.class public final LE/y;
-.super Lt0/p;
+.class public final synthetic LE/y;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LS0/k;
+.implements LE3/l;
 
 
 # instance fields
-.field public w:LE/A;
+.field public final synthetic d:Lb0/C0;
+
+.field public final synthetic e:Ljava/util/ArrayList;
+
+.field public final synthetic f:Ljava/lang/Object;
+
+.field public final synthetic g:Z
+
+
+# direct methods
+.method public synthetic constructor <init>(Lb0/C0;Ljava/util/ArrayList;Ljava/util/List;Z)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LE/y;->d:Lb0/C0;
+
+    iput-object p2, p0, LE/y;->e:Ljava/util/ArrayList;
+
+    iput-object p3, p0, LE/y;->f:Ljava/lang/Object;
+
+    iput-boolean p4, p0, LE/y;->g:Z
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final W0(LS0/J;)V
-    .locals 1
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
-    iget-object p0, p0, LE/y;->w:LE/A;
-
-    iget-object p0, p0, LE/A;->h:Ljava/util/ArrayList;
-
-    invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
-
-    move-result v0
-
-    if-gtz v0, :cond_0
-
-    invoke-virtual {p1}, LS0/J;->b()V
-
-    return-void
-
-    :cond_0
-    const/4 p1, 0x0
-
-    invoke-virtual {p0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    move-result-object p0
-
-    invoke-static {p0}, LB/a;->A(Ljava/lang/Object;)V
-
-    const/4 p0, 0x0
-
-    throw p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+    check-cast p1, LP0/r0$a;
 
     const/4 v0, 0x1
 
-    if-ne p0, p1, :cond_0
+    iput-boolean v0, p1, LP0/r0$a;->d:Z
 
-    return v0
+    iget-object v0, p0, LE/y;->e:Ljava/util/ArrayList;
 
-    :cond_0
-    instance-of v1, p1, LE/y;
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
+    move-result v1
 
     const/4 v2, 0x0
 
-    if-nez v1, :cond_1
+    move v3, v2
 
-    return v2
+    :goto_0
+    iget-boolean v4, p0, LE/y;->g:Z
+
+    if-ge v3, v1, :cond_0
+
+    invoke-interface {v0, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, LE/A;
+
+    invoke-virtual {v5, p1, v4}, LE/A;->l(LP0/r0$a;Z)V
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, LE/y;->f:Ljava/lang/Object;
+
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
+    move-result v1
+
+    move v3, v2
+
+    :goto_1
+    if-ge v3, v1, :cond_1
+
+    invoke-interface {v0, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v5
+
+    check-cast v5, LE/A;
+
+    invoke-virtual {v5, p1, v4}, LE/A;->l(LP0/r0$a;Z)V
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_1
 
     :cond_1
-    check-cast p1, LE/y;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
-    iget-object p0, p0, LE/y;->w:LE/A;
+    iput-boolean v2, p1, LP0/r0$a;->d:Z
 
-    iget-object p1, p1, LE/y;->w:LE/A;
+    iget-object p0, p0, LE/y;->d:Lb0/C0;
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
 
-    move-result p0
-
-    if-nez p0, :cond_2
-
-    return v2
-
-    :cond_2
-    return v0
-.end method
-
-.method public final f1()V
-    .locals 0
-
-    iget-object p0, p0, LE/y;->w:LE/A;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    return-void
-.end method
-
-.method public final g1()V
-    .locals 1
-
-    iget-object p0, p0, LE/y;->w:LE/A;
-
-    invoke-virtual {p0}, LE/A;->c()V
-
-    const/4 v0, 0x0
-
-    iput-object v0, p0, LE/A;->b:LE/d0;
-
-    return-void
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget-object p0, p0, LE/y;->w:LE/A;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "DisplayingDisappearingItemsNode(animator="
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-object p0, p0, LE/y;->w:LE/A;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x29
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

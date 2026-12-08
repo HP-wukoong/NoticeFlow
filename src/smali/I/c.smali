@@ -3,136 +3,115 @@
 .source "SourceFile"
 
 # interfaces
-.implements LI/a;
+.implements LE3/q;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "LE3/q<",
+        "Ls0/h;",
+        "Lb0/n;",
+        "Ljava/lang/Integer;",
+        "Ls0/h;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:F
+.field public final synthetic d:Lw/k0;
+
+.field public final synthetic e:Z
+
+.field public final synthetic f:Z
+
+.field public final synthetic g:LZ0/l;
+
+.field public final synthetic h:LE3/a;
 
 
 # direct methods
-.method public constructor <init>(F)V
+.method public constructor <init>(Lw/k0;ZZLZ0/l;LE3/a;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LI/c;->a:F
+    iput-object p1, p0, LI/c;->d:Lw/k0;
 
-    const/4 p0, 0x0
+    iput-boolean p2, p0, LI/c;->e:Z
 
-    cmpg-float p0, p1, p0
+    iput-boolean p3, p0, LI/c;->f:Z
 
-    if-ltz p0, :cond_1
+    iput-object p4, p0, LI/c;->g:LZ0/l;
 
-    const/high16 p0, 0x42c80000    # 100.0f
-
-    cmpl-float p0, p1, p0
-
-    if-lez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    return-void
-
-    :cond_1
-    :goto_0
-    const-string p0, "The percent should be in the range of [0, 100]"
-
-    invoke-static {p0}, LA/b;->a(Ljava/lang/String;)V
+    iput-object p5, p0, LI/c;->h:LE3/a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(JLp1/c;)F
-    .locals 0
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
-    invoke-static {p1, p2}, Lz0/f;->b(J)F
+    check-cast p1, Ls0/h;
 
-    move-result p1
+    check-cast p2, Lb0/n;
 
-    iget p0, p0, LI/c;->a:F
+    check-cast p3, Ljava/lang/Number;
 
-    const/high16 p2, 0x42c80000    # 100.0f
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
 
-    div-float/2addr p0, p2
+    const p1, -0x5af0b3b9
 
-    mul-float/2addr p0, p1
+    invoke-interface {p2, p1}, Lb0/n;->T(I)V
 
-    return p0
-.end method
+    invoke-interface {p2}, Lb0/n;->k()Ljava/lang/Object;
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+    move-result-object p1
 
-    const/4 v0, 0x1
+    sget-object p3, Lb0/n$a;->a:Lb0/n$a$a;
 
-    if-ne p0, p1, :cond_0
+    if-ne p1, p3, :cond_0
 
-    return v0
+    invoke-static {p2}, Lw/G;->a(Lb0/n;)LA/m;
+
+    move-result-object p1
 
     :cond_0
-    instance-of v1, p1, LI/c;
+    move-object v2, p1
 
-    const/4 v2, 0x0
+    check-cast v2, LA/l;
 
-    if-nez v1, :cond_1
+    sget-object p1, Ls0/h$a;->d:Ls0/h$a;
 
-    return v2
+    iget-object p3, p0, LI/c;->d:Lw/k0;
 
-    :cond_1
-    check-cast p1, LI/c;
+    invoke-static {p1, v2, p3}, Lw/m0;->a(Ls0/h;LA/k;Lw/k0;)Ls0/h;
 
-    iget p0, p0, LI/c;->a:F
+    move-result-object p1
 
-    iget p1, p1, LI/c;->a:F
+    new-instance v0, LI/a;
 
-    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
+    iget-object v5, p0, LI/c;->g:LZ0/l;
 
-    move-result p0
+    iget-object v6, p0, LI/c;->h:LE3/a;
 
-    if-eqz p0, :cond_2
+    iget-boolean v1, p0, LI/c;->e:Z
 
-    return v2
+    const/4 v3, 0x0
 
-    :cond_2
-    return v0
-.end method
+    iget-boolean v4, p0, LI/c;->f:Z
 
-.method public final hashCode()I
-    .locals 0
+    invoke-direct/range {v0 .. v6}, LI/a;-><init>(ZLA/l;LY/n1;ZLZ0/l;LE3/a;)V
 
-    iget p0, p0, LI/c;->a:F
-
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "CornerSize(size = "
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget p0, p0, LI/c;->a:F
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    const-string p0, "%)"
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-interface {p1, v0}, Ls0/h;->H(Ls0/h;)Ls0/h;
 
     move-result-object p0
+
+    invoke-interface {p2}, Lb0/n;->G()V
 
     return-object p0
 .end method

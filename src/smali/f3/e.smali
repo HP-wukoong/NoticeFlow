@@ -2,145 +2,289 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LR3/f;
 
-
-# instance fields
-.field public final synthetic i:LR3/f;
-
-.field public final synthetic j:Lf3/h;
-
-.field public final synthetic k:F
+# static fields
+.field public static a:LE0/d;
 
 
 # direct methods
-.method public constructor <init>(LR3/f;Lf3/h;F)V
-    .locals 0
+.method public static final a()LE0/d;
+    .locals 17
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lf3/e;->i:LR3/f;
-
-    iput-object p2, p0, Lf3/e;->j:Lf3/h;
-
-    iput p3, p0, Lf3/e;->k:F
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
-    .locals 4
-
-    instance-of v0, p2, Lf3/d;
+    sget-object v0, Lf3/e;->a:LE0/d;
 
     if-eqz v0, :cond_0
 
-    move-object v0, p2
-
-    check-cast v0, Lf3/d;
-
-    iget v1, v0, Lf3/d;->j:I
-
-    const/high16 v2, -0x80000000
-
-    and-int v3, v1, v2
-
-    if-eqz v3, :cond_0
-
-    sub-int/2addr v1, v2
-
-    iput v1, v0, Lf3/d;->j:I
-
-    goto :goto_0
+    return-object v0
 
     :cond_0
-    new-instance v0, Lf3/d;
+    new-instance v1, LE0/d$a;
 
-    invoke-direct {v0, p0, p2}, Lf3/d;-><init>(Lf3/e;Lv3/c;)V
+    const/4 v9, 0x0
 
-    :goto_0
-    iget-object p2, v0, Lf3/d;->i:Ljava/lang/Object;
+    const/16 v11, 0x60
 
-    sget-object v1, Lw3/a;->i:Lw3/a;
+    const-string v2, "Outlined.CalendarMonth"
 
-    iget v2, v0, Lf3/d;->j:I
+    const/high16 v3, 0x41c00000    # 24.0f
 
-    const/4 v3, 0x1
+    const/high16 v4, 0x41c00000    # 24.0f
 
-    if-eqz v2, :cond_2
+    const/high16 v5, 0x41c00000    # 24.0f
 
-    if-ne v2, v3, :cond_1
+    const/high16 v6, 0x41c00000    # 24.0f
 
-    invoke-static {p2}, Lj0/k;->j0(Ljava/lang/Object;)V
+    const-wide/16 v7, 0x0
 
-    goto :goto_1
+    const/4 v10, 0x0
 
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalStateException;
+    invoke-direct/range {v1 .. v11}, LE0/d$a;-><init>(Ljava/lang/String;FFFFJIZI)V
 
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+    sget v0, LE0/m;->a:I
 
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    new-instance v0, Lz0/f0;
 
-    throw p0
+    sget-wide v2, Lz0/x;->b:J
 
-    :cond_2
-    invoke-static {p2}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-direct {v0, v2, v3}, Lz0/f0;-><init>(J)V
 
-    move-object p2, p1
+    new-instance v4, LE0/e;
 
-    check-cast p2, Ljava/lang/Number;
+    invoke-direct {v4}, LE0/e;-><init>()V
 
-    invoke-virtual {p2}, Ljava/lang/Number;->floatValue()F
+    const/high16 v2, 0x40800000    # 4.0f
 
-    move-result p2
+    const/high16 v3, 0x41980000    # 19.0f
 
-    iget-object v2, p0, Lf3/e;->j:Lf3/h;
+    invoke-virtual {v4, v3, v2}, LE0/e;->h(FF)V
 
-    iget-object v2, v2, Lf3/h;->j:Lt/c;
+    const/high16 v2, -0x40800000    # -1.0f
 
-    iget-object v2, v2, Lt/c;->e:Ld0/k0;
+    invoke-virtual {v4, v2}, LE0/e;->e(F)V
 
-    invoke-virtual {v2}, Ld0/k0;->getValue()Ljava/lang/Object;
+    const/high16 v2, 0x40000000    # 2.0f
 
-    move-result-object v2
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
 
-    check-cast v2, Ljava/lang/Number;
+    const/high16 v11, -0x40000000    # -2.0f
 
-    invoke-virtual {v2}, Ljava/lang/Number;->floatValue()F
+    invoke-virtual {v4, v11}, LE0/e;->e(F)V
 
-    move-result v2
+    invoke-virtual {v4, v2}, LE0/e;->m(F)V
 
-    sub-float/2addr p2, v2
+    const/high16 v12, 0x41000000    # 8.0f
 
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+    invoke-virtual {v4, v12}, LE0/e;->d(F)V
 
-    move-result p2
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
 
-    iget v2, p0, Lf3/e;->k:F
+    const/high16 v13, 0x40c00000    # 6.0f
 
-    cmpg-float p2, p2, v2
+    invoke-virtual {v4, v13}, LE0/e;->d(F)V
 
-    if-gez p2, :cond_3
+    invoke-virtual {v4, v2}, LE0/e;->m(F)V
 
-    iput v3, v0, Lf3/d;->j:I
+    const/high16 v14, 0x40a00000    # 5.0f
 
-    iget-object p0, p0, Lf3/e;->i:LR3/f;
+    invoke-virtual {v4, v14}, LE0/e;->d(F)V
 
-    invoke-interface {p0, p1, v0}, LR3/f;->d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
+    const v9, 0x4040a3d7    # 3.01f
 
-    move-result-object p0
+    const/high16 v10, 0x40c00000    # 6.0f
 
-    if-ne p0, v1, :cond_3
+    const v5, 0x4078f5c3    # 3.89f
 
-    return-object v1
+    const/high16 v6, 0x40800000    # 4.0f
 
-    :cond_3
-    :goto_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    const v7, 0x4040a3d7    # 3.01f
 
-    return-object p0
+    const v8, 0x409ccccd    # 4.9f
+
+    invoke-virtual/range {v4 .. v10}, LE0/e;->b(FFFFFF)V
+
+    const/high16 v5, 0x40400000    # 3.0f
+
+    const/high16 v15, 0x41a00000    # 20.0f
+
+    invoke-virtual {v4, v5, v15}, LE0/e;->f(FF)V
+
+    const/high16 v9, 0x40000000    # 2.0f
+
+    const/high16 v10, 0x40000000    # 2.0f
+
+    const/4 v5, 0x0
+
+    const v6, 0x3f8ccccd    # 1.1f
+
+    const v7, 0x3f63d70a    # 0.89f
+
+    const/high16 v8, 0x40000000    # 2.0f
+
+    invoke-virtual/range {v4 .. v10}, LE0/e;->c(FFFFFF)V
+
+    const/high16 v5, 0x41600000    # 14.0f
+
+    invoke-virtual {v4, v5}, LE0/e;->e(F)V
+
+    const/high16 v10, -0x40000000    # -2.0f
+
+    move v6, v5
+
+    const v5, 0x3f8ccccd    # 1.1f
+
+    move v7, v6
+
+    const/4 v6, 0x0
+
+    move v8, v7
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    move/from16 v16, v8
+
+    const v8, -0x4099999a    # -0.9f
+
+    move/from16 v2, v16
+
+    invoke-virtual/range {v4 .. v10}, LE0/e;->c(FFFFFF)V
+
+    invoke-virtual {v4, v13}, LE0/e;->l(F)V
+
+    const/high16 v9, 0x41980000    # 19.0f
+
+    const/high16 v10, 0x40800000    # 4.0f
+
+    const/high16 v5, 0x41a80000    # 21.0f
+
+    const v6, 0x409ccccd    # 4.9f
+
+    const v7, 0x41a0cccd    # 20.1f
+
+    const/high16 v8, 0x40800000    # 4.0f
+
+    invoke-virtual/range {v4 .. v10}, LE0/e;->b(FFFFFF)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    invoke-virtual {v4, v3, v15}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v14}, LE0/e;->d(F)V
+
+    const/high16 v5, 0x41200000    # 10.0f
+
+    invoke-virtual {v4, v5}, LE0/e;->l(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v15}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    invoke-virtual {v4, v3, v12}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v14}, LE0/e;->d(F)V
+
+    invoke-virtual {v4, v13}, LE0/e;->l(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v12}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    const/high16 v3, 0x41100000    # 9.0f
+
+    invoke-virtual {v4, v3, v2}, LE0/e;->h(FF)V
+
+    const/high16 v5, 0x40e00000    # 7.0f
+
+    invoke-virtual {v4, v5}, LE0/e;->d(F)V
+
+    invoke-virtual {v4, v11}, LE0/e;->m(F)V
+
+    const/high16 v6, 0x40000000    # 2.0f
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    const/high16 v7, 0x41500000    # 13.0f
+
+    invoke-virtual {v4, v7, v2}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v11}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v11}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    const/high16 v8, 0x41880000    # 17.0f
+
+    invoke-virtual {v4, v8, v2}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v11}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v11}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    const/high16 v2, 0x41900000    # 18.0f
+
+    invoke-virtual {v4, v3, v2}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v5}, LE0/e;->d(F)V
+
+    invoke-virtual {v4, v11}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    invoke-virtual {v4, v7, v2}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v11}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v11}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    invoke-virtual {v4, v8, v2}, LE0/e;->h(FF)V
+
+    invoke-virtual {v4, v11}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v11}, LE0/e;->m(F)V
+
+    invoke-virtual {v4, v6}, LE0/e;->e(F)V
+
+    invoke-virtual {v4, v2}, LE0/e;->l(F)V
+
+    invoke-virtual {v4}, LE0/e;->a()V
+
+    iget-object v2, v4, LE0/e;->a:Ljava/util/ArrayList;
+
+    invoke-static {v1, v2, v0}, LE0/d$a;->a(LE0/d$a;Ljava/util/ArrayList;Lz0/f0;)V
+
+    invoke-virtual {v1}, LE0/d$a;->b()LE0/d;
+
+    move-result-object v0
+
+    sput-object v0, Lf3/e;->a:LE0/d;
+
+    return-object v0
 .end method

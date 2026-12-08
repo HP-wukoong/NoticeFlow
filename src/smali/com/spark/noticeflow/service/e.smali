@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:LZ3/b;
+.field public final synthetic a:Lcom/spark/noticeflow/service/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(LZ3/b;)V
+.method public synthetic constructor <init>(Lcom/spark/noticeflow/service/d;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/spark/noticeflow/service/e;->a:LZ3/b;
+    iput-object p1, p0, Lcom/spark/noticeflow/service/e;->a:Lcom/spark/noticeflow/service/d;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final test(Ljava/lang/Object;)Z
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/e;->a:LZ3/b;
+    iget-object p0, p0, Lcom/spark/noticeflow/service/e;->a:Lcom/spark/noticeflow/service/d;
 
-    invoke-static {p0, p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->b(LZ3/b;Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->k(Lcom/spark/noticeflow/service/d;Ljava/lang/Object;)Z
 
     move-result p0
 

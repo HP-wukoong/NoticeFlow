@@ -1,75 +1,43 @@
-.class public interface abstract Lx/c;
+.class public final Lx/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # static fields
-.field public static final a:Lx/b;
+.field public static final a:Lm0/h;
+
+.field public static final b:Lm0/h;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 4
 
-    sget-object v0, Lx/b;->a:Lx/b;
+    new-instance v0, Lx/a;
 
-    sput-object v0, Lx/c;->a:Lx/b;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Lm0/h;
+
+    const v2, -0x5da563b0
+
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v2, v3, v0}, Lm0/h;-><init>(IZLp3/f;)V
+
+    sput-object v1, Lx/c;->a:Lm0/h;
+
+    new-instance v0, Lx/b;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Lm0/h;
+
+    const v2, -0x56bfabc5
+
+    invoke-direct {v1, v2, v3, v0}, Lm0/h;-><init>(IZLp3/f;)V
+
+    sput-object v1, Lx/c;->b:Lm0/h;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public a(FFF)F
-    .locals 1
-
-    sget-object p0, Lx/c;->a:Lx/b;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    add-float/2addr p2, p1
-
-    const/4 p0, 0x0
-
-    cmpl-float v0, p1, p0
-
-    if-ltz v0, :cond_0
-
-    cmpg-float v0, p2, p3
-
-    if-gtz v0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    cmpg-float v0, p1, p0
-
-    if-gez v0, :cond_1
-
-    cmpl-float v0, p2, p3
-
-    if-lez v0, :cond_1
-
-    :goto_0
-    return p0
-
-    :cond_1
-    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    sub-float/2addr p2, p3
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
-
-    move-result p3
-
-    cmpg-float p0, p0, p3
-
-    if-gez p0, :cond_2
-
-    return p1
-
-    :cond_2
-    return p2
 .end method

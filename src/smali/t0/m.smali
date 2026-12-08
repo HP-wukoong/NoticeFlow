@@ -1,44 +1,28 @@
 .class public final Lt0/m;
-.super Lkotlin/jvm/internal/n;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/c;
+
+# annotations
+.annotation runtime Lp3/d;
+.end annotation
 
 
-# static fields
-.field public static final j:Lt0/m;
+# instance fields
+.field public final a:Ljava/util/LinkedHashMap;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 1
 
-    new-instance v0, Lt0/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v1, 0x1
+    new-instance v0, Ljava/util/LinkedHashMap;
 
-    invoke-direct {v0, v1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
-    sput-object v0, Lt0/m;->j:Lt0/m;
+    iput-object v0, p0, Lt0/m;->a:Ljava/util/LinkedHashMap;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    check-cast p1, Lt0/o;
-
-    instance-of p0, p1, Lt0/l;
-
-    xor-int/lit8 p0, p0, 0x1
-
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object p0
-
-    return-object p0
 .end method

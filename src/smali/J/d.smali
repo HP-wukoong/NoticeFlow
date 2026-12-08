@@ -1,62 +1,111 @@
-.class public final synthetic LJ/d;
+.class public final LJ/d;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LJ/c;
 
 
 # instance fields
-.field public final synthetic i:LU/o;
-
-.field public final synthetic j:Lt0/q;
-
-.field public final synthetic k:J
+.field public final a:F
 
 
 # direct methods
-.method public synthetic constructor <init>(LU/o;Lt0/q;JI)V
+.method public constructor <init>(F)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LJ/d;->i:LU/o;
-
-    iput-object p2, p0, LJ/d;->j:Lt0/q;
-
-    iput-wide p3, p0, LJ/d;->k:J
+    iput p1, p0, LJ/d;->a:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final a(JLo1/c;)F
+    .locals 0
 
-    move-object v4, p1
+    iget p0, p0, LJ/d;->a:F
 
-    check-cast v4, Ld0/k;
+    invoke-interface {p3, p0}, Lo1/c;->a0(F)F
 
-    check-cast p2, Ljava/lang/Integer;
+    move-result p0
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return p0
+.end method
 
-    const/4 p1, 0x1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    if-ne p0, p1, :cond_0
 
-    move-result v5
+    goto :goto_1
 
-    iget-object v0, p0, LJ/d;->i:LU/o;
+    :cond_0
+    instance-of v0, p1, LJ/d;
 
-    iget-object v1, p0, LJ/d;->j:Lt0/q;
+    if-nez v0, :cond_1
 
-    iget-wide v2, p0, LJ/d;->k:J
+    goto :goto_0
 
-    invoke-static/range {v0 .. v5}, LJ/e;->a(LU/o;Lt0/q;JLd0/k;I)V
+    :cond_1
+    check-cast p1, LJ/d;
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    iget p0, p0, LJ/d;->a:F
+
+    iget p1, p1, LJ/d;->a:F
+
+    invoke-static {p0, p1}, Lo1/f;->b(FF)Z
+
+    move-result p0
+
+    if-nez p0, :cond_2
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_2
+    :goto_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget p0, p0, LJ/d;->a:F
+
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "CornerSize(size = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget p0, p0, LJ/d;->a:F
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string p0, ".dp)"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
 
     return-object p0
 .end method

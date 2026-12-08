@@ -1,3 +1,3 @@
-.class public abstract Landroidx/lifecycle/a;
-.super Landroidx/lifecycle/N;
+.class public final Landroidx/lifecycle/a;
+.super Landroidx/lifecycle/I;
 .source "SourceFile"

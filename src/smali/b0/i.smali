@@ -1,51 +1,45 @@
 .class public final Lb0/i;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public i:Ljava/lang/Object;
+# static fields
+.field public static final a:Lm0/h;
 
-.field public synthetic j:Ljava/lang/Object;
-
-.field public final synthetic k:LR3/j;
-
-.field public l:I
+.field public static final b:Lm0/h;
 
 
 # direct methods
-.method public constructor <init>(LR3/j;Lv3/c;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
-    iput-object p1, p0, Lb0/i;->k:LR3/j;
+    new-instance v0, Lb0/g;
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Lm0/h;
+
+    const v2, 0x38ea4dba
+
+    const/4 v3, 0x0
+
+    invoke-direct {v1, v2, v3, v0}, Lm0/h;-><init>(IZLp3/f;)V
+
+    sput-object v1, Lb0/i;->a:Lm0/h;
+
+    new-instance v0, Lb0/h;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1}, Lb0/h;-><init>(I)V
+
+    new-instance v1, Lm0/h;
+
+    const v2, 0x72535ae8
+
+    invoke-direct {v1, v2, v3, v0}, Lm0/h;-><init>(IZLp3/f;)V
+
+    sput-object v1, Lb0/i;->b:Lm0/h;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    iput-object p1, p0, Lb0/i;->j:Ljava/lang/Object;
-
-    iget p1, p0, Lb0/i;->l:I
-
-    const/high16 v0, -0x80000000
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, Lb0/i;->l:I
-
-    iget-object p1, p0, Lb0/i;->k:LR3/j;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0, p0}, LR3/j;->d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
 .end method

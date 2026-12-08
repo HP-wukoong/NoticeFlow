@@ -1,55 +1,75 @@
 .class public final Lt/h;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/p<",
+        "Lt/M;",
+        "Lt/M;",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:Lt/k;
-
-.field public final b:Lt/g;
+.field public final synthetic e:Lt/k0;
 
 
 # direct methods
-.method public constructor <init>(Lt/k;Lt/g;)V
+.method public constructor <init>(Lt/k0;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt/h;->e:Lt/k0;
 
-    iput-object p1, p0, Lt/h;->a:Lt/k;
+    const/4 p1, 0x2
 
-    iput-object p2, p0, Lt/h;->b:Lt/g;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    check-cast p1, Lt/M;
 
-    const-string v1, "AnimationResult(endReason="
+    check-cast p2, Lt/M;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    sget-object v0, Lt/M;->f:Lt/M;
 
-    iget-object v1, p0, Lt/h;->b:Lt/g;
+    if-ne p1, v0, :cond_0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    if-ne p2, v0, :cond_0
 
-    const-string v1, ", endState="
+    iget-object p0, p0, Lt/h;->e:Lt/k0;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p0}, Lt/k0;->a()Lt/z0;
 
-    iget-object p0, p0, Lt/h;->a:Lt/k;
+    move-result-object p0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-boolean p0, p0, Lt/z0;->e:Z
 
-    const/16 p0, 0x29
+    if-nez p0, :cond_0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    const/4 p0, 0x1
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    goto :goto_0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p0
 

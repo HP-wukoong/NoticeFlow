@@ -7,9 +7,9 @@
 
 
 # instance fields
-.field public final synthetic i:Lcom/spark/noticeflow/service/InterceptNotificationService;
+.field public final synthetic d:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-.field public final synthetic j:Ljava/lang/String;
+.field public final synthetic e:Ljava/lang/String;
 
 
 # direct methods
@@ -18,9 +18,9 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/spark/noticeflow/service/b;->i:Lcom/spark/noticeflow/service/InterceptNotificationService;
+    iput-object p1, p0, Lcom/spark/noticeflow/service/b;->d:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-    iput-object p2, p0, Lcom/spark/noticeflow/service/b;->j:Ljava/lang/String;
+    iput-object p2, p0, Lcom/spark/noticeflow/service/b;->e:Ljava/lang/String;
 
     return-void
 .end method
@@ -30,9 +30,9 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lcom/spark/noticeflow/service/b;->i:Lcom/spark/noticeflow/service/InterceptNotificationService;
+    iget-object v0, p0, Lcom/spark/noticeflow/service/b;->d:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/b;->j:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/service/b;->e:Ljava/lang/String;
 
     invoke-static {v0, p0}, Lcom/spark/noticeflow/service/InterceptNotificationService;->f(Lcom/spark/noticeflow/service/InterceptNotificationService;Ljava/lang/String;)V
 

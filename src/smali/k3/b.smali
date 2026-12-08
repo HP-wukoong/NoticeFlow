@@ -1,161 +1,304 @@
-.class public final synthetic Lk3/b;
-.super Ljava/lang/Object;
+.class public final Lk3/b;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "com.spark.noticeflow.utils.AnnouncementCenter$fetchChangelogForChannel$1"
+    f = "AnnouncementCenter.kt"
+    l = {
+        0x9c
+    }
+    m = "invokeSuspend"
+    v = 0x2
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:I
+.field public d:I
 
-.field public final synthetic j:Ljava/lang/String;
+.field public synthetic e:Ljava/lang/Object;
 
-.field public final synthetic k:Ljava/lang/String;
+.field public final synthetic f:Landroid/content/Context;
 
-.field public final synthetic l:Z
+.field public final synthetic g:Ljava/lang/String;
 
-.field public final synthetic m:Ljava/lang/Object;
-
-.field public final synthetic n:Lq3/c;
+.field public final synthetic h:Lcom/spark/noticeflow/ui/screens/p7;
 
 
 # direct methods
-.method public synthetic constructor <init>(LF0/f;Ljava/lang/String;Ljava/lang/String;ZLE3/a;I)V
+.method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Lcom/spark/noticeflow/ui/screens/p7;Lu3/e;)V
     .locals 0
 
-    .line 1
-    const/4 p6, 0x0
+    iput-object p1, p0, Lk3/b;->f:Landroid/content/Context;
 
-    iput p6, p0, Lk3/b;->i:I
+    iput-object p2, p0, Lk3/b;->g:Ljava/lang/String;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p3, p0, Lk3/b;->h:Lcom/spark/noticeflow/ui/screens/p7;
 
-    iput-object p1, p0, Lk3/b;->m:Ljava/lang/Object;
+    const/4 p1, 0x2
 
-    iput-object p2, p0, Lk3/b;->j:Ljava/lang/String;
-
-    iput-object p3, p0, Lk3/b;->k:Ljava/lang/String;
-
-    iput-boolean p4, p0, Lk3/b;->l:Z
-
-    iput-object p5, p0, Lk3/b;->n:Lq3/c;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Lp3/r;ZLE3/c;I)V
-    .locals 0
-
-    .line 2
-    const/4 p6, 0x1
-
-    iput p6, p0, Lk3/b;->i:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lk3/b;->j:Ljava/lang/String;
-
-    iput-object p2, p0, Lk3/b;->k:Ljava/lang/String;
-
-    iput-object p3, p0, Lk3/b;->m:Ljava/lang/Object;
-
-    iput-boolean p4, p0, Lk3/b;->l:Z
-
-    iput-object p5, p0, Lk3/b;->n:Lq3/c;
+    invoke-direct {p0, p1, p4}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Lk3/b;
+
+    iget-object v1, p0, Lk3/b;->g:Ljava/lang/String;
+
+    iget-object v2, p0, Lk3/b;->h:Lcom/spark/noticeflow/ui/screens/p7;
+
+    iget-object p0, p0, Lk3/b;->f:Landroid/content/Context;
+
+    invoke-direct {v0, p0, v1, v2, p2}, Lk3/b;-><init>(Landroid/content/Context;Ljava/lang/String;Lcom/spark/noticeflow/ui/screens/p7;Lu3/e;)V
+
+    iput-object p1, v0, Lk3/b;->e:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
 .method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+    .locals 0
 
-    iget v0, p0, Lk3/b;->i:I
+    check-cast p1, LP3/C;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Lu3/e;
 
-    iget-object v0, p0, Lk3/b;->m:Ljava/lang/Object;
+    invoke-virtual {p0, p1, p2}, Lk3/b;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
-    move-object v3, v0
+    move-result-object p0
 
-    check-cast v3, Lp3/r;
+    check-cast p0, Lk3/b;
 
-    iget-object v0, p0, Lk3/b;->n:Lq3/c;
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
-    move-object v5, v0
+    invoke-virtual {p0, p1}, Lk3/b;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
-    check-cast v5, LE3/c;
-
-    move-object v6, p1
-
-    check-cast v6, Ld0/k;
-
-    check-cast p2, Ljava/lang/Integer;
-
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/16 p1, 0x6001
-
-    invoke-static {p1}, Ld0/q;->C(I)I
-
-    move-result v7
-
-    iget-object v1, p0, Lk3/b;->j:Ljava/lang/String;
-
-    iget-object v2, p0, Lk3/b;->k:Ljava/lang/String;
-
-    iget-boolean v4, p0, Lk3/b;->l:Z
-
-    invoke-static/range {v1 .. v7}, Lm3/e;->g(Ljava/lang/String;Ljava/lang/String;Lp3/r;ZLE3/c;Ld0/k;I)V
-
-    :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    move-result-object p0
 
     return-object p0
+.end method
 
-    :pswitch_0
-    iget-object v0, p0, Lk3/b;->m:Ljava/lang/Object;
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
 
-    move-object v1, v0
+    iget-object v0, p0, Lk3/b;->g:Ljava/lang/String;
 
-    check-cast v1, LF0/f;
+    iget-object v1, p0, Lk3/b;->e:Ljava/lang/Object;
 
-    iget-object v0, p0, Lk3/b;->n:Lq3/c;
+    check-cast v1, LP3/C;
 
-    move-object v5, v0
+    sget-object v1, Lv3/a;->d:Lv3/a;
 
-    check-cast v5, LE3/a;
+    iget v2, p0, Lk3/b;->d:I
 
-    move-object v6, p1
+    const/4 v3, 0x1
 
-    check-cast v6, Ld0/k;
+    if-eqz v2, :cond_1
 
-    check-cast p2, Ljava/lang/Integer;
+    if-ne v2, v3, :cond_0
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    const/16 p1, 0x1b1
+    goto/16 :goto_2
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    move-result v7
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
 
-    iget-object v2, p0, Lk3/b;->j:Ljava/lang/String;
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    iget-object v3, p0, Lk3/b;->k:Ljava/lang/String;
+    throw p0
 
-    iget-boolean v4, p0, Lk3/b;->l:Z
+    :cond_1
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    invoke-static/range {v1 .. v7}, Lk/a;->g(LF0/f;Ljava/lang/String;Ljava/lang/String;ZLE3/a;Ld0/k;I)V
+    :try_start_0
+    sget-object p1, Lk3/a;->a:Lk3/a;
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    const-string v2, "https://raw.githubusercontent.com/HP-wukoong/noticeflow/main/update/changelog/"
+
+    invoke-direct {p1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ".md"
+
+    invoke-virtual {p1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lk3/a;->g(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_2
+
+    invoke-static {v2}, Lk3/a;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+
+    if-nez v2, :cond_3
+
+    :cond_2
+    invoke-static {p1}, Lk3/a;->d(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v2
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
-    nop
+    :catchall_0
+    move-exception p1
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-static {p1}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    move-result-object v2
+
+    :cond_3
+    :goto_0
+    instance-of p1, v2, Lp3/n$a;
+
+    const/4 v4, 0x0
+
+    if-eqz p1, :cond_4
+
+    move-object v2, v4
+
+    :cond_4
+    check-cast v2, Ljava/lang/String;
+
+    const-string p1, "changelog_"
+
+    const/4 v5, 0x0
+
+    const-string v6, "noticeflow_announcement"
+
+    iget-object v7, p0, Lk3/b;->f:Landroid/content/Context;
+
+    if-nez v2, :cond_5
+
+    sget-object v8, Lk3/a;->a:Lk3/a;
+
+    invoke-virtual {v8}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v7, v6, v5}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v8
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v9
+
+    invoke-interface {v8, v9, v4}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v8
+
+    goto :goto_1
+
+    :cond_5
+    move-object v8, v2
+
+    :goto_1
+    if-eqz v2, :cond_6
+
+    invoke-static {v2}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v9
+
+    if-nez v9, :cond_6
+
+    sget-object v9, Lk3/a;->a:Lk3/a;
+
+    invoke-virtual {v9}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-virtual {v7, v6, v5}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+
+    move-result-object v5
+
+    invoke-interface {v5}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
+
+    move-result-object v5
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-interface {v5, p1, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Landroid/content/SharedPreferences$Editor;->apply()V
+
+    :cond_6
+    sget-object p1, LP3/T;->a:LW3/c;
+
+    sget-object p1, LU3/p;->a:LQ3/g;
+
+    new-instance v0, Lk3/b$a;
+
+    iget-object v2, p0, Lk3/b;->h:Lcom/spark/noticeflow/ui/screens/p7;
+
+    invoke-direct {v0, v2, v8, v4}, Lk3/b$a;-><init>(Lcom/spark/noticeflow/ui/screens/p7;Ljava/lang/String;Lu3/e;)V
+
+    iput-object v4, p0, Lk3/b;->e:Ljava/lang/Object;
+
+    iput v3, p0, Lk3/b;->d:I
+
+    invoke-static {p1, v0, p0}, Lq3/K;->i(Lu3/g;LE3/p;Lu3/e;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v1, :cond_7
+
+    return-object v1
+
+    :cond_7
+    :goto_2
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

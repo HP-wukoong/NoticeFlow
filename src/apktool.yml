@@ -7,13 +7,13 @@ usesFramework:
   tag: null
 sdkInfo:
   minSdkVersion: 32
-  targetSdkVersion: 36
+  targetSdkVersion: 37
 packageInfo:
   forcedPackageId: 127
   renameManifestPackage: null
 versionInfo:
-  versionCode: 305
-  versionName: 3.2.0
+  versionCode: 397
+  versionName: 3.12.0
 resourcesAreCompressed: false
 sharedLibrary: false
 sparseResources: false
@@ -33,4 +33,3 @@ doNotCompress:
 - lib/x86_64/libandroidx.graphics.path.so
 - png
 - webp
-- jpg

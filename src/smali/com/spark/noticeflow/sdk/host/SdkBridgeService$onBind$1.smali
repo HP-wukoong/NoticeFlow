@@ -12,3 +12,13 @@
     accessFlags = 0x19
     name = null
 .end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Landroid/os/Binder;-><init>()V
+
+    return-void
+.end method

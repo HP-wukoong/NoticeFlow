@@ -1,51 +1,105 @@
-.class public final LR3/a;
-.super Lx3/c;
+.class public final enum LR3/a;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
-# instance fields
-.field public i:LS3/t;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LR3/a;",
+        ">;"
+    }
+.end annotation
 
-.field public synthetic j:Ljava/lang/Object;
 
-.field public final synthetic k:LA0/v;
+# static fields
+.field public static final enum d:LR3/a;
 
-.field public l:I
+.field public static final enum e:LR3/a;
+
+.field public static final enum f:LR3/a;
+
+.field public static final synthetic g:[LR3/a;
 
 
 # direct methods
-.method public constructor <init>(LA0/v;Lv3/c;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
-    iput-object p1, p0, LR3/a;->k:LA0/v;
+    new-instance v0, LR3/a;
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    const-string v1, "SUSPEND"
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, LR3/a;->d:LR3/a;
+
+    new-instance v1, LR3/a;
+
+    const-string v2, "DROP_OLDEST"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, LR3/a;->e:LR3/a;
+
+    new-instance v2, LR3/a;
+
+    const-string v3, "DROP_LATEST"
+
+    const/4 v4, 0x2
+
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v2, LR3/a;->f:LR3/a;
+
+    filled-new-array {v0, v1, v2}, [LR3/a;
+
+    move-result-object v0
+
+    sput-object v0, LR3/a;->g:[LR3/a;
+
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
 .end method
 
+.method public constructor <init>()V
+    .locals 0
 
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LR3/a;
     .locals 1
 
-    iput-object p1, p0, LR3/a;->j:Ljava/lang/Object;
+    const-class v0, LR3/a;
 
-    iget p1, p0, LR3/a;->l:I
-
-    const/high16 v0, -0x80000000
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, LR3/a;->l:I
-
-    iget-object p1, p0, LR3/a;->k:LA0/v;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0, p0}, LA0/v;->e(LR3/f;Lv3/c;)Ljava/lang/Object;
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     move-result-object p0
 
+    check-cast p0, LR3/a;
+
     return-object p0
+.end method
+
+.method public static values()[LR3/a;
+    .locals 1
+
+    sget-object v0, LR3/a;->g:[LR3/a;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LR3/a;
+
+    return-object v0
 .end method

@@ -3,217 +3,130 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:LO3/y;
-
-.field public final b:LJ3/a;
-
-.field public final c:LB/q0;
-
-.field public final d:Le3/e;
-
-.field public final e:Lt/U;
-
-.field public final f:Lt/U;
-
-.field public final g:Lt/U;
-
-.field public final h:Lt/U;
-
-.field public final i:Lt/U;
-
-.field public final j:Lt/c;
-
-.field public final k:Lt/c;
-
-.field public final l:Lt/c;
-
-.field public final m:Lt/c;
-
-.field public final n:Lt/c;
-
-.field public final o:Lv/f0;
-
-.field public final p:LA0/v;
-
-.field public final q:Lt0/q;
+# static fields
+.field public static a:LE0/d;
 
 
 # direct methods
-.method public constructor <init>(LO3/y;FLJ3/a;Ld1/A;LB/q0;Le3/e;)V
-    .locals 3
+.method public static final a()LE0/d;
+    .locals 12
 
-    const p4, 0x3a83126f    # 0.001f
+    sget-object v0, Lf3/h;->a:LE0/d;
 
-    invoke-static {p4}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    if-eqz v0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    new-instance v1, LE0/d$a;
+
+    const/4 v9, 0x0
+
+    const/16 v11, 0x60
+
+    const-string v2, "Outlined.Check"
+
+    const/high16 v3, 0x41c00000    # 24.0f
+
+    const/high16 v4, 0x41c00000    # 24.0f
+
+    const/high16 v5, 0x41c00000    # 24.0f
+
+    const/high16 v6, 0x41c00000    # 24.0f
+
+    const-wide/16 v7, 0x0
+
+    const/4 v10, 0x0
+
+    invoke-direct/range {v1 .. v11}, LE0/d$a;-><init>(Ljava/lang/String;FFFFJIZI)V
+
+    sget v0, LE0/m;->a:I
+
+    new-instance v0, Lz0/f0;
+
+    sget-wide v2, Lz0/x;->b:J
+
+    invoke-direct {v0, v2, v3}, Lz0/f0;-><init>(J)V
+
+    new-instance v2, Ljava/util/ArrayList;
+
+    const/16 v3, 0x20
+
+    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(I)V
+
+    new-instance v3, LE0/g$f;
+
+    const/high16 v4, 0x41100000    # 9.0f
+
+    const v5, 0x41815c29    # 16.17f
+
+    invoke-direct {v3, v4, v5}, LE0/g$f;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v3, LE0/g$e;
+
+    const v6, 0x409a8f5c    # 4.83f
+
+    const/high16 v7, 0x41400000    # 12.0f
+
+    invoke-direct {v3, v6, v7}, LE0/g$e;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v3, LE0/g$m;
+
+    const v6, -0x404a3d71    # -1.42f
+
+    const v7, 0x3fb47ae1    # 1.41f
+
+    invoke-direct {v3, v6, v7}, LE0/g$m;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v3, LE0/g$e;
+
+    const/high16 v6, 0x41980000    # 19.0f
+
+    invoke-direct {v3, v4, v6}, LE0/g$e;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v3, LE0/g$e;
+
+    const/high16 v6, 0x41a80000    # 21.0f
+
+    const/high16 v7, 0x40e00000    # 7.0f
+
+    invoke-direct {v3, v6, v7}, LE0/g$e;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v3, LE0/g$m;
+
+    const v6, -0x404b851f    # -1.41f
+
+    invoke-direct {v3, v6, v6}, LE0/g$m;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    new-instance v3, LE0/g$e;
+
+    invoke-direct {v3, v4, v5}, LE0/g$e;-><init>(FF)V
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    sget-object v3, LE0/g$b;->c:LE0/g$b;
+
+    invoke-virtual {v2, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    invoke-static {v1, v2, v0}, LE0/d$a;->a(LE0/d$a;Ljava/util/ArrayList;Lz0/f0;)V
+
+    invoke-virtual {v1}, LE0/d$a;->b()LE0/d;
 
     move-result-object v0
 
-    const-string v1, "animationScope"
+    sput-object v0, Lf3/h;->a:LE0/d;
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, Lf3/h;->a:LO3/y;
-
-    iput-object p3, p0, Lf3/h;->b:LJ3/a;
-
-    iput-object p5, p0, Lf3/h;->c:LB/q0;
-
-    iput-object p6, p0, Lf3/h;->d:Le3/e;
-
-    new-instance p1, Lt/U;
-
-    const/high16 p3, 0x3f800000    # 1.0f
-
-    const/high16 p5, 0x447a0000    # 1000.0f
-
-    invoke-direct {p1, p3, p5, v0}, Lt/U;-><init>(FFLjava/lang/Object;)V
-
-    iput-object p1, p0, Lf3/h;->e:Lt/U;
-
-    const p1, 0x3c23d70b    # 0.010000001f
-
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    new-instance p6, Lt/U;
-
-    const/high16 v1, 0x3f000000    # 0.5f
-
-    const/high16 v2, 0x43960000    # 300.0f
-
-    invoke-direct {p6, v1, v2, p1}, Lt/U;-><init>(FFLjava/lang/Object;)V
-
-    iput-object p6, p0, Lf3/h;->f:Lt/U;
-
-    new-instance p1, Lt/U;
-
-    invoke-direct {p1, p3, p5, v0}, Lt/U;-><init>(FFLjava/lang/Object;)V
-
-    iput-object p1, p0, Lf3/h;->g:Lt/U;
-
-    new-instance p1, Lt/U;
-
-    const p5, 0x3f19999a    # 0.6f
-
-    const/high16 p6, 0x437a0000    # 250.0f
-
-    invoke-direct {p1, p5, p6, v0}, Lt/U;-><init>(FFLjava/lang/Object;)V
-
-    iput-object p1, p0, Lf3/h;->h:Lt/U;
-
-    new-instance p1, Lt/U;
-
-    const p5, 0x3f333333    # 0.7f
-
-    invoke-direct {p1, p5, p6, v0}, Lt/U;-><init>(FFLjava/lang/Object;)V
-
-    iput-object p1, p0, Lf3/h;->i:Lt/U;
-
-    invoke-static {p2, p4}, Lt/d;->a(FF)Lt/c;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lf3/h;->j:Lt/c;
-
-    const/high16 p1, 0x40a00000    # 5.0f
-
-    const/4 p2, 0x0
-
-    invoke-static {p2, p1}, Lt/d;->a(FF)Lt/c;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lf3/h;->k:Lt/c;
-
-    invoke-static {p2, p4}, Lt/d;->a(FF)Lt/c;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lf3/h;->l:Lt/c;
-
-    invoke-static {p3, p4}, Lt/d;->a(FF)Lt/c;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lf3/h;->m:Lt/c;
-
-    invoke-static {p3, p4}, Lt/d;->a(FF)Lt/c;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lf3/h;->n:Lt/c;
-
-    new-instance p1, Lv/f0;
-
-    invoke-direct {p1}, Lv/f0;-><init>()V
-
-    iput-object p1, p0, Lf3/h;->o:Lv/f0;
-
-    new-instance p1, LA0/v;
-
-    const/16 p2, 0xd
-
-    invoke-direct {p1, p2}, LA0/v;-><init>(I)V
-
-    iput-object p1, p0, Lf3/h;->p:LA0/v;
-
-    new-instance p1, LF/g;
-
-    const/16 p2, 0x8
-
-    invoke-direct {p1, p2, p0}, LF/g;-><init>(ILjava/lang/Object;)V
-
-    sget-object p2, Lt0/n;->a:Lt0/n;
-
-    sget-object p3, Lq3/m;->a:Lq3/m;
-
-    invoke-static {p2, p3, p1}, LM0/G;->a(Lt0/q;Ljava/lang/Object;Landroidx/compose/ui/input/pointer/PointerInputEventHandler;)Lt0/q;
-
-    move-result-object p1
-
-    iput-object p1, p0, Lf3/h;->q:Lt0/q;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a()F
-    .locals 0
-
-    iget-object p0, p0, Lf3/h;->l:Lt/c;
-
-    invoke-virtual {p0}, Lt/c;->d()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Number;
-
-    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final b()F
-    .locals 0
-
-    iget-object p0, p0, Lf3/h;->j:Lt/c;
-
-    invoke-virtual {p0}, Lt/c;->d()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Number;
-
-    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
-
-    move-result p0
-
-    return p0
+    return-object v0
 .end method

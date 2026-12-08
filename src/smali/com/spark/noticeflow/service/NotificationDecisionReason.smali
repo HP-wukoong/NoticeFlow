@@ -14,7 +14,7 @@
 
 
 # static fields
-.field private static final synthetic $ENTRIES:Ly3/a;
+.field private static final synthetic $ENTRIES:Lx3/a;
 
 .field private static final synthetic $VALUES:[Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
@@ -32,6 +32,8 @@
 
 .field public static final enum MEDIA_ADVANCED_FILTERED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
+.field public static final enum PLATFORM_REDACTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+
 .field public static final enum PROMOTED_ONGOING:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
 .field public static final enum SELF_NOTIFICATION:Lcom/spark/noticeflow/service/NotificationDecisionReason;
@@ -41,7 +43,7 @@
 
 # direct methods
 .method private static final synthetic $values()[Lcom/spark/noticeflow/service/NotificationDecisionReason;
-    .locals 10
+    .locals 11
 
     sget-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->FEATURE_DISABLED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
@@ -51,19 +53,21 @@
 
     sget-object v3, Lcom/spark/noticeflow/service/NotificationDecisionReason;->EMPTY_CONTENT:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    sget-object v4, Lcom/spark/noticeflow/service/NotificationDecisionReason;->FOREGROUND_SERVICE_FILTERED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v4, Lcom/spark/noticeflow/service/NotificationDecisionReason;->PLATFORM_REDACTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    sget-object v5, Lcom/spark/noticeflow/service/NotificationDecisionReason;->MEDIA_ADVANCED_FILTERED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v5, Lcom/spark/noticeflow/service/NotificationDecisionReason;->FOREGROUND_SERVICE_FILTERED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    sget-object v6, Lcom/spark/noticeflow/service/NotificationDecisionReason;->WHITELISTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v6, Lcom/spark/noticeflow/service/NotificationDecisionReason;->MEDIA_ADVANCED_FILTERED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    sget-object v7, Lcom/spark/noticeflow/service/NotificationDecisionReason;->BLACKLISTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v7, Lcom/spark/noticeflow/service/NotificationDecisionReason;->WHITELISTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    sget-object v8, Lcom/spark/noticeflow/service/NotificationDecisionReason;->DEFAULT_ALLOWED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v8, Lcom/spark/noticeflow/service/NotificationDecisionReason;->BLACKLISTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    sget-object v9, Lcom/spark/noticeflow/service/NotificationDecisionReason;->DEFAULT_DENIED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v9, Lcom/spark/noticeflow/service/NotificationDecisionReason;->DEFAULT_ALLOWED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    filled-new-array/range {v0 .. v9}, [Lcom/spark/noticeflow/service/NotificationDecisionReason;
+    sget-object v10, Lcom/spark/noticeflow/service/NotificationDecisionReason;->DEFAULT_DENIED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+
+    filled-new-array/range {v0 .. v10}, [Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
     move-result-object v0
 
@@ -115,9 +119,19 @@
 
     new-instance v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    const-string v1, "FOREGROUND_SERVICE_FILTERED"
+    const-string v1, "PLATFORM_REDACTED"
 
     const/4 v2, 0x4
+
+    invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->PLATFORM_REDACTED:Lcom/spark/noticeflow/service/NotificationDecisionReason;
+
+    new-instance v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;
+
+    const-string v1, "FOREGROUND_SERVICE_FILTERED"
+
+    const/4 v2, 0x5
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
 
@@ -127,7 +141,7 @@
 
     const-string v1, "MEDIA_ADVANCED_FILTERED"
 
-    const/4 v2, 0x5
+    const/4 v2, 0x6
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
 
@@ -137,7 +151,7 @@
 
     const-string v1, "WHITELISTED"
 
-    const/4 v2, 0x6
+    const/4 v2, 0x7
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
 
@@ -147,7 +161,7 @@
 
     const-string v1, "BLACKLISTED"
 
-    const/4 v2, 0x7
+    const/16 v2, 0x8
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
 
@@ -157,7 +171,7 @@
 
     const-string v1, "DEFAULT_ALLOWED"
 
-    const/16 v2, 0x8
+    const/16 v2, 0x9
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
 
@@ -167,7 +181,7 @@
 
     const-string v1, "DEFAULT_DENIED"
 
-    const/16 v2, 0x9
+    const/16 v2, 0xa
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationDecisionReason;-><init>(Ljava/lang/String;I)V
 
@@ -179,11 +193,11 @@
 
     sput-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->$VALUES:[Lcom/spark/noticeflow/service/NotificationDecisionReason;
 
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     move-result-object v0
 
-    sput-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->$ENTRIES:Ly3/a;
+    sput-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->$ENTRIES:Lx3/a;
 
     return-void
 .end method
@@ -201,16 +215,18 @@
     return-void
 .end method
 
-.method public static getEntries()Ly3/a;
+.method public static getEntries()Lx3/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ly3/a;"
+            "Lx3/a<",
+            "Lcom/spark/noticeflow/service/NotificationDecisionReason;",
+            ">;"
         }
     .end annotation
 
-    sget-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->$ENTRIES:Ly3/a;
+    sget-object v0, Lcom/spark/noticeflow/service/NotificationDecisionReason;->$ENTRIES:Lx3/a;
 
     return-object v0
 .end method

@@ -1,69 +1,78 @@
+# Vá lỗi pin / quyền riêng tư / cập nhật cho 实况通知 3.12.0 (smali do apktool giải mã).
 import re,sys,glob
 R=sys.argv[1]
+RAW='https://raw.githubusercontent.com/HP-wukoong/noticeflow/main/update/'
 def rd(p): return open(R+'/'+p,encoding='utf8').read()
 def wr(p,s): open(R+'/'+p,'w',encoding='utf8').write(s)
-def stub(p, sig, ret='return-void'):
-    s=rd(p); i=s.index('.method '+sig) if ('.method '+sig) in s else None
-    assert i is not None,(p,sig)
-    j=s.index('.end method',i); hdr=s[i:s.index('\n',i)]
-    s=s[:i]+hdr+'\n    .locals 0\n\n    '+ret+'\n'+s[j:]; wr(p,s); print('stub',p,sig)
-def sub(p,a,b,count=1):
-    s=rd(p); n=s.count(a); assert n==count,(p,a,n); wr(p,s.replace(a,b)); print('sub',p,n)
+def stub(p,sig,body):
+    s=rd(p); k='.method '+sig; assert k in s,(p,sig); i=s.index(k); j=s.index('.end method',i)
+    hdr=s[i:s.index('\n',i)]; wr(p,s[:i]+hdr+'\n'+body+'\n'+s[j:]); print('stub',p,sig[:50])
+def sub(p,a,b,n=None):
+    s=rd(p); c=s.count(a); assert c and (n is None or c==n),(p,a,c); wr(p,s.replace(a,b)); print('sub',p,c)
 
-# 1) privacy: disable anonymous stats upload (skcts.top / api.coze.cn)
-stub('smali/o3/d.smali','public static final b(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V')
-stub('smali/o3/d.smali','public static o(Landroid/content/Context;)V')
-# 2) updates -> GitHub repo HP-wukoong/noticeflow (Chinese upstream removed)
-U='smali/com/spark/noticeflow/service/UpdateCheckWorker$schedule$1.smali'
-s=rd(U); assert s.count('0x2bf20')>=1, 'interval'
-s=s.replace('0x2bf20','0x1499700').replace('const-wide/32 v1, 0x1499700','const-wide/32 v1, 0x1499700'); wr(U,s); print('update interval 3min -> 6h')
-# o3/d.a(url): fetch url directly (no redirect to skcts.top)
-stub('smali/o3/d.smali','public static final a(Ljava/lang/String;)Ljava/lang/String;',
-     ret='invoke-static {p0}, Lo3/d;->l(Ljava/lang/String;)Ljava/lang/String;\n\n    move-result-object p0\n\n    return-object p0')
-RAW='https://raw.githubusercontent.com/HP-wukoong/noticeflow/main/update/'
+# 1) Quyền riêng tư: tắt gửi thống kê (device_id, hãng, model, phiên bản) lên skcts.top
+stub('smali/k3/Q.smali','public static b(Landroid/content/Context;)V','    .locals 0\n\n    return-void')
+stub('smali/k3/Q.smali','public static final a(Lk3/Q;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z',
+     '    .locals 0\n\n    const/4 p0, 0x0\n\n    return p0')
+# 2) Cập nhật -> GitHub repo (bỏ chuyển hướng sang skcts.top)
+stub('smali/k3/a.smali','public static g(Ljava/lang/String;)Ljava/lang/String;','    .locals 0\n\n    const/4 p0, 0x0\n\n    return-object p0')
 for f in glob.glob(R+'/smali/**/*.smali',recursive=True):
     t=open(f,encoding='utf8').read(); o=t
     t=t.replace('https://gitee.com/SparkWeiyang/SparkUpdateService/raw/master/',RAW)
     t=t.replace('https://github.com/SparkWeiyang/LiveUpdate/releases/download/v','https://github.com/HP-wukoong/noticeflow/releases/download/v')
+    t=t.replace('https://skcts.top/noticeflow-api/v1/updates?app=',RAW+'apps.json?app=')
+    t=t.replace('https://skcts.top/noticeflow-api/v1/notices/noticeflow?versionCode=397',RAW+'announcements/notices.json')
     t=t.replace('https://pan.quark.cn/s/34aeee57f2a6','https://github.com/HP-wukoong/noticeflow/releases')
-    t=t.replace('"3.2.0"','"__APP_VERSION__"').replace('"v3.2.0"','"v__APP_VERSION__"')
+    t=t.replace('https://skcts.top/download/','https://github.com/HP-wukoong/noticeflow/releases')
+    t=t.replace('"3.12.0"','"__APP_VERSION__"')
     if t!=o: open(f,'w',encoding='utf8').write(t); print('url/version',f[len(R):])
-# 3) keep-alive: exact 4-min idle alarm -> inexact 15-min
+# versionCode so sánh cập nhật (397) -> token, build.sh thay bằng số thật
+sub('smali/com/spark/noticeflow/ui/screens/UpdateSupportKt.smali','    const-wide/16 v2, 0x18d\n','    const-wide/32 v2, __APP_VERSION_CODE__\n',1)
+# 3) Pin: "trung tâm cập nhật" đặt báo thức 5 phút/lần -> 6 giờ
+sub('smali/j3/g.smali','const-wide/32 v3, 0x493e0','const-wide/32 v3, 0x1499700',1)
+# 4) Pin: báo thức giữ nền exact 4 phút -> inexact 15 phút
 K='smali/com/spark/noticeflow/service/KeepAliveScheduler.smali'
-s=rd(K); s2=re.sub(r'const-wide/32 (\w+), 0x3a980\b',r'const-wide/32 \1, 0xdbba0',s); assert s2!=s; 
-s3=s2.replace('Landroid/app/AlarmManager;->setExactAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V','Landroid/app/AlarmManager;->setAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V'); assert s3!=s2; wr(K,s3); print('keepalive patched')
-# 4) refresh defaults (avoid >5 updates/s shedding, battery)
-for f in glob.glob(R+'/smali/**/*.smali',recursive=True):
-    s=open(f,encoding='utf8').read(); o=s
-    s=re.sub(r'(const-string \w+, "refresh_rate_clock"\n\n\s*const-wide/16 \w+, )0x50\b',r'\g<1>0x1f4',s)
-    s=re.sub(r'(const-string \w+, "refresh_rate_loudness"\n\n\s*const-wide/16 \w+, )0x1f4\b',r'\g<1>0x3e8',s)
-    s=re.sub(r'(const-string \w+, "refresh_rate_notification_scroll"\n\n\s*const-wide/16 \w+, )0x12c\b',r'\g<1>0x1f4',s)
-    if s!=o: open(f,'w',encoding='utf8').write(s); print('defaults',f[len(R):])
-sub('smali/g3/o.smali','    const-wide/16 v6, 0x190\n\n    :try_start_0\n    const-string v0, "refresh_rate_notification_scroll"','    const-wide/16 v6, 0x1f4\n\n    :try_start_0\n    const-string v0, "refresh_rate_notification_scroll"')
-sub('smali/com/spark/noticeflow/monitor/SystemMonitorService.smali','    const-wide/16 v8, 0xa\n\n    const-wide/16 v10, 0x7d0','    const-wide/16 v8, 0xc8\n\n    const-wide/16 v10, 0x7d0')
-# 5) stretch loops while screen is off
-def hook_delay(p):
+sub(K,'const-wide/32 v2, 0x3a980','const-wide/32 v2, 0xdbba0')
+sub(K,'->setExactAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V','->setAndAllowWhileIdle(IJLandroid/app/PendingIntent;)V')
+# 5) Lời bài hát: mặc định 200ms (=5 cập nhật/giây, chạm giới hạn Android) -> 400ms, tối thiểu 1ms -> 200ms
+L='smali/com/spark/noticeflow/service/LyricsLiveUpdateService.smali'
+sub(L,'''    .locals 9
+
+    const-wide/16 v0, 0xc8
+
+    :try_start_0
+    const-string v2, "noticeflow_prefs"''','''    .locals 9
+
+    const-wide/16 v0, 0x190
+
+    :try_start_0
+    const-string v2, "noticeflow_prefs"''',1)
+sub(L,'    const-wide/16 v5, 0x1\n\n    const-wide/16 v7, 0x1f4\n','    const-wide/16 v5, 0xc8\n\n    const-wide/16 v7, 0x1f4\n',1)
+s=rd('smali/com/spark/noticeflow/ui/screens/SettingsScreenKt.smali')
+s2=re.sub(r'(const-string \w+, "refresh_rate_lyric"\n\n\s*const-wide/16 \w+, )0xc8\b',r'\g<1>0x190',s); print('settings lyric default', s2!=s)
+wr('smali/com/spark/noticeflow/ui/screens/SettingsScreenKt.smali',s2)
+# 6) Tắt màn hình: các vòng làm mới giãn >= 5 giây (vn/hp/Pw.smali)
+def hook(p):
     s=rd(p); n=0
     def rep(m):
-        nonlocal n; n+=1
-        a,b=m.group(2),m.group(3)
+        nonlocal n; n+=1; a,b=m.group(2),m.group(3)
         return f'{m.group(1)}invoke-static {{{a}, {b}}}, Lvn/hp/Pw;->d(J)J\n\n{m.group(1)}move-result-wide {a}\n\n{m.group(0)}'
-    s=re.sub(r'^(\s*)invoke-static \{(\w+), (\w+), \w+\}, LO3/A;->f\(JLv3/c;\)Ljava/lang/Object;',rep,s,flags=re.M)
-    wr(p,s); print('hook',p,n); assert n>0
-for p in ['smali/F/f.smali','smali/com/spark/noticeflow/monitor/SystemMonitorService.smali','smali/com/spark/noticeflow/monitor/LoudnessMonitorService.smali',
-          'smali/com/spark/noticeflow/service/ChargingLiveUpdateService$startPolling$1.smali','smali/com/spark/noticeflow/service/LyricsLiveUpdateService.smali',
-          'smali/com/spark/noticeflow/service/PinAppLiveUpdateService.smali']:
-    hook_delay(p)
-s=rd('smali/g3/m.smali'); a='    iget-wide v1, p0, Lg3/m;->k:J\n\n    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed'
-n=s.count(a); assert n==3
-wr('smali/g3/m.smali',s.replace(a,'    iget-wide v1, p0, Lg3/m;->k:J\n\n    invoke-static {v1, v2}, Lvn/hp/Pw;->d(J)J\n\n    move-result-wide v1\n\n    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed')); print('scroll hooked',n)
-P='smali/com/spark/noticeflow/service/InterceptNotificationService$foregroundPollRunnable$1.smali'
-sub(P,'    const-wide/16 v1, 0x3e8\n\n    invoke-virtual {v0, p0, v1, v2}','    const-wide/16 v1, 0x3e8\n\n    invoke-static {v1, v2}, Lvn/hp/Pw;->d(J)J\n\n    move-result-wide v1\n\n    invoke-virtual {v0, p0, v1, v2}')
-# 6) Vietnamese OTP / pickup-code SMS rules
-def u(x): return ''.join(c if ord(c)<128 else '\\u%04x'%ord(c) for c in x)
-X='smali/X2/a.smali'
-pick_old='"(?i)(?:\\u53d6\\u4ef6\\u7801|\\u63d0\\u8d27\\u7801|\\u53d6\\u8d27\\u7801|\\u9a7f\\u7ad9\\u7801)[\\uff1a:\\\\s]*[A-Z0-9-]{4,}"'
-otp_old='"(?i)(?:\\u9a8c\\u8bc1\\u7801|\\u6821\\u9a8c\\u7801|\\u52a8\\u6001\\u7801)[\\uff1a:\\\\s]*[0-9A-Z]{4,8}"'
-pick_new=pick_old[:-1]+u('|(?:mã nhận hàng|ma nhan hang|mã lấy hàng|ma lay hang|mã đơn hàng|ma don hang)[^A-Za-z0-9]{0,12}([A-Z0-9-]{4,})')+'"'
-otp_new=otp_old[:-1]+u('|(?:OTP|mã xác thực|ma xac thuc|mã xác nhận|ma xac nhan|mã kích hoạt|ma kich hoat|mã bảo mật|ma bao mat|mã giao dịch|ma giao dich|verification code|security code)\\\\D{0,30}?(\\\\d{4,8})')+'"'
-sub(X,pick_old,pick_new); sub(X,otp_old,otp_new)
+    s=re.sub(r'^(\s*)invoke-static \{(\w+), (\w+), \w+\}, LP3/N;->b\(JLu3/e;\)Ljava/lang/Object;',rep,s,flags=re.M)
+    assert n>0,p; wr(p,s); print('hook',p,n)
+for p in ['monitor/SystemMonitorService$onStartCommand$1','monitor/LockScreenIslandService$startRefreshLoop$1',
+          'service/ChargingLiveUpdateService$startPolling$1','service/PinAppLiveUpdateService','service/LyricsLiveUpdateService',
+          'download/poll/DownloadManagerPoller$start$1']:
+    hook('smali/com/spark/noticeflow/'+p+'.smali')
+sub('smali/com/spark/noticeflow/service/InterceptNotificationService$foregroundPollRunnable$1.smali',
+    '    const-wide/16 v1, 0x3e8\n\n    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed',
+    '    const-wide/16 v1, 0x3e8\n\n    invoke-static {v1, v2}, Lvn/hp/Pw;->d(J)J\n\n    move-result-wide v1\n\n    invoke-virtual {v0, p0, v1, v2}, Landroid/os/Handler;->postDelayed',1)
+# 7) SMS: thêm mẫu mã OTP / mã nhận hàng tiếng Việt (có nhóm bắt)
+u=lambda x:''.join(c if ord(c)<128 else '\\u%04x'%ord(c) for c in x)
+F='smali/com/spark/noticeflow/feature/FeaturePreferences.smali'
+s=rd(F)
+po='"(?i)(?:\\u53d6\\u4ef6\\u7801|\\u63d0\\u8d27\\u7801|\\u53d6\\u8d27\\u7801|\\u9a7f\\u7ad9\\u7801)[\\uff1a:\\\\s]*([A-Z0-9-]{4,})"'
+oo='"(?i)(?:\\u9a8c\\u8bc1\\u7801|\\u6821\\u9a8c\\u7801|\\u52a8\\u6001\\u7801)[\\uff1a:\\\\s]*([0-9A-Z]{4,8})"'
+assert po in s and oo in s
+s=s.replace(po,po[:-1]+u('|(?:mã nhận hàng|ma nhan hang|mã lấy hàng|ma lay hang|mã đơn hàng|ma don hang)[^A-Za-z0-9]{0,12}([A-Z0-9-]{4,})')+'"')
+s=s.replace(oo,oo[:-1]+u('|(?:OTP|mã xác thực|ma xac thuc|mã xác nhận|ma xac nhan|mã kích hoạt|ma kich hoat|mã bảo mật|ma bao mat|mã giao dịch|ma giao dich|verification code|security code)\\\\D{0,30}?(\\\\d{4,8})')+'"')
+wr(F,s); print('sms regex vi')

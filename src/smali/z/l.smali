@@ -1,22 +1,61 @@
 .class public final Lz/l;
-.super Ljava/lang/Object;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements Lz/m;
+
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.gestures.snapping.SnapFlingBehaviorKt"
+    f = "SnapFlingBehavior.kt"
+    l = {
+        0x134
+    }
+    m = "animateDecay"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final a:Lz/k;
+.field public d:F
+
+.field public e:Lu/m;
+
+.field public f:Lkotlin/jvm/internal/w;
+
+.field public synthetic g:Ljava/lang/Object;
+
+.field public h:I
 
 
-# direct methods
-.method public constructor <init>(Lz/k;)V
-    .locals 0
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lz/l;->g:Ljava/lang/Object;
 
-    iput-object p1, p0, Lz/l;->a:Lz/k;
+    iget p1, p0, Lz/l;->h:I
 
-    return-void
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, Lz/l;->h:I
+
+    const/4 v3, 0x0
+
+    const/4 v4, 0x0
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    move-object v5, p0
+
+    invoke-static/range {v0 .. v5}, Lz/n;->a(Ly/n0;FLu/m;Lu/w;LE3/l;Lw3/c;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method

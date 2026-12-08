@@ -1,87 +1,54 @@
-.class public final LP2/a;
+.class public final synthetic LP2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LP2/c;
+.implements LE3/l;
 
 
 # instance fields
-.field public final a:F
+.field public final synthetic d:Lkotlin/jvm/internal/y;
+
+.field public final synthetic e:LE3/p;
+
+.field public final synthetic f:Lkotlin/jvm/internal/x;
 
 
 # direct methods
-.method public constructor <init>(F)V
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/y;LE3/p;Lkotlin/jvm/internal/x;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LP2/a;->a:F
+    iput-object p1, p0, LP2/a;->d:Lkotlin/jvm/internal/y;
+
+    iput-object p2, p0, LP2/a;->e:LE3/p;
+
+    iput-object p3, p0, LP2/a;->f:Lkotlin/jvm/internal/x;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/graphics/RectF;)F
-    .locals 0
-
-    iget p0, p0, LP2/a;->a:F
-
-    return p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
-    const/4 v0, 0x1
+    check-cast p1, Ljava/lang/Long;
 
-    if-ne p0, p1, :cond_0
+    invoke-virtual {p1}, Ljava/lang/Long;->longValue()J
 
-    return v0
+    move-result-wide v0
 
-    :cond_0
-    instance-of v1, p1, LP2/a;
+    iget-object p1, p0, LP2/a;->d:Lkotlin/jvm/internal/y;
 
-    const/4 v2, 0x0
+    iget-object v2, p0, LP2/a;->e:LE3/p;
 
-    if-nez v1, :cond_1
+    iget-object p0, p0, LP2/a;->f:Lkotlin/jvm/internal/x;
 
-    return v2
-
-    :cond_1
-    check-cast p1, LP2/a;
-
-    iget p0, p0, LP2/a;->a:F
-
-    iget p1, p1, LP2/a;->a:F
-
-    cmpl-float p0, p0, p1
-
-    if-nez p0, :cond_2
-
-    return v0
-
-    :cond_2
-    return v2
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget p0, p0, LP2/a;->a:F
-
-    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+    invoke-static {p1, v2, p0, v0, v1}, Lcom/spark/noticeflow/download/integrity/ArchiveExtractor;->a(Lkotlin/jvm/internal/y;LE3/p;Lkotlin/jvm/internal/x;J)Lp3/C;
 
     move-result-object p0
 
-    filled-new-array {p0}, [Ljava/lang/Object;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ljava/util/Arrays;->hashCode([Ljava/lang/Object;)I
-
-    move-result p0
-
-    return p0
+    return-object p0
 .end method

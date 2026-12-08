@@ -1,51 +1,142 @@
 .class public final LR3/i;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LR3/i$a;,
+        LR3/i$b;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final b:LR3/i$b;
+
+
 # instance fields
-.field public i:LR3/j;
-
-.field public j:Ljava/lang/Object;
-
-.field public synthetic k:Ljava/lang/Object;
-
-.field public final synthetic l:LR3/j;
-
-.field public m:I
+.field public final a:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(LR3/j;Lv3/c;)V
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LR3/i$b;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, LR3/i;->b:LR3/i$b;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
     .locals 0
 
-    iput-object p1, p0, LR3/i;->l:LR3/j;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, LR3/i;->a:Ljava/lang/Object;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
-    iput-object p1, p0, LR3/i;->k:Ljava/lang/Object;
+    instance-of v0, p1, LR3/i;
 
-    iget p1, p0, LR3/i;->m:I
+    if-nez v0, :cond_0
 
-    const/high16 v0, -0x80000000
+    goto :goto_0
 
-    or-int/2addr p1, v0
+    :cond_0
+    check-cast p1, LR3/i;
 
-    iput p1, p0, LR3/i;->m:I
+    iget-object p1, p1, LR3/i;->a:Ljava/lang/Object;
 
-    iget-object p1, p0, LR3/i;->l:LR3/j;
+    iget-object p0, p0, LR3/i;->a:Ljava/lang/Object;
 
-    const/4 v0, 0x0
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    invoke-virtual {p1, v0, p0}, LR3/j;->d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
+    move-result p0
+
+    if-nez p0, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, LR3/i;->a:Ljava/lang/Object;
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    iget-object p0, p0, LR3/i;->a:Ljava/lang/Object;
+
+    instance-of v0, p0, LR3/i$a;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, LR3/i$a;
+
+    invoke-virtual {p0}, LR3/i$a;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Value("
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

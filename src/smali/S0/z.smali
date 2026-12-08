@@ -1,40 +1,64 @@
 .class public final LS0/z;
-.super Lkotlin/jvm/internal/n;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/a;
+
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.ui.platform.AndroidComposeViewAccessibilityDelegateCompat"
+    f = "AndroidComposeViewAccessibilityDelegateCompat.android.kt"
+    l = {
+        0x946,
+        0x96a
+    }
+    m = "boundsUpdatesEventLoop$ui"
+    v = 0x1
+.end annotation
 
 
-# static fields
-.field public static final j:LS0/z;
+# instance fields
+.field public d:Lr/u;
+
+.field public e:LR3/g;
+
+.field public synthetic f:Ljava/lang/Object;
+
+.field public final synthetic g:LS0/y;
+
+.field public h:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(LS0/y;Lw3/c;)V
+    .locals 0
 
-    new-instance v0, LS0/z;
+    iput-object p1, p0, LS0/z;->g:LS0/y;
 
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Lkotlin/jvm/internal/n;-><init>(I)V
-
-    sput-object v0, LS0/z;->j:LS0/z;
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    new-instance p0, LS0/G;
+    iput-object p1, p0, LS0/z;->f:Ljava/lang/Object;
 
-    const/4 v0, 0x3
+    iget p1, p0, LS0/z;->h:I
 
-    invoke-direct {p0, v0}, LS0/G;-><init>(I)V
+    const/high16 v0, -0x80000000
+
+    or-int/2addr p1, v0
+
+    iput p1, p0, LS0/z;->h:I
+
+    iget-object p1, p0, LS0/z;->g:LS0/y;
+
+    invoke-virtual {p1, p0}, LS0/y;->g(Lw3/c;)Ljava/lang/Object;
+
+    move-result-object p0
 
     return-object p0
 .end method

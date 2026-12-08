@@ -1,3 +1,3 @@
-.class public abstract Lt2/a;
-.super Landroid/graphics/drawable/Drawable;
+.class public final Lt2/a;
+.super Lt2/o$a;
 .source "SourceFile"

@@ -1,107 +1,66 @@
 .class public final LE/L;
-.super Ljava/lang/Object;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements Ld0/Q0;
+
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.lazy.LazyListState"
+    f = "LazyListState.kt"
+    l = {
+        0x1d0,
+        0x1d2
+    }
+    m = "scroll"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final i:Ld0/k0;
+.field public d:Lw/u0;
 
-.field public j:I
+.field public e:Lw3/i;
+
+.field public synthetic f:Ljava/lang/Object;
+
+.field public final synthetic g:LE/N;
+
+.field public h:I
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public constructor <init>(LE/N;Lw3/c;)V
     .locals 0
 
-    return-void
-.end method
+    iput-object p1, p0, LE/L;->g:LE/N;
 
-.method public constructor <init>(I)V
-    .locals 3
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    div-int/lit8 v0, p1, 0x1e
-
-    mul-int/lit8 v0, v0, 0x1e
-
-    add-int/lit8 v1, v0, -0x64
-
-    const/4 v2, 0x0
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
-
-    move-result v1
-
-    add-int/lit16 v0, v0, 0x82
-
-    invoke-static {v1, v0}, La/a;->T(II)LJ3/d;
-
-    move-result-object v0
-
-    sget-object v1, Ld0/c;->o:Ld0/c;
-
-    new-instance v2, Ld0/k0;
-
-    invoke-direct {v2, v0, v1}, Ld0/k0;-><init>(Ljava/lang/Object;Ld0/M0;)V
-
-    iput-object v2, p0, LE/L;->i:Ld0/k0;
-
-    iput p1, p0, LE/L;->j:I
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 2
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget v0, p0, LE/L;->j:I
+    iput-object p1, p0, LE/L;->f:Ljava/lang/Object;
 
-    if-eq p1, v0, :cond_0
+    iget p1, p0, LE/L;->h:I
 
-    iput p1, p0, LE/L;->j:I
+    const/high16 v0, -0x80000000
 
-    div-int/lit8 p1, p1, 0x1e
+    or-int/2addr p1, v0
 
-    mul-int/lit8 p1, p1, 0x1e
+    iput p1, p0, LE/L;->h:I
 
-    add-int/lit8 v0, p1, -0x64
+    iget-object p1, p0, LE/L;->g:LE/N;
 
-    const/4 v1, 0x0
+    const/4 v0, 0x0
 
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    add-int/lit16 p1, p1, 0x82
-
-    invoke-static {v0, p1}, La/a;->T(II)LJ3/d;
-
-    move-result-object p1
-
-    iget-object p0, p0, LE/L;->i:Ld0/k0;
-
-    invoke-virtual {p0, p1}, Ld0/k0;->setValue(Ljava/lang/Object;)V
-
-    :cond_0
-    return-void
-.end method
-
-.method public final getValue()Ljava/lang/Object;
-    .locals 0
-
-    iget-object p0, p0, LE/L;->i:Ld0/k0;
-
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, p0}, LE/N;->a(Lw/u0;LE3/p;Lw3/c;)Ljava/lang/Object;
 
     move-result-object p0
-
-    check-cast p0, LJ3/d;
 
     return-object p0
 .end method

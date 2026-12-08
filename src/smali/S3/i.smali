@@ -1,51 +1,53 @@
 .class public final LS3/i;
-.super Lx3/c;
+.super Lw3/c;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lw3/c;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "kotlinx.coroutines.flow.FlowKt__ErrorsKt"
+    f = "Errors.kt"
+    l = {
+        0x98
+    }
+    m = "catchImpl"
+.end annotation
+
+
 # instance fields
-.field public i:LJ/y;
+.field public d:Lkotlin/jvm/internal/z;
 
-.field public j:Ljava/lang/Object;
+.field public synthetic e:Ljava/lang/Object;
 
-.field public synthetic k:Ljava/lang/Object;
-
-.field public final synthetic l:LJ/y;
-
-.field public m:I
-
-
-# direct methods
-.method public constructor <init>(LJ/y;Lv3/c;)V
-    .locals 0
-
-    iput-object p1, p0, LS3/i;->l:LJ/y;
-
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
-
-    return-void
-.end method
+.field public f:I
 
 
 # virtual methods
 .method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
-    iput-object p1, p0, LS3/i;->k:Ljava/lang/Object;
+    iput-object p1, p0, LS3/i;->e:Ljava/lang/Object;
 
-    iget p1, p0, LS3/i;->m:I
+    iget p1, p0, LS3/i;->f:I
 
     const/high16 v0, -0x80000000
 
     or-int/2addr p1, v0
 
-    iput p1, p0, LS3/i;->m:I
+    iput p1, p0, LS3/i;->f:I
 
-    iget-object p1, p0, LS3/i;->l:LJ/y;
+    const/4 p1, 0x0
 
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0, p0}, LJ/y;->d(Ljava/lang/Object;Lv3/c;)Ljava/lang/Object;
+    invoke-static {p1, p1, p0}, LL/n0;->a(LS3/b;LS3/f;Lw3/c;)Ljava/io/Serializable;
 
     move-result-object p0
 

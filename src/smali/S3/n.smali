@@ -1,116 +1,121 @@
 .class public final LS3/n;
-.super Lx3/i;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LS3/f;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LS3/f;"
+    }
+.end annotation
 
 
 # instance fields
-.field public i:I
+.field public final synthetic d:Lkotlin/jvm/internal/v;
 
-.field public final synthetic j:[LR3/e;
+.field public final synthetic e:LS3/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LS3/f<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic k:I
-
-.field public final synthetic l:Ljava/util/concurrent/atomic/AtomicInteger;
-
-.field public final synthetic m:LQ3/e;
+.field public final synthetic f:LS3/J;
 
 
 # direct methods
-.method public constructor <init>([LR3/e;ILjava/util/concurrent/atomic/AtomicInteger;LQ3/e;Lv3/c;)V
+.method public constructor <init>(Lkotlin/jvm/internal/v;LS3/f;LS3/J;)V
     .locals 0
 
-    iput-object p1, p0, LS3/n;->j:[LR3/e;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p2, p0, LS3/n;->k:I
+    iput-object p1, p0, LS3/n;->d:Lkotlin/jvm/internal/v;
 
-    iput-object p3, p0, LS3/n;->l:Ljava/util/concurrent/atomic/AtomicInteger;
+    iput-object p2, p0, LS3/n;->e:LS3/f;
 
-    iput-object p4, p0, LS3/n;->m:LQ3/e;
-
-    const/4 p1, 0x2
-
-    invoke-direct {p0, p1, p5}, Lx3/i;-><init>(ILv3/c;)V
+    iput-object p3, p0, LS3/n;->f:LS3/J;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
+.method public final e(Ljava/lang/Object;Lu3/e;)Ljava/lang/Object;
     .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;",
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
 
-    new-instance v0, LS3/n;
+    instance-of v0, p2, LS3/n$a;
 
-    iget-object v3, p0, LS3/n;->l:Ljava/util/concurrent/atomic/AtomicInteger;
+    if-eqz v0, :cond_0
 
-    iget-object v4, p0, LS3/n;->m:LQ3/e;
+    move-object v0, p2
 
-    iget-object v1, p0, LS3/n;->j:[LR3/e;
+    check-cast v0, LS3/n$a;
 
-    iget v2, p0, LS3/n;->k:I
+    iget v1, v0, LS3/n$a;->h:I
 
-    move-object v5, p2
+    const/high16 v2, -0x80000000
 
-    invoke-direct/range {v0 .. v5}, LS3/n;-><init>([LR3/e;ILjava/util/concurrent/atomic/AtomicInteger;LQ3/e;Lv3/c;)V
+    and-int v3, v1, v2
 
-    return-object v0
-.end method
+    if-eqz v3, :cond_0
 
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+    sub-int/2addr v1, v2
 
-    check-cast p1, LO3/y;
-
-    check-cast p2, Lv3/c;
-
-    invoke-virtual {p0, p1, p2}, LS3/n;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    check-cast p0, LS3/n;
-
-    sget-object p1, Lq3/m;->a:Lq3/m;
-
-    invoke-virtual {p0, p1}, LS3/n;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    iget v1, p0, LS3/n;->i:I
-
-    iget-object v2, p0, LS3/n;->l:Ljava/util/concurrent/atomic/AtomicInteger;
-
-    iget-object v3, p0, LS3/n;->m:LQ3/e;
-
-    const/4 v4, 0x1
-
-    if-eqz v1, :cond_1
-
-    if-ne v1, v4, :cond_0
-
-    :try_start_0
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    iput v1, v0, LS3/n$a;->h:I
 
     goto :goto_0
 
-    :catchall_0
-    move-exception p0
-
-    goto :goto_1
-
     :cond_0
+    new-instance v0, LS3/n$a;
+
+    invoke-direct {v0, p0, p2}, LS3/n$a;-><init>(LS3/n;Lu3/e;)V
+
+    :goto_0
+    iget-object p2, v0, LS3/n$a;->f:Ljava/lang/Object;
+
+    sget-object v1, Lv3/a;->d:Lv3/a;
+
+    iget v2, v0, LS3/n$a;->h:I
+
+    const/4 v3, 0x3
+
+    const/4 v4, 0x2
+
+    const/4 v5, 0x1
+
+    if-eqz v2, :cond_4
+
+    if-eq v2, v5, :cond_3
+
+    if-eq v2, v4, :cond_2
+
+    if-ne v2, v3, :cond_1
+
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    goto :goto_4
+
+    :cond_1
     new-instance p0, Ljava/lang/IllegalStateException;
 
     const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
@@ -119,56 +124,105 @@
 
     throw p0
 
-    :cond_1
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    :try_start_1
-    iget-object p1, p0, LS3/n;->j:[LR3/e;
-
-    iget v1, p0, LS3/n;->k:I
-
-    aget-object p1, p1, v1
-
-    new-instance v5, LS3/m;
-
-    invoke-direct {v5, v3, v1}, LS3/m;-><init>(LQ3/e;I)V
-
-    iput v4, p0, LS3/n;->i:I
-
-    invoke-interface {p1, v5, p0}, LR3/e;->e(LR3/f;Lv3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    if-ne p0, v0, :cond_2
-
-    return-object v0
-
     :cond_2
-    :goto_0
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+    iget-object p1, v0, LS3/n$a;->e:Ljava/lang/Object;
 
-    move-result p0
+    iget-object p0, v0, LS3/n$a;->d:LS3/n;
 
-    if-nez p0, :cond_3
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    invoke-static {v3}, LG3/a;->n(LQ3/e;)V
+    goto :goto_2
 
     :cond_3
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_4
+    invoke-static {p2}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    iget-object p2, p0, LS3/n;->d:Lkotlin/jvm/internal/v;
+
+    iget-boolean p2, p2, Lkotlin/jvm/internal/v;->d:Z
+
+    if-eqz p2, :cond_6
+
+    iput v5, v0, LS3/n$a;->h:I
+
+    iget-object p0, p0, LS3/n;->e:LS3/f;
+
+    invoke-interface {p0, p1, v0}, LS3/f;->e(Ljava/lang/Object;Lu3/e;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v1, :cond_5
+
+    goto :goto_3
+
+    :cond_5
+    :goto_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 
-    :goto_1
-    invoke-virtual {v2}, Ljava/util/concurrent/atomic/AtomicInteger;->decrementAndGet()I
+    :cond_6
+    iput-object p0, v0, LS3/n$a;->d:LS3/n;
 
-    move-result p1
+    iput-object p1, v0, LS3/n$a;->e:Ljava/lang/Object;
 
-    if-nez p1, :cond_4
+    iput v4, v0, LS3/n$a;->h:I
 
-    invoke-static {v3}, LG3/a;->n(LQ3/e;)V
+    iget-object p2, p0, LS3/n;->f:LS3/J;
 
-    :cond_4
-    throw p0
+    invoke-virtual {p2, p1, v0}, LS3/J;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    if-ne p2, v1, :cond_7
+
+    goto :goto_3
+
+    :cond_7
+    :goto_2
+    check-cast p2, Ljava/lang/Boolean;
+
+    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result p2
+
+    if-nez p2, :cond_9
+
+    iget-object p2, p0, LS3/n;->d:Lkotlin/jvm/internal/v;
+
+    iput-boolean v5, p2, Lkotlin/jvm/internal/v;->d:Z
+
+    iget-object p0, p0, LS3/n;->e:LS3/f;
+
+    const/4 p2, 0x0
+
+    iput-object p2, v0, LS3/n$a;->d:LS3/n;
+
+    iput-object p2, v0, LS3/n$a;->e:Ljava/lang/Object;
+
+    iput v3, v0, LS3/n$a;->h:I
+
+    invoke-interface {p0, p1, v0}, LS3/f;->e(Ljava/lang/Object;Lu3/e;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v1, :cond_8
+
+    :goto_3
+    return-object v1
+
+    :cond_8
+    :goto_4
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
+
+    :cond_9
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

@@ -6,6 +6,14 @@
 .implements Landroid/os/Parcelable;
 
 
+# annotations
+.annotation build Landroid/annotation/SuppressLint;
+    value = {
+        "BanParcelableUsage"
+    }
+.end annotation
+
+
 # static fields
 .field public static final CREATOR:Landroid/os/Parcelable$Creator;
     .annotation system Ldalvik/annotation/Signature;
@@ -19,20 +27,18 @@
 
 
 # instance fields
-.field public final i:I
+.field public final d:I
 
-.field public final j:Landroid/content/Intent;
+.field public final e:Landroid/content/Intent;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
-    new-instance v0, LT1/g;
+    new-instance v0, Lg/a$a;
 
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1}, LT1/g;-><init>(I)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     sput-object v0, Lg/a;->CREATOR:Landroid/os/Parcelable$Creator;
 
@@ -44,9 +50,9 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p2, p0, Lg/a;->i:I
+    iput p2, p0, Lg/a;->d:I
 
-    iput-object p1, p0, Lg/a;->j:Landroid/content/Intent;
+    iput-object p1, p0, Lg/a;->e:Landroid/content/Intent;
 
     return-void
 .end method
@@ -72,7 +78,7 @@
 
     const/4 v1, -0x1
 
-    iget v2, p0, Lg/a;->i:I
+    iget v2, p0, Lg/a;->d:I
 
     if-eq v2, v1, :cond_1
 
@@ -99,7 +105,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lg/a;->j:Landroid/content/Intent;
+    iget-object p0, p0, Lg/a;->e:Landroid/content/Intent;
 
     invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
@@ -119,13 +125,13 @@
 
     const-string v0, "dest"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget v0, p0, Lg/a;->i:I
+    iget v0, p0, Lg/a;->d:I
 
     invoke-virtual {p1, v0}, Landroid/os/Parcel;->writeInt(I)V
 
-    iget-object p0, p0, Lg/a;->j:Landroid/content/Intent;
+    iget-object p0, p0, Lg/a;->e:Landroid/content/Intent;
 
     if-nez p0, :cond_0
 

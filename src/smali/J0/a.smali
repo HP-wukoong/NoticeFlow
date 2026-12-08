@@ -1,86 +1,101 @@
-.class public final LJ0/a;
+.class public final synthetic LJ0/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# instance fields
-.field public final a:I
+# interfaces
+.implements Lu/y;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public static b(IIIII)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p0}, LJ0/i;->a(I)J
 
-    iput p1, p0, LJ0/a;->a:I
+    invoke-static {p1}, LJ0/i;->a(I)J
+
+    invoke-static {p2}, LJ0/i;->a(I)J
+
+    invoke-static {p3}, LJ0/i;->a(I)J
+
+    invoke-static {p4}, LJ0/i;->a(I)J
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public a(F)F
     .locals 1
 
-    instance-of v0, p1, LJ0/a;
+    const p0, 0x3eba2e8c
 
-    if-nez v0, :cond_0
+    cmpg-float p0, p1, p0
 
-    goto :goto_0
+    const/high16 v0, 0x40f20000    # 7.5625f
+
+    if-gez p0, :cond_0
+
+    mul-float/2addr v0, p1
+
+    mul-float/2addr v0, p1
+
+    return v0
 
     :cond_0
-    check-cast p1, LJ0/a;
+    const p0, 0x3f3a2e8c
 
-    iget p1, p1, LJ0/a;->a:I
+    cmpg-float p0, p1, p0
 
-    iget p0, p0, LJ0/a;->a:I
+    if-gez p0, :cond_1
 
-    if-eq p0, p1, :cond_1
+    const p0, 0x3f0ba2e9
 
-    :goto_0
-    const/4 p0, 0x0
+    sub-float/2addr p1, p0
 
-    return p0
+    mul-float/2addr v0, p1
+
+    mul-float/2addr v0, p1
+
+    const/high16 p0, 0x3f400000    # 0.75f
+
+    add-float/2addr v0, p0
+
+    return v0
 
     :cond_1
-    const/4 p0, 0x1
+    const p0, 0x3f68ba2f
 
-    return p0
-.end method
+    cmpg-float p0, p1, p0
 
-.method public final hashCode()I
-    .locals 0
+    if-gez p0, :cond_2
 
-    iget p0, p0, LJ0/a;->a:I
+    const p0, 0x3f51745d
 
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    sub-float/2addr p1, p0
 
-    move-result p0
+    mul-float/2addr v0, p1
 
-    return p0
-.end method
+    mul-float/2addr v0, p1
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    const/high16 p0, 0x3f700000    # 0.9375f
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    add-float/2addr v0, p0
 
-    const-string v1, "IndirectPointerEventPrimaryDirectionalMotionAxis(value="
+    return v0
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    :cond_2
+    const p0, 0x3f745d17
 
-    iget p0, p0, LJ0/a;->a:I
+    sub-float/2addr p1, p0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    mul-float/2addr v0, p1
 
-    const/16 p0, 0x29
+    mul-float/2addr v0, p1
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    const/high16 p0, 0x3f7c0000    # 0.984375f
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    add-float/2addr v0, p0
 
-    move-result-object p0
-
-    return-object p0
+    return v0
 .end method

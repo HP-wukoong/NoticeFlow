@@ -32,7 +32,7 @@
 
 # virtual methods
 .method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
-    .locals 1
+    .locals 0
 
     if-eqz p2, :cond_0
 
@@ -48,7 +48,7 @@
     :goto_0
     const-string p2, "com.spark.noticeflow.READ_DISMISS_TOGGLED"
 
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p1
 
@@ -59,17 +59,11 @@
     :cond_1
     iget-object p1, p0, Lcom/spark/noticeflow/service/InterceptNotificationService$readDismissReceiver$1;->this$0:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-    invoke-static {p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->access$getPrefs(Lcom/spark/noticeflow/service/InterceptNotificationService;)LX2/a;
+    invoke-static {p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->access$getPrefs(Lcom/spark/noticeflow/service/InterceptNotificationService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object p1
 
-    iget-object p1, p1, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string p2, "read_dismiss_enabled"
-
-    const/4 v0, 0x0
-
-    invoke-interface {p1, p2, v0}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-virtual {p1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getReadDismissEnabled()Z
 
     move-result p1
 
@@ -77,11 +71,11 @@
 
     iget-object p1, p0, Lcom/spark/noticeflow/service/InterceptNotificationService$readDismissReceiver$1;->this$0:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-    invoke-static {p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->access$getPrefs(Lcom/spark/noticeflow/service/InterceptNotificationService;)LX2/a;
+    invoke-static {p1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->access$getPrefs(Lcom/spark/noticeflow/service/InterceptNotificationService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object p1
 
-    invoke-virtual {p1}, LX2/a;->h()Z
+    invoke-virtual {p1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getDismissOnForeground()Z
 
     move-result p1
 

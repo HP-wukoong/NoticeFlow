@@ -19,11 +19,11 @@
 
 
 # instance fields
-.field public final i:Z
+.field private final message:Ljava/lang/String;
 
-.field public final j:Ljava/lang/String;
+.field private final success:Z
 
-.field public final k:Ljava/lang/String;
+.field private final version:Ljava/lang/String;
 
 
 # direct methods
@@ -44,19 +44,19 @@
 
     const-string v0, "version"
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "message"
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-boolean p1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iput-boolean p1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
-    iput-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iput-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
-    iput-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iput-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
     return-void
 .end method
@@ -68,21 +68,21 @@
 
     if-eqz p5, :cond_0
 
-    iget-boolean p1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean p1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
     :cond_0
     and-int/lit8 p5, p4, 0x2
 
     if-eqz p5, :cond_1
 
-    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
     :cond_1
     and-int/lit8 p4, p4, 0x4
 
     if-eqz p4, :cond_2
 
-    iget-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p3, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
     :cond_2
     invoke-virtual {p0, p1, p2, p3}, Lcom/spark/noticeflow/sdk/SdkPingResult;->copy(ZLjava/lang/String;Ljava/lang/String;)Lcom/spark/noticeflow/sdk/SdkPingResult;
@@ -97,7 +97,7 @@
 .method public final component1()Z
     .locals 0
 
-    iget-boolean p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
     return p0
 .end method
@@ -105,7 +105,7 @@
 .method public final component2()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -113,7 +113,7 @@
 .method public final component3()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -123,11 +123,11 @@
 
     const-string p0, "version"
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "message"
 
-    invoke-static {p3, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Lcom/spark/noticeflow/sdk/SdkPingResult;
 
@@ -165,20 +165,20 @@
     :cond_1
     check-cast p1, Lcom/spark/noticeflow/sdk/SdkPingResult;
 
-    iget-boolean v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
-    iget-boolean v3, p1, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean v3, p1, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
     if-eq v1, v3, :cond_2
 
     return v2
 
     :cond_2
-    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
-    iget-object v3, p1, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object v3, p1, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -187,11 +187,11 @@
     return v2
 
     :cond_3
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
-    iget-object p1, p1, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p1, p1, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
@@ -206,7 +206,7 @@
 .method public final getMessage()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -214,7 +214,7 @@
 .method public final getSuccess()Z
     .locals 0
 
-    iget-boolean p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
     return p0
 .end method
@@ -222,7 +222,7 @@
 .method public final getVersion()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
     return-object p0
 .end method
@@ -230,7 +230,7 @@
 .method public hashCode()I
     .locals 3
 
-    iget-boolean v0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean v0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
     invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
 
@@ -240,13 +240,13 @@
 
     mul-int/2addr v0, v1
 
-    iget-object v2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object v2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LB/a;->d(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LV/w;->a(IILjava/lang/String;)I
 
     move-result v0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
     invoke-virtual {p0}, Ljava/lang/String;->hashCode()I
 
@@ -258,35 +258,35 @@
 .end method
 
 .method public toString()Ljava/lang/String;
-    .locals 2
+    .locals 4
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-boolean v0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
-    const-string v1, "SdkPingResult(success="
+    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
-    iget-boolean v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    new-instance v2, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+    const-string v3, "SdkPingResult(success="
 
-    const-string v1, ", version="
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    const-string v0, ", version="
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    const-string v1, ", message="
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const-string v0, ", message="
 
-    const-string v1, ")"
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    const-string v0, ")"
 
-    invoke-static {v0, p0, v1}, LB/a;->r(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, p0, v0}, Lc/p;->a(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -298,17 +298,17 @@
 
     const-string p2, "dest"
 
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-boolean p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->i:Z
+    iget-boolean p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->success:Z
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeInt(I)V
 
-    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->j:Ljava/lang/String;
+    iget-object p2, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->version:Ljava/lang/String;
 
     invoke-virtual {p1, p2}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 
-    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->k:Ljava/lang/String;
+    iget-object p0, p0, Lcom/spark/noticeflow/sdk/SdkPingResult;->message:Ljava/lang/String;
 
     invoke-virtual {p1, p0}, Landroid/os/Parcel;->writeString(Ljava/lang/String;)V
 

@@ -1,23 +1,34 @@
-.class public interface abstract LQ3/i;
+.class public final LQ3/i;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LQ3/u;
-.implements LQ3/t;
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final a:LQ3/h;
+# instance fields
+.field public final synthetic d:LP3/j;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(LP3/j;)V
+    .locals 0
 
-    sget-object v0, LQ3/h;->a:LQ3/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sput-object v0, LQ3/i;->a:LQ3/h;
+    iput-object p1, p0, LQ3/i;->d:LP3/j;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    iget-object p0, p0, LQ3/i;->d:LP3/j;
+
+    invoke-static {p0}, LQ3/j;->a(LP3/j;)V
 
     return-void
 .end method

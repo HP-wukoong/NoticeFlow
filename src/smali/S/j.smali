@@ -1,78 +1,41 @@
-.class public final synthetic LS/j;
+.class public final LS/j;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/os/CancellationSignal$OnCancelListener;
 
+# static fields
+.field public static final a:Lb0/L;
 
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public static final b:Lb0/L;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    iput p1, p0, LS/j;->a:I
+    new-instance v0, LK2/w;
 
-    iput-object p2, p0, LS/j;->b:Ljava/lang/Object;
+    const/4 v1, 0x1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, v1}, LK2/w;-><init>(I)V
 
-    return-void
-.end method
+    new-instance v1, Lb0/L;
 
+    invoke-direct {v1, v0}, Lb0/L;-><init>(LE3/a;)V
 
-# virtual methods
-.method public final onCancel()V
-    .locals 3
+    sput-object v1, LS/j;->a:Lb0/L;
 
-    iget v0, p0, LS/j;->a:I
+    new-instance v0, LK2/w;
 
-    iget-object p0, p0, LS/j;->b:Ljava/lang/Object;
+    const/4 v1, 0x1
 
-    packed-switch v0, :pswitch_data_0
+    invoke-direct {v0, v1}, LK2/w;-><init>(I)V
 
-    check-cast p0, LO3/q0;
+    new-instance v1, Lb0/L;
 
-    const/4 v0, 0x0
+    invoke-direct {v1, v0}, Lb0/L;-><init>(LE3/a;)V
 
-    invoke-virtual {p0, v0}, LO3/j0;->b(Ljava/util/concurrent/CancellationException;)V
+    sput-object v1, LS/j;->b:Lb0/L;
 
     return-void
-
-    :pswitch_0
-    check-cast p0, LU/d0;
-
-    if-eqz p0, :cond_1
-
-    iget-object v0, p0, LU/d0;->d:LJ/V;
-
-    if-eqz v0, :cond_0
-
-    sget-wide v1, Ld1/N;->b:J
-
-    invoke-virtual {v0, v1, v2}, LJ/V;->e(J)V
-
-    :cond_0
-    iget-object p0, p0, LU/d0;->d:LJ/V;
-
-    if-eqz p0, :cond_1
-
-    sget-wide v0, Ld1/N;->b:J
-
-    invoke-virtual {p0, v0, v1}, LJ/V;->f(J)V
-
-    :cond_1
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

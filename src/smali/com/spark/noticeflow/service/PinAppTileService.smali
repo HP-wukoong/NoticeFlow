@@ -25,7 +25,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/PinAppTileService$Companion;-><init>(Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/PinAppTileService$Companion;-><init>(Lkotlin/jvm/internal/h;)V
 
     sput-object v0, Lcom/spark/noticeflow/service/PinAppTileService;->Companion:Lcom/spark/noticeflow/service/PinAppTileService$Companion;
 
@@ -44,134 +44,29 @@
     return-void
 .end method
 
-.method private final mostRecentApp()Ljava/lang/String;
-    .locals 6
+.method private final teardownIfIdle()V
+    .locals 1
 
-    const-class v0, Landroid/app/AppOpsManager;
+    new-instance v0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-direct {v0, p0}, Lcom/spark/noticeflow/feature/FeaturePreferences;-><init>(Landroid/content/Context;)V
 
-    move-result-object v0
-
-    check-cast v0, Landroid/app/AppOpsManager;
-
-    invoke-static {}, Landroid/os/Process;->myUid()I
-
-    move-result v1
-
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object v2
-
-    const-string v3, "android:get_usage_stats"
-
-    invoke-virtual {v0, v3, v1, v2}, Landroid/app/AppOpsManager;->unsafeCheckOpNoThrow(Ljava/lang/String;ILjava/lang/String;)I
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getQuickReturnEnabled()Z
 
     move-result v0
 
-    const/4 v1, 0x0
+    if-nez v0, :cond_0
 
-    if-eqz v0, :cond_0
+    sget-object v0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService;->Companion:Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;
 
-    return-object v1
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;->stop(Landroid/content/Context;)V
 
     :cond_0
-    const-class v0, Landroid/app/usage/UsageStatsManager;
+    sget-object v0, Lcom/spark/noticeflow/service/QuickReturnTileService;->Companion:Lcom/spark/noticeflow/service/QuickReturnTileService$Companion;
 
-    invoke-virtual {p0, v0}, Landroid/content/Context;->getSystemService(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/QuickReturnTileService$Companion;->requestTileUpdate(Landroid/content/Context;)Lp3/C;
 
-    move-result-object v0
-
-    check-cast v0, Landroid/app/usage/UsageStatsManager;
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v2
-
-    const-wide/32 v4, 0x493e0
-
-    sub-long/2addr v2, v4
-
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
-
-    move-result-wide v4
-
-    invoke-virtual {v0, v2, v3, v4, v5}, Landroid/app/usage/UsageStatsManager;->queryEvents(JJ)Landroid/app/usage/UsageEvents;
-
-    move-result-object v0
-
-    new-instance v2, Landroid/app/usage/UsageEvents$Event;
-
-    invoke-direct {v2}, Landroid/app/usage/UsageEvents$Event;-><init>()V
-
-    :cond_1
-    :goto_0
-    invoke-virtual {v0}, Landroid/app/usage/UsageEvents;->hasNextEvent()Z
-
-    move-result v3
-
-    if-eqz v3, :cond_2
-
-    invoke-virtual {v0, v2}, Landroid/app/usage/UsageEvents;->getNextEvent(Landroid/app/usage/UsageEvents$Event;)Z
-
-    invoke-virtual {v2}, Landroid/app/usage/UsageEvents$Event;->getEventType()I
-
-    move-result v3
-
-    const/4 v4, 0x1
-
-    if-ne v3, v4, :cond_1
-
-    invoke-virtual {v2}, Landroid/app/usage/UsageEvents$Event;->getPackageName()Ljava/lang/String;
-
-    move-result-object v3
-
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object v5
-
-    invoke-static {v3, v5}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_1
-
-    invoke-virtual {v2}, Landroid/app/usage/UsageEvents$Event;->getPackageName()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v5, "com.android.systemui"
-
-    invoke-static {v3, v5}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v3
-
-    if-nez v3, :cond_1
-
-    invoke-virtual {v2}, Landroid/app/usage/UsageEvents$Event;->getPackageName()Ljava/lang/String;
-
-    move-result-object v3
-
-    const-string v5, "getPackageName(...)"
-
-    invoke-static {v3, v5}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const-string v5, "launcher"
-
-    invoke-static {v3, v5, v4}, LM3/i;->t0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
-
-    move-result v3
-
-    if-nez v3, :cond_1
-
-    invoke-virtual {v2}, Landroid/app/usage/UsageEvents$Event;->getPackageName()Ljava/lang/String;
-
-    move-result-object v1
-
-    goto :goto_0
-
-    :cond_2
-    return-object v1
+    return-void
 .end method
 
 .method private final updateTile(Z)V
@@ -195,11 +90,11 @@
     :goto_0
     invoke-virtual {v0, p1}, Landroid/service/quicksettings/Tile;->setState(I)V
 
-    const-string p1, "Ghim \u1ee9ng d\u1ee5ng"
+    const-string p1, "Ghim app"
 
     invoke-virtual {v0, p1}, Landroid/service/quicksettings/Tile;->setLabel(Ljava/lang/CharSequence;)V
 
-    const p1, 0x7f0700b6
+    const p1, 0x7f070085
 
     invoke-static {p0, p1}, Landroid/graphics/drawable/Icon;->createWithResource(Landroid/content/Context;I)Landroid/graphics/drawable/Icon;
 
@@ -216,15 +111,15 @@
 
 # virtual methods
 .method public onClick()V
-    .locals 6
+    .locals 7
 
     invoke-super {p0}, Landroid/service/quicksettings/TileService;->onClick()V
 
-    new-instance v0, LX2/a;
+    new-instance v0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-direct {v0, p0}, LX2/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Lcom/spark/noticeflow/feature/FeaturePreferences;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0}, LX2/a;->C()Z
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getTileEnabled()Z
 
     move-result v1
 
@@ -232,121 +127,135 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v0, v2}, LX2/a;->K(Z)V
+    invoke-virtual {v0, v2}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setTileEnabled(Z)V
 
-    sget-object v0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService;->Companion:Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;
-
-    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;->stop(Landroid/content/Context;)V
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/PinAppTileService;->teardownIfIdle()V
 
     invoke-direct {p0, v2}, Lcom/spark/noticeflow/service/PinAppTileService;->updateTile(Z)V
 
     return-void
 
     :cond_0
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/PinAppTileService;->mostRecentApp()Ljava/lang/String;
+    sget-object v1, Lcom/spark/noticeflow/service/PinAppLiveUpdateService;->Companion:Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;
 
-    move-result-object v1
+    invoke-virtual {v1, p0}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;->queryForegroundApp(Landroid/content/Context;)Lp3/l;
 
-    const/4 v3, 0x1
+    move-result-object v3
 
-    if-nez v1, :cond_1
+    const/4 v4, 0x1
 
-    const-string v0, "H\u00e3y c\u1ea5p quy\u1ec1n truy c\u1eadp d\u1eef li\u1ec7u s\u1eed d\u1ee5ng v\u00e0 m\u1edf app c\u1ea7n d\u00f9ng tr\u01b0\u1edbc"
+    if-nez v3, :cond_1
 
-    invoke-static {p0, v0, v3}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+    const-string v2, "PERMISSION_REQUIRED"
 
-    move-result-object v0
+    invoke-virtual {v0, v2}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setPinnedPackage(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Landroid/widget/Toast;->show()V
+    const/4 v2, 0x0
 
-    invoke-direct {p0, v2}, Lcom/spark/noticeflow/service/PinAppTileService;->updateTile(Z)V
+    invoke-virtual {v0, v2}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setPinnedActivity(Ljava/lang/String;)V
+
+    const-string v2, "C\u1ea7n quy\u1ec1n"
+
+    invoke-virtual {v0, v2}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setPinnedLabel(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v4}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setTileEnabled(Z)V
+
+    invoke-virtual {v1, p0}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;->start(Landroid/content/Context;)V
+
+    invoke-direct {p0, v4}, Lcom/spark/noticeflow/service/PinAppTileService;->updateTile(Z)V
+
+    const-string v0, "H\u00e3y c\u1ea5p quy\u1ec1n truy c\u1eadp d\u1eef li\u1ec7u s\u1eed d\u1ee5ng"
+
+    invoke-static {p0, v0, v4}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
     return-void
 
     :cond_1
+    iget-object v1, v3, Lp3/l;->d:Ljava/lang/Object;
+
+    check-cast v1, Ljava/lang/String;
+
+    iget-object v3, v3, Lp3/l;->e:Ljava/lang/Object;
+
+    check-cast v3, Ljava/lang/String;
+
     :try_start_0
     invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
-    move-result-object v4
+    move-result-object v5
 
     invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
+    move-result-object v6
+
+    invoke-virtual {v6, v1, v2}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+
+    move-result-object v6
+
+    invoke-virtual {v5, v6}, Landroid/content/pm/PackageManager;->getApplicationLabel(Landroid/content/pm/ApplicationInfo;)Ljava/lang/CharSequence;
+
     move-result-object v5
 
-    invoke-virtual {v5, v1, v2}, Landroid/content/pm/PackageManager;->getApplicationInfo(Ljava/lang/String;I)Landroid/content/pm/ApplicationInfo;
+    invoke-virtual {v5}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object v5
-
-    invoke-virtual {v4, v5}, Landroid/content/pm/PackageManager;->getApplicationLabel(Landroid/content/pm/ApplicationInfo;)Ljava/lang/CharSequence;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object v4
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     goto :goto_0
 
     :catchall_0
-    move-exception v4
+    move-exception v5
 
-    invoke-static {v4}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {v5}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
-    move-result-object v4
+    move-result-object v5
 
     :goto_0
-    instance-of v5, v4, Lq3/h;
+    instance-of v6, v5, Lp3/n$a;
 
-    if-eqz v5, :cond_2
+    if-eqz v6, :cond_2
 
-    move-object v4, v1
+    move-object v5, v1
 
     :cond_2
-    check-cast v4, Ljava/lang/String;
+    check-cast v5, Ljava/lang/String;
 
-    const-string v5, "feature_preferences"
+    invoke-virtual {v0, v1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setPinnedPackage(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v5, v2}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
+    invoke-virtual {v0, v3}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setPinnedActivity(Ljava/lang/String;)V
 
-    move-result-object v2
+    invoke-virtual {v0, v5}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setPinnedLabel(Ljava/lang/String;)V
 
-    invoke-interface {v2}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v2
-
-    const-string v5, "pinned_package"
-
-    invoke-interface {v2, v5, v1}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v1
-
-    const-string v2, "pinned_label"
-
-    invoke-interface {v1, v2, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v1
-
-    const-string v2, "tile_enabled"
-
-    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences$Editor;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
-
-    move-result-object v1
-
-    invoke-interface {v1}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    invoke-virtual {v0, v3}, LX2/a;->K(Z)V
+    invoke-virtual {v0, v4}, Lcom/spark/noticeflow/feature/FeaturePreferences;->setTileEnabled(Z)V
 
     sget-object v0, Lcom/spark/noticeflow/service/PinAppLiveUpdateService;->Companion:Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;
 
-    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;->start(Landroid/content/Context;)Landroid/content/ComponentName;
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/PinAppLiveUpdateService$Companion;->start(Landroid/content/Context;)V
 
-    invoke-direct {p0, v3}, Lcom/spark/noticeflow/service/PinAppTileService;->updateTile(Z)V
+    invoke-direct {p0, v4}, Lcom/spark/noticeflow/service/PinAppTileService;->updateTile(Z)V
 
-    sget-object v0, Lcom/spark/noticeflow/service/PinAppTileService;->Companion:Lcom/spark/noticeflow/service/PinAppTileService$Companion;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/PinAppTileService$Companion;->requestTileUpdate(Landroid/content/Context;)Lq3/m;
+    const-string v1, "\u0110\u00e3 ghim: "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {p0, v0, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroid/widget/Toast;->show()V
 
     return-void
 .end method
@@ -356,11 +265,11 @@
 
     invoke-super {p0}, Landroid/service/quicksettings/TileService;->onStartListening()V
 
-    new-instance v0, LX2/a;
+    new-instance v0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-direct {v0, p0}, LX2/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Lcom/spark/noticeflow/feature/FeaturePreferences;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0}, LX2/a;->C()Z
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getTileEnabled()Z
 
     move-result v0
 

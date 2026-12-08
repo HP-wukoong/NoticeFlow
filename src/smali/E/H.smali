@@ -3,66 +3,98 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements LE3/l;
 
 
 # instance fields
-.field public final synthetic i:LE3/a;
+.field public final synthetic d:LE/N;
 
-.field public final synthetic j:Lt0/q;
-
-.field public final synthetic k:LE/Q;
-
-.field public final synthetic l:LE/J;
+.field public final synthetic e:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LE3/a;Lt0/q;LE/Q;LE/J;I)V
+.method public synthetic constructor <init>(LE/N;I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LE/H;->i:LE3/a;
+    iput-object p1, p0, LE/H;->d:LE/N;
 
-    iput-object p2, p0, LE/H;->j:Lt0/q;
-
-    iput-object p3, p0, LE/H;->k:LE/Q;
-
-    iput-object p4, p0, LE/H;->l:LE/J;
+    iput p2, p0, LE/H;->e:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    move-object v4, p1
+    check-cast p1, LF/J0;
 
-    check-cast v4, Ld0/k;
+    iget-object v0, p0, LE/H;->d:LE/N;
 
-    check-cast p2, Ljava/lang/Integer;
+    iget-object v0, v0, LE/N;->a:LE/a;
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-static {}, Lq0/g$a;->a()Lq0/g;
 
-    const/4 p1, 0x1
+    move-result-object v1
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    if-eqz v1, :cond_0
 
-    move-result v5
+    invoke-virtual {v1}, Lq0/g;->e()LE3/l;
 
-    iget-object v0, p0, LE/H;->i:LE3/a;
+    move-result-object v2
 
-    iget-object v1, p0, LE/H;->j:Lt0/q;
+    goto :goto_0
 
-    iget-object v2, p0, LE/H;->k:LE/Q;
+    :cond_0
+    const/4 v2, 0x0
 
-    iget-object v3, p0, LE/H;->l:LE/J;
+    :goto_0
+    invoke-static {v1}, Lq0/g$a;->b(Lq0/g;)Lq0/g;
 
-    invoke-static/range {v0 .. v5}, LE/q;->a(LE3/a;Lt0/q;LE/Q;LE/J;Ld0/k;I)V
+    move-result-object v3
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    invoke-static {v1, v3, v2}, Lq0/g$a;->d(Lq0/g;Lq0/g;LE3/l;)V
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {p1}, LF/J0;->b()I
+
+    move-result v0
+
+    const/4 v1, -0x1
+
+    if-ne v0, v1, :cond_1
+
+    const/4 v0, 0x2
+
+    goto :goto_1
+
+    :cond_1
+    invoke-interface {p1}, LF/J0;->b()I
+
+    move-result v0
+
+    :goto_1
+    const/4 v1, 0x0
+
+    :goto_2
+    if-ge v1, v0, :cond_2
+
+    iget v2, p0, LE/H;->e:I
+
+    add-int/2addr v2, v1
+
+    invoke-interface {p1, v2}, LF/J0;->a(I)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_2
+
+    :cond_2
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

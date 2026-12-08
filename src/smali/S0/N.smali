@@ -1,89 +1,61 @@
 .class public final LS0/N;
-.super Lkotlin/jvm/internal/n;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/a;
+
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.ui.platform.AndroidPlatformTextInputSession"
+    f = "AndroidPlatformTextInputSession.android.kt"
+    l = {
+        0x47
+    }
+    m = "startInputMethod"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final synthetic j:LS0/P;
+.field public synthetic d:Ljava/lang/Object;
 
-.field public final synthetic k:J
+.field public final synthetic e:LS0/S;
 
-.field public final synthetic l:J
-
-.field public final synthetic m:LS0/w0;
+.field public f:I
 
 
 # direct methods
-.method public constructor <init>(LS0/P;JJLS0/w0;)V
+.method public constructor <init>(LS0/S;Lw3/c;)V
     .locals 0
 
-    iput-object p1, p0, LS0/N;->j:LS0/P;
+    iput-object p1, p0, LS0/N;->e:LS0/S;
 
-    iput-wide p2, p0, LS0/N;->k:J
-
-    iput-wide p4, p0, LS0/N;->l:J
-
-    iput-object p6, p0, LS0/N;->m:LS0/w0;
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 4
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget-object v0, p0, LS0/N;->j:LS0/P;
+    iput-object p1, p0, LS0/N;->d:Ljava/lang/Object;
 
-    invoke-virtual {v0}, LS0/P;->f1()LS0/M;
+    iget p1, p0, LS0/N;->f:I
 
-    move-result-object v1
+    const/high16 v0, -0x80000000
 
-    const/4 v2, 0x0
+    or-int/2addr p1, v0
 
-    iput-boolean v2, v1, LS0/M;->i:Z
+    iput p1, p0, LS0/N;->f:I
 
-    invoke-virtual {v0}, LS0/P;->f1()LS0/M;
+    iget-object p1, p0, LS0/N;->e:LS0/S;
 
-    move-result-object v1
+    const/4 v0, 0x0
 
-    iget-wide v2, p0, LS0/N;->k:J
+    invoke-virtual {p1, v0, p0}, LS0/S;->b(LU/D0;Lw3/c;)V
 
-    iput-wide v2, v1, LS0/M;->j:J
-
-    invoke-virtual {v0}, LS0/P;->f1()LS0/M;
-
-    move-result-object v1
-
-    iget-wide v2, p0, LS0/N;->l:J
-
-    iput-wide v2, v1, LS0/M;->k:J
-
-    iget-object p0, p0, LS0/N;->m:LS0/w0;
-
-    iget-object p0, p0, LS0/w0;->i:LQ0/Q;
-
-    invoke-interface {p0}, LQ0/Q;->e()LE3/c;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_0
-
-    invoke-virtual {v0}, LS0/P;->f1()LS0/M;
-
-    move-result-object v0
-
-    invoke-interface {p0, v0}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    :cond_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lv3/a;->d:Lv3/a;
 
     return-object p0
 .end method

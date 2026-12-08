@@ -86,7 +86,7 @@
 
     sput-object v0, Lrikka/shizuku/Shizuku;->SHIZUKU_APPLICATION:Lmoe/shizuku/server/IShizukuApplication;
 
-    new-instance v0, Lrikka/shizuku/c;
+    new-instance v0, Lrikka/shizuku/e;
 
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
@@ -292,11 +292,9 @@
     .line 4
     invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance p1, Lrikka/shizuku/f;
+    new-instance p1, Lrikka/shizuku/a;
 
-    const/4 v0, 0x1
-
-    invoke-direct {p1, v0, p0}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p0}, Lrikka/shizuku/a;-><init>(Lrikka/shizuku/Shizuku$OnBinderReceivedListener;)V
 
     invoke-virtual {p2, p1}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -325,11 +323,9 @@
 
     invoke-static {p0}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v0, Lrikka/shizuku/f;
+    new-instance v0, Lrikka/shizuku/a;
 
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1, p0}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, p0}, Lrikka/shizuku/a;-><init>(Lrikka/shizuku/Shizuku$OnBinderReceivedListener;)V
 
     invoke-virtual {p1, v0}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1322,7 +1318,7 @@
 .end method
 
 .method public static removeBinderDeadListener(Lrikka/shizuku/Shizuku$OnBinderDeadListener;)Z
-    .locals 4
+    .locals 3
 
     sget-object v0, Lrikka/shizuku/Shizuku;->RECEIVED_LISTENERS:Ljava/util/List;
 
@@ -1331,11 +1327,9 @@
     :try_start_0
     sget-object v1, Lrikka/shizuku/Shizuku;->DEAD_LISTENERS:Ljava/util/List;
 
-    new-instance v2, Lrikka/shizuku/b;
+    new-instance v2, Lrikka/shizuku/d;
 
-    const/4 v3, 0x0
-
-    invoke-direct {v2, v3, p0}, Lrikka/shizuku/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, p0}, Lrikka/shizuku/d;-><init>(Lrikka/shizuku/Shizuku$OnBinderDeadListener;)V
 
     invoke-interface {v1, v2}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
 
@@ -1356,18 +1350,16 @@
 .end method
 
 .method public static removeBinderReceivedListener(Lrikka/shizuku/Shizuku$OnBinderReceivedListener;)Z
-    .locals 3
+    .locals 2
 
     sget-object v0, Lrikka/shizuku/Shizuku;->RECEIVED_LISTENERS:Ljava/util/List;
 
     monitor-enter v0
 
     :try_start_0
-    new-instance v1, Lrikka/shizuku/b;
+    new-instance v1, Lrikka/shizuku/h;
 
-    const/4 v2, 0x2
-
-    invoke-direct {v1, v2, p0}, Lrikka/shizuku/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, p0}, Lrikka/shizuku/h;-><init>(Lrikka/shizuku/Shizuku$OnBinderReceivedListener;)V
 
     invoke-interface {v0, v1}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
 
@@ -1388,7 +1380,7 @@
 .end method
 
 .method public static removeRequestPermissionResultListener(Lrikka/shizuku/Shizuku$OnRequestPermissionResultListener;)Z
-    .locals 4
+    .locals 3
 
     sget-object v0, Lrikka/shizuku/Shizuku;->RECEIVED_LISTENERS:Ljava/util/List;
 
@@ -1397,11 +1389,9 @@
     :try_start_0
     sget-object v1, Lrikka/shizuku/Shizuku;->PERMISSION_LISTENERS:Ljava/util/List;
 
-    new-instance v2, Lrikka/shizuku/b;
+    new-instance v2, Lrikka/shizuku/g;
 
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v3, p0}, Lrikka/shizuku/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, p0}, Lrikka/shizuku/g;-><init>(Lrikka/shizuku/Shizuku$OnRequestPermissionResultListener;)V
 
     invoke-interface {v1, v2}, Ljava/util/Collection;->removeIf(Ljava/util/function/Predicate;)Z
 
@@ -1475,7 +1465,7 @@
 .end method
 
 .method private static scheduleBinderDeadListeners()V
-    .locals 6
+    .locals 5
 
     sget-object v0, Lrikka/shizuku/Shizuku;->RECEIVED_LISTENERS:Ljava/util/List;
 
@@ -1521,9 +1511,7 @@
 
     new-instance v4, Lrikka/shizuku/f;
 
-    const/4 v5, 0x2
-
-    invoke-direct {v4, v5, v2}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v2}, Lrikka/shizuku/f;-><init>(Lrikka/shizuku/Shizuku$OnBinderDeadListener;)V
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1568,9 +1556,7 @@
 
     new-instance v4, Lrikka/shizuku/f;
 
-    const/4 v5, 0x2
-
-    invoke-direct {v4, v5, v2}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v2}, Lrikka/shizuku/f;-><init>(Lrikka/shizuku/Shizuku$OnBinderDeadListener;)V
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1590,7 +1576,7 @@
 .end method
 
 .method private static scheduleBinderReceivedListeners()V
-    .locals 6
+    .locals 5
 
     sget-object v0, Lrikka/shizuku/Shizuku;->RECEIVED_LISTENERS:Ljava/util/List;
 
@@ -1632,11 +1618,9 @@
 
     invoke-static {v2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Lrikka/shizuku/f;
+    new-instance v4, Lrikka/shizuku/a;
 
-    const/4 v5, 0x1
-
-    invoke-direct {v4, v5, v2}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v2}, Lrikka/shizuku/a;-><init>(Lrikka/shizuku/Shizuku$OnBinderReceivedListener;)V
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1679,11 +1663,9 @@
 
     invoke-static {v2}, Ljava/util/Objects;->requireNonNull(Ljava/lang/Object;)Ljava/lang/Object;
 
-    new-instance v4, Lrikka/shizuku/f;
+    new-instance v4, Lrikka/shizuku/a;
 
-    const/4 v5, 0x1
-
-    invoke-direct {v4, v5, v2}, Lrikka/shizuku/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v2}, Lrikka/shizuku/a;-><init>(Lrikka/shizuku/Shizuku$OnBinderReceivedListener;)V
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1710,7 +1692,7 @@
 .end method
 
 .method private static scheduleRequestPermissionResultListener(II)V
-    .locals 6
+    .locals 5
 
     sget-object v0, Lrikka/shizuku/Shizuku;->RECEIVED_LISTENERS:Ljava/util/List;
 
@@ -1746,11 +1728,9 @@
 
     move-result-object v3
 
-    new-instance v4, Lrikka/shizuku/a;
+    new-instance v4, Lrikka/shizuku/b;
 
-    const/4 v5, 0x0
-
-    invoke-direct {v4, v2, p0, p1, v5}, Lrikka/shizuku/a;-><init>(Lrikka/shizuku/Shizuku$ListenerHolder;III)V
+    invoke-direct {v4, v2, p0, p1}, Lrikka/shizuku/b;-><init>(Lrikka/shizuku/Shizuku$ListenerHolder;II)V
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 
@@ -1785,11 +1765,9 @@
     :cond_1
     sget-object v3, Lrikka/shizuku/Shizuku;->MAIN_HANDLER:Landroid/os/Handler;
 
-    new-instance v4, Lrikka/shizuku/a;
+    new-instance v4, Lrikka/shizuku/c;
 
-    const/4 v5, 0x1
-
-    invoke-direct {v4, v2, p0, p1, v5}, Lrikka/shizuku/a;-><init>(Lrikka/shizuku/Shizuku$ListenerHolder;III)V
+    invoke-direct {v4, v2, p0, p1}, Lrikka/shizuku/c;-><init>(Lrikka/shizuku/Shizuku$ListenerHolder;II)V
 
     invoke-virtual {v3, v4}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
 

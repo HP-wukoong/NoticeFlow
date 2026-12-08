@@ -1,52 +1,93 @@
-.class public final Lo1/n;
-.super Ljava/lang/Object;
+.class public final enum Lo1/n;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
-# interfaces
-.implements Lo1/o;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "Lo1/n;",
+        ">;"
+    }
+.end annotation
 
 
 # static fields
-.field public static final a:Lo1/n;
+.field public static final enum d:Lo1/n;
+
+.field public static final enum e:Lo1/n;
+
+.field public static final synthetic f:[Lo1/n;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 4
 
     new-instance v0, Lo1/n;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const-string v1, "Ltr"
 
-    sput-object v0, Lo1/n;->a:Lo1/n;
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lo1/n;->d:Lo1/n;
+
+    new-instance v1, Lo1/n;
+
+    const-string v2, "Rtl"
+
+    const/4 v3, 0x1
+
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, Lo1/n;->e:Lo1/n;
+
+    filled-new-array {v0, v1}, [Lo1/n;
+
+    move-result-object v0
+
+    sput-object v0, Lo1/n;->f:[Lo1/n;
+
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
 .end method
 
-
-# virtual methods
-.method public final a()J
-    .locals 2
-
-    sget p0, LA0/w;->i:I
-
-    sget-wide v0, LA0/w;->h:J
-
-    return-wide v0
-.end method
-
-.method public final b()LA0/s;
+.method public constructor <init>()V
     .locals 0
 
     const/4 p0, 0x0
 
+    throw p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lo1/n;
+    .locals 1
+
+    const-class v0, Lo1/n;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, Lo1/n;
+
     return-object p0
 .end method
 
-.method public final c()F
-    .locals 0
+.method public static values()[Lo1/n;
+    .locals 1
 
-    const/high16 p0, 0x7fc00000    # Float.NaN
+    sget-object v0, Lo1/n;->f:[Lo1/n;
 
-    return p0
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [Lo1/n;
+
+    return-object v0
 .end method

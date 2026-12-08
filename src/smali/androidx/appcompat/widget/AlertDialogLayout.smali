@@ -1,23 +1,21 @@
 .class public Landroidx/appcompat/widget/AlertDialogLayout;
-.super Ln/W;
+.super Landroidx/appcompat/widget/b;
 .source "SourceFile"
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 1
+    .locals 0
 
-    const/4 v0, 0x0
-
-    invoke-direct {p0, p1, p2, v0}, Ln/W;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    invoke-direct {p0, p1, p2}, Landroidx/appcompat/widget/b;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
 
     return-void
 .end method
 
-.method public static i(Landroid/view/View;)I
+.method public static h(Landroid/view/View;)I
     .locals 3
 
-    sget-object v0, LO1/G;->a:[I
+    sget-object v0, LG1/u;->a:LG1/u$a;
 
     invoke-virtual {p0}, Landroid/view/View;->getMinimumHeight()I
 
@@ -48,7 +46,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Landroidx/appcompat/widget/AlertDialogLayout;->i(Landroid/view/View;)I
+    invoke-static {p0}, Landroidx/appcompat/widget/AlertDialogLayout;->h(Landroid/view/View;)I
 
     move-result p0
 
@@ -91,7 +89,7 @@
 
     move-result v1
 
-    invoke-virtual {p0}, Ln/W;->getGravity()I
+    invoke-virtual {p0}, Landroidx/appcompat/widget/b;->getGravity()I
 
     move-result v2
 
@@ -142,7 +140,7 @@
     add-int p3, p5, v3
 
     :goto_0
-    invoke-virtual {p0}, Ln/W;->getDividerDrawable()Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p0}, Landroidx/appcompat/widget/b;->getDividerDrawable()Landroid/graphics/drawable/Drawable;
 
     move-result-object p5
 
@@ -188,7 +186,7 @@
 
     move-result-object v6
 
-    check-cast v6, Ln/V;
+    check-cast v6, Landroidx/appcompat/widget/b$a;
 
     iget v7, v6, Landroid/widget/LinearLayout$LayoutParams;->gravity:I
 
@@ -247,7 +245,7 @@
     goto :goto_2
 
     :goto_3
-    invoke-virtual {p0, v0}, Ln/W;->h(I)Z
+    invoke-virtual {p0, v0}, Landroidx/appcompat/widget/b;->g(I)Z
 
     move-result v8
 
@@ -326,7 +324,7 @@
 
     move-result v8
 
-    const v10, 0x7f0801c1
+    const v10, 0x7f0800c8
 
     if-ne v8, v10, :cond_1
 
@@ -335,7 +333,7 @@
     goto :goto_1
 
     :cond_1
-    const v10, 0x7f080060
+    const v10, 0x7f080049
 
     if-ne v8, v10, :cond_2
 
@@ -344,11 +342,11 @@
     goto :goto_1
 
     :cond_2
-    const v10, 0x7f08007a
+    const v10, 0x7f080054
 
     if-eq v8, v10, :cond_3
 
-    const v10, 0x7f080081
+    const v10, 0x7f080056
 
     if-ne v8, v10, :cond_4
 
@@ -356,7 +354,7 @@
     if-eqz v5, :cond_5
 
     :cond_4
-    invoke-super/range {p0 .. p2}, Ln/W;->onMeasure(II)V
+    invoke-super/range {p0 .. p2}, Landroidx/appcompat/widget/b;->onMeasure(II)V
 
     return-void
 
@@ -419,7 +417,7 @@
 
     invoke-virtual {v4, v1, v3}, Landroid/view/View;->measure(II)V
 
-    invoke-static {v4}, Landroidx/appcompat/widget/AlertDialogLayout;->i(Landroid/view/View;)I
+    invoke-static {v4}, Landroidx/appcompat/widget/AlertDialogLayout;->h(Landroid/view/View;)I
 
     move-result v11
 
@@ -644,7 +642,7 @@
 
     move-object v9, v3
 
-    check-cast v9, Ln/V;
+    check-cast v9, Landroidx/appcompat/widget/b$a;
 
     iget v3, v9, Landroid/widget/LinearLayout$LayoutParams;->width:I
 

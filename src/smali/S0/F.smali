@@ -1,37 +1,39 @@
-.class public abstract synthetic LS0/F;
+.class public final LS0/F;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # static fields
-.field public static final synthetic a:[I
+.field public static final a:LS0/F;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 1
 
-    invoke-static {}, LS0/C;->values()[LS0/C;
+    new-instance v0, LS0/F;
 
-    move-result-object v0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    array-length v0, v0
-
-    new-array v0, v0, [I
-
-    :try_start_0
-    sget-object v1, LS0/C;->i:LS0/C;
-
-    const/4 v1, 0x4
-
-    const/4 v2, 0x1
-
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
-    :catch_0
-    sput-object v0, LS0/F;->a:[I
+    sput-object v0, LS0/F;->a:LS0/F;
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/view/View;Lv0/i;Lv0/c;)Z
+    .locals 0
+
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 p0, 0x0
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p0, p3, p0, p2}, Landroid/view/View;->startDragAndDrop(Landroid/content/ClipData;Landroid/view/View$DragShadowBuilder;Ljava/lang/Object;I)Z
+
+    move-result p0
+
+    return p0
 .end method

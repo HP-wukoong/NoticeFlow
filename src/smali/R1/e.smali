@@ -1,216 +1,154 @@
-.class public final synthetic LR1/e;
+.class public final LR1/e;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LO1/n;
-.implements Lg/b;
+.implements Landroid/text/method/KeyListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LR1/e$a;
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:Ljava/lang/Object;
+.field public final a:Landroid/text/method/KeyListener;
+
+.field public final b:LR1/e$a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
-    .locals 0
+.method public constructor <init>(Landroid/text/method/KeyListener;)V
+    .locals 1
 
-    iput-object p1, p0, LR1/e;->i:Ljava/lang/Object;
+    new-instance v0, LR1/e$a;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LR1/e;->a:Landroid/text/method/KeyListener;
+
+    iput-object v0, p0, LR1/e;->b:LR1/e$a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()V
-    .locals 8
-
-    iget-object p0, p0, LR1/e;->i:Ljava/lang/Object;
-
-    check-cast p0, LE3/e;
-
-    sget-object v0, Lr0/n;->c:Ljava/lang/Object;
-
-    monitor-enter v0
-
-    :try_start_0
-    sget-object v1, Lr0/n;->h:Ljava/lang/Object;
-
-    const-string v2, "<this>"
-
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v2, Ljava/util/ArrayList;
-
-    invoke-static {v1}, Lr3/m;->m0(Ljava/lang/Iterable;)I
-
-    move-result v3
-
-    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(I)V
-
-    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v1
-
-    const/4 v3, 0x0
-
-    move v4, v3
-
-    :cond_0
-    :goto_0
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v5
-
-    if-eqz v5, :cond_2
-
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v5
-
-    const/4 v6, 0x1
-
-    if-nez v4, :cond_1
-
-    invoke-static {v5, p0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v7
-
-    if-eqz v7, :cond_1
-
-    move v4, v6
-
-    move v6, v3
-
-    :cond_1
-    if-eqz v6, :cond_0
-
-    invoke-virtual {v2, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    goto :goto_0
-
-    :cond_2
-    sput-object v2, Lr0/n;->h:Ljava/lang/Object;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    monitor-exit v0
-
-    return-void
-
-    :catchall_0
-    move-exception p0
-
-    monitor-exit v0
-
-    throw p0
-.end method
-
-.method public b(Ljava/lang/Object;)V
+.method public final clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
     .locals 0
 
-    iget-object p0, p0, LR1/e;->i:Ljava/lang/Object;
+    iget-object p0, p0, LR1/e;->a:Landroid/text/method/KeyListener;
 
-    check-cast p0, Ld0/b0;
-
-    invoke-interface {p0}, Ld0/Q0;->getValue()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, LE3/c;
-
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1, p2, p3}, Landroid/text/method/KeyListener;->clearMetaKeyState(Landroid/view/View;Landroid/text/Editable;I)V
 
     return-void
 .end method
 
-.method public c(Landroid/view/View;LO1/Y;)LO1/Y;
-    .locals 5
+.method public final getInputType()I
+    .locals 0
 
-    iget-object p0, p0, LR1/e;->i:Ljava/lang/Object;
+    iget-object p0, p0, LR1/e;->a:Landroid/text/method/KeyListener;
 
-    check-cast p0, LR1/h;
-
-    iget-object p1, p0, LR1/h;->b:Ljava/util/ArrayList;
-
-    iget-object v0, p2, LO1/Y;->a:LO1/V;
-
-    const/16 v1, 0x207
-
-    invoke-virtual {v0, v1}, LO1/V;->f(I)LG1/b;
-
-    move-result-object v2
-
-    const/16 v3, 0x40
-
-    invoke-virtual {v0, v3}, LO1/V;->f(I)LG1/b;
-
-    move-result-object v4
-
-    invoke-static {v2, v4}, LG1/b;->a(LG1/b;LG1/b;)LG1/b;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v1}, LO1/V;->g(I)LG1/b;
-
-    move-result-object v1
-
-    invoke-virtual {v0, v3}, LO1/V;->g(I)LG1/b;
-
-    move-result-object v0
-
-    invoke-static {v1, v0}, LG1/b;->a(LG1/b;LG1/b;)LG1/b;
-
-    move-result-object v0
-
-    iget-object v1, p0, LR1/h;->c:LG1/b;
-
-    invoke-virtual {v2, v1}, LG1/b;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, p0, LR1/h;->d:LG1/b;
-
-    invoke-virtual {v0, v1}, LG1/b;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    :cond_0
-    iput-object v2, p0, LR1/h;->c:LG1/b;
-
-    iput-object v0, p0, LR1/h;->d:LG1/b;
-
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
+    invoke-interface {p0}, Landroid/text/method/KeyListener;->getInputType()I
 
     move-result p0
 
-    add-int/lit8 p0, p0, -0x1
+    return p0
+.end method
 
-    :goto_0
-    if-ltz p0, :cond_1
+.method public final onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 3
 
-    invoke-virtual {p1, p0}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+    iget-object v0, p0, LR1/e;->b:LR1/e$a;
 
-    move-result-object v1
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    check-cast v1, LR1/c;
+    const/16 v0, 0x43
 
-    iput-object v2, v1, LR1/c;->c:LG1/b;
+    const/4 v1, 0x1
 
-    iput-object v0, v1, LR1/c;->d:LG1/b;
+    const/4 v2, 0x0
 
-    invoke-virtual {v1}, LR1/c;->c()V
+    if-eq p3, v0, :cond_1
 
-    add-int/lit8 p0, p0, -0x1
+    const/16 v0, 0x70
+
+    if-eq p3, v0, :cond_0
+
+    move v0, v2
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {p2, p4, v1}, Landroidx/emoji2/text/f;->a(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+
+    move-result v0
 
     goto :goto_0
 
     :cond_1
-    return-object p2
+    invoke-static {p2, p4, v2}, Landroidx/emoji2/text/f;->a(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+
+    move-result v0
+
+    :goto_0
+    if-eqz v0, :cond_2
+
+    invoke-static {p2}, Landroid/text/method/MetaKeyKeyListener;->adjustMetaAfterKeypress(Landroid/text/Spannable;)V
+
+    move v0, v1
+
+    goto :goto_1
+
+    :cond_2
+    move v0, v2
+
+    :goto_1
+    if-nez v0, :cond_4
+
+    iget-object p0, p0, LR1/e;->a:Landroid/text/method/KeyListener;
+
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyDown(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    goto :goto_2
+
+    :cond_3
+    return v2
+
+    :cond_4
+    :goto_2
+    return v1
+.end method
+
+.method public final onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+    .locals 0
+
+    iget-object p0, p0, LR1/e;->a:Landroid/text/method/KeyListener;
+
+    invoke-interface {p0, p1, p2, p3}, Landroid/text/method/KeyListener;->onKeyOther(Landroid/view/View;Landroid/text/Editable;Landroid/view/KeyEvent;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+    .locals 0
+
+    iget-object p0, p0, LR1/e;->a:Landroid/text/method/KeyListener;
+
+    invoke-interface {p0, p1, p2, p3, p4}, Landroid/text/method/KeyListener;->onKeyUp(Landroid/view/View;Landroid/text/Editable;ILandroid/view/KeyEvent;)Z
+
+    move-result p0
+
+    return p0
 .end method

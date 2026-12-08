@@ -1,55 +1,174 @@
 .class public final LZ0/a;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T::",
+        "Lp3/f<",
+        "+",
+        "Ljava/lang/Boolean;",
+        ">;>",
+        "Ljava/lang/Object;"
+    }
+.end annotation
+
+
 # instance fields
-.field public i:Landroid/view/ScrollCaptureSession;
+.field public final a:Ljava/lang/String;
 
-.field public j:Lp1/k;
-
-.field public k:I
-
-.field public l:I
-
-.field public synthetic m:Ljava/lang/Object;
-
-.field public final synthetic n:LZ0/d;
-
-.field public o:I
+.field public final b:Lp3/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(LZ0/d;Lx3/c;)V
+.method public constructor <init>(Ljava/lang/String;Lp3/f;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/String;",
+            "TT;)V"
+        }
+    .end annotation
 
-    iput-object p1, p0, LZ0/a;->n:LZ0/d;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, LZ0/a;->a:Ljava/lang/String;
+
+    iput-object p2, p0, LZ0/a;->b:Lp3/f;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final a()Ljava/lang/String;
+    .locals 0
 
-    iput-object p1, p0, LZ0/a;->m:Ljava/lang/Object;
+    iget-object p0, p0, LZ0/a;->a:Ljava/lang/String;
 
-    iget p1, p0, LZ0/a;->o:I
+    return-object p0
+.end method
 
-    const/high16 v0, -0x80000000
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
-    or-int/2addr p1, v0
+    const/4 v0, 0x1
 
-    iput p1, p0, LZ0/a;->o:I
+    if-ne p0, p1, :cond_0
 
-    iget-object p1, p0, LZ0/a;->n:LZ0/d;
+    return v0
+
+    :cond_0
+    instance-of v1, p1, LZ0/a;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, LZ0/a;
+
+    iget-object v1, p1, LZ0/a;->a:Ljava/lang/String;
+
+    iget-object v3, p0, LZ0/a;->a:Ljava/lang/String;
+
+    invoke-static {v3, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object p0, p0, LZ0/a;->b:Lp3/f;
+
+    iget-object p1, p1, LZ0/a;->b:Lp3/f;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_3
+
+    return v2
+
+    :cond_3
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 2
 
     const/4 v0, 0x0
 
-    invoke-static {p1, v0, v0, p0}, LZ0/d;->a(LZ0/d;Landroid/view/ScrollCaptureSession;Lp1/k;Lx3/c;)Ljava/lang/Object;
+    iget-object v1, p0, LZ0/a;->a:Ljava/lang/String;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    move-result v1
+
+    goto :goto_0
+
+    :cond_0
+    move v1, v0
+
+    :goto_0
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object p0, p0, LZ0/a;->b:Lp3/f;
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    :cond_1
+    add-int/2addr v1, v0
+
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "AccessibilityAction(label="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, LZ0/a;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", action="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, LZ0/a;->b:Lp3/f;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

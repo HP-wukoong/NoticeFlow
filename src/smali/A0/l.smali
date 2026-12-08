@@ -1,29 +1,11 @@
-.class public abstract LA0/l;
-.super Ljava/lang/Object;
+.class public final LA0/l;
+.super LA0/m;
 .source "SourceFile"
 
 
-# direct methods
-.method public static final a()LA0/i;
-    .locals 2
+# virtual methods
+.method public final a(J)J
+    .locals 0
 
-    new-instance v0, LA0/i;
-
-    new-instance v1, Landroid/graphics/Path;
-
-    invoke-direct {v1}, Landroid/graphics/Path;-><init>()V
-
-    invoke-direct {v0, v1}, LA0/i;-><init>(Landroid/graphics/Path;)V
-
-    return-object v0
-.end method
-
-.method public static final b(Ljava/lang/String;)V
-    .locals 1
-
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    return-wide p1
 .end method

@@ -1,60 +1,21 @@
-.class public final synthetic Lm3/h;
+.class public final Lm3/h;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
-
-
-# instance fields
-.field public final synthetic i:Ljava/lang/String;
-
-.field public final synthetic j:I
-
-.field public final synthetic k:I
-
 
 # direct methods
-.method public synthetic constructor <init>(IILjava/lang/String;)V
-    .locals 0
+.method public static a(Lm3/z;LE3/l;)Ls0/h;
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sget-object v0, Lm3/A;->f:Lm3/A;
 
-    iput-object p3, p0, Lm3/h;->i:Ljava/lang/String;
+    const-string v1, "style"
 
-    iput p1, p0, Lm3/h;->j:I
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput p2, p0, Lm3/h;->k:I
+    new-instance v1, Lm3/m;
 
-    return-void
-.end method
+    invoke-direct {v1, p0, v0, p1}, Lm3/m;-><init>(Lm3/z;Lm3/A;LE3/l;)V
 
-
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    check-cast p1, Ld0/k;
-
-    check-cast p2, Ljava/lang/Integer;
-
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget p2, p0, Lm3/h;->j:I
-
-    or-int/lit8 p2, p2, 0x1
-
-    invoke-static {p2}, Ld0/q;->C(I)I
-
-    move-result p2
-
-    iget-object v0, p0, Lm3/h;->i:Ljava/lang/String;
-
-    iget p0, p0, Lm3/h;->k:I
-
-    invoke-static {v0, p1, p2, p0}, Lm3/e;->h(Ljava/lang/String;Ld0/k;II)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
+    return-object v1
 .end method

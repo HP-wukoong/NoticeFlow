@@ -1,243 +1,173 @@
-.class public final synthetic Ly/g;
-.super Ljava/lang/Object;
+.class public final Ly/g;
+.super Lw3/i;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "LP3/C;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.gestures.DefaultDraggableState$drag$2"
+    f = "Draggable.kt"
+    l = {
+        0x440
+    }
+    m = "invokeSuspend"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:I
+.field public d:I
 
-.field public final synthetic j:F
+.field public final synthetic e:Ly/i;
 
-.field public final synthetic k:Lkotlin/jvm/internal/u;
-
-.field public final synthetic l:Lx/s0;
-
-.field public final synthetic m:LE3/c;
+.field public final synthetic f:Ly/G;
 
 
 # direct methods
-.method public synthetic constructor <init>(FLkotlin/jvm/internal/u;Lx/s0;LE3/c;I)V
-    .locals 0
+.method public constructor <init>(Ly/i;Ly/G;Lu3/e;)V
+    .locals 1
 
-    iput p5, p0, Ly/g;->i:I
+    sget-object v0, Lw/u0;->d:Lw/u0;
 
-    iput p1, p0, Ly/g;->j:F
+    iput-object p1, p0, Ly/g;->e:Ly/i;
 
-    iput-object p2, p0, Ly/g;->k:Lkotlin/jvm/internal/u;
+    iput-object p2, p0, Ly/g;->f:Ly/G;
 
-    iput-object p3, p0, Ly/g;->l:Lx/s0;
+    const/4 p1, 0x2
 
-    iput-object p4, p0, Ly/g;->m:LE3/c;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, p3}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 5
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
 
-    iget v0, p0, Ly/g;->i:I
+    new-instance p1, Ly/g;
 
-    packed-switch v0, :pswitch_data_0
+    sget-object v0, Lw/u0;->d:Lw/u0;
 
-    iget-object v0, p0, Ly/g;->l:Lx/s0;
+    iget-object v0, p0, Ly/g;->f:Ly/G;
 
-    check-cast p1, Lt/i;
+    iget-object p0, p0, Ly/g;->e:Ly/i;
 
-    iget-object v1, p1, Lt/i;->e:Ld0/k0;
+    invoke-direct {p1, p0, v0, p2}, Ly/g;-><init>(Ly/i;Ly/G;Lu3/e;)V
 
-    invoke-virtual {v1}, Ld0/k0;->getValue()Ljava/lang/Object;
+    return-object p1
+.end method
 
-    move-result-object v1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    check-cast v1, Ljava/lang/Number;
+    check-cast p1, LP3/C;
 
-    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
+    check-cast p2, Lu3/e;
 
-    move-result v1
+    invoke-virtual {p0, p1, p2}, Ly/g;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
-    iget v2, p0, Ly/g;->j:F
+    move-result-object p0
 
-    invoke-static {v1, v2}, Ly/j;->d(FF)F
+    check-cast p0, Ly/g;
 
-    move-result v1
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
-    iget-object v2, p0, Ly/g;->k:Lkotlin/jvm/internal/u;
+    invoke-virtual {p0, p1}, Ly/g;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget v3, v2, Lkotlin/jvm/internal/u;->i:F
+    move-result-object p0
 
-    sub-float v3, v1, v3
+    return-object p0
+.end method
 
-    :try_start_0
-    invoke-interface {v0, v3}, Lx/s0;->a(F)F
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
 
-    move-result v0
-    :try_end_0
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+    sget-object v0, Lv3/a;->d:Lv3/a;
+
+    iget v1, p0, Ly/g;->d:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     goto :goto_0
 
-    :catch_0
-    invoke-virtual {p1}, Lt/i;->a()V
-
-    const/4 v0, 0x0
-
-    :goto_0
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v4
-
-    iget-object p0, p0, Ly/g;->m:LE3/c;
-
-    invoke-interface {p0, v4}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    sub-float/2addr v3, v0
-
-    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
-
-    move-result p0
-
-    const/high16 v3, 0x3f000000    # 0.5f
-
-    cmpl-float p0, p0, v3
-
-    if-gtz p0, :cond_0
-
-    iget-object p0, p1, Lt/i;->e:Ld0/k0;
-
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Ljava/lang/Number;
-
-    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
-
-    move-result p0
-
-    cmpg-float p0, v1, p0
-
-    if-nez p0, :cond_0
-
-    goto :goto_1
-
     :cond_0
-    invoke-virtual {p1}, Lt/i;->a()V
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    :goto_1
-    iget p0, v2, Lkotlin/jvm/internal/u;->i:F
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
 
-    add-float/2addr p0, v0
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    iput p0, v2, Lkotlin/jvm/internal/u;->i:F
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_0
-    check-cast p1, Lt/i;
-
-    iget-object v0, p1, Lt/i;->e:Ld0/k0;
-
-    invoke-virtual {v0}, Ld0/k0;->getValue()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Ljava/lang/Number;
-
-    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
-
-    move-result v1
-
-    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
-
-    move-result v1
-
-    iget v2, p0, Ly/g;->j:F
-
-    invoke-static {v2}, Ljava/lang/Math;->abs(F)F
-
-    move-result v3
-
-    cmpl-float v1, v1, v3
-
-    iget-object v3, p0, Ly/g;->k:Lkotlin/jvm/internal/u;
-
-    iget-object v4, p0, Ly/g;->l:Lx/s0;
-
-    iget-object p0, p0, Ly/g;->m:LE3/c;
-
-    if-ltz v1, :cond_1
-
-    invoke-virtual {v0}, Ld0/k0;->getValue()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, Ljava/lang/Number;
-
-    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
-
-    move-result v0
-
-    invoke-static {v0, v2}, Ly/j;->d(FF)F
-
-    move-result v0
-
-    iget v1, v3, Lkotlin/jvm/internal/u;->i:F
-
-    sub-float v1, v0, v1
-
-    invoke-static {p1, v4, p0, v1}, Ly/j;->c(Lt/i;Lx/s0;LE3/c;F)V
-
-    invoke-virtual {p1}, Lt/i;->a()V
-
-    iput v0, v3, Lkotlin/jvm/internal/u;->i:F
-
-    goto :goto_2
+    throw p0
 
     :cond_1
-    invoke-virtual {v0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    move-result-object v1
+    iget-object p1, p0, Ly/g;->e:Ly/i;
 
-    check-cast v1, Ljava/lang/Number;
+    iget-object v5, p1, Ly/i;->c:Lw/w0;
 
-    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
+    iget-object v7, p1, Ly/i;->b:Ly/h;
 
-    move-result v1
+    sget-object v4, Lw/u0;->e:Lw/u0;
 
-    iget v2, v3, Lkotlin/jvm/internal/u;->i:F
+    iput v2, p0, Ly/g;->d:I
 
-    sub-float/2addr v1, v2
+    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1, v4, p0, v1}, Ly/j;->c(Lt/i;Lx/s0;LE3/c;F)V
+    new-instance v3, Lw/y0;
 
-    invoke-virtual {v0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    const/4 v8, 0x0
+
+    iget-object v6, p0, Ly/g;->f:Ly/G;
+
+    invoke-direct/range {v3 .. v8}, Lw/y0;-><init>(Lw/u0;Lw/w0;LE3/p;Ljava/lang/Object;Lu3/e;)V
+
+    invoke-static {v3, p0}, LP3/D;->c(LE3/p;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Ljava/lang/Number;
+    if-ne p0, v0, :cond_2
 
-    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
+    return-object v0
 
-    move-result p0
-
-    iput p0, v3, Lkotlin/jvm/internal/u;->i:F
-
-    :goto_2
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    :cond_2
+    :goto_0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

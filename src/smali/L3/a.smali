@@ -6,13 +6,41 @@
 .implements LL3/g;
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LL3/g<",
+        "TT;>;"
+    }
+.end annotation
+
+
 # instance fields
 .field public final a:Ljava/util/concurrent/atomic/AtomicReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/concurrent/atomic/AtomicReference<",
+            "LL3/g<",
+            "TT;>;>;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
 .method public constructor <init>(LL3/g;)V
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LL3/g<",
+            "+TT;>;)V"
+        }
+    .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -29,6 +57,13 @@
 # virtual methods
 .method public final iterator()Ljava/util/Iterator;
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Iterator<",
+            "TT;>;"
+        }
+    .end annotation
 
     iget-object p0, p0, LL3/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
 

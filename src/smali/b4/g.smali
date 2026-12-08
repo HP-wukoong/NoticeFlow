@@ -7,18 +7,18 @@
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:I
 
-.field public final synthetic j:Lb4/i;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lb4/i;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
-    iput p2, p0, Lb4/g;->i:I
+    iput p1, p0, Lb4/g;->d:I
 
-    iput-object p1, p0, Lb4/g;->j:Lb4/i;
+    iput-object p2, p0, Lb4/g;->e:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -28,67 +28,49 @@
 
 # virtual methods
 .method public final invoke()Ljava/lang/Object;
-    .locals 2
+    .locals 1
 
-    iget v0, p0, Lb4/g;->i:I
+    iget v0, p0, Lb4/g;->d:I
+
+    iget-object p0, p0, Lb4/g;->e:Ljava/lang/Object;
 
     packed-switch v0, :pswitch_data_0
 
-    iget-object p0, p0, Lb4/g;->j:Lb4/i;
+    check-cast p0, Landroid/content/Context;
 
-    iget v0, p0, Lb4/i;->d:F
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->g4(Landroid/content/Context;)Lp3/C;
 
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
-
-    move-result v0
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    cmpg-float v0, v0, v1
-
-    if-gtz v0, :cond_0
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, v0}, Lb4/i;->h(F)V
-
-    iput v0, p0, Lb4/i;->g:F
-
-    :cond_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    move-result-object p0
 
     return-object p0
 
     :pswitch_0
-    iget-object p0, p0, Lb4/g;->j:Lb4/i;
+    check-cast p0, Lb0/C0;
 
-    iget v0, p0, Lb4/i;->b:F
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/FeaturesScreenKt;->o(Lb0/C0;)Lp3/C;
 
-    invoke-static {v0}, Ljava/lang/Math;->abs(F)F
-
-    move-result v0
-
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    cmpg-float v0, v0, v1
-
-    if-gtz v0, :cond_1
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p0, v0}, Lb4/i;->g(F)V
-
-    iput v0, p0, Lb4/i;->f:F
-
-    :cond_1
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    move-result-object p0
 
     return-object p0
 
-    nop
+    :pswitch_1
+    check-cast p0, Lb4/h;
+
+    iget-object v0, p0, Lb4/h;->k:[Lb4/f;
+
+    invoke-static {p0, v0}, LL/F0;->e(Lb4/f;[Lb4/f;)I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
 
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

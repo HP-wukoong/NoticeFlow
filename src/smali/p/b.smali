@@ -1,172 +1,31 @@
 .class public final Lp/b;
-.super Lp/e;
+.super LH1/g;
 .source "SourceFile"
-
-# interfaces
-.implements Ljava/util/Iterator;
 
 
 # instance fields
-.field public i:Lp/c;
-
-.field public j:Lp/c;
-
-.field public final synthetic k:I
+.field public final d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lp/c;Lp/c;I)V
-    .locals 0
-
-    iput p3, p0, Lp/b;->k:I
+.method public constructor <init>()V
+    .locals 1
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lp/b;->i:Lp/c;
+    new-instance v0, Ljava/lang/Object;
 
-    iput-object p1, p0, Lp/b;->j:Lp/c;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    iput-object v0, p0, Lp/b;->d:Ljava/lang/Object;
+
+    new-instance p0, Lp/b$a;
+
+    invoke-direct {p0}, Lp/b$a;-><init>()V
+
+    const/4 v0, 0x4
+
+    invoke-static {v0, p0}, Ljava/util/concurrent/Executors;->newFixedThreadPool(ILjava/util/concurrent/ThreadFactory;)Ljava/util/concurrent/ExecutorService;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lp/c;)V
-    .locals 3
-
-    iget-object v0, p0, Lp/b;->i:Lp/c;
-
-    const/4 v1, 0x0
-
-    if-ne v0, p1, :cond_0
-
-    iget-object v0, p0, Lp/b;->j:Lp/c;
-
-    if-ne p1, v0, :cond_0
-
-    iput-object v1, p0, Lp/b;->j:Lp/c;
-
-    iput-object v1, p0, Lp/b;->i:Lp/c;
-
-    :cond_0
-    iget-object v0, p0, Lp/b;->i:Lp/c;
-
-    if-ne v0, p1, :cond_1
-
-    iget v2, p0, Lp/b;->k:I
-
-    packed-switch v2, :pswitch_data_0
-
-    iget-object v0, v0, Lp/c;->k:Lp/c;
-
-    goto :goto_0
-
-    :pswitch_0
-    iget-object v0, v0, Lp/c;->l:Lp/c;
-
-    :goto_0
-    iput-object v0, p0, Lp/b;->i:Lp/c;
-
-    :cond_1
-    iget-object v0, p0, Lp/b;->j:Lp/c;
-
-    if-ne v0, p1, :cond_4
-
-    iget-object p1, p0, Lp/b;->i:Lp/c;
-
-    if-eq v0, p1, :cond_3
-
-    if-nez p1, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    invoke-virtual {p0, v0}, Lp/b;->b(Lp/c;)Lp/c;
-
-    move-result-object v1
-
-    :cond_3
-    :goto_1
-    iput-object v1, p0, Lp/b;->j:Lp/c;
-
-    :cond_4
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b(Lp/c;)Lp/c;
-    .locals 0
-
-    iget p0, p0, Lp/b;->k:I
-
-    packed-switch p0, :pswitch_data_0
-
-    iget-object p0, p1, Lp/c;->l:Lp/c;
-
-    return-object p0
-
-    :pswitch_0
-    iget-object p0, p1, Lp/c;->k:Lp/c;
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final hasNext()Z
-    .locals 0
-
-    iget-object p0, p0, Lp/b;->j:Lp/c;
-
-    if-eqz p0, :cond_0
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final next()Ljava/lang/Object;
-    .locals 2
-
-    iget-object v0, p0, Lp/b;->j:Lp/c;
-
-    iget-object v1, p0, Lp/b;->i:Lp/c;
-
-    if-eq v0, v1, :cond_1
-
-    if-nez v1, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    invoke-virtual {p0, v0}, Lp/b;->b(Lp/c;)Lp/c;
-
-    move-result-object v1
-
-    goto :goto_1
-
-    :cond_1
-    :goto_0
-    const/4 v1, 0x0
-
-    :goto_1
-    iput-object v1, p0, Lp/b;->j:Lp/c;
-
-    return-object v0
 .end method

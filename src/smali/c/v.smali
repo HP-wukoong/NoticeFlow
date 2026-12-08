@@ -1,111 +1,77 @@
-.class public final Lc/v;
-.super Lh2/e;
+.class public Lc/v;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final d:Lc/w;
-
-.field public e:Z
-
-
 # direct methods
-.method public constructor <init>(Lc/w;Lc/x;)V
-    .locals 1
-
-    iget-boolean v0, p1, Lc/w;->b:Z
+.method public constructor <init>()V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p2, p0, Lh2/e;->a:LX/b;
-
-    iput-boolean v0, p0, Lh2/e;->b:Z
-
-    iput-object p1, p0, Lc/v;->d:Lc/w;
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, Lc/v;->e:Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
+.method public a(Lc/I;Lc/I;Landroid/view/Window;Landroid/view/View;ZZ)V
     .locals 0
 
-    iget-object p0, p0, Lc/v;->d:Lc/w;
+    const-string p0, "statusBarStyle"
 
-    invoke-virtual {p0}, Lc/w;->a()V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
-.end method
+    const-string p0, "navigationBarStyle"
 
-.method public final b()V
-    .locals 0
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object p0, p0, Lc/v;->d:Lc/w;
+    const-string p0, "window"
 
-    invoke-virtual {p0}, Lc/w;->b()V
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
-.end method
+    const-string p0, "view"
 
-.method public final c(Lh2/b;)V
-    .locals 1
+    invoke-static {p4, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v0, Lc/a;
+    const/4 p0, 0x0
 
-    invoke-direct {v0, p1}, Lc/a;-><init>(Lh2/b;)V
+    invoke-static {p3, p0}, LG1/y;->a(Landroid/view/Window;Z)V
 
-    iget-object p0, p0, Lc/v;->d:Lc/w;
+    if-eqz p5, :cond_0
 
-    invoke-virtual {p0, v0}, Lc/w;->c(Lc/a;)V
-
-    return-void
-.end method
-
-.method public final d(Lh2/b;)V
-    .locals 1
-
-    const-string v0, "event"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v0, Lc/a;
-
-    invoke-direct {v0, p1}, Lc/a;-><init>(Lh2/b;)V
-
-    iget-object p0, p0, Lc/v;->d:Lc/w;
-
-    invoke-virtual {p0, v0}, Lc/w;->d(Lc/a;)V
-
-    return-void
-.end method
-
-.method public final g(Z)V
-    .locals 0
-
-    iput-boolean p1, p0, Lc/v;->e:Z
-
-    if-eqz p1, :cond_0
-
-    iget-object p1, p0, Lc/v;->d:Lc/w;
-
-    iget-boolean p1, p1, Lc/w;->b:Z
-
-    if-eqz p1, :cond_0
-
-    const/4 p1, 0x1
+    iget p0, p1, Lc/I;->b:I
 
     goto :goto_0
 
     :cond_0
-    const/4 p1, 0x0
+    iget p0, p1, Lc/I;->a:I
 
     :goto_0
-    invoke-virtual {p0, p1}, Lh2/e;->f(Z)V
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
+
+    if-eqz p6, :cond_1
+
+    iget p0, p2, Lc/I;->b:I
+
+    goto :goto_1
+
+    :cond_1
+    iget p0, p2, Lc/I;->a:I
+
+    :goto_1
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
+
+    new-instance p0, LG1/C;
+
+    invoke-direct {p0, p3, p4}, LG1/C;-><init>(Landroid/view/Window;Landroid/view/View;)V
+
+    xor-int/lit8 p1, p5, 0x1
+
+    invoke-virtual {p0, p1}, LG1/C;->b(Z)V
+
+    xor-int/lit8 p1, p6, 0x1
+
+    invoke-virtual {p0, p1}, LG1/C;->a(Z)V
 
     return-void
 .end method

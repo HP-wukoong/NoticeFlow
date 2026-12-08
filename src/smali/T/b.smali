@@ -4,50 +4,60 @@
 
 
 # static fields
-.field public static h:LT/b;
-
-
-# instance fields
-.field public final a:Lp1/m;
-
-.field public final b:Ld1/O;
-
-.field public final c:Lp1/d;
-
-.field public final d:Lh1/e;
-
-.field public final e:Ld1/O;
-
-.field public f:F
-
-.field public g:F
+.field public static final a:LR0/q;
 
 
 # direct methods
-.method public constructor <init>(Lp1/m;Ld1/O;Lp1/d;Lh1/e;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v0, 0x28
 
-    iput-object p1, p0, LT/b;->a:Lp1/m;
+    int-to-float v0, v0
 
-    iput-object p2, p0, LT/b;->b:Ld1/O;
+    const/16 v1, 0xa
 
-    iput-object p3, p0, LT/b;->c:Lp1/d;
+    int-to-float v1, v1
 
-    iput-object p4, p0, LT/b;->d:Lh1/e;
+    new-instance v2, LR0/q;
 
-    invoke-static {p2, p1}, Ld1/F;->h(Ld1/O;Lp1/m;)Ld1/O;
+    invoke-direct {v2, v1, v0, v1, v0}, LR0/q;-><init>(FFFF)V
 
-    move-result-object p1
-
-    iput-object p1, p0, LT/b;->e:Ld1/O;
-
-    const/high16 p1, 0x7fc00000    # Float.NaN
-
-    iput p1, p0, LT/b;->f:F
-
-    iput p1, p0, LT/b;->g:F
+    sput-object v2, LT/b;->a:LR0/q;
 
     return-void
+.end method
+
+.method public static final a(ZZLE3/a;)Ls0/h;
+    .locals 1
+
+    sget-object v0, Ls0/h$a;->d:Ls0/h$a;
+
+    if-eqz p0, :cond_1
+
+    sget-boolean p0, LT/d;->a:Z
+
+    if-eqz p0, :cond_1
+
+    if-eqz p1, :cond_0
+
+    new-instance v0, LL0/I;
+
+    sget-object p0, LT/b;->a:LR0/q;
+
+    invoke-direct {v0, p0}, LL0/I;-><init>(LR0/q;)V
+
+    :cond_0
+    new-instance p0, LT/a;
+
+    invoke-direct {p0, p2}, LT/a;-><init>(LE3/a;)V
+
+    invoke-interface {v0, p0}, Ls0/h;->H(Ls0/h;)Ls0/h;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_1
+    return-object v0
 .end method

@@ -1,73 +1,64 @@
-.class public final LO2/a;
+.class public final synthetic LO2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
+
 
 # instance fields
-.field public final a:I
+.field public final synthetic d:I
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method public synthetic constructor <init>(I)V
     .locals 0
+
+    iput p1, p0, LO2/a;->d:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
-.method public constructor <init>()V
-    .locals 4
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    new-instance v0, Landroid/graphics/Path;
+    iget p0, p0, LO2/a;->d:I
 
-    invoke-direct {v0}, Landroid/graphics/Path;-><init>()V
+    packed-switch p0, :pswitch_data_0
 
-    new-instance v0, Landroid/graphics/Paint;
+    const-string p0, "null cannot be cast to non-null type kotlin.Float"
 
-    invoke-direct {v0}, Landroid/graphics/Paint;-><init>()V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
-    new-instance v1, Landroid/graphics/Paint;
+    check-cast p1, Ljava/lang/Float;
 
-    invoke-direct {v1}, Landroid/graphics/Paint;-><init>()V
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
-    const/16 v2, 0x44
+    move-result p0
 
-    const/high16 v3, -0x1000000
+    invoke-static {p0}, Ln1/f$a;->a(F)V
 
-    invoke-static {v3, v2}, LG1/a;->h(II)I
+    new-instance p1, Ln1/f$a;
 
-    move-result v2
+    invoke-direct {p1, p0}, Ln1/f$a;-><init>(F)V
 
-    iput v2, p0, LO2/a;->a:I
+    return-object p1
 
-    const/16 v2, 0x14
+    :pswitch_0
+    check-cast p1, Lcom/spark/noticeflow/download/history/DownloadHistoryEntry;
 
-    invoke-static {v3, v2}, LG1/a;->h(II)I
+    invoke-static {p1}, Lcom/spark/noticeflow/download/history/DownloadHistoryRepository;->a(Lcom/spark/noticeflow/download/history/DownloadHistoryEntry;)Ljava/lang/CharSequence;
 
-    const/4 v2, 0x0
+    move-result-object p0
 
-    invoke-static {v3, v2}, LG1/a;->h(II)I
+    return-object p0
 
-    iget p0, p0, LO2/a;->a:I
-
-    invoke-virtual {v1, p0}, Landroid/graphics/Paint;->setColor(I)V
-
-    invoke-virtual {v0, v2}, Landroid/graphics/Paint;->setColor(I)V
-
-    new-instance p0, Landroid/graphics/Paint;
-
-    const/4 v0, 0x4
-
-    invoke-direct {p0, v0}, Landroid/graphics/Paint;-><init>(I)V
-
-    sget-object v0, Landroid/graphics/Paint$Style;->FILL:Landroid/graphics/Paint$Style;
-
-    invoke-virtual {p0, v0}, Landroid/graphics/Paint;->setStyle(Landroid/graphics/Paint$Style;)V
-
-    new-instance v0, Landroid/graphics/Paint;
-
-    invoke-direct {v0, p0}, Landroid/graphics/Paint;-><init>(Landroid/graphics/Paint;)V
-
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

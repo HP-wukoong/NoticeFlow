@@ -2,234 +2,146 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LP0/V;
 
-# instance fields
-.field public final a:I
 
-.field public final b:Z
-
-.field public final c:Z
-
-.field public final d:Z
-
-.field public final e:Z
-
-.field public final f:I
+# static fields
+.field public static final a:Ls1/B;
 
 
 # direct methods
-.method public constructor <init>(Z)V
-    .locals 3
+.method static constructor <clinit>()V
+    .locals 1
 
-    .line 1
-    sget-object v0, Ls1/C;->i:Ls1/C;
+    new-instance v0, Ls1/B;
 
-    const/4 v1, 0x0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v2, 0x1
-
-    .line 2
-    invoke-direct {p0, p1, v0, v2, v1}, Ls1/B;-><init>(ZLs1/C;ZI)V
-
-    return-void
-.end method
-
-.method public constructor <init>(ZLs1/C;ZI)V
-    .locals 0
-
-    .line 3
-    sget-object p4, Ls1/n;->a:Ld0/t;
-
-    if-nez p1, :cond_0
-
-    const p1, 0x40008
-
-    goto :goto_0
-
-    :cond_0
-    const/high16 p1, 0x40000
-
-    .line 4
-    :goto_0
-    sget-object p4, Ls1/C;->j:Ls1/C;
-
-    if-ne p2, p4, :cond_1
-
-    or-int/lit16 p1, p1, 0x2000
-
-    :cond_1
-    if-nez p3, :cond_2
-
-    or-int/lit16 p1, p1, 0x200
-
-    .line 5
-    :cond_2
-    sget-object p3, Ls1/C;->i:Ls1/C;
-
-    const/4 p4, 0x1
-
-    if-ne p2, p3, :cond_3
-
-    move p2, p4
-
-    goto :goto_1
-
-    :cond_3
-    const/4 p2, 0x0
-
-    .line 6
-    :goto_1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 7
-    iput p1, p0, Ls1/B;->a:I
-
-    .line 8
-    iput-boolean p2, p0, Ls1/B;->b:Z
-
-    .line 9
-    iput-boolean p4, p0, Ls1/B;->c:Z
-
-    .line 10
-    iput-boolean p4, p0, Ls1/B;->d:Z
-
-    .line 11
-    iput-boolean p4, p0, Ls1/B;->e:Z
-
-    const/16 p1, 0x3ea
-
-    .line 12
-    iput p1, p0, Ls1/B;->f:I
+    sput-object v0, Ls1/B;->a:Ls1/B;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
+.method public final b(LP0/X;Ljava/util/List;J)LP0/W;
+    .locals 7
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LP0/X;",
+            "Ljava/util/List<",
+            "+",
+            "LP0/U;",
+            ">;J)",
+            "LP0/W;"
+        }
+    .end annotation
 
-    if-ne p0, p1, :cond_0
+    invoke-interface {p2}, Ljava/util/List;->size()I
 
-    goto :goto_1
+    move-result p0
 
-    :cond_0
-    instance-of v0, p1, Ls1/B;
+    sget-object v0, Lq3/x;->d:Lq3/x;
 
-    if-nez v0, :cond_1
+    const/4 v1, 0x0
 
-    goto :goto_0
+    if-eqz p0, :cond_2
 
-    :cond_1
-    check-cast p1, Ls1/B;
+    const/4 v2, 0x1
 
-    iget v0, p1, Ls1/B;->a:I
+    if-eq p0, v2, :cond_1
 
-    iget v1, p0, Ls1/B;->a:I
+    new-instance p0, Ljava/util/ArrayList;
 
-    if-eq v1, v0, :cond_2
+    invoke-interface {p2}, Ljava/util/List;->size()I
 
-    goto :goto_0
+    move-result v2
 
-    :cond_2
-    iget-boolean v0, p0, Ls1/B;->b:Z
+    invoke-direct {p0, v2}, Ljava/util/ArrayList;-><init>(I)V
 
-    iget-boolean v1, p1, Ls1/B;->b:Z
+    invoke-interface {p2}, Ljava/util/Collection;->size()I
 
-    if-eq v0, v1, :cond_3
+    move-result v2
 
-    goto :goto_0
+    move v3, v1
 
-    :cond_3
-    iget-boolean v0, p0, Ls1/B;->c:Z
-
-    iget-boolean v1, p1, Ls1/B;->c:Z
-
-    if-eq v0, v1, :cond_4
-
-    goto :goto_0
-
-    :cond_4
-    iget-boolean v0, p0, Ls1/B;->d:Z
-
-    iget-boolean v1, p1, Ls1/B;->d:Z
-
-    if-eq v0, v1, :cond_5
-
-    goto :goto_0
-
-    :cond_5
-    iget-boolean v0, p0, Ls1/B;->e:Z
-
-    iget-boolean v1, p1, Ls1/B;->e:Z
-
-    if-eq v0, v1, :cond_6
-
-    goto :goto_0
-
-    :cond_6
-    iget p0, p0, Ls1/B;->f:I
-
-    iget p1, p1, Ls1/B;->f:I
-
-    if-eq p0, p1, :cond_7
+    move v4, v3
 
     :goto_0
-    const/4 p0, 0x0
+    if-ge v1, v2, :cond_0
 
-    return p0
+    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    :cond_7
-    :goto_1
-    const/4 p0, 0x1
+    move-result-object v5
 
-    return p0
-.end method
+    check-cast v5, LP0/U;
 
-.method public final hashCode()I
-    .locals 3
+    invoke-interface {v5, p3, p4}, LP0/U;->i(J)LP0/r0;
 
-    iget v0, p0, Ls1/B;->a:I
+    move-result-object v5
 
-    const/16 v1, 0x1f
+    iget v6, v5, LP0/r0;->d:I
 
-    mul-int/2addr v0, v1
+    invoke-static {v3, v6}, Ljava/lang/Math;->max(II)I
 
-    iget-boolean v2, p0, Ls1/B;->b:Z
+    move-result v3
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    iget v6, v5, LP0/r0;->e:I
 
-    move-result v0
+    invoke-static {v4, v6}, Ljava/lang/Math;->max(II)I
 
-    iget-boolean v2, p0, Ls1/B;->c:Z
+    move-result v4
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    invoke-virtual {p0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    move-result v0
+    add-int/lit8 v1, v1, 0x1
 
-    iget-boolean v2, p0, Ls1/B;->d:Z
+    goto :goto_0
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    :cond_0
+    new-instance p2, Ls1/B$c;
 
-    move-result v0
+    invoke-direct {p2, p0}, Ls1/B$c;-><init>(Ljava/util/ArrayList;)V
 
-    iget-boolean v2, p0, Ls1/B;->e:Z
+    invoke-interface {p1, v3, v4, v0, p2}, LP0/X;->D(IILjava/util/Map;LE3/l;)LP0/W;
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    move-result-object p0
 
-    move-result v0
+    return-object p0
 
-    const/4 v2, 0x0
+    :cond_1
+    invoke-interface {p2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    move-result-object p0
 
-    move-result v0
+    check-cast p0, LP0/U;
 
-    iget p0, p0, Ls1/B;->f:I
+    invoke-interface {p0, p3, p4}, LP0/U;->i(J)LP0/r0;
 
-    add-int/2addr v0, p0
+    move-result-object p0
 
-    mul-int/2addr v0, v1
+    iget p2, p0, LP0/r0;->d:I
 
-    return v0
+    iget p3, p0, LP0/r0;->e:I
+
+    new-instance p4, Ls1/B$b;
+
+    invoke-direct {p4, p0}, Ls1/B$b;-><init>(LP0/r0;)V
+
+    invoke-interface {p1, p2, p3, v0, p4}, LP0/X;->D(IILjava/util/Map;LE3/l;)LP0/W;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_2
+    sget-object p0, Ls1/B$a;->e:Ls1/B$a;
+
+    invoke-interface {p1, v1, v1, v0, p0}, LP0/X;->D(IILjava/util/Map;LE3/l;)LP0/W;
+
+    move-result-object p0
+
+    return-object p0
 .end method

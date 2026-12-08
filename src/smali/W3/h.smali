@@ -1,81 +1,93 @@
-.class public abstract LW3/h;
-.super Ljava/lang/Object;
+.class public final LW3/h;
+.super LW3/g;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:I
-
-.field public static final b:LT3/s;
-
-.field public static final c:LT3/s;
-
-.field public static final d:LT3/s;
-
-.field public static final e:LT3/s;
-
-.field public static final f:I
+# instance fields
+.field public final f:Ljava/lang/Runnable;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ljava/lang/Runnable;JZ)V
+    .locals 0
 
-    const/16 v0, 0x64
+    invoke-direct {p0, p2, p3, p4}, LW3/g;-><init>(JZ)V
 
-    const/16 v1, 0xc
-
-    const-string v2, "kotlinx.coroutines.semaphore.maxSpinCycles"
-
-    invoke-static {v0, v1, v2}, LT3/a;->j(IILjava/lang/String;)I
-
-    move-result v0
-
-    sput v0, LW3/h;->a:I
-
-    new-instance v0, LT3/s;
-
-    const-string v2, "PERMIT"
-
-    const/4 v3, 0x0
-
-    invoke-direct {v0, v2, v3}, LT3/s;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LW3/h;->b:LT3/s;
-
-    new-instance v0, LT3/s;
-
-    const-string v2, "TAKEN"
-
-    invoke-direct {v0, v2, v3}, LT3/s;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LW3/h;->c:LT3/s;
-
-    new-instance v0, LT3/s;
-
-    const-string v2, "BROKEN"
-
-    invoke-direct {v0, v2, v3}, LT3/s;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LW3/h;->d:LT3/s;
-
-    new-instance v0, LT3/s;
-
-    const-string v2, "CANCELLED"
-
-    invoke-direct {v0, v2, v3}, LT3/s;-><init>(Ljava/lang/String;I)V
-
-    sput-object v0, LW3/h;->e:LT3/s;
-
-    const-string v0, "kotlinx.coroutines.semaphore.segmentSize"
-
-    const/16 v2, 0x10
-
-    invoke-static {v2, v1, v0}, LT3/a;->j(IILjava/lang/String;)I
-
-    move-result v0
-
-    sput v0, LW3/h;->f:I
+    iput-object p1, p0, LW3/h;->f:Ljava/lang/Runnable;
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 0
+
+    iget-object p0, p0, LW3/h;->f:Ljava/lang/Runnable;
+
+    invoke-interface {p0}, Ljava/lang/Runnable;->run()V
+
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Task["
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, LW3/h;->f:Ljava/lang/Runnable;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 v2, 0x40
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-static {v1}, LP3/G;->a(Ljava/lang/Object;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v2, p0, LW3/g;->d:J
+
+    invoke-virtual {v0, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-boolean p0, p0, LW3/g;->e:Z
+
+    if-eqz p0, :cond_0
+
+    const-string p0, "Blocking"
+
+    goto :goto_0
+
+    :cond_0
+    const-string p0, "Non-blocking"
+
+    :goto_0
+    const/16 v1, 0x5d
+
+    invoke-static {v0, p0, v1}, Lb0/K0;->a(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

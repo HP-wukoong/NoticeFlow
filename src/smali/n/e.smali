@@ -1,13 +1,17 @@
-.class public final Ln/e;
-.super Landroid/view/View;
+.class public interface abstract Ln/e;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final getWindowSystemUiVisibility()I
-    .locals 0
+.method public abstract a()V
+.end method
 
-    const/4 p0, 0x0
+.method public abstract dismiss()V
+.end method
 
-    return p0
+.method public abstract f()Lo/t;
+.end method
+
+.method public abstract i()Z
 .end method

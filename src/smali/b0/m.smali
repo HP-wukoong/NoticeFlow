@@ -1,49 +1,29 @@
 .class public final Lb0/m;
-.super Lx3/c;
+.super Ljava/lang/IllegalStateException;
 .source "SourceFile"
 
 
 # instance fields
-.field public synthetic i:Ljava/lang/Object;
-
-.field public final synthetic j:Lb0/p;
-
-.field public k:I
+.field public final d:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lb0/p;Lx3/c;)V
+.method public constructor <init>(Ljava/lang/String;)V
     .locals 0
 
-    iput-object p1, p0, Lb0/m;->j:Lb0/p;
+    invoke-direct {p0}, Ljava/lang/IllegalStateException;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, Lb0/m;->d:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final getMessage()Ljava/lang/String;
+    .locals 0
 
-    iput-object p1, p0, Lb0/m;->i:Ljava/lang/Object;
-
-    iget p1, p0, Lb0/m;->k:I
-
-    const/high16 v0, -0x80000000
-
-    or-int/2addr p1, v0
-
-    iput p1, p0, Lb0/m;->k:I
-
-    iget-object p1, p0, Lb0/m;->j:Lb0/p;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0, v0, v0, p0}, Lb0/p;->a(Ljava/lang/Object;Lv/b0;LE3/g;Lx3/c;)Ljava/lang/Object;
-
-    move-result-object p0
+    iget-object p0, p0, Lb0/m;->d:Ljava/lang/String;
 
     return-object p0
 .end method

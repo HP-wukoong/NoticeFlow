@@ -2,66 +2,66 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lt/s0;
 
-
-# instance fields
-.field public final i:I
+# static fields
+.field public static final a:F
 
 
 # direct methods
-.method public constructor <init>(I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Landroid/view/ViewConfiguration;->getScrollFriction()F
 
-    iput p1, p0, Lt/x0;->i:I
+    move-result v0
+
+    sput v0, Lt/x0;->a:F
 
     return-void
 .end method
 
+.method public static final a(Lb0/n;)Lu/w;
+    .locals 3
 
-# virtual methods
-.method public final d(JLt/p;Lt/p;Lt/p;)Lt/p;
-    .locals 0
+    sget-object v0, LS0/z0;->h:Lb0/N1;
 
-    return-object p5
-.end method
+    invoke-interface {p0, v0}, Lb0/n;->z(Lb0/Z0;)Ljava/lang/Object;
 
-.method public final e(JLt/p;Lt/p;Lt/p;)Lt/p;
-    .locals 4
+    move-result-object v0
 
-    iget p0, p0, Lt/x0;->i:I
+    check-cast v0, Lo1/c;
 
-    int-to-long v0, p0
+    invoke-interface {v0}, Lo1/c;->getDensity()F
 
-    const-wide/32 v2, 0xf4240
+    move-result v1
 
-    mul-long/2addr v0, v2
+    invoke-interface {p0, v1}, Lb0/n;->l(F)Z
 
-    cmp-long p0, p1, v0
+    move-result v1
 
-    if-gez p0, :cond_0
+    invoke-interface {p0}, Lb0/n;->k()Ljava/lang/Object;
 
-    return-object p3
+    move-result-object v2
+
+    if-nez v1, :cond_0
+
+    sget-object v1, Lb0/n$a;->a:Lb0/n$a$a;
+
+    if-ne v2, v1, :cond_1
 
     :cond_0
-    return-object p4
-.end method
+    new-instance v1, Lt/w0;
 
-.method public final m()I
-    .locals 0
+    invoke-direct {v1, v0}, Lt/w0;-><init>(Lo1/c;)V
 
-    iget p0, p0, Lt/x0;->i:I
+    new-instance v2, Lu/x;
 
-    return p0
-.end method
+    invoke-direct {v2, v1}, Lu/x;-><init>(Lt/w0;)V
 
-.method public final o()I
-    .locals 0
+    invoke-interface {p0, v2}, Lb0/n;->H(Ljava/lang/Object;)V
 
-    const/4 p0, 0x0
+    :cond_1
+    check-cast v2, Lu/w;
 
-    return p0
+    return-object v2
 .end method

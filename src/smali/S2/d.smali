@@ -1,81 +1,88 @@
 .class public final LS2/d;
-.super Landroid/animation/AnimatorListenerAdapter;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:LS2/e;
+# static fields
+.field public static final a:LN2/b;
 
 
 # direct methods
-.method public synthetic constructor <init>(LS2/e;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    iput p2, p0, LS2/d;->a:I
+    new-instance v0, LN2/b;
 
-    iput-object p1, p0, LS2/d;->b:LS2/e;
+    const/4 v1, 0x1
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    invoke-direct {v0, v1}, LN2/b;-><init>(I)V
+
+    sput-object v0, LS2/d;->a:LN2/b;
 
     return-void
 .end method
 
+.method public static final a(Lb0/n;)LS2/b;
+    .locals 4
 
-# virtual methods
-.method public onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
+    sget v0, Lz0/L;->b:I
 
-    iget v0, p0, LS2/d;->a:I
+    sget-object v0, LS0/z0;->g:Lb0/N1;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-interface {p0, v0}, Lb0/n;->z(Lb0/Z0;)Ljava/lang/Object;
 
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationEnd(Landroid/animation/Animator;)V
+    move-result-object v0
 
-    return-void
+    check-cast v0, Lz0/G;
 
-    :pswitch_0
-    iget-object p0, p0, LS2/d;->b:LS2/e;
+    invoke-interface {p0}, Lb0/n;->k()Ljava/lang/Object;
 
-    iget-object p0, p0, LS2/p;->b:LS2/o;
+    move-result-object v1
 
-    const/4 p1, 0x0
+    sget-object v2, Lb0/n$a;->a:Lb0/n$a$a;
 
-    invoke-virtual {p0, p1}, LS2/o;->h(Z)V
+    if-ne v1, v2, :cond_0
 
-    return-void
+    new-instance v1, Lz0/H;
 
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
+    invoke-direct {v1, v0}, Lz0/H;-><init>(Lz0/G;)V
 
-.method public onAnimationStart(Landroid/animation/Animator;)V
-    .locals 1
+    invoke-interface {p0, v1}, Lb0/n;->H(Ljava/lang/Object;)V
 
-    iget v0, p0, LS2/d;->a:I
+    :cond_0
+    check-cast v1, Lz0/H;
 
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, v1, Lz0/H;->e:LC0/d;
 
-    invoke-super {p0, p1}, Landroid/animation/AnimatorListenerAdapter;->onAnimationStart(Landroid/animation/Animator;)V
+    invoke-interface {p0, v0}, Lb0/n;->S(Ljava/lang/Object;)Z
 
-    return-void
+    move-result v1
 
-    :pswitch_0
-    iget-object p0, p0, LS2/d;->b:LS2/e;
+    sget-object v3, LS2/d;->a:LN2/b;
 
-    iget-object p0, p0, LS2/p;->b:LS2/o;
+    invoke-interface {p0, v3}, Lb0/n;->S(Ljava/lang/Object;)Z
 
-    const/4 p1, 0x1
+    move-result v3
 
-    invoke-virtual {p0, p1}, LS2/o;->h(Z)V
+    or-int/2addr v1, v3
 
-    return-void
+    invoke-interface {p0}, Lb0/n;->k()Ljava/lang/Object;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    move-result-object v3
+
+    if-nez v1, :cond_1
+
+    if-ne v3, v2, :cond_2
+
+    :cond_1
+    new-instance v3, LS2/b;
+
+    invoke-direct {v3, v0}, LS2/b;-><init>(LC0/d;)V
+
+    invoke-interface {p0, v3}, Lb0/n;->H(Ljava/lang/Object;)V
+
+    :cond_2
+    check-cast v3, LS2/b;
+
+    return-object v3
 .end method

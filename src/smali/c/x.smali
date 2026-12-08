@@ -1,141 +1,53 @@
-.class public final Lc/x;
-.super LX/b;
+.class public Lc/x;
+.super Lc/w;
 .source "SourceFile"
 
 
-# instance fields
-.field public final g:Lc/w;
-
-.field public final h:Landroidx/lifecycle/u;
-
-
-# direct methods
-.method public constructor <init>(Landroidx/lifecycle/u;Lc/w;)V
-    .locals 1
-
-    const-string v0, "callback"
-
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p2, p0, Lc/x;->g:Lc/w;
-
-    iput-object p1, p0, Lc/x;->h:Landroidx/lifecycle/u;
-
-    return-void
-.end method
-
-
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public a(Lc/I;Lc/I;Landroid/view/Window;Landroid/view/View;ZZ)V
+    .locals 0
 
-    const/4 v0, 0x1
+    const-string p0, "statusBarStyle"
 
-    if-ne p0, p1, :cond_0
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return v0
+    const-string p0, "navigationBarStyle"
 
-    :cond_0
-    instance-of v1, p1, Lc/x;
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const/4 v2, 0x0
+    const-string p0, "window"
 
-    if-nez v1, :cond_1
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return v2
+    const-string p0, "view"
 
-    :cond_1
-    check-cast p1, Lc/x;
-
-    iget-object v1, p0, Lc/x;->g:Lc/w;
-
-    iget-object v3, p1, Lc/x;->g:Lc/w;
-
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    return v2
-
-    :cond_2
-    iget-object p0, p0, Lc/x;->h:Landroidx/lifecycle/u;
-
-    iget-object p1, p1, Lc/x;->h:Landroidx/lifecycle/u;
-
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-nez p0, :cond_3
-
-    return v2
-
-    :cond_3
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    iget-object v0, p0, Lc/x;->g:Lc/w;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
-    move-result v0
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget-object p0, p0, Lc/x;->h:Landroidx/lifecycle/u;
-
-    if-nez p0, :cond_0
+    invoke-static {p4, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 
-    goto :goto_0
+    invoke-static {p3, p0}, LG1/y;->a(Landroid/view/Window;Z)V
 
-    :cond_0
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
 
-    move-result p0
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
 
-    :goto_0
-    add-int/2addr v0, p0
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarContrastEnforced(Z)V
 
-    return v0
-.end method
+    const/4 p0, 0x1
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarContrastEnforced(Z)V
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    new-instance p1, LG1/C;
 
-    const-string v1, "OnBackPressedCallbackInfo(callback="
+    invoke-direct {p1, p3, p4}, LG1/C;-><init>(Landroid/view/Window;Landroid/view/View;)V
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    xor-int/lit8 p2, p5, 0x1
 
-    iget-object v1, p0, Lc/x;->g:Lc/w;
+    invoke-virtual {p1, p2}, LG1/C;->b(Z)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    xor-int/2addr p0, p6
 
-    const-string v1, ", owner="
+    invoke-virtual {p1, p0}, LG1/C;->a(Z)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object p0, p0, Lc/x;->h:Landroidx/lifecycle/u;
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x29
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

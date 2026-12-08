@@ -1,154 +1,198 @@
-.class public abstract Lc/r;
-.super Lc/q;
+.class public final synthetic Lc/r;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/a;
+
+
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Ljava/lang/Object;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
+
+    iput p1, p0, Lc/r;->d:I
+
+    iput-object p2, p0, Lc/r;->e:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public a(Lc/C;Lc/C;Landroid/view/Window;Landroid/view/View;ZZ)V
-    .locals 0
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
 
-    const-string p0, "statusBarStyle"
+    iget v0, p0, Lc/r;->d:I
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object p0, p0, Lc/r;->e:Ljava/lang/Object;
 
-    const-string p0, "navigationBarStyle"
+    packed-switch v0, :pswitch_data_0
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast p0, Ll2/e;
 
-    const-string p0, "window"
+    iget-object p0, p0, Ll2/e;->a:Ljava/lang/ClassLoader;
 
-    invoke-static {p3, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v0, "androidx.window.extensions.layout.DisplayFoldFeature"
 
-    const-string p0, "view"
+    invoke-virtual {p0, v0}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
 
-    invoke-static {p4, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result-object p0
 
-    const/4 p0, 0x0
+    const-string v0, "loadClass(...)"
 
-    invoke-static {p3, p0}, LG3/a;->b0(Landroid/view/Window;Z)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarColor(I)V
+    const-string v0, "getType"
 
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setNavigationBarColor(I)V
+    const/4 v1, 0x0
 
-    invoke-virtual {p3, p0}, Landroid/view/Window;->setStatusBarContrastEnforced(Z)V
+    invoke-virtual {p0, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    const/4 p1, 0x1
+    move-result-object v0
 
-    invoke-virtual {p3, p1}, Landroid/view/Window;->setNavigationBarContrastEnforced(Z)V
+    sget-object v1, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
 
-    new-instance p1, LA0/v;
+    filled-new-array {v1}, [Ljava/lang/Class;
 
-    invoke-direct {p1, p4}, LA0/v;-><init>(Landroid/view/View;)V
+    move-result-object v2
 
-    sget p2, Landroid/os/Build$VERSION;->SDK_INT:I
+    const-string v3, "hasProperty"
 
-    const/16 p4, 0x23
+    invoke-virtual {p0, v3, v2}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    if-lt p2, p4, :cond_0
+    move-result-object v2
 
-    new-instance p2, LO1/Z;
+    const-class v3, [I
 
-    invoke-direct {p2, p3, p1}, LS/l;-><init>(Landroid/view/Window;LA0/v;)V
+    filled-new-array {v3}, [Ljava/lang/Class;
+
+    move-result-object v3
+
+    const-string v4, "hasProperties"
+
+    invoke-virtual {p0, v4, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    move-result-object p0
+
+    invoke-static {v0}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    invoke-virtual {v0}, Ljava/lang/reflect/Method;->getModifiers()I
+
+    move-result v3
+
+    invoke-static {v3}, Ljava/lang/reflect/Modifier;->isPublic(I)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    invoke-static {v0, v1}, LV3/a;->a(Ljava/lang/reflect/Method;Ljava/lang/Class;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    invoke-static {v2}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    invoke-virtual {v2}, Ljava/lang/reflect/Method;->getModifiers()I
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/reflect/Modifier;->isPublic(I)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    sget-object v0, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    invoke-static {v2, v0}, LV3/a;->a(Ljava/lang/reflect/Method;Ljava/lang/Class;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-static {p0}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    invoke-virtual {p0}, Ljava/lang/reflect/Method;->getModifiers()I
+
+    move-result v1
+
+    invoke-static {v1}, Ljava/lang/reflect/Modifier;->isPublic(I)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-static {p0, v0}, LV3/a;->a(Ljava/lang/reflect/Method;Ljava/lang/Class;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_0
+
+    const/4 p0, 0x1
 
     goto :goto_0
 
     :cond_0
-    new-instance p2, LS/l;
-
-    invoke-direct {p2, p3, p1}, LS/l;-><init>(Landroid/view/Window;LA0/v;)V
+    const/4 p0, 0x0
 
     :goto_0
-    iget-object p1, p2, LS/l;->k:Ljava/lang/Object;
-
-    check-cast p1, Landroid/view/Window;
-
-    iget-object p2, p2, LS/l;->j:Ljava/lang/Object;
-
-    check-cast p2, Landroid/view/WindowInsetsController;
-
-    const/16 p3, 0x8
-
-    if-nez p5, :cond_2
-
-    if-eqz p1, :cond_1
-
-    invoke-virtual {p1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    move-result-object p4
-
-    invoke-virtual {p4}, Landroid/view/View;->getSystemUiVisibility()I
-
-    move-result p5
-
-    or-int/lit16 p5, p5, 0x2000
-
-    invoke-virtual {p4, p5}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    :cond_1
-    invoke-interface {p2, p3, p3}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
-
-    goto :goto_1
-
-    :cond_2
-    if-eqz p1, :cond_3
-
-    invoke-virtual {p1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    move-result-object p4
-
-    invoke-virtual {p4}, Landroid/view/View;->getSystemUiVisibility()I
-
-    move-result p5
-
-    and-int/lit16 p5, p5, -0x2001
-
-    invoke-virtual {p4, p5}, Landroid/view/View;->setSystemUiVisibility(I)V
-
-    :cond_3
-    invoke-interface {p2, p0, p3}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
-
-    :goto_1
-    const/16 p3, 0x10
-
-    if-nez p6, :cond_5
-
-    if-eqz p1, :cond_4
-
-    invoke-virtual {p1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Landroid/view/View;->getSystemUiVisibility()I
+    return-object p0
 
-    move-result p1
+    :pswitch_0
+    check-cast p0, Lb0/C0;
 
-    or-int/2addr p1, p3
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->A2(Lb0/C0;)Lp3/C;
 
-    invoke-virtual {p0, p1}, Landroid/view/View;->setSystemUiVisibility(I)V
+    move-result-object p0
 
-    :cond_4
-    invoke-interface {p2, p3, p3}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
+    return-object p0
 
-    return-void
+    :pswitch_1
+    check-cast p0, Landroid/content/Context;
 
-    :cond_5
-    if-eqz p1, :cond_6
+    invoke-static {p0}, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->K0(Landroid/content/Context;)Lp3/C;
 
-    invoke-virtual {p1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    move-result-object p0
 
-    move-result-object p1
+    return-object p0
 
-    invoke-virtual {p1}, Landroid/view/View;->getSystemUiVisibility()I
+    :pswitch_2
+    check-cast p0, Lc/t;
 
-    move-result p4
+    new-instance v0, LY1/a;
 
-    and-int/lit8 p4, p4, -0x11
+    invoke-direct {v0}, LY1/a;-><init>()V
 
-    invoke-virtual {p1, p4}, Landroid/view/View;->setSystemUiVisibility(I)V
+    invoke-virtual {p0}, Lc/t;->getOnBackPressedDispatcher()Lc/E;
 
-    :cond_6
-    invoke-interface {p2, p0, p3}, Landroid/view/WindowInsetsController;->setSystemBarsAppearance(II)V
+    move-result-object p0
 
-    return-void
+    iget-object p0, p0, Lc/E;->b:LY1/c;
+
+    invoke-virtual {p0, v0}, LY1/c;->b(LY1/h;)V
+
+    return-object v0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,129 +1,89 @@
 .class public final Lg1/a;
-.super Landroid/text/style/MetricAffectingSpan;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Lg1/q;
 
 
 # instance fields
-.field public final synthetic i:I
-
-.field public final j:F
+.field public final a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(IF)V
+.method public constructor <init>(I)V
     .locals 0
 
-    iput p1, p0, Lg1/a;->i:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
-
-    iput p2, p0, Lg1/a;->j:F
+    iput p1, p0, Lg1/a;->a:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
+.method public final equals(Ljava/lang/Object;)Z
     .locals 3
 
-    iget v0, p0, Lg1/a;->i:I
+    const/4 v0, 0x1
 
-    packed-switch v0, :pswitch_data_0
+    if-ne p0, p1, :cond_0
 
-    iget p0, p0, Lg1/a;->j:F
+    return v0
 
-    invoke-virtual {p1}, Landroid/graphics/Paint;->getTextSkewX()F
+    :cond_0
+    instance-of v1, p1, Lg1/a;
 
-    move-result v0
+    const/4 v2, 0x0
 
-    add-float/2addr v0, p0
+    if-nez v1, :cond_1
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSkewX(F)V
+    return v2
 
-    return-void
+    :cond_1
+    check-cast p1, Lg1/a;
 
-    :pswitch_0
-    iget v0, p1, Landroid/text/TextPaint;->baselineShift:I
+    iget p0, p0, Lg1/a;->a:I
 
-    invoke-virtual {p1}, Landroid/graphics/Paint;->ascent()F
+    iget p1, p1, Lg1/a;->a:I
 
-    move-result v1
+    if-eq p0, p1, :cond_2
 
-    iget p0, p0, Lg1/a;->j:F
+    return v2
 
-    mul-float/2addr v1, p0
-
-    float-to-double v1, v1
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide v1
-
-    double-to-float p0, v1
-
-    float-to-int p0, p0
-
-    add-int/2addr v0, p0
-
-    iput v0, p1, Landroid/text/TextPaint;->baselineShift:I
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :cond_2
+    return v0
 .end method
 
-.method public final updateMeasureState(Landroid/text/TextPaint;)V
-    .locals 3
+.method public final hashCode()I
+    .locals 0
 
-    iget v0, p0, Lg1/a;->i:I
+    iget p0, p0, Lg1/a;->a:I
 
-    packed-switch v0, :pswitch_data_0
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
 
-    iget p0, p0, Lg1/a;->j:F
+    move-result p0
 
-    invoke-virtual {p1}, Landroid/graphics/Paint;->getTextSkewX()F
+    return p0
+.end method
 
-    move-result v0
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    add-float/2addr v0, p0
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setTextSkewX(F)V
+    const-string v1, "AndroidFontResolveInterceptor(fontWeightAdjustment="
 
-    return-void
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    :pswitch_0
-    iget v0, p1, Landroid/text/TextPaint;->baselineShift:I
+    iget p0, p0, Lg1/a;->a:I
 
-    invoke-virtual {p1}, Landroid/graphics/Paint;->ascent()F
+    const/16 v1, 0x29
 
-    move-result v1
+    invoke-static {v0, p0, v1}, LC/a;->a(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
-    iget p0, p0, Lg1/a;->j:F
+    move-result-object p0
 
-    mul-float/2addr v1, p0
-
-    float-to-double v1, v1
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide v1
-
-    double-to-float p0, v1
-
-    float-to-int p0, p0
-
-    add-int/2addr v0, p0
-
-    iput v0, p1, Landroid/text/TextPaint;->baselineShift:I
-
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object p0
 .end method

@@ -4,3 +4,11 @@
 
 # interfaces
 .implements LF3/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LF3/c$a;
+    }
+.end annotation

@@ -1,62 +1,73 @@
-.class public final LA0/E;
+.class public final synthetic LA0/E;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Ld0/A0;
+.implements LA0/o;
 
 
 # instance fields
-.field public final i:LA0/D;
-
-.field public final j:LD0/b;
+.field public final synthetic b:LA0/G;
 
 
 # direct methods
-.method public constructor <init>(LA0/D;)V
+.method public synthetic constructor <init>(LA0/G;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LA0/E;->i:LA0/D;
-
-    invoke-interface {p1}, LA0/D;->b()LD0/b;
-
-    move-result-object p1
-
-    iput-object p1, p0, LA0/E;->j:LD0/b;
+    iput-object p1, p0, LA0/E;->b:LA0/G;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final e()V
-    .locals 0
+.method public final b(D)D
+    .locals 14
 
-    return-void
-.end method
+    iget-object p0, p0, LA0/E;->b:LA0/G;
 
-.method public final g()V
-    .locals 1
+    iget-wide v0, p0, LA0/G;->b:D
 
-    iget-object v0, p0, LA0/E;->i:LA0/D;
+    iget-wide v2, p0, LA0/G;->c:D
 
-    iget-object p0, p0, LA0/E;->j:LD0/b;
+    iget-wide v4, p0, LA0/G;->d:D
 
-    invoke-interface {v0, p0}, LA0/D;->a(LD0/b;)V
+    iget-wide v6, p0, LA0/G;->e:D
 
-    return-void
-.end method
+    iget-wide v8, p0, LA0/G;->f:D
 
-.method public final k()V
-    .locals 1
+    iget-wide v10, p0, LA0/G;->g:D
 
-    iget-object v0, p0, LA0/E;->i:LA0/D;
+    iget-wide v12, p0, LA0/G;->a:D
 
-    iget-object p0, p0, LA0/E;->j:LD0/b;
+    mul-double/2addr v6, v4
 
-    invoke-interface {v0, p0}, LA0/D;->a(LD0/b;)V
+    cmpl-double p0, p1, v6
 
-    return-void
+    if-ltz p0, :cond_0
+
+    sub-double v4, p1, v8
+
+    const-wide/high16 v6, 0x3ff0000000000000L    # 1.0
+
+    div-double/2addr v6, v12
+
+    invoke-static {v4, v5, v6, v7}, Ljava/lang/Math;->pow(DD)D
+
+    move-result-wide v4
+
+    sub-double/2addr v4, v2
+
+    div-double/2addr v4, v0
+
+    return-wide v4
+
+    :cond_0
+    sub-double v0, p1, v10
+
+    div-double/2addr v0, v4
+
+    return-wide v0
 .end method

@@ -4,5 +4,8 @@
 
 
 # virtual methods
-.method public abstract a(Lp1/k;JILp1/m;)I
+.method public abstract a()V
+.end method
+
+.method public abstract start()V
 .end method

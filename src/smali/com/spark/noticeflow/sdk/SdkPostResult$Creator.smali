@@ -38,12 +38,12 @@
 
 # virtual methods
 .method public final createFromParcel(Landroid/os/Parcel;)Lcom/spark/noticeflow/sdk/SdkPostResult;
-    .locals 2
+    .locals 3
 
     .line 1
     const-string p0, "parcel"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance p0, Lcom/spark/noticeflow/sdk/SdkPostResult;
 
@@ -57,9 +57,13 @@
 
     invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
 
+    move-result-object v2
+
+    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+
     move-result-object p1
 
-    invoke-direct {p0, v0, v1, p1}, Lcom/spark/noticeflow/sdk/SdkPostResult;-><init>(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1, v2, p1}, Lcom/spark/noticeflow/sdk/SdkPostResult;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     return-object p0
 .end method

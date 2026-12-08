@@ -1,79 +1,45 @@
-.class public final enum Lt/L;
-.super Ljava/lang/Enum;
+.class public final Lt/L;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final enum i:Lt/L;
+# instance fields
+.field public final a:Lt/j0;
 
-.field public static final synthetic j:[Lt/L;
+.field public final b:Lt/l0;
+
+.field public final c:Lb0/M0;
+
+.field public final d:Lt/u0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(Lt/j0;Lt/l0;)V
+    .locals 2
 
-    new-instance v0, Lt/L;
+    sget v0, Lt/o;->b:I
 
-    const-string v1, "Default"
+    new-instance v0, Lt/u0;
 
-    const/4 v2, 0x0
+    sget-object v1, Lt/n;->e:Lt/n;
 
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v1}, Lt/u0;-><init>(LE3/p;)V
 
-    sput-object v0, Lt/L;->i:Lt/L;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v1, Lt/L;
+    iput-object p1, p0, Lt/L;->a:Lt/j0;
 
-    const-string v2, "UserInput"
+    iput-object p2, p0, Lt/L;->b:Lt/l0;
 
-    const/4 v3, 0x1
+    new-instance p1, Lb0/M0;
 
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    const/4 p2, 0x0
 
-    new-instance v2, Lt/L;
+    invoke-direct {p1, p2}, Lb0/M0;-><init>(F)V
 
-    const-string v3, "PreventUserInput"
+    iput-object p1, p0, Lt/L;->c:Lb0/M0;
 
-    const/4 v4, 0x2
-
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    filled-new-array {v0, v1, v2}, [Lt/L;
-
-    move-result-object v0
-
-    sput-object v0, Lt/L;->j:[Lt/L;
-
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    iput-object v0, p0, Lt/L;->d:Lt/u0;
 
     return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lt/L;
-    .locals 1
-
-    const-class v0, Lt/L;
-
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    move-result-object p0
-
-    check-cast p0, Lt/L;
-
-    return-object p0
-.end method
-
-.method public static values()[Lt/L;
-    .locals 1
-
-    sget-object v0, Lt/L;->j:[Lt/L;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    move-result-object v0
-
-    check-cast v0, [Lt/L;
-
-    return-object v0
 .end method

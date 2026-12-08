@@ -1,151 +1,164 @@
 .class public final LE/M;
-.super Ljava/lang/Object;
+.super Lw3/i;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/p;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "Ly/n0;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.lazy.LazyListState$scrollToItem$2"
+    f = "LazyListState.kt"
+    l = {}
+    m = "invokeSuspend"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
+.field public final synthetic d:LE/N;
 
-.field public final b:LE/N;
-
-.field public c:I
-
-.field public d:I
-
-.field public e:LE/M;
-
-.field public f:Z
-
-.field public final g:Ld0/k0;
+.field public final synthetic e:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;LE/N;)V
+.method public constructor <init>(LE/N;ILu3/e;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LE/M;->d:LE/N;
 
-    iput-object p1, p0, LE/M;->a:Ljava/lang/Object;
+    iput p2, p0, LE/M;->e:I
 
-    iput-object p2, p0, LE/M;->b:LE/N;
+    const/4 p1, 0x2
 
-    const/4 p1, -0x1
-
-    iput p1, p0, LE/M;->c:I
-
-    const/4 p1, 0x0
-
-    invoke-static {p1}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
-
-    move-result-object p1
-
-    iput-object p1, p0, LE/M;->g:Ld0/k0;
+    invoke-direct {p0, p1, p3}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()LE/M;
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
 
-    iget-boolean v0, p0, LE/M;->f:Z
+    new-instance p1, LE/M;
 
-    if-eqz v0, :cond_0
+    iget-object v0, p0, LE/M;->d:LE/N;
 
-    const-string v0, "Pin should not be called on an already disposed item "
+    iget p0, p0, LE/M;->e:I
 
-    invoke-static {v0}, LA/b;->c(Ljava/lang/String;)V
+    invoke-direct {p1, v0, p0, p2}, LE/M;-><init>(LE/N;ILu3/e;)V
 
-    :cond_0
-    iget v0, p0, LE/M;->d:I
+    return-object p1
+.end method
 
-    if-nez v0, :cond_2
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    iget-object v0, p0, LE/M;->b:LE/N;
+    check-cast p1, Ly/n0;
 
-    iget-object v0, v0, LE/N;->i:Lr0/q;
+    check-cast p2, Lu3/e;
 
-    invoke-virtual {v0, p0}, Lr0/q;->add(Ljava/lang/Object;)Z
+    invoke-virtual {p0, p1, p2}, LE/M;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
 
-    iget-object v0, p0, LE/M;->g:Ld0/k0;
+    move-result-object p0
 
-    invoke-virtual {v0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    check-cast p0, LE/M;
 
-    move-result-object v0
+    sget-object p1, Lp3/C;->a:Lp3/C;
 
-    check-cast v0, LE/M;
+    invoke-virtual {p0, p1}, LE/M;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, LE/M;->a()LE/M;
-
-    goto :goto_0
-
-    :cond_1
-    const/4 v0, 0x0
-
-    :goto_0
-    iput-object v0, p0, LE/M;->e:LE/M;
-
-    :cond_2
-    iget v0, p0, LE/M;->d:I
-
-    add-int/lit8 v0, v0, 0x1
-
-    iput v0, p0, LE/M;->d:I
+    move-result-object p0
 
     return-object p0
 .end method
 
-.method public final b()V
-    .locals 1
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    iget-boolean v0, p0, LE/M;->f:Z
+    sget-object v0, Lv3/a;->d:Lv3/a;
 
-    if-eqz v0, :cond_0
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
-    goto :goto_1
+    iget-object p1, p0, LE/M;->d:LE/N;
+
+    iget-object v0, p1, LE/N;->e:LE/D;
+
+    iget-object v1, v0, LE/D;->a:Lb0/N0;
+
+    invoke-virtual {v1}, Lb0/B1;->d()I
+
+    move-result v1
+
+    iget p0, p0, LE/M;->e:I
+
+    const/4 v2, 0x0
+
+    if-ne v1, p0, :cond_0
+
+    iget-object v1, v0, LE/D;->b:Lb0/N0;
+
+    invoke-virtual {v1}, Lb0/B1;->d()I
+
+    move-result v1
+
+    if-eqz v1, :cond_1
 
     :cond_0
-    iget v0, p0, LE/M;->d:I
+    iget-object v1, p1, LE/N;->n:LF/x;
 
-    if-lez v0, :cond_1
+    invoke-virtual {v1}, LF/x;->d()V
 
-    goto :goto_0
+    iput-object v2, v1, LF/x;->b:LF/N;
+
+    const/4 v3, -0x1
+
+    iput v3, v1, LF/x;->c:I
+
+    iget-object v1, p1, LE/N;->a:LE/a;
 
     :cond_1
-    const-string v0, "Release should only be called once"
+    const/4 v1, 0x0
 
-    invoke-static {v0}, LA/b;->c(Ljava/lang/String;)V
+    invoke-virtual {v0, p0, v1}, LE/D;->a(II)V
 
-    :goto_0
-    iget v0, p0, LE/M;->d:I
+    iput-object v2, v0, LE/D;->d:Ljava/lang/Object;
 
-    add-int/lit8 v0, v0, -0x1
+    iget-object p0, p1, LE/N;->k:LP0/v0;
 
-    iput v0, p0, LE/M;->d:I
+    if-eqz p0, :cond_2
 
-    if-nez v0, :cond_3
-
-    iget-object v0, p0, LE/M;->b:LE/N;
-
-    iget-object v0, v0, LE/N;->i:Lr0/q;
-
-    invoke-virtual {v0, p0}, Lr0/q;->remove(Ljava/lang/Object;)Z
-
-    iget-object v0, p0, LE/M;->e:LE/M;
-
-    if-eqz v0, :cond_2
-
-    invoke-virtual {v0}, LE/M;->b()V
+    invoke-interface {p0}, LP0/v0;->d()V
 
     :cond_2
-    const/4 v0, 0x0
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    iput-object v0, p0, LE/M;->e:LE/M;
-
-    :cond_3
-    :goto_1
-    return-void
+    return-object p0
 .end method

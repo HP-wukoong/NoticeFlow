@@ -1,39 +1,48 @@
-.class public interface abstract Lt/q0;
-.super Ljava/lang/Object;
+.class public abstract Lt/q0;
+.super Ls0/h$c;
 .source "SourceFile"
+
+# interfaces
+.implements LR0/B;
 
 
 # virtual methods
-.method public abstract a()Z
+.method public final f(LR0/M;LP0/u;I)I
+    .locals 0
+
+    invoke-interface {p2, p3}, LP0/u;->j(I)I
+
+    move-result p0
+
+    return p0
 .end method
 
-.method public abstract c(Lt/p;Lt/p;Lt/p;)J
+.method public final h(LR0/M;LP0/u;I)I
+    .locals 0
+
+    invoke-interface {p2, p3}, LP0/u;->K(I)I
+
+    move-result p0
+
+    return p0
 .end method
 
-.method public abstract d(JLt/p;Lt/p;Lt/p;)Lt/p;
+.method public final j(LR0/M;LP0/u;I)I
+    .locals 0
+
+    invoke-interface {p2, p3}, LP0/u;->R(I)I
+
+    move-result p0
+
+    return p0
 .end method
 
-.method public abstract e(JLt/p;Lt/p;Lt/p;)Lt/p;
-.end method
+.method public final n(LR0/M;LP0/u;I)I
+    .locals 0
 
-.method public q(Lt/p;Lt/p;Lt/p;)Lt/p;
-    .locals 6
+    invoke-interface {p2, p3}, LP0/u;->Y(I)I
 
-    invoke-interface {p0, p1, p2, p3}, Lt/q0;->c(Lt/p;Lt/p;Lt/p;)J
+    move-result p0
 
-    move-result-wide v1
-
-    move-object v0, p0
-
-    move-object v3, p1
-
-    move-object v4, p2
-
-    move-object v5, p3
-
-    invoke-interface/range {v0 .. v5}, Lt/q0;->d(JLt/p;Lt/p;Lt/p;)Lt/p;
-
-    move-result-object p0
-
-    return-object p0
+    return p0
 .end method

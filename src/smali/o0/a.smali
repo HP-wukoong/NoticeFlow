@@ -2,23 +2,14 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lo0/d;
-
-
-# static fields
-.field public static final i:Lo0/a;
-
 
 # direct methods
-.method static constructor <clinit>()V
+.method public static final a(Ljava/lang/String;)V
     .locals 1
 
-    new-instance v0, Lo0/a;
+    new-instance v0, Ljava/lang/IllegalStateException;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    sput-object v0, Lo0/a;->i:Lo0/a;
-
-    return-void
+    throw v0
 .end method

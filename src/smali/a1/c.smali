@@ -1,128 +1,71 @@
 .class public final La1/c;
-.super LS0/a0;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements La1/o;
+.implements LE3/a;
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "LS0/a0;",
-        "La1/o;"
+        "Lkotlin/jvm/internal/p;",
+        "LE3/a<",
+        "Lp3/C;",
+        ">;"
     }
 .end annotation
 
 
 # instance fields
-.field public final a:LE3/c;
+.field public final synthetic e:La1/d;
 
 
 # direct methods
-.method public constructor <init>(LE3/c;)V
+.method public constructor <init>(La1/d;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, La1/c;->e:La1/d;
 
-    iput-object p1, p0, La1/c;->a:LE3/c;
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final d()La1/n;
-    .locals 2
+.method public final invoke()Ljava/lang/Object;
+    .locals 1
 
-    new-instance v0, La1/n;
+    const/4 v0, 0x0
 
-    invoke-direct {v0}, La1/n;-><init>()V
+    iget-object p0, p0, La1/c;->e:La1/d;
 
-    const/4 v1, 0x0
+    iput-object v0, p0, La1/d;->h:Ljava/lang/Object;
 
-    iput-boolean v1, v0, La1/n;->k:Z
+    const-string v0, "OnPositionedDispatch"
 
-    const/4 v1, 0x1
+    invoke-static {v0}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
 
-    iput-boolean v1, v0, La1/n;->l:Z
+    :try_start_0
+    invoke-virtual {p0}, La1/d;->a()V
 
-    iget-object p0, p0, La1/c;->a:LE3/c;
+    sget-object p0, Lp3/C;->a:Lp3/C;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-interface {p0, v0}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {}, Landroid/os/Trace;->endSection()V
 
-    return-object v0
-.end method
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+    return-object p0
 
-    const/4 v0, 0x1
+    :catchall_0
+    move-exception p0
 
-    if-ne p0, p1, :cond_0
+    invoke-static {}, Landroid/os/Trace;->endSection()V
 
-    return v0
-
-    :cond_0
-    instance-of v1, p1, La1/c;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    check-cast p1, La1/c;
-
-    iget-object p1, p1, La1/c;->a:LE3/c;
-
-    iget-object p0, p0, La1/c;->a:LE3/c;
-
-    if-eq p0, p1, :cond_2
-
-    return v2
-
-    :cond_2
-    return v0
-.end method
-
-.method public final f()Lt0/p;
-    .locals 3
-
-    new-instance v0, La1/e;
-
-    const/4 v1, 0x1
-
-    iget-object p0, p0, La1/c;->a:LE3/c;
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v2, v1, p0}, La1/e;-><init>(ZZLE3/c;)V
-
-    return-object v0
-.end method
-
-.method public final g(Lt0/p;)V
-    .locals 0
-
-    check-cast p1, La1/e;
-
-    iget-object p0, p0, La1/c;->a:LE3/c;
-
-    iput-object p0, p1, La1/e;->y:LE3/c;
-
-    return-void
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget-object p0, p0, La1/c;->a:LE3/c;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    return p0
+    throw p0
 .end method

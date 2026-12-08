@@ -3,88 +3,61 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public a:Ljava/lang/String;
+# direct methods
+.method public static a(Landroid/content/Context;Landroid/util/AttributeSet;)Landroid/widget/EdgeEffect;
+    .locals 1
 
-.field public b:Ljava/lang/String;
+    :try_start_0
+    new-instance v0, Landroid/widget/EdgeEffect;
 
-.field public c:Ljava/util/List;
+    invoke-direct {v0, p0, p1}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    return-object v0
 
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+    :catchall_0
+    new-instance p1, Landroid/widget/EdgeEffect;
 
-    const/4 v0, 0x1
+    invoke-direct {p1, p0}, Landroid/widget/EdgeEffect;-><init>(Landroid/content/Context;)V
 
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, LL1/b;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    check-cast p1, LL1/b;
-
-    iget-object v1, p0, LL1/b;->a:Ljava/lang/String;
-
-    iget-object v3, p1, LL1/b;->a:Ljava/lang/String;
-
-    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    iget-object v1, p0, LL1/b;->b:Ljava/lang/String;
-
-    iget-object v3, p1, LL1/b;->b:Ljava/lang/String;
-
-    invoke-static {v1, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    iget-object p0, p0, LL1/b;->c:Ljava/util/List;
-
-    iget-object p1, p1, LL1/b;->c:Ljava/util/List;
-
-    invoke-static {p0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    return v0
-
-    :cond_2
-    return v2
+    return-object p1
 .end method
 
-.method public final hashCode()I
-    .locals 2
+.method public static b(Landroid/widget/EdgeEffect;)F
+    .locals 0
 
-    iget-object v0, p0, LL1/b;->a:Ljava/lang/String;
-
-    iget-object v1, p0, LL1/b;->b:Ljava/lang/String;
-
-    iget-object p0, p0, LL1/b;->c:Ljava/util/List;
-
-    filled-new-array {v0, v1, p0}, [Ljava/lang/Object;
-
-    move-result-object p0
-
-    invoke-static {p0}, Ljava/util/Objects;->hash([Ljava/lang/Object;)I
+    :try_start_0
+    invoke-virtual {p0}, Landroid/widget/EdgeEffect;->getDistance()F
 
     move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return p0
+
+    :catchall_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public static c(Landroid/widget/EdgeEffect;FF)F
+    .locals 0
+
+    :try_start_0
+    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPullDistance(FF)F
+
+    move-result p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return p0
+
+    :catchall_0
+    invoke-virtual {p0, p1, p2}, Landroid/widget/EdgeEffect;->onPull(FF)V
+
+    const/4 p0, 0x0
 
     return p0
 .end method

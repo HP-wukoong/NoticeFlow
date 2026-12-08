@@ -2,208 +2,147 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lp3/n$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/io/Serializable;"
+    }
+.end annotation
+
 
 # instance fields
-.field public final a:Lt/v;
-
-.field public final b:J
-
-.field public final c:J
+.field public final d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Lt/v;JJ)V
-    .locals 1
-
-    const-string v0, "easing"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+.method public synthetic constructor <init>(Ljava/lang/Object;)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lp3/n;->a:Lt/v;
-
-    iput-wide p2, p0, Lp3/n;->b:J
-
-    iput-wide p4, p0, Lp3/n;->c:J
+    iput-object p1, p0, Lp3/n;->d:Ljava/lang/Object;
 
     return-void
+.end method
+
+.method public static final a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    .locals 1
+
+    instance-of v0, p0, Lp3/n$a;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Lp3/n$a;
+
+    iget-object p0, p0, Lp3/n$a;->d:Ljava/lang/Throwable;
+
+    return-object p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 5
+    .locals 1
 
-    const/4 v0, 0x1
+    instance-of v0, p1, Lp3/n;
 
-    if-ne p0, p1, :cond_0
+    if-nez v0, :cond_0
 
-    return v0
+    goto :goto_0
 
     :cond_0
-    instance-of v1, p1, Lp3/n;
-
-    if-nez v1, :cond_1
-
-    goto :goto_0
-
-    :cond_1
     check-cast p1, Lp3/n;
 
-    iget-object v1, p0, Lp3/n;->a:Lt/v;
+    iget-object p1, p1, Lp3/n;->d:Ljava/lang/Object;
 
-    iget-object v2, p1, Lp3/n;->a:Lt/v;
+    iget-object p0, p0, Lp3/n;->d:Ljava/lang/Object;
 
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    iget-wide v1, p0, Lp3/n;->b:J
-
-    iget-wide v3, p1, Lp3/n;->b:J
-
-    invoke-static {v1, v2, v3, v4}, Lz0/b;->b(JJ)Z
-
-    move-result v1
-
-    if-nez v1, :cond_3
-
-    goto :goto_0
-
-    :cond_3
-    const/high16 v1, 0x3f800000    # 1.0f
-
-    invoke-static {v1, v1}, Ljava/lang/Float;->compare(FF)I
-
-    move-result v1
-
-    if-eqz v1, :cond_4
-
-    goto :goto_0
-
-    :cond_4
-    iget-wide v1, p0, Lp3/n;->c:J
-
-    iget-wide p0, p1, Lp3/n;->c:J
-
-    invoke-static {v1, v2, p0, p1}, Lz0/b;->b(JJ)Z
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
-    if-nez p0, :cond_5
-
-    goto :goto_0
-
-    :cond_5
-    const/4 p0, 0x0
-
-    invoke-static {p0, p0}, Ljava/lang/Float;->compare(FF)I
-
-    move-result p0
-
-    if-eqz p0, :cond_6
+    if-nez p0, :cond_1
 
     :goto_0
     const/4 p0, 0x0
 
     return p0
 
-    :cond_6
-    return v0
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
 .end method
 
 .method public final hashCode()I
-    .locals 4
+    .locals 0
 
-    iget-object v0, p0, Lp3/n;->a:Lt/v;
+    iget-object p0, p0, Lp3/n;->d:Ljava/lang/Object;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+    if-nez p0, :cond_0
 
-    move-result v0
+    const/4 p0, 0x0
 
-    const/16 v1, 0x1f
+    return p0
 
-    mul-int/2addr v0, v1
-
-    iget-wide v2, p0, Lp3/n;->b:J
-
-    invoke-static {v2, v3, v0, v1}, LB/a;->f(JII)I
-
-    move-result v0
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    invoke-static {v2, v0, v1}, LB/a;->c(FII)I
-
-    move-result v0
-
-    iget-wide v2, p0, Lp3/n;->c:J
-
-    invoke-static {v2, v3, v0, v1}, LB/a;->f(JII)I
+    :cond_0
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
     move-result p0
 
-    const/4 v0, 0x0
-
-    invoke-static {v0, p0, v1}, LB/a;->c(FII)I
-
-    move-result p0
-
-    const/4 v0, 0x1
-
-    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
-
-    move-result v0
-
-    add-int/2addr v0, p0
-
-    return v0
+    return p0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 4
+    .locals 2
 
-    iget-wide v0, p0, Lp3/n;->b:J
+    iget-object p0, p0, Lp3/n;->d:Ljava/lang/Object;
 
-    invoke-static {v0, v1}, Lz0/b;->g(J)Ljava/lang/String;
+    instance-of v0, p0, Lp3/n$a;
 
-    move-result-object v0
+    if-eqz v0, :cond_0
 
-    iget-wide v1, p0, Lp3/n;->c:J
+    check-cast p0, Lp3/n$a;
 
-    invoke-static {v1, v2}, Lz0/b;->g(J)Ljava/lang/String;
+    invoke-virtual {p0}, Lp3/n$a;->toString()Ljava/lang/String;
 
-    move-result-object v1
+    move-result-object p0
 
-    new-instance v2, Ljava/lang/StringBuilder;
+    return-object p0
 
-    const-string v3, "LinearGradient(easing="
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const-string v1, "Success("
 
-    iget-object p0, p0, Lp3/n;->a:Lt/v;
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const-string p0, ", start="
+    const/16 p0, 0x29
 
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p0, ", startIntensity=1.0, end="
-
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p0, ", endIntensity=0.0, preferPerformance=true)"
-
-    invoke-static {v2, v1, p0}, LB/a;->r(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object p0
 

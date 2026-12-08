@@ -1,141 +1,105 @@
-.class public final Lb3/b;
-.super LS0/a0;
+.class public final enum Lb3/b;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "LS0/a0;"
+        "Ljava/lang/Enum<",
+        "Lb3/b;",
+        ">;"
     }
 .end annotation
 
 
-# instance fields
-.field public final a:LJ/v0;
+# static fields
+.field public static final enum d:Lb3/b;
 
-.field public final b:LE3/a;
+.field public static final enum e:Lb3/b;
+
+.field public static final enum f:Lb3/b;
+
+.field public static final synthetic g:[Lb3/b;
 
 
 # direct methods
-.method public constructor <init>(LJ/v0;LE3/a;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lb3/b;
 
-    iput-object p1, p0, Lb3/b;->a:LJ/v0;
-
-    iput-object p2, p0, Lb3/b;->b:LE3/a;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
-
-    const/4 v0, 0x1
-
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, Lb3/b;
+    const-string v1, "Compact"
 
     const/4 v2, 0x0
 
-    if-nez v1, :cond_1
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    return v2
+    sput-object v0, Lb3/b;->d:Lb3/b;
 
-    :cond_1
-    check-cast p1, Lb3/b;
+    new-instance v1, Lb3/b;
 
-    iget-object v1, p1, Lb3/b;->a:LJ/v0;
+    const-string v2, "Medium"
 
-    iget-object v3, p0, Lb3/b;->a:LJ/v0;
+    const/4 v3, 0x1
 
-    invoke-static {v3, v1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    move-result v1
+    sput-object v1, Lb3/b;->e:Lb3/b;
 
-    if-nez v1, :cond_2
+    new-instance v2, Lb3/b;
 
-    return v2
+    const-string v3, "Expanded"
 
-    :cond_2
-    iget-object p0, p0, Lb3/b;->b:LE3/a;
+    const/4 v4, 0x2
 
-    iget-object p1, p1, Lb3/b;->b:LE3/a;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    sput-object v2, Lb3/b;->f:Lb3/b;
 
-    move-result p0
+    filled-new-array {v0, v1, v2}, [Lb3/b;
 
-    if-nez p0, :cond_3
+    move-result-object v0
 
-    return v2
+    sput-object v0, Lb3/b;->g:[Lb3/b;
 
-    :cond_3
-    return v0
-.end method
-
-.method public final f()Lt0/p;
-    .locals 2
-
-    new-instance v0, Lb3/c;
-
-    iget-object v1, p0, Lb3/b;->a:LJ/v0;
-
-    iget-object p0, p0, Lb3/b;->b:LE3/a;
-
-    invoke-direct {v0, v1, p0}, Lb3/c;-><init>(LJ/v0;LE3/a;)V
-
-    return-object v0
-.end method
-
-.method public final g(Lt0/p;)V
-    .locals 1
-
-    check-cast p1, Lb3/c;
-
-    const-string v0, "node"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v0, p0, Lb3/b;->a:LJ/v0;
-
-    iput-object v0, p1, Lb3/c;->w:LJ/v0;
-
-    iget-object p0, p0, Lb3/b;->b:LE3/a;
-
-    iput-object p0, p1, Lb3/c;->x:LE3/a;
-
-    invoke-static {p1}, LS0/l;->l(LS0/k;)V
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
 .end method
 
-.method public final hashCode()I
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lb3/b;
     .locals 1
 
-    iget-object v0, p0, Lb3/b;->a:LJ/v0;
+    const-class v0, Lb3/b;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    move-result v0
+    move-result-object p0
 
-    mul-int/lit8 v0, v0, 0x1f
+    check-cast p0, Lb3/b;
 
-    iget-object p0, p0, Lb3/b;->b:LE3/a;
+    return-object p0
+.end method
 
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+.method public static values()[Lb3/b;
+    .locals 1
 
-    move-result p0
+    sget-object v0, Lb3/b;->g:[Lb3/b;
 
-    add-int/2addr p0, v0
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    return p0
+    move-result-object v0
+
+    check-cast v0, [Lb3/b;
+
+    return-object v0
 .end method

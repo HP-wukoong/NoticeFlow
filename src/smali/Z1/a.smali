@@ -1,48 +1,27 @@
 .class public final LZ1/a;
-.super Landroid/text/Editable$Factory;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # static fields
-.field public static final a:Ljava/lang/Object;
-
-.field public static volatile b:LZ1/a;
-
-.field public static c:Ljava/lang/Class;
+.field public static final a:Lb0/B;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
-    new-instance v0, Ljava/lang/Object;
+    new-instance v0, LW/d0;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x1
 
-    sput-object v0, LZ1/a;->a:Ljava/lang/Object;
+    invoke-direct {v0, v1}, LW/d0;-><init>(I)V
+
+    new-instance v1, Lb0/B;
+
+    invoke-direct {v1, v0}, Lb0/B;-><init>(LE3/l;)V
+
+    sput-object v1, LZ1/a;->a:Lb0/B;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final newEditable(Ljava/lang/CharSequence;)Landroid/text/Editable;
-    .locals 1
-
-    sget-object v0, LZ1/a;->c:Ljava/lang/Class;
-
-    if-eqz v0, :cond_0
-
-    new-instance p0, LX1/u;
-
-    invoke-direct {p0, v0, p1}, LX1/u;-><init>(Ljava/lang/Class;Ljava/lang/CharSequence;)V
-
-    return-object p0
-
-    :cond_0
-    invoke-super {p0, p1}, Landroid/text/Editable$Factory;->newEditable(Ljava/lang/CharSequence;)Landroid/text/Editable;
-
-    move-result-object p0
-
-    return-object p0
 .end method

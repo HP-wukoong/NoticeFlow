@@ -1,48 +1,66 @@
-.class public final Lx/k;
+.class public final synthetic Lx/k;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Lx/Q;
+.implements LE3/p;
 
 
 # instance fields
-.field public a:Lt/t;
+.field public final synthetic d:Lx/d;
 
-.field public final b:Lx/u0;
+.field public final synthetic e:Ls0/h;
+
+.field public final synthetic f:Lm0/h;
+
+.field public final synthetic g:I
 
 
 # direct methods
-.method public constructor <init>(Lt/t;)V
-    .locals 1
-
-    sget-object v0, Lx/y0;->c:Lx/u0;
+.method public synthetic constructor <init>(Lx/d;Ls0/h;Lm0/h;I)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lx/k;->a:Lt/t;
+    iput-object p1, p0, Lx/k;->d:Lx/d;
 
-    iput-object v0, p0, Lx/k;->b:Lx/u0;
+    iput-object p2, p0, Lx/k;->e:Ls0/h;
+
+    iput-object p3, p0, Lx/k;->f:Lm0/h;
+
+    iput p4, p0, Lx/k;->g:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lx/H0;FLv3/c;)Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
-    new-instance v0, Lx/j;
+    check-cast p1, Lb0/n;
 
-    const/4 v1, 0x0
+    check-cast p2, Ljava/lang/Integer;
 
-    invoke-direct {v0, p2, p0, p1, v1}, Lx/j;-><init>(FLx/k;Lx/H0;Lv3/c;)V
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object p0, p0, Lx/k;->b:Lx/u0;
+    iget p2, p0, Lx/k;->g:I
 
-    invoke-static {p0, v0, p3}, LO3/A;->A(Lv3/h;LE3/e;Lv3/c;)Ljava/lang/Object;
+    or-int/lit8 p2, p2, 0x1
 
-    move-result-object p0
+    invoke-static {p2}, LU3/i;->b(I)I
+
+    move-result p2
+
+    iget-object v0, p0, Lx/k;->d:Lx/d;
+
+    iget-object v1, p0, Lx/k;->e:Ls0/h;
+
+    iget-object p0, p0, Lx/k;->f:Lm0/h;
+
+    invoke-static {v0, v1, p0, p1, p2}, Lx/n;->a(Lx/d;Ls0/h;Lm0/h;Lb0/n;I)V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
 .end method

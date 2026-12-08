@@ -3,144 +3,79 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lx/s0;
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic a:LF/N;
 
 
 # direct methods
-.method public constructor <init>(Lx/l;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, LF/B;->a:I
-
-    .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 3
-    iput-object p1, p0, LF/B;->b:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Lx/s0;LF/H;)V
+.method public constructor <init>(LF/N;)V
     .locals 0
 
-    const/4 p2, 0x0
-
-    iput p2, p0, LF/B;->a:I
-
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LF/B;->b:Ljava/lang/Object;
+    iput-object p1, p0, LF/B;->a:LF/N;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(F)F
-    .locals 5
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;TT;)I"
+        }
+    .end annotation
 
-    iget v0, p0, LF/B;->a:I
+    check-cast p2, LF/Y;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-interface {p2}, LF/Y;->getKey()Ljava/lang/Object;
 
-    iget-object p0, p0, LF/B;->b:Ljava/lang/Object;
+    move-result-object p2
 
-    check-cast p0, Lx/l;
+    iget-object p0, p0, LF/B;->a:LF/N;
 
-    invoke-static {p1}, Ljava/lang/Float;->isNaN(F)Z
+    invoke-interface {p0, p2}, LF/N;->a(Ljava/lang/Object;)I
 
-    move-result v0
+    move-result p2
 
-    const/4 v1, 0x0
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    if-eqz v0, :cond_0
+    move-result-object p2
 
-    goto :goto_1
+    check-cast p1, LF/Y;
 
-    :cond_0
-    iget-object v0, p0, Lx/l;->a:LE3/c;
-
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object p1
-
-    invoke-interface {v0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1}, LF/Y;->getKey()Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Ljava/lang/Number;
+    invoke-interface {p0, p1}, LF/N;->a(Ljava/lang/Object;)I
 
-    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
+    move-result p0
 
-    move-result p1
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    iget-object v0, p0, Lx/l;->e:Ld0/k0;
+    move-result-object p0
 
-    cmpl-float v2, p1, v1
-
-    const/4 v3, 0x0
-
-    const/4 v4, 0x1
-
-    if-lez v2, :cond_1
-
-    move v2, v4
-
-    goto :goto_0
-
-    :cond_1
-    move v2, v3
-
-    :goto_0
-    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v2
-
-    invoke-virtual {v0, v2}, Ld0/k0;->setValue(Ljava/lang/Object;)V
-
-    iget-object p0, p0, Lx/l;->f:Ld0/k0;
-
-    cmpg-float v0, p1, v1
-
-    if-gez v0, :cond_2
-
-    move v3, v4
-
-    :cond_2
-    invoke-static {v3}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v0}, Ld0/k0;->setValue(Ljava/lang/Object;)V
-
-    move v1, p1
-
-    :goto_1
-    return v1
-
-    :pswitch_0
-    iget-object p0, p0, LF/B;->b:Ljava/lang/Object;
-
-    check-cast p0, Lx/s0;
-
-    invoke-interface {p0, p1}, Lx/s0;->a(F)F
+    invoke-virtual {p2, p0}, Ljava/lang/Integer;->compareTo(Ljava/lang/Object;)I
 
     move-result p0
 
     return p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

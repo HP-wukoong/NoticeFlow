@@ -1,217 +1,180 @@
 .class public final Lx/g;
-.super Lx3/i;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements LE3/e;
 
 
 # instance fields
-.field public i:I
-
-.field public synthetic j:Ljava/lang/Object;
-
-.field public final synthetic k:Lx/h;
-
-.field public final synthetic l:Lx/c1;
-
-.field public final synthetic m:Lx/c;
-
-.field public final synthetic n:J
+.field public final a:Lq0/p;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lq0/p<",
+            "LE3/q<",
+            "Lx/d;",
+            "Lb0/n;",
+            "Ljava/lang/Integer;",
+            "Lp3/C;",
+            ">;>;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Lx/h;Lx/c1;Lx/c;JLv3/c;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
-    iput-object p1, p0, Lx/g;->k:Lx/h;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lx/g;->l:Lx/c1;
+    new-instance v0, Lq0/p;
 
-    iput-object p3, p0, Lx/g;->m:Lx/c;
+    invoke-direct {v0}, Lq0/p;-><init>()V
 
-    iput-wide p4, p0, Lx/g;->n:J
+    iput-object v0, p0, Lx/g;->a:Lq0/p;
 
-    const/4 p1, 0x2
+    return-void
+.end method
 
-    invoke-direct {p0, p1, p6}, Lx3/i;-><init>(ILv3/c;)V
+.method public static b(Lx/g;LE3/p;Lm0/h;LE3/a;I)V
+    .locals 1
+
+    and-int/lit8 p4, p4, 0x8
+
+    if-eqz p4, :cond_0
+
+    const/4 p2, 0x0
+
+    :cond_0
+    iget-object p4, p0, Lx/g;->a:Lq0/p;
+
+    new-instance v0, Lx/f;
+
+    invoke-direct {v0, p1, p0, p2, p3}, Lx/f;-><init>(LE3/p;Lx/g;LE3/q;LE3/a;)V
+
+    new-instance p0, Lm0/h;
+
+    const p1, -0x6aa64e33
+
+    const/4 p2, 0x1
+
+    invoke-direct {p0, p1, p2, v0}, Lm0/h;-><init>(IZLp3/f;)V
+
+    invoke-virtual {p4, p0}, Lq0/p;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-    .locals 7
+.method public final a(Lx/d;Lb0/n;I)V
+    .locals 6
 
-    new-instance v0, Lx/g;
+    const v0, -0x2f9828e7
 
-    iget-object v3, p0, Lx/g;->m:Lx/c;
+    invoke-interface {p2, v0}, Lb0/n;->E(I)Lb0/n;
 
-    iget-wide v4, p0, Lx/g;->n:J
+    move-result-object p2
 
-    iget-object v1, p0, Lx/g;->k:Lx/h;
+    invoke-interface {p2, p1}, Lb0/n;->S(Ljava/lang/Object;)Z
 
-    iget-object v2, p0, Lx/g;->l:Lx/c1;
+    move-result v0
 
-    move-object v6, p2
+    if-eqz v0, :cond_0
 
-    invoke-direct/range {v0 .. v6}, Lx/g;-><init>(Lx/h;Lx/c1;Lx/c;JLv3/c;)V
-
-    iput-object p1, v0, Lx/g;->j:Ljava/lang/Object;
-
-    return-object v0
-.end method
-
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    check-cast p1, LO3/y;
-
-    check-cast p2, Lv3/c;
-
-    invoke-virtual {p0, p1, p2}, Lx/g;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    check-cast p0, Lx/g;
-
-    sget-object p1, Lq3/m;->a:Lq3/m;
-
-    invoke-virtual {p0, p1}, Lx/g;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 14
-
-    iget-object v2, p0, Lx/g;->k:Lx/h;
-
-    iget-object v8, v2, Lx/h;->B:LE/o;
-
-    sget-object v9, Lw3/a;->i:Lw3/a;
-
-    iget v0, p0, Lx/g;->i:I
-
-    const/4 v10, 0x1
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
-
-    if-eqz v0, :cond_1
-
-    if-ne v0, v10, :cond_0
-
-    :try_start_0
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-    :try_end_0
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const/4 v0, 0x4
 
     goto :goto_0
 
-    :catchall_0
-    move-exception v0
+    :cond_0
+    const/4 v0, 0x2
 
-    move-object p0, v0
+    :goto_0
+    or-int/2addr v0, p3
 
-    goto :goto_2
+    invoke-interface {p2, p0}, Lb0/n;->S(Ljava/lang/Object;)Z
 
-    :catch_0
-    move-exception v0
+    move-result v1
 
-    move-object p0, v0
+    if-eqz v1, :cond_1
 
-    move-object v12, p0
+    const/16 v1, 0x20
 
     goto :goto_1
 
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
     :cond_1
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    iget-object p1, p0, Lx/g;->j:Ljava/lang/Object;
-
-    check-cast p1, LO3/y;
-
-    invoke-interface {p1}, LO3/y;->i()Lv3/h;
-
-    move-result-object p1
-
-    invoke-static {p1}, LO3/A;->k(Lv3/h;)LO3/c0;
-
-    move-result-object v6
-
-    :try_start_1
-    iput-boolean v10, v2, Lx/h;->E:Z
-
-    iget-object p1, v2, Lx/h;->x:Lx/L0;
-
-    sget-object v13, Lv/b0;->i:Lv/b0;
-
-    new-instance v0, LU/a0;
-
-    iget-object v1, p0, Lx/g;->l:Lx/c1;
-
-    iget-object v3, p0, Lx/g;->m:Lx/c;
-
-    iget-wide v4, p0, Lx/g;->n:J
-
-    const/4 v7, 0x0
-
-    invoke-direct/range {v0 .. v7}, LU/a0;-><init>(Lx/c1;Lx/h;Lx/c;JLO3/c0;Lv3/c;)V
-
-    iput v10, p0, Lx/g;->i:I
-
-    invoke-virtual {p1, v13, v0, p0}, Lx/L0;->f(Lv/b0;LE3/e;Lx3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    if-ne p0, v9, :cond_2
-
-    return-object v9
-
-    :cond_2
-    :goto_0
-    invoke-virtual {v8}, LE/o;->b()V
-    :try_end_1
-    .catch Ljava/util/concurrent/CancellationException; {:try_start_1 .. :try_end_1} :catch_0
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    iput-boolean v11, v2, Lx/h;->E:Z
-
-    invoke-virtual {v8, v12}, LE/o;->a(Ljava/util/concurrent/CancellationException;)V
-
-    iput-boolean v11, v2, Lx/h;->C:Z
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
+    const/16 v1, 0x10
 
     :goto_1
-    :try_start_2
-    throw v12
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+    or-int/2addr v0, v1
+
+    and-int/lit8 v1, v0, 0x13
+
+    const/16 v2, 0x12
+
+    const/4 v3, 0x0
+
+    if-eq v1, v2, :cond_2
+
+    const/4 v1, 0x1
+
+    goto :goto_2
+
+    :cond_2
+    move v1, v3
 
     :goto_2
-    iput-boolean v11, v2, Lx/h;->E:Z
+    and-int/lit8 v2, v0, 0x1
 
-    invoke-virtual {v8, v12}, LE/o;->a(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {p2, v2, v1}, Lb0/n;->C(IZ)Z
 
-    iput-boolean v11, v2, Lx/h;->C:Z
+    move-result v1
 
-    throw p0
+    if-eqz v1, :cond_3
+
+    iget-object v1, p0, Lx/g;->a:Lq0/p;
+
+    invoke-virtual {v1}, Lq0/p;->size()I
+
+    move-result v2
+
+    :goto_3
+    if-ge v3, v2, :cond_4
+
+    invoke-virtual {v1, v3}, Lq0/p;->get(I)Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, LE3/q;
+
+    and-int/lit8 v5, v0, 0xe
+
+    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object v5
+
+    invoke-interface {v4, p1, p2, v5}, LE3/q;->invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    add-int/lit8 v3, v3, 0x1
+
+    goto :goto_3
+
+    :cond_3
+    invoke-interface {p2}, Lb0/n;->g()V
+
+    :cond_4
+    invoke-interface {p2}, Lb0/n;->U()Lb0/d1;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_5
+
+    new-instance v0, LQ2/p;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p3, v1, p0, p1}, LQ2/p;-><init>(IILjava/lang/Object;Ljava/lang/Object;)V
+
+    iput-object v0, p2, Lb0/d1;->d:LE3/p;
+
+    :cond_5
+    return-void
 .end method

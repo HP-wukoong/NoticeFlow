@@ -2,375 +2,777 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/view/View$OnAttachStateChangeListener;
-
-
-# instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Ljava/lang/Object;
-
 
 # direct methods
-.method public synthetic constructor <init>(ILjava/lang/Object;)V
-    .locals 0
+.method public static a(LA0/c;)LA0/c;
+    .locals 13
 
-    iput p1, p0, LA0/d;->i:I
+    iget-wide v0, p0, LA0/c;->b:J
 
-    iput-object p2, p0, LA0/d;->j:Ljava/lang/Object;
+    sget-wide v2, LA0/b;->a:J
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method private final a(Landroid/view/View;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method private final b(Landroid/view/View;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method private final c(Landroid/view/View;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method private final d(Landroid/view/View;)V
-    .locals 0
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onViewAttachedToWindow(Landroid/view/View;)V
-    .locals 1
-
-    iget v0, p0, LA0/d;->i:I
-
-    iget-object p0, p0, LA0/d;->j:Ljava/lang/Object;
-
-    packed-switch v0, :pswitch_data_0
-
-    :pswitch_0
-    return-void
-
-    :pswitch_1
-    check-cast p0, LS2/o;
-
-    iget-object p1, p0, LS2/o;->B:Landroid/view/accessibility/AccessibilityManager;
-
-    iget-object v0, p0, LS2/o;->C:LR1/e;
-
-    if-eqz v0, :cond_0
-
-    if-eqz p1, :cond_0
-
-    sget-object v0, LO1/G;->a:[I
-
-    invoke-virtual {p0}, Landroid/view/View;->isAttachedToWindow()Z
+    invoke-static {v0, v1, v2, v3}, LA0/b;->a(JJ)Z
 
     move-result v0
 
-    if-eqz v0, :cond_0
+    if-eqz v0, :cond_1
 
-    iget-object p0, p0, LS2/o;->C:LR1/e;
+    move-object v0, p0
 
-    new-instance v0, LP1/b;
+    check-cast v0, LA0/F;
 
-    invoke-direct {v0, p0}, LP1/b;-><init>(LR1/e;)V
+    iget-object v1, v0, LA0/F;->d:LA0/H;
 
-    invoke-virtual {p1, v0}, Landroid/view/accessibility/AccessibilityManager;->addTouchExplorationStateChangeListener(Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;)Z
+    sget-object v5, LA0/p;->b:LA0/H;
 
-    :cond_0
-    return-void
+    invoke-static {v1, v5}, LA0/d;->c(LA0/H;LA0/H;)Z
 
-    :pswitch_2
-    check-cast p0, LA0/e;
+    move-result v2
 
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    iget-boolean v0, p0, LA0/e;->c:Z
-
-    if-nez v0, :cond_1
-
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p1
-
-    iget-object v0, p0, LA0/e;->d:LA0/c;
-
-    invoke-virtual {p1, v0}, Landroid/content/Context;->registerComponentCallbacks(Landroid/content/ComponentCallbacks;)V
-
-    const/4 p1, 0x1
-
-    iput-boolean p1, p0, LA0/e;->c:Z
-
-    :cond_1
-    return-void
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-        :pswitch_0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final onViewDetachedFromWindow(Landroid/view/View;)V
-    .locals 4
-
-    iget v0, p0, LA0/d;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, LA0/d;->j:Ljava/lang/Object;
-
-    check-cast v0, Lm/r;
-
-    iget-object v1, v0, Lm/r;->w:Landroid/view/ViewTreeObserver;
-
-    if-eqz v1, :cond_1
-
-    invoke-virtual {v1}, Landroid/view/ViewTreeObserver;->isAlive()Z
-
-    move-result v1
-
-    if-nez v1, :cond_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    move-result-object v1
-
-    iput-object v1, v0, Lm/r;->w:Landroid/view/ViewTreeObserver;
-
-    :cond_0
-    iget-object v1, v0, Lm/r;->w:Landroid/view/ViewTreeObserver;
-
-    iget-object v0, v0, Lm/r;->q:Lm/c;
-
-    invoke-virtual {v1, v0}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    :cond_1
-    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
-
-    return-void
-
-    :pswitch_0
-    iget-object v0, p0, LA0/d;->j:Ljava/lang/Object;
-
-    check-cast v0, Lm/f;
-
-    iget-object v1, v0, Lm/f;->F:Landroid/view/ViewTreeObserver;
-
-    if-eqz v1, :cond_3
-
-    invoke-virtual {v1}, Landroid/view/ViewTreeObserver;->isAlive()Z
-
-    move-result v1
-
-    if-nez v1, :cond_2
-
-    invoke-virtual {p1}, Landroid/view/View;->getViewTreeObserver()Landroid/view/ViewTreeObserver;
-
-    move-result-object v1
-
-    iput-object v1, v0, Lm/f;->F:Landroid/view/ViewTreeObserver;
-
-    :cond_2
-    iget-object v1, v0, Lm/f;->F:Landroid/view/ViewTreeObserver;
-
-    iget-object v0, v0, Lm/f;->q:Lm/c;
-
-    invoke-virtual {v1, v0}, Landroid/view/ViewTreeObserver;->removeGlobalOnLayoutListener(Landroid/view/ViewTreeObserver$OnGlobalLayoutListener;)V
-
-    :cond_3
-    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
-
-    return-void
-
-    :pswitch_1
-    invoke-virtual {p1, p0}, Landroid/view/View;->removeOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
-
-    iget-object p0, p0, LA0/d;->j:Ljava/lang/Object;
-
-    check-cast p0, LO3/q0;
-
-    const/4 p1, 0x0
-
-    invoke-virtual {p0, p1}, LO3/j0;->b(Ljava/util/concurrent/CancellationException;)V
-
-    return-void
-
-    :pswitch_2
-    iget-object p0, p0, LA0/d;->j:Ljava/lang/Object;
-
-    check-cast p0, LT0/b;
-
-    invoke-virtual {p0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object p1
-
-    sget-object v0, LO1/H;->i:LO1/H;
-
-    if-nez p1, :cond_4
-
-    sget-object p1, LL3/b;->a:LL3/b;
+    if-eqz v2, :cond_0
 
     goto :goto_0
 
-    :cond_4
-    new-instance v1, LL3/f;
+    :cond_0
+    invoke-virtual {v5}, LA0/H;->a()[F
 
-    new-instance v2, LD/e;
+    move-result-object p0
 
-    const/4 v3, 0x6
+    sget-object v2, LA0/a;->b:LA0/a$a;
 
-    invoke-direct {v2, v3, p1}, LD/e;-><init>(ILjava/lang/Object;)V
+    iget-object v2, v2, LA0/a;->a:[F
 
-    const/4 p1, 0x0
+    invoke-virtual {v1}, LA0/H;->a()[F
 
-    invoke-direct {v1, p1, v2, v0}, LL3/f;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    move-result-object v1
 
-    move-object p1, v1
+    invoke-static {v2, v1, p0}, LA0/d;->b([F[F[F)[F
 
+    move-result-object p0
+
+    iget-object v1, v0, LA0/F;->i:[F
+
+    invoke-static {p0, v1}, LA0/d;->f([F[F)[F
+
+    move-result-object v6
+
+    new-instance v2, LA0/F;
+
+    iget-object v3, v0, LA0/c;->a:Ljava/lang/String;
+
+    iget-object v4, v0, LA0/F;->h:[F
+
+    iget-object v7, v0, LA0/F;->k:LA0/o;
+
+    iget-object v8, v0, LA0/F;->n:LA0/o;
+
+    iget v9, v0, LA0/F;->e:F
+
+    iget v10, v0, LA0/F;->f:F
+
+    iget-object v11, v0, LA0/F;->g:LA0/G;
+
+    const/4 v12, -0x1
+
+    invoke-direct/range {v2 .. v12}, LA0/F;-><init>(Ljava/lang/String;[FLA0/H;[FLA0/o;LA0/o;FFLA0/G;I)V
+
+    return-object v2
+
+    :cond_1
     :goto_0
-    invoke-interface {p1}, LL3/g;->iterator()Ljava/util/Iterator;
+    return-object p0
+.end method
 
-    move-result-object p1
+.method public static final b([F[F[F)[F
+    .locals 20
 
-    :cond_5
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+    move-object/from16 v0, p0
 
-    move-result v0
+    move-object/from16 v1, p2
 
-    const/4 v1, 0x0
+    invoke-static/range {p0 .. p1}, LA0/d;->g([F[F)[F
 
-    if-eqz v0, :cond_8
+    invoke-static {v0, v1}, LA0/d;->g([F[F)[F
 
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    const/4 v2, 0x0
+
+    aget v3, v1, v2
+
+    aget v4, p1, v2
+
+    div-float/2addr v3, v4
+
+    const/4 v4, 0x1
+
+    aget v5, v1, v4
+
+    aget v6, p1, v4
+
+    div-float/2addr v5, v6
+
+    const/4 v6, 0x2
+
+    aget v1, v1, v6
+
+    aget v7, p1, v6
+
+    div-float/2addr v1, v7
+
+    const/4 v7, 0x3
+
+    new-array v8, v7, [F
+
+    aput v3, v8, v2
+
+    aput v5, v8, v4
+
+    aput v1, v8, v6
+
+    invoke-static {v0}, LA0/d;->e([F)[F
+
+    move-result-object v1
+
+    aget v3, v8, v2
+
+    aget v5, v0, v2
+
+    mul-float/2addr v5, v3
+
+    aget v9, v8, v4
+
+    aget v10, v0, v4
+
+    mul-float/2addr v10, v9
+
+    aget v8, v8, v6
+
+    aget v11, v0, v6
+
+    mul-float/2addr v11, v8
+
+    aget v12, v0, v7
+
+    mul-float/2addr v12, v3
+
+    const/4 v13, 0x4
+
+    aget v14, v0, v13
+
+    mul-float/2addr v14, v9
+
+    const/4 v15, 0x5
+
+    aget v16, v0, v15
+
+    mul-float v16, v16, v8
+
+    const/16 v17, 0x6
+
+    aget v18, v0, v17
+
+    mul-float v3, v3, v18
+
+    const/16 v18, 0x7
+
+    aget v19, v0, v18
+
+    mul-float v9, v9, v19
+
+    const/16 v19, 0x8
+
+    aget v0, v0, v19
+
+    mul-float/2addr v8, v0
+
+    const/16 v0, 0x9
+
+    new-array v0, v0, [F
+
+    aput v5, v0, v2
+
+    aput v10, v0, v4
+
+    aput v11, v0, v6
+
+    aput v12, v0, v7
+
+    aput v14, v0, v13
+
+    aput v16, v0, v15
+
+    aput v3, v0, v17
+
+    aput v9, v0, v18
+
+    aput v8, v0, v19
+
+    invoke-static {v1, v0}, LA0/d;->f([F[F)[F
 
     move-result-object v0
 
-    check-cast v0, Landroid/view/ViewParent;
+    return-object v0
+.end method
 
-    instance-of v2, v0, Landroid/view/View;
+.method public static final c(LA0/H;LA0/H;)Z
+    .locals 3
 
-    if-eqz v2, :cond_5
+    const/4 v0, 0x1
 
-    check-cast v0, Landroid/view/View;
+    if-ne p0, p1, :cond_0
 
-    const-string v2, "<this>"
+    return v0
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    :cond_0
+    iget v1, p0, LA0/H;->a:F
 
-    const v2, 0x7f0800d7
+    iget v2, p1, LA0/H;->a:F
 
-    invoke-virtual {v0, v2}, Landroid/view/View;->getTag(I)Ljava/lang/Object;
+    sub-float/2addr v1, v2
 
-    move-result-object v0
-
-    instance-of v2, v0, Ljava/lang/Boolean;
-
-    if-eqz v2, :cond_6
-
-    check-cast v0, Ljava/lang/Boolean;
-
-    goto :goto_1
-
-    :cond_6
-    const/4 v0, 0x0
-
-    :goto_1
-    if-eqz v0, :cond_7
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+    invoke-static {v1}, Ljava/lang/Math;->abs(F)F
 
     move-result v1
 
-    :cond_7
-    if-eqz v1, :cond_5
+    const v2, 0x3a83126f    # 0.001f
 
-    const/4 v1, 0x1
+    cmpg-float v1, v1, v2
 
-    :cond_8
-    if-nez v1, :cond_9
+    if-gez v1, :cond_1
 
-    invoke-virtual {p0}, LT0/b;->f()V
+    iget p0, p0, LA0/H;->b:F
 
-    :cond_9
-    return-void
+    iget p1, p1, LA0/H;->b:F
 
-    :pswitch_3
-    iget-object p0, p0, LA0/d;->j:Ljava/lang/Object;
+    sub-float/2addr p0, p1
 
-    check-cast p0, LS2/o;
+    invoke-static {p0}, Ljava/lang/Math;->abs(F)F
 
-    iget-object p1, p0, LS2/o;->C:LR1/e;
+    move-result p0
 
-    if-eqz p1, :cond_a
+    cmpg-float p0, p0, v2
 
-    iget-object p0, p0, LS2/o;->B:Landroid/view/accessibility/AccessibilityManager;
+    if-gez p0, :cond_1
 
-    if-eqz p0, :cond_a
+    return v0
 
-    new-instance v0, LP1/b;
+    :cond_1
+    const/4 p0, 0x0
 
-    invoke-direct {v0, p1}, LP1/b;-><init>(LR1/e;)V
+    return p0
+.end method
 
-    invoke-virtual {p0, v0}, Landroid/view/accessibility/AccessibilityManager;->removeTouchExplorationStateChangeListener(Landroid/view/accessibility/AccessibilityManager$TouchExplorationStateChangeListener;)Z
+.method public static final d(LA0/c;LA0/c;)LA0/m;
+    .locals 4
 
-    :cond_a
-    return-void
+    if-ne p0, p1, :cond_0
 
-    :pswitch_4
-    iget-object p0, p0, LA0/d;->j:Ljava/lang/Object;
+    new-instance p1, LA0/l;
 
-    check-cast p0, LA0/e;
+    const/4 v0, 0x1
 
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-direct {p1, p0, p0, v0}, LA0/m;-><init>(LA0/c;LA0/c;I)V
 
-    move-result-object p1
+    return-object p1
 
-    iget-boolean v0, p0, LA0/e;->c:Z
+    :cond_0
+    iget-wide v0, p0, LA0/c;->b:J
 
-    if-eqz v0, :cond_b
+    sget-wide v2, LA0/b;->a:J
 
-    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+    invoke-static {v0, v1, v2, v3}, LA0/b;->a(JJ)Z
 
-    move-result-object p1
+    move-result v0
 
-    iget-object v0, p0, LA0/e;->d:LA0/c;
+    if-eqz v0, :cond_1
 
-    invoke-virtual {p1, v0}, Landroid/content/Context;->unregisterComponentCallbacks(Landroid/content/ComponentCallbacks;)V
+    iget-wide v0, p1, LA0/c;->b:J
 
-    const/4 p1, 0x0
+    invoke-static {v0, v1, v2, v3}, LA0/b;->a(JJ)Z
 
-    iput-boolean p1, p0, LA0/e;->c:Z
+    move-result v0
 
-    :cond_b
-    return-void
+    if-eqz v0, :cond_1
 
-    nop
+    new-instance v0, LA0/m$a;
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    check-cast p0, LA0/F;
+
+    check-cast p1, LA0/F;
+
+    invoke-direct {v0, p0, p1}, LA0/m$a;-><init>(LA0/F;LA0/F;)V
+
+    return-object v0
+
+    :cond_1
+    new-instance v0, LA0/m;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, p1, v1}, LA0/m;-><init>(LA0/c;LA0/c;I)V
+
+    return-object v0
+.end method
+
+.method public static final e([F)[F
+    .locals 24
+
+    move-object/from16 v0, p0
+
+    const/4 v1, 0x0
+
+    aget v2, v0, v1
+
+    const/4 v3, 0x3
+
+    aget v4, v0, v3
+
+    const/4 v5, 0x6
+
+    aget v6, v0, v5
+
+    const/4 v7, 0x1
+
+    aget v8, v0, v7
+
+    const/4 v9, 0x4
+
+    aget v10, v0, v9
+
+    const/4 v11, 0x7
+
+    aget v12, v0, v11
+
+    const/4 v13, 0x2
+
+    aget v14, v0, v13
+
+    const/4 v15, 0x5
+
+    aget v16, v0, v15
+
+    const/16 v17, 0x8
+
+    aget v18, v0, v17
+
+    mul-float v19, v10, v18
+
+    mul-float v20, v12, v16
+
+    sub-float v19, v19, v20
+
+    mul-float v20, v12, v14
+
+    mul-float v21, v8, v18
+
+    sub-float v20, v20, v21
+
+    mul-float v21, v8, v16
+
+    mul-float v22, v10, v14
+
+    sub-float v21, v21, v22
+
+    mul-float v22, v2, v19
+
+    mul-float v23, v4, v20
+
+    add-float v23, v23, v22
+
+    mul-float v22, v6, v21
+
+    add-float v22, v22, v23
+
+    array-length v0, v0
+
+    new-array v0, v0, [F
+
+    div-float v19, v19, v22
+
+    aput v19, v0, v1
+
+    div-float v20, v20, v22
+
+    aput v20, v0, v7
+
+    div-float v21, v21, v22
+
+    aput v21, v0, v13
+
+    mul-float v1, v6, v16
+
+    mul-float v7, v4, v18
+
+    sub-float/2addr v1, v7
+
+    div-float v1, v1, v22
+
+    aput v1, v0, v3
+
+    mul-float v18, v18, v2
+
+    mul-float v1, v6, v14
+
+    sub-float v18, v18, v1
+
+    div-float v18, v18, v22
+
+    aput v18, v0, v9
+
+    mul-float/2addr v14, v4
+
+    mul-float v16, v16, v2
+
+    sub-float v14, v14, v16
+
+    div-float v14, v14, v22
+
+    aput v14, v0, v15
+
+    mul-float v1, v4, v12
+
+    mul-float v3, v6, v10
+
+    sub-float/2addr v1, v3
+
+    div-float v1, v1, v22
+
+    aput v1, v0, v5
+
+    mul-float/2addr v6, v8
+
+    mul-float/2addr v12, v2
+
+    sub-float/2addr v6, v12
+
+    div-float v6, v6, v22
+
+    aput v6, v0, v11
+
+    mul-float/2addr v2, v10
+
+    mul-float/2addr v4, v8
+
+    sub-float/2addr v2, v4
+
+    div-float v2, v2, v22
+
+    aput v2, v0, v17
+
+    return-object v0
+.end method
+
+.method public static final f([F[F)[F
+    .locals 21
+
+    move-object/from16 v0, p0
+
+    move-object/from16 v1, p1
+
+    const/16 v2, 0x9
+
+    new-array v3, v2, [F
+
+    array-length v4, v0
+
+    if-ge v4, v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    array-length v4, v1
+
+    if-ge v4, v2, :cond_1
+
+    :goto_0
+    return-object v3
+
+    :cond_1
+    const/4 v2, 0x0
+
+    aget v4, v0, v2
+
+    aget v5, v1, v2
+
+    mul-float/2addr v4, v5
+
+    const/4 v5, 0x3
+
+    aget v6, v0, v5
+
+    const/4 v7, 0x1
+
+    aget v8, v1, v7
+
+    mul-float v9, v6, v8
+
+    add-float/2addr v9, v4
+
+    const/4 v4, 0x6
+
+    aget v10, v0, v4
+
+    const/4 v11, 0x2
+
+    aget v12, v1, v11
+
+    mul-float v13, v10, v12
+
+    add-float/2addr v13, v9
+
+    aput v13, v3, v2
+
+    aget v9, v0, v7
+
+    aget v13, v1, v2
+
+    mul-float/2addr v9, v13
+
+    const/4 v14, 0x4
+
+    aget v15, v0, v14
+
+    mul-float/2addr v8, v15
+
+    add-float/2addr v8, v9
+
+    const/4 v9, 0x7
+
+    aget v16, v0, v9
+
+    mul-float v17, v16, v12
+
+    add-float v17, v17, v8
+
+    aput v17, v3, v7
+
+    aget v8, v0, v11
+
+    mul-float/2addr v8, v13
+
+    const/4 v13, 0x5
+
+    aget v17, v0, v13
+
+    aget v18, v1, v7
+
+    mul-float v18, v18, v17
+
+    add-float v18, v18, v8
+
+    const/16 v8, 0x8
+
+    aget v19, v0, v8
+
+    mul-float v12, v12, v19
+
+    add-float v12, v12, v18
+
+    aput v12, v3, v11
+
+    aget v2, v0, v2
+
+    aget v12, v1, v5
+
+    mul-float/2addr v12, v2
+
+    aget v18, v1, v14
+
+    mul-float v6, v6, v18
+
+    add-float/2addr v6, v12
+
+    aget v12, v1, v13
+
+    mul-float v20, v10, v12
+
+    add-float v20, v20, v6
+
+    aput v20, v3, v5
+
+    aget v6, v0, v7
+
+    aget v7, v1, v5
+
+    mul-float v20, v6, v7
+
+    mul-float v15, v15, v18
+
+    add-float v15, v15, v20
+
+    mul-float v18, v16, v12
+
+    add-float v18, v18, v15
+
+    aput v18, v3, v14
+
+    aget v11, v0, v11
+
+    mul-float/2addr v7, v11
+
+    aget v15, v1, v14
+
+    mul-float v17, v17, v15
+
+    add-float v17, v17, v7
+
+    mul-float v12, v12, v19
+
+    add-float v12, v12, v17
+
+    aput v12, v3, v13
+
+    aget v7, v1, v4
+
+    mul-float/2addr v2, v7
+
+    aget v5, v0, v5
+
+    aget v7, v1, v9
+
+    mul-float/2addr v5, v7
+
+    add-float/2addr v5, v2
+
+    aget v2, v1, v8
+
+    mul-float/2addr v10, v2
+
+    add-float/2addr v10, v5
+
+    aput v10, v3, v4
+
+    aget v4, v1, v4
+
+    mul-float/2addr v6, v4
+
+    aget v5, v0, v14
+
+    mul-float/2addr v5, v7
+
+    add-float/2addr v5, v6
+
+    mul-float v16, v16, v2
+
+    add-float v16, v16, v5
+
+    aput v16, v3, v9
+
+    mul-float/2addr v11, v4
+
+    aget v0, v0, v13
+
+    aget v1, v1, v9
+
+    mul-float/2addr v0, v1
+
+    add-float/2addr v0, v11
+
+    mul-float v19, v19, v2
+
+    add-float v19, v19, v0
+
+    aput v19, v3, v8
+
+    return-object v3
+.end method
+
+.method public static final g([F[F)[F
+    .locals 8
+
+    array-length v0, p0
+
+    const/16 v1, 0x9
+
+    if-ge v0, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    array-length v0, p1
+
+    const/4 v1, 0x3
+
+    if-ge v0, v1, :cond_1
+
+    :goto_0
+    return-object p1
+
+    :cond_1
+    const/4 v0, 0x0
+
+    aget v2, p1, v0
+
+    const/4 v3, 0x1
+
+    aget v4, p1, v3
+
+    const/4 v5, 0x2
+
+    aget v6, p1, v5
+
+    aget v7, p0, v0
+
+    mul-float/2addr v7, v2
+
+    aget v1, p0, v1
+
+    mul-float/2addr v1, v4
+
+    add-float/2addr v1, v7
+
+    const/4 v7, 0x6
+
+    aget v7, p0, v7
+
+    mul-float/2addr v7, v6
+
+    add-float/2addr v7, v1
+
+    aput v7, p1, v0
+
+    aget v0, p0, v3
+
+    mul-float/2addr v0, v2
+
+    const/4 v1, 0x4
+
+    aget v1, p0, v1
+
+    mul-float/2addr v1, v4
+
+    add-float/2addr v1, v0
+
+    const/4 v0, 0x7
+
+    aget v0, p0, v0
+
+    mul-float/2addr v0, v6
+
+    add-float/2addr v0, v1
+
+    aput v0, p1, v3
+
+    aget v0, p0, v5
+
+    mul-float/2addr v0, v2
+
+    const/4 v1, 0x5
+
+    aget v1, p0, v1
+
+    mul-float/2addr v1, v4
+
+    add-float/2addr v1, v0
+
+    const/16 v0, 0x8
+
+    aget p0, p0, v0
+
+    mul-float/2addr p0, v6
+
+    add-float/2addr p0, v1
+
+    aput p0, p1, v5
+
+    return-object p1
 .end method

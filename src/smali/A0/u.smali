@@ -1,84 +1,48 @@
-.class public interface abstract LA0/u;
+.class public final synthetic LA0/u;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LA0/o;
+
 
 # direct methods
-.method public static r(LA0/u;Lz0/c;)V
-    .locals 6
+.method public static a(FII)I
+    .locals 0
 
-    iget v1, p1, Lz0/c;->a:F
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
 
-    iget v2, p1, Lz0/c;->b:F
+    move-result p0
 
-    iget v3, p1, Lz0/c;->c:F
+    add-int/2addr p0, p1
 
-    iget v4, p1, Lz0/c;->d:F
+    mul-int/2addr p0, p2
 
-    const/4 v5, 0x1
+    return p0
+.end method
 
-    move-object v0, p0
+.method public static c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
 
-    invoke-interface/range {v0 .. v5}, LA0/u;->i(FFFFI)V
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    return-void
+    invoke-direct {v0, p0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method
 
 
 # virtual methods
-.method public abstract a(LA0/i;)V
-.end method
+.method public b(D)D
+    .locals 0
 
-.method public abstract b(FFFFLA0/g;)V
-.end method
-
-.method public abstract c(LA0/J;LA0/g;)V
-.end method
-
-.method public abstract d(FF)V
-.end method
-
-.method public abstract e(F)V
-.end method
-
-.method public abstract f(Lz0/c;LA0/g;)V
-.end method
-
-.method public abstract g(FFFFFFLA0/g;)V
-.end method
-
-.method public abstract h(JJLA0/g;)V
-.end method
-
-.method public abstract i(FFFFI)V
-.end method
-
-.method public abstract j(FF)V
-.end method
-
-.method public abstract k()V
-.end method
-
-.method public abstract l()V
-.end method
-
-.method public abstract m()V
-.end method
-
-.method public abstract n(FFFFFFLA0/g;)V
-.end method
-
-.method public abstract o(LA0/i;LA0/g;)V
-.end method
-
-.method public abstract p([F)V
-.end method
-
-.method public abstract q()V
-.end method
-
-.method public abstract s(LA0/J;JJJLA0/g;)V
-.end method
-
-.method public abstract t(FJLA0/g;)V
+    return-wide p1
 .end method

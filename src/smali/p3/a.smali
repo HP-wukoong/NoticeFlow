@@ -1,14 +1,19 @@
-.class public interface abstract Lp3/a;
+.class public final Lp3/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract a(LS0/J;)V
-.end method
+# static fields
+.field public static final a:Lv3/a;
 
-.method public b()V
-    .locals 0
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Lv3/a;->d:Lv3/a;
+
+    sput-object v0, Lp3/a;->a:Lv3/a;
 
     return-void
 .end method

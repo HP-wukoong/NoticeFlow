@@ -2,246 +2,123 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lv2/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lv2/a$a;
+    }
+.end annotation
+
 
 # instance fields
-.field public final a:I
+.field public final a:Landroid/net/Uri;
 
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
+.field public final b:LB2/k;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    new-instance v0, Lv2/a;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, v1, v1, v1}, Lv2/a;-><init>(IIII)V
-
-    return-void
-.end method
-
-.method public constructor <init>(IIII)V
+.method public constructor <init>(Landroid/net/Uri;LB2/k;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lv2/a;->a:I
+    iput-object p1, p0, Lv2/a;->a:Landroid/net/Uri;
 
-    iput p2, p0, Lv2/a;->b:I
-
-    iput p3, p0, Lv2/a;->c:I
-
-    iput p4, p0, Lv2/a;->d:I
-
-    if-gt p1, p3, :cond_1
-
-    if-gt p2, p4, :cond_0
+    iput-object p2, p0, Lv2/a;->b:LB2/k;
 
     return-void
-
-    :cond_0
-    const-string p0, "top must be less than or equal to bottom, top: "
-
-    const-string p1, ", bottom: "
-
-    invoke-static {p0, p2, p1, p4}, LB/a;->o(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p1
-
-    :cond_1
-    const-string p0, "Left must be less than or equal to right, left: "
-
-    const-string p2, ", right: "
-
-    invoke-static {p0, p1, p2, p3}, LB/a;->o(Ljava/lang/String;ILjava/lang/String;I)Ljava/lang/String;
-
-    move-result-object p0
-
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {p1, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p1
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final a(Lu3/e;)Ljava/lang/Object;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/e<",
+            "-",
+            "Lv2/g;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
 
-    const/4 v0, 0x1
+    iget-object p1, p0, Lv2/a;->a:Landroid/net/Uri;
 
-    if-ne p0, p1, :cond_0
+    invoke-virtual {p1}, Landroid/net/Uri;->getPathSegments()Ljava/util/List;
 
-    return v0
+    move-result-object p1
 
-    :cond_0
-    if-eqz p1, :cond_1
+    invoke-static {p1}, Lq3/u;->v(Ljava/util/List;)Ljava/util/List;
 
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object v0
 
-    move-result-object v1
+    const/4 v4, 0x0
 
-    goto :goto_0
+    const/16 v5, 0x3e
 
-    :cond_1
-    const/4 v1, 0x0
-
-    :goto_0
-    const-class v2, Lv2/a;
-
-    invoke-virtual {v2, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
+    const-string v1, "/"
 
     const/4 v2, 0x0
 
-    if-nez v1, :cond_2
+    const/4 v3, 0x0
 
-    return v2
+    invoke-static/range {v0 .. v5}, Lq3/u;->E(Ljava/lang/Iterable;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LE3/l;I)Ljava/lang/String;
 
-    :cond_2
-    const-string v1, "null cannot be cast to non-null type androidx.window.core.Bounds"
+    move-result-object p1
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v0, Lv2/m;
 
-    check-cast p1, Lv2/a;
+    iget-object p0, p0, Lv2/a;->b:LB2/k;
 
-    iget v1, p0, Lv2/a;->a:I
+    iget-object v1, p0, LB2/k;->a:Landroid/content/Context;
 
-    iget v3, p1, Lv2/a;->a:I
-
-    if-eq v1, v3, :cond_3
-
-    return v2
-
-    :cond_3
-    iget v1, p0, Lv2/a;->b:I
-
-    iget v3, p1, Lv2/a;->b:I
-
-    if-eq v1, v3, :cond_4
-
-    return v2
-
-    :cond_4
-    iget v1, p0, Lv2/a;->c:I
-
-    iget v3, p1, Lv2/a;->c:I
-
-    if-eq v1, v3, :cond_5
-
-    return v2
-
-    :cond_5
-    iget p0, p0, Lv2/a;->d:I
-
-    iget p1, p1, Lv2/a;->d:I
-
-    if-eq p0, p1, :cond_6
-
-    return v2
-
-    :cond_6
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    iget v0, p0, Lv2/a;->a:I
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget v1, p0, Lv2/a;->b:I
-
-    add-int/2addr v0, v1
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget v1, p0, Lv2/a;->c:I
-
-    add-int/2addr v0, v1
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget p0, p0, Lv2/a;->d:I
-
-    add-int/2addr v0, p0
-
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    const-class v1, Lv2/a;
-
-    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    invoke-virtual {v1}, Landroid/content/Context;->getAssets()Landroid/content/res/AssetManager;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1, p1}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
 
-    const-string v1, " { ["
+    move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1}, LM3/x;->g(Ljava/io/InputStream;)Lt4/r;
 
-    iget v1, p0, Lv2/a;->a:I
+    move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-static {v1}, LM3/x;->b(Lt4/H;)Lt4/B;
 
-    const/16 v1, 0x2c
+    move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    iget-object p0, p0, LB2/k;->a:Landroid/content/Context;
 
-    iget v2, p0, Lv2/a;->b:I
+    new-instance v2, Lt2/a;
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {v2}, Lt2/o$a;-><init>()V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    new-instance v3, Lt2/s;
 
-    iget v2, p0, Lv2/a;->c:I
+    new-instance v4, Lt2/q;
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    invoke-direct {v4, p0}, Lt2/q;-><init>(Landroid/content/Context;)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    invoke-direct {v3, v1, v4, v2}, Lt2/s;-><init>(Lt4/h;LE3/a;Lt2/o$a;)V
 
-    iget p0, p0, Lv2/a;->d:I
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string p0, "] }"
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {}, Landroid/webkit/MimeTypeMap;->getSingleton()Landroid/webkit/MimeTypeMap;
 
     move-result-object p0
 
-    return-object p0
+    invoke-static {p0, p1}, LG2/h;->b(Landroid/webkit/MimeTypeMap;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    sget-object p1, Lt2/f;->f:Lt2/f;
+
+    invoke-direct {v0, v3, p0, p1}, Lv2/m;-><init>(Lt2/o;Ljava/lang/String;Lt2/f;)V
+
+    return-object v0
 .end method

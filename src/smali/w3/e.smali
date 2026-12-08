@@ -1,13 +1,49 @@
-.class public final Lw3/e;
-.super Lx3/c;
+.class public interface abstract annotation Lw3/e;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation system Ldalvik/annotation/AnnotationDefault;
+    value = .subannotation Lw3/e;
+        c = ""
+        f = ""
+        i = {}
+        l = {}
+        m = ""
+        n = {}
+        nl = {}
+        s = {}
+        v = 0x2
+    .end subannotation
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->RUNTIME:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Target;
+    value = {
+        .enum Ljava/lang/annotation/ElementType;->TYPE:Ljava/lang/annotation/ElementType;
+    }
+.end annotation
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public abstract c()Ljava/lang/String;
+.end method
 
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+.method public abstract f()Ljava/lang/String;
+.end method
 
-    return-object p1
+.method public abstract l()[I
+.end method
+
+.method public abstract m()Ljava/lang/String;
+.end method
+
+.method public abstract v()I
 .end method

@@ -3,294 +3,63 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LF/i$a;
+    }
+.end annotation
+
+
+# static fields
+.field public static final c:LF/i$a;
+
+
 # instance fields
-.field public final a:I
+.field public a:Ljava/lang/Object;
 
-.field public final b:Ljava/util/List;
-
-.field public final c:J
-
-.field public final d:Ljava/lang/Object;
-
-.field public final e:Lt0/h;
-
-.field public final f:Lp1/m;
-
-.field public final g:Z
-
-.field public final h:I
-
-.field public final i:[I
-
-.field public j:I
-
-.field public k:I
+.field public b:I
 
 
 # direct methods
-.method public constructor <init>(IILjava/util/List;JLjava/lang/Object;Lt0/h;Lp1/m;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
-    sget-object p2, Lx/n0;->i:Lx/n0;
+    new-instance v0, LF/i$a;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LF/i;->a:I
-
-    iput-object p3, p0, LF/i;->b:Ljava/util/List;
-
-    iput-wide p4, p0, LF/i;->c:J
-
-    iput-object p6, p0, LF/i;->d:Ljava/lang/Object;
-
-    iput-object p7, p0, LF/i;->e:Lt0/h;
-
-    iput-object p8, p0, LF/i;->f:Lp1/m;
-
-    sget-object p1, Lx/n0;->i:Lx/n0;
-
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, LF/i;->g:Z
-
-    invoke-interface {p3}, Ljava/util/Collection;->size()I
-
-    move-result p2
-
-    move p4, p1
-
-    :goto_0
-    if-ge p1, p2, :cond_1
-
-    invoke-interface {p3, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object p5
-
-    check-cast p5, LQ0/d0;
-
-    iget-boolean p6, p0, LF/i;->g:Z
-
-    if-nez p6, :cond_0
-
-    iget p5, p5, LQ0/d0;->j:I
-
-    goto :goto_1
-
-    :cond_0
-    iget p5, p5, LQ0/d0;->i:I
-
-    :goto_1
-    invoke-static {p4, p5}, Ljava/lang/Math;->max(II)I
-
-    move-result p4
-
-    add-int/lit8 p1, p1, 0x1
-
-    goto :goto_0
-
-    :cond_1
-    iput p4, p0, LF/i;->h:I
-
-    iget-object p1, p0, LF/i;->b:Ljava/util/List;
-
-    invoke-interface {p1}, Ljava/util/List;->size()I
-
-    move-result p1
-
-    mul-int/lit8 p1, p1, 0x2
-
-    new-array p1, p1, [I
-
-    iput-object p1, p0, LF/i;->i:[I
-
-    const/high16 p1, -0x80000000
-
-    iput p1, p0, LF/i;->k:I
+    sput-object v0, LF/i;->c:LF/i$a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 6
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    iget v0, p0, LF/i;->j:I
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    add-int/2addr v0, p1
+    const-string v1, "CachedItem(key="
 
-    iput v0, p0, LF/i;->j:I
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget-object v0, p0, LF/i;->i:[I
+    iget-object v1, p0, LF/i;->a:Ljava/lang/Object;
 
-    array-length v1, v0
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    const/4 v2, 0x0
+    const-string v1, ", mainAxisSize="
 
-    :goto_0
-    if-ge v2, v1, :cond_3
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-boolean v3, p0, LF/i;->g:Z
+    iget p0, p0, LF/i;->b:I
 
-    if-eqz v3, :cond_0
+    const/16 v1, 0x29
 
-    rem-int/lit8 v4, v2, 0x2
+    invoke-static {v0, p0, v1}, LC/a;->a(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
-    const/4 v5, 0x1
+    move-result-object p0
 
-    if-eq v4, v5, :cond_1
-
-    :cond_0
-    if-nez v3, :cond_2
-
-    rem-int/lit8 v3, v2, 0x2
-
-    if-nez v3, :cond_2
-
-    :cond_1
-    aget v3, v0, v2
-
-    add-int/2addr v3, p1
-
-    aput v3, v0, v2
-
-    :cond_2
-    add-int/lit8 v2, v2, 0x1
-
-    goto :goto_0
-
-    :cond_3
-    return-void
-.end method
-
-.method public final b(III)V
-    .locals 11
-
-    iput p1, p0, LF/i;->j:I
-
-    iget-boolean v0, p0, LF/i;->g:Z
-
-    if-eqz v0, :cond_0
-
-    move v1, p3
-
-    goto :goto_0
-
-    :cond_0
-    move v1, p2
-
-    :goto_0
-    iput v1, p0, LF/i;->k:I
-
-    iget-object v1, p0, LF/i;->b:Ljava/util/List;
-
-    invoke-interface {v1}, Ljava/util/Collection;->size()I
-
-    move-result v2
-
-    const/4 v3, 0x0
-
-    :goto_1
-    if-ge v3, v2, :cond_4
-
-    invoke-interface {v1, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, LQ0/d0;
-
-    mul-int/lit8 v5, v3, 0x2
-
-    iget-object v6, p0, LF/i;->i:[I
-
-    if-eqz v0, :cond_2
-
-    iget v7, v4, LQ0/d0;->i:I
-
-    sub-int v7, p2, v7
-
-    int-to-float v7, v7
-
-    const/high16 v8, 0x40000000    # 2.0f
-
-    div-float/2addr v7, v8
-
-    sget-object v8, Lp1/m;->i:Lp1/m;
-
-    iget-object v9, p0, LF/i;->f:Lp1/m;
-
-    const/4 v10, 0x0
-
-    if-ne v9, v8, :cond_1
-
-    goto :goto_2
-
-    :cond_1
-    const/4 v8, -0x1
-
-    int-to-float v8, v8
-
-    mul-float/2addr v10, v8
-
-    :goto_2
-    const/4 v8, 0x1
-
-    int-to-float v8, v8
-
-    invoke-static {v8, v10, v7}, LB/a;->b(FFF)I
-
-    move-result v7
-
-    aput v7, v6, v5
-
-    add-int/lit8 v5, v5, 0x1
-
-    aput p1, v6, v5
-
-    iget v4, v4, LQ0/d0;->j:I
-
-    :goto_3
-    add-int/2addr p1, v4
-
-    goto :goto_4
-
-    :cond_2
-    aput p1, v6, v5
-
-    add-int/lit8 v5, v5, 0x1
-
-    iget-object v7, p0, LF/i;->e:Lt0/h;
-
-    if-eqz v7, :cond_3
-
-    iget v8, v4, LQ0/d0;->j:I
-
-    invoke-virtual {v7, v8, p3}, Lt0/h;->a(II)I
-
-    move-result v7
-
-    aput v7, v6, v5
-
-    iget v4, v4, LQ0/d0;->i:I
-
-    goto :goto_3
-
-    :goto_4
-    add-int/lit8 v3, v3, 0x1
-
-    goto :goto_1
-
-    :cond_3
-    const-string p0, "null verticalAlignment"
-
-    invoke-static {p0}, LA/b;->b(Ljava/lang/String;)Ljava/lang/Void;
-
-    new-instance p0, LO3/t;
-
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
-
-    throw p0
-
-    :cond_4
-    return-void
+    return-object p0
 .end method

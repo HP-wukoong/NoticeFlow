@@ -2,56 +2,227 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lx/c;
+
+# instance fields
+.field public final a:J
+
+.field public final b:J
+
+.field public final c:J
+
+.field public final d:J
+
+.field public final e:J
+
+
+# direct methods
+.method public constructor <init>(JJJJJ)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide p1, p0, Lx/d;->a:J
+
+    iput-wide p3, p0, Lx/d;->b:J
+
+    iput-wide p5, p0, Lx/d;->c:J
+
+    iput-wide p7, p0, Lx/d;->d:J
+
+    iput-wide p9, p0, Lx/d;->e:J
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a(FFF)F
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 6
 
-    add-float/2addr p2, p1
+    const/4 v0, 0x1
 
-    sub-float/2addr p2, p1
+    if-ne p0, p1, :cond_0
 
-    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+    return v0
 
-    move-result p0
+    :cond_0
+    const/4 v1, 0x0
 
-    cmpg-float p2, p0, p3
+    if-eqz p1, :cond_7
 
-    if-gtz p2, :cond_0
+    instance-of v2, p1, Lx/d;
 
-    const/4 p2, 0x1
+    if-nez v2, :cond_1
 
     goto :goto_0
 
-    :cond_0
-    const/4 p2, 0x0
-
-    :goto_0
-    const v0, 0x3e99999a    # 0.3f
-
-    mul-float/2addr v0, p3
-
-    const/4 v1, 0x0
-
-    mul-float/2addr v1, p0
-
-    sub-float/2addr v0, v1
-
-    sub-float v1, p3, v0
-
-    if-eqz p2, :cond_1
-
-    cmpg-float p2, v1, p0
-
-    if-gez p2, :cond_1
-
-    sub-float v0, p3, p0
-
     :cond_1
-    sub-float/2addr p1, v0
+    check-cast p1, Lx/d;
 
-    return p1
+    iget-wide v2, p1, Lx/d;->a:J
+
+    iget-wide v4, p0, Lx/d;->a:J
+
+    invoke-static {v4, v5, v2, v3}, Lz0/x;->c(JJ)Z
+
+    move-result v2
+
+    if-nez v2, :cond_2
+
+    return v1
+
+    :cond_2
+    iget-wide v2, p0, Lx/d;->b:J
+
+    iget-wide v4, p1, Lx/d;->b:J
+
+    invoke-static {v2, v3, v4, v5}, Lz0/x;->c(JJ)Z
+
+    move-result v2
+
+    if-nez v2, :cond_3
+
+    return v1
+
+    :cond_3
+    iget-wide v2, p0, Lx/d;->c:J
+
+    iget-wide v4, p1, Lx/d;->c:J
+
+    invoke-static {v2, v3, v4, v5}, Lz0/x;->c(JJ)Z
+
+    move-result v2
+
+    if-nez v2, :cond_4
+
+    return v1
+
+    :cond_4
+    iget-wide v2, p0, Lx/d;->d:J
+
+    iget-wide v4, p1, Lx/d;->d:J
+
+    invoke-static {v2, v3, v4, v5}, Lz0/x;->c(JJ)Z
+
+    move-result v2
+
+    if-nez v2, :cond_5
+
+    return v1
+
+    :cond_5
+    iget-wide v2, p0, Lx/d;->e:J
+
+    iget-wide p0, p1, Lx/d;->e:J
+
+    invoke-static {v2, v3, p0, p1}, Lz0/x;->c(JJ)Z
+
+    move-result p0
+
+    if-nez p0, :cond_6
+
+    return v1
+
+    :cond_6
+    return v0
+
+    :cond_7
+    :goto_0
+    return v1
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    sget v0, Lz0/x;->i:I
+
+    iget-wide v0, p0, Lx/d;->a:J
+
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
+    move-result v0
+
+    const/16 v1, 0x1f
+
+    mul-int/2addr v0, v1
+
+    iget-wide v2, p0, Lx/d;->b:J
+
+    invoke-static {v0, v1, v2, v3}, Lb0/s;->a(IIJ)I
+
+    move-result v0
+
+    iget-wide v2, p0, Lx/d;->c:J
+
+    invoke-static {v0, v1, v2, v3}, Lb0/s;->a(IIJ)I
+
+    move-result v0
+
+    iget-wide v2, p0, Lx/d;->d:J
+
+    invoke-static {v0, v1, v2, v3}, Lb0/s;->a(IIJ)I
+
+    move-result v0
+
+    iget-wide v1, p0, Lx/d;->e:J
+
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 4
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "ContextMenuColors(backgroundColor="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-wide v1, p0, Lx/d;->a:J
+
+    const-string v3, ", textColor="
+
+    invoke-static {v1, v2, v3, v0}, Lw/A0;->a(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-wide v1, p0, Lx/d;->b:J
+
+    const-string v3, ", iconColor="
+
+    invoke-static {v1, v2, v3, v0}, Lw/A0;->a(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-wide v1, p0, Lx/d;->c:J
+
+    const-string v3, ", disabledTextColor="
+
+    invoke-static {v1, v2, v3, v0}, Lw/A0;->a(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-wide v1, p0, Lx/d;->d:J
+
+    const-string v3, ", disabledIconColor="
+
+    invoke-static {v1, v2, v3, v0}, Lw/A0;->a(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+
+    iget-wide v1, p0, Lx/d;->e:J
+
+    invoke-static {v1, v2}, Lz0/x;->i(J)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

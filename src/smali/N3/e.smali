@@ -1,59 +1,176 @@
-.class public abstract LN3/e;
-.super Ljava/lang/Object;
+.class public final enum LN3/e;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LN3/e;",
+        ">;"
+    }
+.end annotation
+
+
 # static fields
-.field public static final a:LP2/e;
+.field public static final enum e:LN3/e;
+
+.field public static final enum f:LN3/e;
+
+.field public static final enum g:LN3/e;
+
+.field public static final enum h:LN3/e;
+
+.field public static final enum i:LN3/e;
+
+.field public static final enum j:LN3/e;
+
+.field public static final synthetic k:[LN3/e;
+
+
+# instance fields
+.field public final d:Ljava/util/concurrent/TimeUnit;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 10
 
-    sget-object v0, LB3/a;->a:Ljava/lang/Integer;
+    new-instance v0, LN3/e;
 
-    if-eqz v0, :cond_1
+    const/4 v1, 0x0
 
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+    sget-object v2, Ljava/util/concurrent/TimeUnit;->NANOSECONDS:Ljava/util/concurrent/TimeUnit;
 
-    move-result v0
+    const-string v3, "NANOSECONDS"
 
-    const/16 v1, 0x1a
+    invoke-direct {v0, v3, v1, v2}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
 
-    if-lt v0, v1, :cond_0
+    sput-object v0, LN3/e;->e:LN3/e;
 
-    goto :goto_0
+    new-instance v1, LN3/e;
 
-    :cond_0
-    const/4 v0, 0x0
+    const/4 v2, 0x1
 
-    goto :goto_1
+    sget-object v3, Ljava/util/concurrent/TimeUnit;->MICROSECONDS:Ljava/util/concurrent/TimeUnit;
 
-    :cond_1
-    :goto_0
-    const/4 v0, 0x1
+    const-string v4, "MICROSECONDS"
 
-    :goto_1
-    if-eqz v0, :cond_2
+    invoke-direct {v1, v4, v2, v3}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
 
-    new-instance v0, LP2/e;
+    new-instance v2, LN3/e;
 
-    const/4 v1, 0x2
+    const/4 v3, 0x2
 
-    invoke-direct {v0, v1}, LP2/e;-><init>(I)V
+    sget-object v4, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
 
-    goto :goto_2
+    const-string v5, "MILLISECONDS"
 
-    :cond_2
-    new-instance v0, LP2/e;
+    invoke-direct {v2, v5, v3, v4}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
 
-    const/4 v1, 0x3
+    sput-object v2, LN3/e;->f:LN3/e;
 
-    invoke-direct {v0, v1}, LP2/e;-><init>(I)V
+    new-instance v3, LN3/e;
 
-    :goto_2
-    sput-object v0, LN3/e;->a:LP2/e;
+    const/4 v4, 0x3
+
+    sget-object v5, Ljava/util/concurrent/TimeUnit;->SECONDS:Ljava/util/concurrent/TimeUnit;
+
+    const-string v6, "SECONDS"
+
+    invoke-direct {v3, v6, v4, v5}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
+
+    sput-object v3, LN3/e;->g:LN3/e;
+
+    new-instance v4, LN3/e;
+
+    const/4 v5, 0x4
+
+    sget-object v6, Ljava/util/concurrent/TimeUnit;->MINUTES:Ljava/util/concurrent/TimeUnit;
+
+    const-string v7, "MINUTES"
+
+    invoke-direct {v4, v7, v5, v6}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
+
+    sput-object v4, LN3/e;->h:LN3/e;
+
+    new-instance v5, LN3/e;
+
+    const/4 v6, 0x5
+
+    sget-object v7, Ljava/util/concurrent/TimeUnit;->HOURS:Ljava/util/concurrent/TimeUnit;
+
+    const-string v8, "HOURS"
+
+    invoke-direct {v5, v8, v6, v7}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
+
+    sput-object v5, LN3/e;->i:LN3/e;
+
+    new-instance v6, LN3/e;
+
+    const/4 v7, 0x6
+
+    sget-object v8, Ljava/util/concurrent/TimeUnit;->DAYS:Ljava/util/concurrent/TimeUnit;
+
+    const-string v9, "DAYS"
+
+    invoke-direct {v6, v9, v7, v8}, LN3/e;-><init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
+
+    sput-object v6, LN3/e;->j:LN3/e;
+
+    filled-new-array/range {v0 .. v6}, [LN3/e;
+
+    move-result-object v0
+
+    sput-object v0, LN3/e;->k:[LN3/e;
+
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/String;ILjava/util/concurrent/TimeUnit;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/concurrent/TimeUnit;",
+            ")V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    iput-object p3, p0, LN3/e;->d:Ljava/util/concurrent/TimeUnit;
+
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LN3/e;
+    .locals 1
+
+    const-class v0, LN3/e;
+
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    move-result-object p0
+
+    check-cast p0, LN3/e;
+
+    return-object p0
+.end method
+
+.method public static values()[LN3/e;
+    .locals 1
+
+    sget-object v0, LN3/e;->k:[LN3/e;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, [LN3/e;
+
+    return-object v0
 .end method

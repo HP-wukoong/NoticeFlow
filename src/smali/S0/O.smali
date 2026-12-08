@@ -1,90 +1,53 @@
 .class public final LS0/O;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LQ0/Q;
+.implements LE3/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/a<",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:I
-
-.field public final synthetic c:Ljava/util/Map;
-
-.field public final synthetic d:LE3/c;
-
-.field public final synthetic e:LE3/c;
-
-.field public final synthetic f:LS0/P;
+.field public final synthetic e:LS0/S;
 
 
 # direct methods
-.method public constructor <init>(IILjava/util/Map;LE3/c;LE3/c;LS0/P;)V
+.method public constructor <init>(LS0/S;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LS0/O;->e:LS0/S;
 
-    iput p1, p0, LS0/O;->a:I
+    const/4 p1, 0x0
 
-    iput p2, p0, LS0/O;->b:I
-
-    iput-object p3, p0, LS0/O;->c:Ljava/util/Map;
-
-    iput-object p4, p0, LS0/O;->d:LE3/c;
-
-    iput-object p5, p0, LS0/O;->e:LE3/c;
-
-    iput-object p6, p0, LS0/O;->f:LS0/P;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b()Ljava/util/Map;
-    .locals 0
-
-    iget-object p0, p0, LS0/O;->c:Ljava/util/Map;
-
-    return-object p0
-.end method
-
-.method public final c()V
+.method public final invoke()Ljava/lang/Object;
     .locals 1
 
-    iget-object v0, p0, LS0/O;->f:LS0/P;
+    iget-object p0, p0, LS0/O;->e:LS0/S;
 
-    iget-object v0, v0, LS0/P;->t:LQ0/M;
+    iget-object p0, p0, LS0/S;->f:LP3/C;
 
-    iget-object p0, p0, LS0/O;->e:LE3/c;
+    const/4 v0, 0x0
 
-    invoke-interface {p0, v0}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0, v0}, LP3/D;->b(LP3/C;Ls0/i;)V
 
-    return-void
-.end method
-
-.method public final d()I
-    .locals 0
-
-    iget p0, p0, LS0/O;->b:I
-
-    return p0
-.end method
-
-.method public final e()LE3/c;
-    .locals 0
-
-    iget-object p0, p0, LS0/O;->d:LE3/c;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
-.end method
-
-.method public final f()I
-    .locals 0
-
-    iget p0, p0, LS0/O;->a:I
-
-    return p0
 .end method

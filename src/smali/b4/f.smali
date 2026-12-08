@@ -1,65 +1,69 @@
-.class public final synthetic Lb4/f;
+.class public interface abstract Lb4/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/c;
-
-
-# instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Lb4/i;
-
-
-# direct methods
-.method public synthetic constructor <init>(Lb4/i;I)V
-    .locals 0
-
-    iput p2, p0, Lb4/f;->i:I
-
-    iput-object p1, p0, Lb4/f;->j:Lb4/i;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public abstract a(Ljava/lang/String;)I
+.end method
 
-    iget v0, p0, Lb4/f;->i:I
+.method public abstract b()Ljava/lang/String;
+.end method
 
-    check-cast p1, Ljava/lang/Float;
+.method public abstract c()Lb4/j;
+.end method
 
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+.method public abstract d()I
+.end method
 
-    move-result p1
+.method public abstract e(I)Ljava/lang/String;
+.end method
 
-    packed-switch v0, :pswitch_data_0
+.method public g()Z
+    .locals 0
 
-    iget-object p0, p0, Lb4/f;->j:Lb4/i;
+    const/4 p0, 0x0
 
-    invoke-virtual {p0, p1}, Lb4/i;->h(F)V
+    return p0
+.end method
 
-    :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+.method public getAnnotations()Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/annotation/Annotation;",
+            ">;"
+        }
+    .end annotation
+
+    sget-object p0, Lq3/w;->d:Lq3/w;
 
     return-object p0
+.end method
 
-    :pswitch_0
-    iget-object p0, p0, Lb4/f;->j:Lb4/i;
+.method public abstract h(I)Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)",
+            "Ljava/util/List<",
+            "Ljava/lang/annotation/Annotation;",
+            ">;"
+        }
+    .end annotation
+.end method
 
-    invoke-virtual {p0, p1}, Lb4/i;->g(F)V
+.method public abstract i(I)Lb4/f;
+.end method
 
-    goto :goto_0
+.method public isInline()Z
+    .locals 0
 
-    nop
+    const/4 p0, 0x0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return p0
+.end method
+
+.method public abstract j(I)Z
 .end method

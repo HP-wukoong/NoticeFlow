@@ -2,267 +2,127 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LB/F0;
-
 
 # instance fields
-.field public final a:I
-
-.field public final b:Ljava/lang/String;
-
-.field public final c:Ld0/k0;
-
-.field public final d:Ld0/k0;
+.field public final a:Landroid/os/Parcel;
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/String;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 2
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, LB/b;->a:I
+    invoke-static {}, Landroid/os/Parcel;->obtain()Landroid/os/Parcel;
 
-    iput-object p2, p0, LB/b;->b:Ljava/lang/String;
+    move-result-object v0
 
-    sget-object p1, LG1/b;->e:LG1/b;
+    iput-object v0, p0, LB/b;->a:Landroid/os/Parcel;
 
-    invoke-static {p1}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
+    const/4 p0, 0x0
 
-    move-result-object p1
-
-    iput-object p1, p0, LB/b;->c:Ld0/k0;
-
-    sget-object p1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    invoke-static {p1}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
+    invoke-static {p1, p0}, Landroid/util/Base64;->decode(Ljava/lang/String;I)[B
 
     move-result-object p1
 
-    iput-object p1, p0, LB/b;->d:Ld0/k0;
+    array-length v1, p1
+
+    invoke-virtual {v0, p1, p0, v1}, Landroid/os/Parcel;->unmarshall([BII)V
+
+    invoke-virtual {v0, p0}, Landroid/os/Parcel;->setDataPosition(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lp1/c;Lp1/m;)I
-    .locals 0
+.method public final a()J
+    .locals 6
 
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
+    sget v0, Lz0/x;->i:I
 
-    move-result-object p0
+    iget-object p0, p0, LB/b;->a:Landroid/os/Parcel;
 
-    iget p0, p0, LG1/b;->a:I
+    invoke-virtual {p0}, Landroid/os/Parcel;->readLong()J
 
-    return p0
+    move-result-wide v0
+
+    const-wide/16 v2, 0x3f
+
+    and-long/2addr v2, v0
+
+    const-wide/16 v4, 0x10
+
+    cmp-long p0, v2, v4
+
+    if-gez p0, :cond_0
+
+    return-wide v0
+
+    :cond_0
+    const-wide/16 v4, -0x40
+
+    and-long/2addr v0, v4
+
+    const-wide/16 v4, 0x1
+
+    add-long/2addr v2, v4
+
+    or-long/2addr v0, v2
+
+    return-wide v0
 .end method
 
-.method public final b(Lp1/c;Lp1/m;)I
-    .locals 0
+.method public final b()J
+    .locals 4
 
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
+    iget-object p0, p0, LB/b;->a:Landroid/os/Parcel;
 
-    move-result-object p0
+    invoke-virtual {p0}, Landroid/os/Parcel;->readByte()B
 
-    iget p0, p0, LG1/b;->c:I
+    move-result v0
 
-    return p0
-.end method
+    const/4 v1, 0x1
 
-.method public final c(Lp1/c;)I
-    .locals 0
+    const-wide/16 v2, 0x0
 
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
+    if-ne v0, v1, :cond_0
 
-    move-result-object p0
-
-    iget p0, p0, LG1/b;->d:I
-
-    return p0
-.end method
-
-.method public final d(Lp1/c;)I
-    .locals 0
-
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
-
-    move-result-object p0
-
-    iget p0, p0, LG1/b;->b:I
-
-    return p0
-.end method
-
-.method public final e()LG1/b;
-    .locals 0
-
-    iget-object p0, p0, LB/b;->c:Ld0/k0;
-
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, LG1/b;
-
-    return-object p0
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    if-ne p0, p1, :cond_0
+    const-wide v0, 0x100000000L
 
     goto :goto_0
 
     :cond_0
-    instance-of v0, p1, LB/b;
+    const/4 v1, 0x2
 
-    if-nez v0, :cond_1
+    if-ne v0, v1, :cond_1
 
-    goto :goto_1
+    const-wide v0, 0x200000000L
+
+    goto :goto_0
 
     :cond_1
-    check-cast p1, LB/b;
-
-    iget p1, p1, LB/b;->a:I
-
-    iget p0, p0, LB/b;->a:I
-
-    if-ne p0, p1, :cond_2
+    move-wide v0, v2
 
     :goto_0
-    const/4 p0, 0x1
+    invoke-static {v0, v1, v2, v3}, Lo1/q;->a(JJ)Z
 
-    return p0
+    move-result v2
+
+    if-eqz v2, :cond_2
+
+    sget-wide v0, Lo1/p;->c:J
+
+    return-wide v0
 
     :cond_2
-    :goto_1
-    const/4 p0, 0x0
+    invoke-virtual {p0}, Landroid/os/Parcel;->readFloat()F
 
-    return p0
-.end method
+    move-result p0
 
-.method public final f(Z)V
-    .locals 0
+    invoke-static {p0, v0, v1}, LD3/a;->m(FJ)J
 
-    iget-object p0, p0, LB/b;->d:Ld0/k0;
+    move-result-wide v0
 
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Ld0/k0;->setValue(Ljava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final g(LO1/Y;I)V
-    .locals 2
-
-    iget v0, p0, LB/b;->a:I
-
-    if-eqz p2, :cond_1
-
-    and-int/2addr p2, v0
-
-    if-eqz p2, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    return-void
-
-    :cond_1
-    :goto_0
-    iget-object p2, p1, LO1/Y;->a:LO1/V;
-
-    invoke-virtual {p2, v0}, LO1/V;->f(I)LG1/b;
-
-    move-result-object p2
-
-    iget-object v1, p0, LB/b;->c:Ld0/k0;
-
-    invoke-virtual {v1, p2}, Ld0/k0;->setValue(Ljava/lang/Object;)V
-
-    iget-object p1, p1, LO1/Y;->a:LO1/V;
-
-    invoke-virtual {p1, v0}, LO1/V;->m(I)Z
-
-    move-result p1
-
-    invoke-virtual {p0, p1}, LB/b;->f(Z)V
-
-    return-void
-.end method
-
-.method public final hashCode()I
-    .locals 0
-
-    iget p0, p0, LB/b;->a:I
-
-    return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    iget-object v1, p0, LB/b;->b:Ljava/lang/String;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const/16 v1, 0x28
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
-
-    move-result-object v1
-
-    iget v1, v1, LG1/b;->a:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, ", "
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
-
-    move-result-object v2
-
-    iget v2, v2, LG1/b;->b:I
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
-
-    move-result-object v2
-
-    iget v2, v2, LG1/b;->c:I
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, LB/b;->e()LG1/b;
-
-    move-result-object p0
-
-    iget p0, p0, LG1/b;->d:I
-
-    const/16 v1, 0x29
-
-    invoke-static {v0, p0, v1}, LB/a;->q(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
+    return-wide v0
 .end method

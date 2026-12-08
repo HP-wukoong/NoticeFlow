@@ -1,66 +1,125 @@
-.class public final synthetic Lt/m0;
+.class public final Lt/m0;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/c;
-
 
 # instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Lt/l0;
+.field public final a:Lu/C;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu/C<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(Lt/l0;I)V
+.method public constructor <init>(Lu/C;)V
     .locals 0
 
-    iput p2, p0, Lt/m0;->i:I
-
-    iput-object p1, p0, Lt/m0;->j:Lt/l0;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lt/m0;->a:Lu/C;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
-    iget v0, p0, Lt/m0;->i:I
+    if-ne p0, p1, :cond_0
 
-    check-cast p1, Ld0/z;
+    goto :goto_1
 
-    packed-switch v0, :pswitch_data_0
+    :cond_0
+    instance-of v0, p1, Lt/m0;
 
-    new-instance p1, Lt/n0;
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    check-cast p1, Lt/m0;
 
     const/4 v0, 0x0
 
-    iget-object p0, p0, Lt/m0;->j:Lt/l0;
+    invoke-static {v0, v0}, Ljava/lang/Float;->compare(FF)I
 
-    invoke-direct {p1, p0, v0}, Lt/n0;-><init>(Lt/l0;I)V
+    move-result v0
 
-    return-object p1
+    if-eqz v0, :cond_2
 
-    :pswitch_0
-    new-instance p1, Lt/n0;
+    goto :goto_0
 
-    const/4 v0, 0x1
+    :cond_2
+    iget-object p0, p0, Lt/m0;->a:Lu/C;
 
-    iget-object p0, p0, Lt/m0;->j:Lt/l0;
+    iget-object p1, p1, Lt/m0;->a:Lu/C;
 
-    invoke-direct {p1, p0, v0}, Lt/n0;-><init>(Lt/l0;I)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    return-object p1
+    move-result p0
 
-    nop
+    if-nez p0, :cond_3
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_3
+    :goto_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object p0, p0, Lt/m0;->a:Lu/C;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Fade(alpha=0.0, animationSpec="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lt/m0;->a:Lu/C;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

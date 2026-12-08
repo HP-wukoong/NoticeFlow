@@ -2,77 +2,30 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lp1/c;
-
-
-# instance fields
-.field public i:Lx0/b;
-
-.field public j:Lb2/d;
-
 
 # direct methods
-.method public constructor <init>()V
+.method public static final a(Ls0/h;LE3/l;)Ls0/h;
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ls0/h;",
+            "LE3/l<",
+            "-",
+            "Lx0/F;",
+            "Lp3/C;",
+            ">;)",
+            "Ls0/h;"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lx0/c;
 
-    sget-object v0, Lx0/k;->i:Lx0/k;
+    invoke-direct {v0, p1}, Lx0/c;-><init>(LE3/l;)V
 
-    iput-object v0, p0, Lx0/d;->i:Lx0/b;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b(LE3/c;)Lb2/d;
-    .locals 3
-
-    new-instance v0, Lb2/d;
-
-    const/16 v1, 0x19
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, Lb2/d;-><init>(IZ)V
-
-    iput-object p1, v0, Lb2/d;->j:Ljava/lang/Object;
-
-    iput-object v0, p0, Lx0/d;->j:Lb2/d;
-
-    return-object v0
-.end method
-
-.method public final c()F
-    .locals 0
-
-    iget-object p0, p0, Lx0/d;->i:Lx0/b;
-
-    invoke-interface {p0}, Lx0/b;->c()Lp1/c;
+    invoke-interface {p0, v0}, Ls0/h;->H(Ls0/h;)Ls0/h;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lp1/c;->c()F
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final s()F
-    .locals 0
-
-    iget-object p0, p0, Lx0/d;->i:Lx0/b;
-
-    invoke-interface {p0}, Lx0/b;->c()Lp1/c;
-
-    move-result-object p0
-
-    invoke-interface {p0}, Lp1/c;->s()F
-
-    move-result p0
-
-    return p0
+    return-object p0
 .end method

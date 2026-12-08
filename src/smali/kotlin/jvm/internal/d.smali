@@ -7,6 +7,14 @@
 .implements Ljava/io/Serializable;
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lkotlin/jvm/internal/d$a;
+    }
+.end annotation
+
+
 # static fields
 .field public static final NO_RECEIVER:Ljava/lang/Object;
 
@@ -29,9 +37,41 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, Lkotlin/jvm/internal/c;->i:Lkotlin/jvm/internal/c;
+    sget-object v0, Lkotlin/jvm/internal/d$a;->d:Lkotlin/jvm/internal/d$a;
 
     sput-object v0, Lkotlin/jvm/internal/d;->NO_RECEIVER:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    sget-object v0, Lkotlin/jvm/internal/d;->NO_RECEIVER:Ljava/lang/Object;
+
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/d;-><init>(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/lang/Object;)V
+    .locals 6
+
+    const/4 v4, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    .line 2
+    invoke-direct/range {v0 .. v5}, Lkotlin/jvm/internal/d;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -39,16 +79,22 @@
 .method public constructor <init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;Z)V
     .locals 0
 
+    .line 3
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     iput-object p1, p0, Lkotlin/jvm/internal/d;->receiver:Ljava/lang/Object;
 
+    .line 5
     iput-object p2, p0, Lkotlin/jvm/internal/d;->owner:Ljava/lang/Class;
 
+    .line 6
     iput-object p3, p0, Lkotlin/jvm/internal/d;->name:Ljava/lang/String;
 
+    .line 7
     iput-object p4, p0, Lkotlin/jvm/internal/d;->signature:Ljava/lang/String;
 
+    .line 8
     iput-boolean p5, p0, Lkotlin/jvm/internal/d;->isTopLevel:Z
 
     return-void
@@ -117,7 +163,7 @@
 
     const-string v1, "signature"
 
-    invoke-static {p0, v1}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v1}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     instance-of v1, v0, Lkotlin/jvm/internal/e;
 
@@ -128,7 +174,7 @@
     :cond_0
     const/16 v1, 0x28
 
-    invoke-static {p0, v1}, LM3/i;->O0(Ljava/lang/String;C)Ljava/lang/String;
+    invoke-static {p0, v1, p0}, LM3/v;->X(Ljava/lang/String;CLjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -152,7 +198,7 @@
 
     const-string v2, "getDeclaredMethods(...)"
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     array-length v2, v0
 
@@ -169,7 +215,7 @@
 
     move-result-object v6
 
-    invoke-static {v6, v1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v6, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v6
 
@@ -195,7 +241,7 @@
 
     const-string v8, "getParameterTypes(...)"
 
-    invoke-static {v7, v8}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v8}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     array-length v8, v7
 
@@ -206,9 +252,9 @@
 
     aget-object v10, v7, v9
 
-    invoke-static {v10}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    invoke-static {v10}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
-    invoke-static {v6, v10}, Lkotlin/jvm/internal/l;->a(Ljava/lang/StringBuilder;Ljava/lang/Class;)V
+    invoke-static {v6, v10}, Lkotlin/jvm/internal/o;->a(Ljava/lang/StringBuilder;Ljava/lang/Class;)V
 
     add-int/lit8 v9, v9, 0x1
 
@@ -225,15 +271,15 @@
 
     const-string v8, "getReturnType(...)"
 
-    invoke-static {v7, v8}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v8}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static {v6, v7}, Lkotlin/jvm/internal/l;->a(Ljava/lang/StringBuilder;Ljava/lang/Class;)V
+    invoke-static {v6, v7}, Lkotlin/jvm/internal/o;->a(Ljava/lang/StringBuilder;Ljava/lang/Class;)V
 
     invoke-virtual {v6}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v6
 
-    invoke-static {v6, p0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v6, p0}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v6
 
@@ -332,18 +378,18 @@
 
     if-eqz p0, :cond_1
 
-    sget-object p0, Lkotlin/jvm/internal/y;->a:Lkotlin/jvm/internal/z;
+    sget-object p0, Lkotlin/jvm/internal/A;->a:Lkotlin/jvm/internal/B;
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    new-instance p0, Lkotlin/jvm/internal/q;
+    new-instance p0, Lkotlin/jvm/internal/s;
 
-    invoke-direct {p0, v0}, Lkotlin/jvm/internal/q;-><init>(Ljava/lang/Class;)V
+    invoke-direct {p0, v0}, Lkotlin/jvm/internal/s;-><init>(Ljava/lang/Class;)V
 
     return-object p0
 
     :cond_1
-    invoke-static {v0}, Lkotlin/jvm/internal/y;->a(Ljava/lang/Class;)Lkotlin/jvm/internal/f;
+    invoke-static {v0}, Lkotlin/jvm/internal/A;->a(Ljava/lang/Class;)Lkotlin/jvm/internal/f;
 
     move-result-object p0
 
@@ -372,7 +418,25 @@
     return-object p0
 .end method
 
-.method public abstract getReflected()LK3/b;
+.method public getReflected()LK3/b;
+    .locals 1
+
+    invoke-virtual {p0}, Lkotlin/jvm/internal/d;->compute()LK3/b;
+
+    move-result-object v0
+
+    if-eq v0, p0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    new-instance p0, LD3/b;
+
+    const-string v0, "Kotlin reflection implementation is not found at runtime. Make sure you have kotlin-reflect.jar in the classpath"
+
+    invoke-direct {p0, v0}, Ljava/lang/Error;-><init>(Ljava/lang/String;)V
+
+    throw p0
 .end method
 
 .method public getReturnType()LK3/i;
@@ -384,7 +448,7 @@
 
     invoke-interface {p0}, LK3/b;->getReturnType()LK3/i;
 
-    const/4 p0, 0x0
+    move-result-object p0
 
     return-object p0
 .end method
@@ -469,6 +533,20 @@
     move-result-object p0
 
     invoke-interface {p0}, LK3/b;->isOpen()Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public isSuspend()Z
+    .locals 0
+
+    invoke-virtual {p0}, Lkotlin/jvm/internal/d;->getReflected()LK3/b;
+
+    move-result-object p0
+
+    invoke-interface {p0}, LK3/b;->isSuspend()Z
 
     move-result p0
 

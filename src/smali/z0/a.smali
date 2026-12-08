@@ -3,220 +3,270 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public a:F
-
-.field public b:F
-
-.field public c:F
-
-.field public d:F
-
-
 # direct methods
-.method public constructor <init>()V
+.method public static final a(I)Landroid/graphics/BlendMode;
     .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    if-nez p0, :cond_0
 
-    const/4 v0, 0x0
+    sget-object p0, Landroid/graphics/BlendMode;->CLEAR:Landroid/graphics/BlendMode;
 
-    iput v0, p0, Lz0/a;->a:F
-
-    iput v0, p0, Lz0/a;->b:F
-
-    iput v0, p0, Lz0/a;->c:F
-
-    iput v0, p0, Lz0/a;->d:F
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(FFFF)V
-    .locals 1
-
-    iget v0, p0, Lz0/a;->a:F
-
-    invoke-static {p1, v0}, Ljava/lang/Math;->max(FF)F
-
-    move-result p1
-
-    iput p1, p0, Lz0/a;->a:F
-
-    iget p1, p0, Lz0/a;->b:F
-
-    invoke-static {p2, p1}, Ljava/lang/Math;->max(FF)F
-
-    move-result p1
-
-    iput p1, p0, Lz0/a;->b:F
-
-    iget p1, p0, Lz0/a;->c:F
-
-    invoke-static {p3, p1}, Ljava/lang/Math;->min(FF)F
-
-    move-result p1
-
-    iput p1, p0, Lz0/a;->c:F
-
-    iget p1, p0, Lz0/a;->d:F
-
-    invoke-static {p4, p1}, Ljava/lang/Math;->min(FF)F
-
-    move-result p1
-
-    iput p1, p0, Lz0/a;->d:F
-
-    return-void
-.end method
-
-.method public final b()Z
-    .locals 4
-
-    iget v0, p0, Lz0/a;->a:F
-
-    iget v1, p0, Lz0/a;->c:F
-
-    cmpl-float v0, v0, v1
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x1
-
-    if-ltz v0, :cond_0
-
-    move v0, v2
-
-    goto :goto_0
+    return-object p0
 
     :cond_0
-    move v0, v1
+    const/4 v0, 0x1
 
-    :goto_0
-    iget v3, p0, Lz0/a;->b:F
+    if-ne p0, v0, :cond_1
 
-    iget p0, p0, Lz0/a;->d:F
+    sget-object p0, Landroid/graphics/BlendMode;->SRC:Landroid/graphics/BlendMode;
 
-    cmpl-float p0, v3, p0
-
-    if-ltz p0, :cond_1
-
-    move v1, v2
+    return-object p0
 
     :cond_1
-    or-int p0, v0, v1
+    const/4 v0, 0x2
 
-    return p0
-.end method
+    if-ne p0, v0, :cond_2
 
-.method public final c(J)V
-    .locals 3
+    sget-object p0, Landroid/graphics/BlendMode;->DST:Landroid/graphics/BlendMode;
 
-    const/16 v0, 0x20
+    return-object p0
 
-    shr-long v0, p1, v0
+    :cond_2
+    const/4 v0, 0x3
 
-    long-to-int v0, v0
+    if-ne p0, v0, :cond_3
 
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+    sget-object p0, Landroid/graphics/BlendMode;->SRC_OVER:Landroid/graphics/BlendMode;
 
-    move-result v0
+    return-object p0
 
-    const-wide v1, 0xffffffffL
+    :cond_3
+    const/4 v0, 0x4
 
-    and-long/2addr p1, v1
+    if-ne p0, v0, :cond_4
 
-    long-to-int p1, p1
+    sget-object p0, Landroid/graphics/BlendMode;->DST_OVER:Landroid/graphics/BlendMode;
 
-    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+    return-object p0
 
-    move-result p1
+    :cond_4
+    const/4 v0, 0x5
 
-    iget p2, p0, Lz0/a;->a:F
+    if-ne p0, v0, :cond_5
 
-    add-float/2addr p2, v0
+    sget-object p0, Landroid/graphics/BlendMode;->SRC_IN:Landroid/graphics/BlendMode;
 
-    iput p2, p0, Lz0/a;->a:F
+    return-object p0
 
-    iget p2, p0, Lz0/a;->b:F
+    :cond_5
+    const/4 v0, 0x6
 
-    add-float/2addr p2, p1
+    if-ne p0, v0, :cond_6
 
-    iput p2, p0, Lz0/a;->b:F
+    sget-object p0, Landroid/graphics/BlendMode;->DST_IN:Landroid/graphics/BlendMode;
 
-    iget p2, p0, Lz0/a;->c:F
+    return-object p0
 
-    add-float/2addr p2, v0
+    :cond_6
+    const/4 v0, 0x7
 
-    iput p2, p0, Lz0/a;->c:F
+    if-ne p0, v0, :cond_7
 
-    iget p2, p0, Lz0/a;->d:F
+    sget-object p0, Landroid/graphics/BlendMode;->SRC_OUT:Landroid/graphics/BlendMode;
 
-    add-float/2addr p2, p1
+    return-object p0
 
-    iput p2, p0, Lz0/a;->d:F
+    :cond_7
+    const/16 v0, 0x8
 
-    return-void
-.end method
+    if-ne p0, v0, :cond_8
 
-.method public final toString()Ljava/lang/String;
-    .locals 3
+    sget-object p0, Landroid/graphics/BlendMode;->DST_OUT:Landroid/graphics/BlendMode;
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    return-object p0
 
-    const-string v1, "MutableRect("
+    :cond_8
+    const/16 v0, 0x9
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-ne p0, v0, :cond_9
 
-    iget v1, p0, Lz0/a;->a:F
+    sget-object p0, Landroid/graphics/BlendMode;->SRC_ATOP:Landroid/graphics/BlendMode;
 
-    invoke-static {v1}, Lj0/k;->k0(F)Ljava/lang/String;
+    return-object p0
 
-    move-result-object v1
+    :cond_9
+    const/16 v0, 0xa
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-ne p0, v0, :cond_a
 
-    const-string v1, ", "
+    sget-object p0, Landroid/graphics/BlendMode;->DST_ATOP:Landroid/graphics/BlendMode;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return-object p0
 
-    iget v2, p0, Lz0/a;->b:F
+    :cond_a
+    const/16 v0, 0xb
 
-    invoke-static {v2}, Lj0/k;->k0(F)Ljava/lang/String;
+    if-ne p0, v0, :cond_b
 
-    move-result-object v2
+    sget-object p0, Landroid/graphics/BlendMode;->XOR:Landroid/graphics/BlendMode;
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return-object p0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_b
+    const/16 v0, 0xc
 
-    iget v2, p0, Lz0/a;->c:F
+    if-ne p0, v0, :cond_c
 
-    invoke-static {v2}, Lj0/k;->k0(F)Ljava/lang/String;
+    sget-object p0, Landroid/graphics/BlendMode;->PLUS:Landroid/graphics/BlendMode;
 
-    move-result-object v2
+    return-object p0
 
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    :cond_c
+    const/16 v0, 0xd
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-ne p0, v0, :cond_d
 
-    iget p0, p0, Lz0/a;->d:F
+    sget-object p0, Landroid/graphics/BlendMode;->MODULATE:Landroid/graphics/BlendMode;
 
-    invoke-static {p0}, Lj0/k;->k0(F)Ljava/lang/String;
+    return-object p0
 
-    move-result-object p0
+    :cond_d
+    const/16 v0, 0xe
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-ne p0, v0, :cond_e
 
-    const/16 p0, 0x29
+    sget-object p0, Landroid/graphics/BlendMode;->SCREEN:Landroid/graphics/BlendMode;
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    return-object p0
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :cond_e
+    const/16 v0, 0xf
 
-    move-result-object p0
+    if-ne p0, v0, :cond_f
+
+    sget-object p0, Landroid/graphics/BlendMode;->OVERLAY:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_f
+    const/16 v0, 0x10
+
+    if-ne p0, v0, :cond_10
+
+    sget-object p0, Landroid/graphics/BlendMode;->DARKEN:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_10
+    const/16 v0, 0x11
+
+    if-ne p0, v0, :cond_11
+
+    sget-object p0, Landroid/graphics/BlendMode;->LIGHTEN:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_11
+    const/16 v0, 0x12
+
+    if-ne p0, v0, :cond_12
+
+    sget-object p0, Landroid/graphics/BlendMode;->COLOR_DODGE:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_12
+    const/16 v0, 0x13
+
+    if-ne p0, v0, :cond_13
+
+    sget-object p0, Landroid/graphics/BlendMode;->COLOR_BURN:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_13
+    const/16 v0, 0x14
+
+    if-ne p0, v0, :cond_14
+
+    sget-object p0, Landroid/graphics/BlendMode;->HARD_LIGHT:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_14
+    const/16 v0, 0x15
+
+    if-ne p0, v0, :cond_15
+
+    sget-object p0, Landroid/graphics/BlendMode;->SOFT_LIGHT:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_15
+    const/16 v0, 0x16
+
+    if-ne p0, v0, :cond_16
+
+    sget-object p0, Landroid/graphics/BlendMode;->DIFFERENCE:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_16
+    const/16 v0, 0x17
+
+    if-ne p0, v0, :cond_17
+
+    sget-object p0, Landroid/graphics/BlendMode;->EXCLUSION:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_17
+    const/16 v0, 0x18
+
+    if-ne p0, v0, :cond_18
+
+    sget-object p0, Landroid/graphics/BlendMode;->MULTIPLY:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_18
+    const/16 v0, 0x19
+
+    if-ne p0, v0, :cond_19
+
+    sget-object p0, Landroid/graphics/BlendMode;->HUE:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_19
+    const/16 v0, 0x1a
+
+    if-ne p0, v0, :cond_1a
+
+    sget-object p0, Landroid/graphics/BlendMode;->SATURATION:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_1a
+    const/16 v0, 0x1b
+
+    if-ne p0, v0, :cond_1b
+
+    sget-object p0, Landroid/graphics/BlendMode;->COLOR:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_1b
+    const/16 v0, 0x1c
+
+    if-ne p0, v0, :cond_1c
+
+    sget-object p0, Landroid/graphics/BlendMode;->LUMINOSITY:Landroid/graphics/BlendMode;
+
+    return-object p0
+
+    :cond_1c
+    sget-object p0, Landroid/graphics/BlendMode;->SRC_OVER:Landroid/graphics/BlendMode;
 
     return-object p0
 .end method

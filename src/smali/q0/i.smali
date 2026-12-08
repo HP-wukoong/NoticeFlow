@@ -1,11 +1,27 @@
-.class public interface abstract Lq0/i;
+.class public abstract Lq0/i;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract a(Lq0/a;Ljava/lang/Object;)Ljava/lang/Object;
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lq0/i$a;,
+        Lq0/i$b;
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
 .end method
 
-.method public abstract c(Ljava/lang/Object;)Ljava/lang/Object;
+
+# virtual methods
+.method public abstract a()V
 .end method

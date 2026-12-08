@@ -3,56 +3,56 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-.field public final synthetic j:Lcom/spark/noticeflow/service/ChargingLiveUpdateService;
+.field public final synthetic e:Landroid/service/notification/StatusBarNotification;
+
+.field public final synthetic f:Ljava/lang/String;
+
+.field public final synthetic g:Ljava/lang/String;
+
+.field public final synthetic h:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;I)V
+.method public synthetic constructor <init>(Lcom/spark/noticeflow/service/InterceptNotificationService;Landroid/service/notification/StatusBarNotification;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
-    iput p2, p0, Lcom/spark/noticeflow/service/a;->i:I
-
-    iput-object p1, p0, Lcom/spark/noticeflow/service/a;->j:Lcom/spark/noticeflow/service/ChargingLiveUpdateService;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/spark/noticeflow/service/a;->d:Lcom/spark/noticeflow/service/InterceptNotificationService;
+
+    iput-object p2, p0, Lcom/spark/noticeflow/service/a;->e:Landroid/service/notification/StatusBarNotification;
+
+    iput-object p3, p0, Lcom/spark/noticeflow/service/a;->f:Ljava/lang/String;
+
+    iput-object p4, p0, Lcom/spark/noticeflow/service/a;->g:Ljava/lang/String;
+
+    iput-object p5, p0, Lcom/spark/noticeflow/service/a;->h:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 1
+.method public final run()V
+    .locals 4
 
-    iget v0, p0, Lcom/spark/noticeflow/service/a;->i:I
+    iget-object v0, p0, Lcom/spark/noticeflow/service/a;->g:Ljava/lang/String;
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/a;->j:Lcom/spark/noticeflow/service/ChargingLiveUpdateService;
+    iget-object v1, p0, Lcom/spark/noticeflow/service/a;->h:Ljava/lang/String;
 
-    packed-switch v0, :pswitch_data_0
+    iget-object v2, p0, Lcom/spark/noticeflow/service/a;->d:Lcom/spark/noticeflow/service/InterceptNotificationService;
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->a(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)Lg3/o;
+    iget-object v3, p0, Lcom/spark/noticeflow/service/a;->e:Landroid/service/notification/StatusBarNotification;
 
-    move-result-object p0
+    iget-object p0, p0, Lcom/spark/noticeflow/service/a;->f:Ljava/lang/String;
 
-    return-object p0
+    invoke-static {v2, v3, p0, v0, v1}, Lcom/spark/noticeflow/service/InterceptNotificationService;->j(Lcom/spark/noticeflow/service/InterceptNotificationService;Landroid/service/notification/StatusBarNotification;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
-    :pswitch_0
-    invoke-static {p0}, Lcom/spark/noticeflow/service/ChargingLiveUpdateService;->b(Lcom/spark/noticeflow/service/ChargingLiveUpdateService;)LX2/a;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-void
 .end method

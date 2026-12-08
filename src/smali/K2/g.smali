@@ -1,201 +1,48 @@
-.class public final LK2/g;
+.class public final synthetic LK2/g;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/p;
+
 
 # instance fields
-.field public a:Ljava/lang/CharSequence;
+.field public final synthetic d:Lcom/spark/noticeflow/MainActivity;
 
-.field public final b:Landroid/text/TextPaint;
-
-.field public final c:I
-
-.field public d:I
-
-.field public e:Landroid/text/Layout$Alignment;
-
-.field public f:I
-
-.field public g:F
-
-.field public h:I
-
-.field public i:Z
-
-.field public j:Z
-
-.field public k:Landroid/text/TextUtils$TruncateAt;
+.field public final synthetic e:Lcom/spark/noticeflow/feature/FeaturePreferences;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/CharSequence;Landroid/text/TextPaint;I)V
+.method public synthetic constructor <init>(Lcom/spark/noticeflow/MainActivity;Lcom/spark/noticeflow/feature/FeaturePreferences;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LK2/g;->a:Ljava/lang/CharSequence;
+    iput-object p1, p0, LK2/g;->d:Lcom/spark/noticeflow/MainActivity;
 
-    iput-object p2, p0, LK2/g;->b:Landroid/text/TextPaint;
-
-    iput p3, p0, LK2/g;->c:I
-
-    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
-
-    move-result p1
-
-    iput p1, p0, LK2/g;->d:I
-
-    sget-object p1, Landroid/text/Layout$Alignment;->ALIGN_NORMAL:Landroid/text/Layout$Alignment;
-
-    iput-object p1, p0, LK2/g;->e:Landroid/text/Layout$Alignment;
-
-    const p1, 0x7fffffff
-
-    iput p1, p0, LK2/g;->f:I
-
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    iput p1, p0, LK2/g;->g:F
-
-    const/4 p1, 0x1
-
-    iput p1, p0, LK2/g;->h:I
-
-    iput-boolean p1, p0, LK2/g;->i:Z
-
-    const/4 p1, 0x0
-
-    iput-object p1, p0, LK2/g;->k:Landroid/text/TextUtils$TruncateAt;
+    iput-object p2, p0, LK2/g;->e:Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Landroid/text/StaticLayout;
-    .locals 7
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget-object v0, p0, LK2/g;->a:Ljava/lang/CharSequence;
+    check-cast p1, Lb0/n;
 
-    if-nez v0, :cond_0
+    check-cast p2, Ljava/lang/Integer;
 
-    const-string v0, ""
+    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
 
-    iput-object v0, p0, LK2/g;->a:Ljava/lang/CharSequence;
+    move-result p2
 
-    :cond_0
-    iget v0, p0, LK2/g;->c:I
+    iget-object v0, p0, LK2/g;->d:Lcom/spark/noticeflow/MainActivity;
 
-    const/4 v1, 0x0
+    iget-object p0, p0, LK2/g;->e:Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-static {v1, v0}, Ljava/lang/Math;->max(II)I
-
-    move-result v0
-
-    iget-object v2, p0, LK2/g;->a:Ljava/lang/CharSequence;
-
-    iget v3, p0, LK2/g;->f:I
-
-    iget-object v4, p0, LK2/g;->b:Landroid/text/TextPaint;
-
-    const/4 v5, 0x1
-
-    if-ne v3, v5, :cond_1
-
-    int-to-float v3, v0
-
-    iget-object v6, p0, LK2/g;->k:Landroid/text/TextUtils$TruncateAt;
-
-    invoke-static {v2, v4, v3, v6}, Landroid/text/TextUtils;->ellipsize(Ljava/lang/CharSequence;Landroid/text/TextPaint;FLandroid/text/TextUtils$TruncateAt;)Ljava/lang/CharSequence;
-
-    move-result-object v2
-
-    :cond_1
-    invoke-interface {v2}, Ljava/lang/CharSequence;->length()I
-
-    move-result v3
-
-    iget v6, p0, LK2/g;->d:I
-
-    invoke-static {v3, v6}, Ljava/lang/Math;->min(II)I
-
-    move-result v3
-
-    iput v3, p0, LK2/g;->d:I
-
-    iget-boolean v6, p0, LK2/g;->j:Z
-
-    if-eqz v6, :cond_2
-
-    iget v6, p0, LK2/g;->f:I
-
-    if-ne v6, v5, :cond_2
-
-    sget-object v6, Landroid/text/Layout$Alignment;->ALIGN_OPPOSITE:Landroid/text/Layout$Alignment;
-
-    iput-object v6, p0, LK2/g;->e:Landroid/text/Layout$Alignment;
-
-    :cond_2
-    invoke-static {v2, v1, v3, v4, v0}, Landroid/text/StaticLayout$Builder;->obtain(Ljava/lang/CharSequence;IILandroid/text/TextPaint;I)Landroid/text/StaticLayout$Builder;
-
-    move-result-object v0
-
-    iget-object v1, p0, LK2/g;->e:Landroid/text/Layout$Alignment;
-
-    invoke-virtual {v0, v1}, Landroid/text/StaticLayout$Builder;->setAlignment(Landroid/text/Layout$Alignment;)Landroid/text/StaticLayout$Builder;
-
-    iget-boolean v1, p0, LK2/g;->i:Z
-
-    invoke-virtual {v0, v1}, Landroid/text/StaticLayout$Builder;->setIncludePad(Z)Landroid/text/StaticLayout$Builder;
-
-    iget-boolean v1, p0, LK2/g;->j:Z
-
-    if-eqz v1, :cond_3
-
-    sget-object v1, Landroid/text/TextDirectionHeuristics;->RTL:Landroid/text/TextDirectionHeuristic;
-
-    goto :goto_0
-
-    :cond_3
-    sget-object v1, Landroid/text/TextDirectionHeuristics;->LTR:Landroid/text/TextDirectionHeuristic;
-
-    :goto_0
-    invoke-virtual {v0, v1}, Landroid/text/StaticLayout$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/StaticLayout$Builder;
-
-    iget-object v1, p0, LK2/g;->k:Landroid/text/TextUtils$TruncateAt;
-
-    if-eqz v1, :cond_4
-
-    invoke-virtual {v0, v1}, Landroid/text/StaticLayout$Builder;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)Landroid/text/StaticLayout$Builder;
-
-    :cond_4
-    iget v1, p0, LK2/g;->f:I
-
-    invoke-virtual {v0, v1}, Landroid/text/StaticLayout$Builder;->setMaxLines(I)Landroid/text/StaticLayout$Builder;
-
-    iget v1, p0, LK2/g;->g:F
-
-    const/high16 v2, 0x3f800000    # 1.0f
-
-    cmpl-float v2, v1, v2
-
-    if-eqz v2, :cond_5
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v2, v1}, Landroid/text/StaticLayout$Builder;->setLineSpacing(FF)Landroid/text/StaticLayout$Builder;
-
-    :cond_5
-    iget v1, p0, LK2/g;->f:I
-
-    if-le v1, v5, :cond_6
-
-    iget p0, p0, LK2/g;->h:I
-
-    invoke-virtual {v0, p0}, Landroid/text/StaticLayout$Builder;->setHyphenationFrequency(I)Landroid/text/StaticLayout$Builder;
-
-    :cond_6
-    invoke-virtual {v0}, Landroid/text/StaticLayout$Builder;->build()Landroid/text/StaticLayout;
+    invoke-static {v0, p0, p1, p2}, Lcom/spark/noticeflow/MainActivity;->H(Lcom/spark/noticeflow/MainActivity;Lcom/spark/noticeflow/feature/FeaturePreferences;Lb0/n;I)Lp3/C;
 
     move-result-object p0
 

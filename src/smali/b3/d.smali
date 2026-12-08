@@ -2,175 +2,161 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lb3/h;
-
 
 # instance fields
-.field public final b:J
+.field public final a:F
 
-.field public final c:I
+.field public final b:F
+
+.field public final c:Lb3/c;
+
+.field public final d:Lb3/b;
+
+.field public final e:Lb3/g;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method public constructor <init>(FFLb3/c;Lb3/b;Lb3/g;)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sget-wide v0, LA0/w;->c:J
+    iput p1, p0, Lb3/d;->a:F
 
-    const v2, 0x3ec28f5c    # 0.38f
+    iput p2, p0, Lb3/d;->b:F
 
-    invoke-static {v2, v0, v1}, LA0/w;->b(FJ)J
+    iput-object p3, p0, Lb3/d;->c:Lb3/c;
 
-    move-result-wide v0
+    iput-object p4, p0, Lb3/d;->d:Lb3/b;
 
-    iput-wide v0, p0, Lb3/d;->b:J
-
-    const/4 v0, 0x3
-
-    iput v0, p0, Lb3/d;->c:I
+    iput-object p5, p0, Lb3/d;->e:Lb3/g;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()J
-    .locals 2
+.method public final a()F
+    .locals 1
 
-    iget-wide v0, p0, Lb3/d;->b:J
+    iget-object p0, p0, Lb3/d;->c:Lb3/c;
 
-    return-wide v0
-.end method
-
-.method public final b(LS0/J;Lc3/c;LY2/h;)LY2/a;
-    .locals 5
-
-    iget-object p0, p1, LS0/J;->i:LC0/c;
-
-    const-string v0, "runtimeShaderCache"
-
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x21
-
-    if-lt v0, v1, :cond_0
-
-    const-string v0, "Ambient"
-
-    const-string v1, "\nuniform float2 size;\nuniform float4 cornerRadii;\nuniform float angle;\nuniform float falloff;\n\n\nfloat radiusAt(float2 coord, float4 radii) {\n    if (coord.x >= 0.0) {\n        if (coord.y <= 0.0) return radii.y;\n        else return radii.z;\n    } else {\n        if (coord.y <= 0.0) return radii.x;\n        else return radii.w;\n    }\n}\n\nfloat sdRoundedRect(float2 coord, float2 halfSize, float radius) {\n    float2 cornerCoord = abs(coord) - (halfSize - float2(radius));\n    float outside = length(max(cornerCoord, 0.0)) - radius;\n    float inside = min(max(cornerCoord.x, cornerCoord.y), 0.0);\n    return outside + inside;\n}\n\nfloat2 gradSdRoundedRect(float2 coord, float2 halfSize, float radius) {\n    float2 cornerCoord = abs(coord) - (halfSize - float2(radius));\n    if (cornerCoord.x >= 0.0 || cornerCoord.y >= 0.0) {\n        return sign(coord) * normalize(max(cornerCoord, 0.0));\n    } else {\n        float gradX = step(cornerCoord.y, cornerCoord.x);\n        return sign(coord) * float2(gradX, 1.0 - gradX);\n    }\n}\n\nhalf4 main(float2 coord) {\n    float2 halfSize = size * 0.5;\n    float2 centeredCoord = coord - halfSize;\n    float radius = radiusAt(coord, cornerRadii);\n\n    float gradRadius = min(radius * 1.5, min(halfSize.x, halfSize.y));\n    float2 grad = gradSdRoundedRect(centeredCoord, halfSize, gradRadius);\n    float2 normal = float2(cos(angle), sin(angle));\n    float d = dot(grad, normal);\n    float intensity = pow(abs(d), falloff);\n    float t = step(0.0, d);\n    return half4(t, t, t, 1.0) * intensity;\n}"
-
-    invoke-interface {p3, v0, v1}, LY2/h;->b(Ljava/lang/String;Ljava/lang/String;)LY2/a;
-
-    move-result-object p3
-
-    invoke-interface {p0}, LC0/e;->a()J
-
-    move-result-wide v0
-
-    const/16 v2, 0x20
-
-    shr-long/2addr v0, v2
-
-    long-to-int v0, v0
-
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v0
-
-    invoke-interface {p0}, LC0/e;->a()J
-
-    move-result-wide v1
-
-    const-wide v3, 0xffffffffL
-
-    and-long/2addr v1, v3
-
-    long-to-int p0, v1
-
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
     move-result p0
 
-    iget-object v1, p3, LY2/a;->a:Landroid/graphics/RuntimeShader;
+    if-eqz p0, :cond_2
 
-    const-string v2, "size"
+    const/4 v0, 0x1
 
-    invoke-static {v1, v2, v0, p0}, LP1/c;->t(Landroid/graphics/RuntimeShader;Ljava/lang/String;FF)V
+    if-eq p0, v0, :cond_1
 
-    invoke-static {p1, p2}, LX/b;->f(LS0/J;Lc3/c;)[F
+    const/4 v0, 0x2
 
-    move-result-object p0
+    if-ne p0, v0, :cond_0
 
-    iget-object p1, p3, LY2/a;->a:Landroid/graphics/RuntimeShader;
+    const/16 p0, 0x348
 
-    invoke-static {p1, p0}, LP1/c;->u(Landroid/graphics/RuntimeShader;[F)V
+    :goto_0
+    int-to-float p0, p0
 
-    const p0, 0x3f490fdb
-
-    iget-object p1, p3, LY2/a;->a:Landroid/graphics/RuntimeShader;
-
-    const-string p2, "angle"
-
-    invoke-static {p1, p2, p0}, LP1/c;->s(Landroid/graphics/RuntimeShader;Ljava/lang/String;F)V
-
-    const/high16 p0, 0x3f800000    # 1.0f
-
-    iget-object p1, p3, LY2/a;->a:Landroid/graphics/RuntimeShader;
-
-    const-string p2, "falloff"
-
-    invoke-static {p1, p2, p0}, LP1/c;->s(Landroid/graphics/RuntimeShader;Ljava/lang/String;F)V
-
-    return-object p3
+    return p0
 
     :cond_0
-    const/4 p0, 0x0
+    new-instance p0, Lp3/j;
 
-    return-object p0
-.end method
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
-.method public final c()I
-    .locals 0
+    throw p0
 
-    iget p0, p0, Lb3/d;->c:I
+    :cond_1
+    const/16 p0, 0x258
+
+    goto :goto_0
+
+    :cond_2
+    const/high16 p0, 0x7f800000    # Float.POSITIVE_INFINITY
 
     return p0
 .end method
 
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 0
+    .locals 2
 
     if-ne p0, p1, :cond_0
 
     goto :goto_1
 
     :cond_0
-    instance-of p0, p1, Lb3/d;
+    instance-of v0, p1, Lb3/d;
 
-    if-nez p0, :cond_1
+    if-nez v0, :cond_1
 
     goto :goto_0
 
     :cond_1
-    const p0, 0x3ec28f5c    # 0.38f
+    check-cast p1, Lb3/d;
 
-    invoke-static {p0, p0}, Ljava/lang/Float;->compare(FF)I
+    iget v0, p0, Lb3/d;->a:F
+
+    iget v1, p1, Lb3/d;->a:F
+
+    invoke-static {v0, v1}, Lo1/f;->b(FF)Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    iget v0, p0, Lb3/d;->b:F
+
+    iget v1, p1, Lb3/d;->b:F
+
+    invoke-static {v0, v1}, Lo1/f;->b(FF)Z
+
+    move-result v0
+
+    if-nez v0, :cond_3
+
+    goto :goto_0
+
+    :cond_3
+    iget-object v0, p0, Lb3/d;->c:Lb3/c;
+
+    iget-object v1, p1, Lb3/d;->c:Lb3/c;
+
+    if-eq v0, v1, :cond_4
+
+    goto :goto_0
+
+    :cond_4
+    iget-object v0, p0, Lb3/d;->d:Lb3/b;
+
+    iget-object v1, p1, Lb3/d;->d:Lb3/b;
+
+    if-eq v0, v1, :cond_5
+
+    goto :goto_0
+
+    :cond_5
+    iget-object p0, p0, Lb3/d;->e:Lb3/g;
+
+    iget-object p1, p1, Lb3/d;->e:Lb3/g;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
-    if-eqz p0, :cond_2
+    if-nez p0, :cond_6
 
     :goto_0
     const/4 p0, 0x0
 
     return p0
 
-    :cond_2
+    :cond_6
     :goto_1
     const/4 p0, 0x1
 
@@ -178,21 +164,115 @@
 .end method
 
 .method public final hashCode()I
-    .locals 0
+    .locals 3
 
-    const p0, 0x3ec28f5c    # 0.38f
+    iget v0, p0, Lb3/d;->a:F
 
-    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result v0
+
+    const/16 v1, 0x1f
+
+    mul-int/2addr v0, v1
+
+    iget v2, p0, Lb3/d;->b:F
+
+    invoke-static {v2, v0, v1}, LA0/u;->a(FII)I
+
+    move-result v0
+
+    iget-object v2, p0, Lb3/d;->c:Lb3/c;
+
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v0
+
+    mul-int/2addr v2, v1
+
+    iget-object v0, p0, Lb3/d;->d:Lb3/b;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    add-int/2addr v0, v2
+
+    mul-int/2addr v0, v1
+
+    iget-object p0, p0, Lb3/d;->e:Lb3/g;
+
+    if-nez p0, :cond_0
+
+    const/4 p0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Lb3/g;->hashCode()I
 
     move-result p0
 
-    return p0
+    :goto_0
+    add-int/2addr v0, p0
+
+    return v0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 0
+    .locals 5
 
-    const-string p0, "Ambient(intensity=0.38)"
+    iget v0, p0, Lb3/d;->a:F
+
+    invoke-static {v0}, Lo1/f;->c(F)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget v1, p0, Lb3/d;->b:F
+
+    invoke-static {v1}, Lo1/f;->c(F)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, ", height="
+
+    const-string v3, ", widthClass="
+
+    const-string v4, "AppWindowInfo(width="
+
+    invoke-static {v4, v0, v2, v1, v3}, LA0/j;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v1, p0, Lb3/d;->c:Lb3/c;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", heightClass="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lb3/d;->d:Lb3/b;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", hinge="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lb3/d;->e:Lb3/g;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ")"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
 
     return-object p0
 .end method

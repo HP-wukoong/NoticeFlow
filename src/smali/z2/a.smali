@@ -1,113 +1,64 @@
-.class public abstract Lz2/a;
+.class public final Lz2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lz2/g;
 
-# static fields
-.field public static final a:Landroid/view/animation/LinearInterpolator;
 
-.field public static final b:Lc2/a;
-
-.field public static final c:Lc2/a;
-
-.field public static final d:Lc2/a;
+# instance fields
+.field public final a:Lz2/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Lz2/h;)V
+    .locals 0
 
-    new-instance v0, Landroid/view/animation/LinearInterpolator;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Landroid/view/animation/LinearInterpolator;-><init>()V
-
-    sput-object v0, Lz2/a;->a:Landroid/view/animation/LinearInterpolator;
-
-    new-instance v0, Lc2/a;
-
-    sget-object v1, Lc2/a;->d:[F
-
-    invoke-direct {v0, v1}, Lc2/b;-><init>([F)V
-
-    sput-object v0, Lz2/a;->b:Lc2/a;
-
-    new-instance v0, Lc2/a;
-
-    sget-object v1, Lc2/a;->c:[F
-
-    invoke-direct {v0, v1}, Lc2/b;-><init>([F)V
-
-    sput-object v0, Lz2/a;->c:Lc2/a;
-
-    new-instance v0, Lc2/a;
-
-    sget-object v1, Lc2/a;->e:[F
-
-    invoke-direct {v0, v1}, Lc2/b;-><init>([F)V
-
-    sput-object v0, Lz2/a;->d:Lc2/a;
-
-    new-instance v0, Landroid/view/animation/DecelerateInterpolator;
-
-    invoke-direct {v0}, Landroid/view/animation/DecelerateInterpolator;-><init>()V
+    iput-object p1, p0, Lz2/a;->a:Lz2/h;
 
     return-void
 .end method
 
-.method public static a(FFF)F
+
+# virtual methods
+.method public final a(Lz2/b$a;)Lz2/b$b;
     .locals 0
 
-    invoke-static {p1, p0, p2, p0}, LB/a;->a(FFFF)F
+    const/4 p0, 0x0
 
-    move-result p0
-
-    return p0
+    return-object p0
 .end method
 
-.method public static b(FFFFF)F
+.method public final b(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final c(Lz2/b$a;Landroid/graphics/Bitmap;Ljava/util/Map;)V
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lz2/b$a;",
+            "Landroid/graphics/Bitmap;",
+            "Ljava/util/Map<",
+            "Ljava/lang/String;",
+            "+",
+            "Ljava/lang/Object;",
+            ">;)V"
+        }
+    .end annotation
 
-    cmpg-float v0, p4, p2
+    iget-object p0, p0, Lz2/a;->a:Lz2/h;
 
-    if-gtz v0, :cond_0
+    invoke-static {p2}, LG2/a;->a(Landroid/graphics/Bitmap;)I
 
-    return p0
+    move-result v0
 
-    :cond_0
-    cmpl-float v0, p4, p3
+    invoke-interface {p0, p1, p2, p3, v0}, Lz2/h;->c(Lz2/b$a;Landroid/graphics/Bitmap;Ljava/util/Map;I)V
 
-    if-ltz v0, :cond_1
-
-    return p1
-
-    :cond_1
-    sub-float/2addr p4, p2
-
-    sub-float/2addr p3, p2
-
-    div-float/2addr p4, p3
-
-    invoke-static {p0, p1, p4}, Lz2/a;->a(FFF)F
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public static c(FII)I
-    .locals 0
-
-    sub-int/2addr p2, p1
-
-    int-to-float p2, p2
-
-    mul-float/2addr p0, p2
-
-    invoke-static {p0}, Ljava/lang/Math;->round(F)I
-
-    move-result p0
-
-    add-int/2addr p0, p1
-
-    return p0
+    return-void
 .end method

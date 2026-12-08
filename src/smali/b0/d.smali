@@ -3,205 +3,161 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lb0/H;
+.implements Lb0/p0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lb0/d$a;
+    }
+.end annotation
 
 
 # instance fields
-.field public final a:Lt0/g;
+.field public final d:LF/Q;
 
-.field public final b:Lt0/g;
-
-.field public final c:I
+.field public final e:Lm0/b;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lm0/b<",
+            "Lb0/d$a<",
+            "*>;>;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(Lt0/g;Lt0/g;I)V
+.method public constructor <init>(LF/Q;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lb0/d;->a:Lt0/g;
+    iput-object p1, p0, Lb0/d;->d:LF/Q;
 
-    iput-object p2, p0, Lb0/d;->b:Lt0/g;
+    new-instance p1, Lm0/b;
 
-    iput p3, p0, Lb0/d;->c:I
+    invoke-direct {p1}, Lm0/b;-><init>()V
+
+    iput-object p1, p0, Lb0/d;->e:Lm0/b;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lp1/k;JILp1/m;)I
-    .locals 1
-
-    invoke-virtual {p1}, Lp1/k;->c()I
-
-    move-result p2
-
-    iget-object p3, p0, Lb0/d;->b:Lt0/g;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p3, v0, p2, p5}, Lt0/g;->a(IILp1/m;)I
-
-    move-result p2
-
-    iget-object p3, p0, Lb0/d;->a:Lt0/g;
-
-    invoke-virtual {p3, v0, p4, p5}, Lt0/g;->a(IILp1/m;)I
-
-    move-result p3
-
-    neg-int p3, p3
-
-    sget-object p4, Lp1/m;->i:Lp1/m;
-
-    iget p0, p0, Lb0/d;->c:I
-
-    if-ne p5, p4, :cond_0
-
-    goto :goto_0
-
-    :cond_0
-    neg-int p0, p0
-
-    :goto_0
-    iget p1, p1, Lp1/k;->a:I
-
-    add-int/2addr p1, p2
-
-    add-int/2addr p1, p3
-
-    add-int/2addr p1, p0
-
-    return p1
-.end method
-
-.method public final equals(Ljava/lang/Object;)Z
+.method public final D(LE3/l;Lu3/e;)Ljava/lang/Object;
     .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<R:",
+            "Ljava/lang/Object;",
+            ">(",
+            "LE3/l<",
+            "-",
+            "Ljava/lang/Long;",
+            "+TR;>;",
+            "Lu3/e<",
+            "-TR;>;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
 
-    if-ne p0, p1, :cond_0
+    new-instance v0, LP3/j;
 
-    goto :goto_1
+    invoke-static {p2}, Ld1/h;->d(Lu3/e;)Lu3/e;
 
-    :cond_0
-    instance-of v0, p1, Lb0/d;
+    move-result-object p2
 
-    if-nez v0, :cond_1
+    const/4 v1, 0x1
 
-    goto :goto_0
+    invoke-direct {v0, v1, p2}, LP3/j;-><init>(ILu3/e;)V
 
-    :cond_1
-    check-cast p1, Lb0/d;
+    invoke-virtual {v0}, LP3/j;->r()V
 
-    iget-object v0, p0, Lb0/d;->a:Lt0/g;
+    new-instance p2, Lb0/d$a;
 
-    iget-object v1, p1, Lb0/d;->a:Lt0/g;
+    invoke-direct {p2}, Lm0/b$a;-><init>()V
 
-    invoke-virtual {v0, v1}, Lt0/g;->equals(Ljava/lang/Object;)Z
+    iput-object v0, p2, Lb0/d$a;->a:LP3/j;
 
-    move-result v0
+    iput-object p1, p2, Lb0/d$a;->b:LE3/l;
 
-    if-nez v0, :cond_2
+    iget-object p1, p0, Lb0/d;->d:LF/Q;
 
-    goto :goto_0
+    iget-object p0, p0, Lb0/d;->e:Lm0/b;
 
-    :cond_2
-    iget-object v0, p0, Lb0/d;->b:Lt0/g;
+    invoke-virtual {p0, p2, p1}, Lm0/b;->a(Lm0/b$a;LE3/a;)Lb0/e;
 
-    iget-object v1, p1, Lb0/d;->b:Lt0/g;
+    move-result-object p0
 
-    invoke-virtual {v0, v1}, Lt0/g;->equals(Ljava/lang/Object;)Z
+    new-instance p1, Lb0/d$b;
 
-    move-result v0
+    invoke-direct {p1, p0}, Lb0/d$b;-><init>(Lb0/e;)V
 
-    if-nez v0, :cond_3
+    invoke-virtual {v0, p1}, LP3/j;->u(LE3/l;)V
 
-    goto :goto_0
+    invoke-virtual {v0}, LP3/j;->q()Ljava/lang/Object;
 
-    :cond_3
-    iget p0, p0, Lb0/d;->c:I
+    move-result-object p0
 
-    iget p1, p1, Lb0/d;->c:I
+    sget-object p1, Lv3/a;->d:Lv3/a;
 
-    if-eq p0, p1, :cond_4
-
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_4
-    :goto_1
-    const/4 p0, 0x1
-
-    return p0
+    return-object p0
 .end method
 
-.method public final hashCode()I
-    .locals 3
+.method public final H(LE3/p;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    iget-object v0, p0, Lb0/d;->a:Lt0/g;
+    invoke-interface {p1, p2, p0}, LE3/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget v0, v0, Lt0/g;->a:F
+    move-result-object p0
 
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
-
-    move-result v0
-
-    const/16 v1, 0x1f
-
-    mul-int/2addr v0, v1
-
-    iget-object v2, p0, Lb0/d;->b:Lt0/g;
-
-    iget v2, v2, Lt0/g;->a:F
-
-    invoke-static {v2, v0, v1}, LB/a;->c(FII)I
-
-    move-result v0
-
-    iget p0, p0, Lb0/d;->c:I
-
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
-
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    return p0
+    return-object p0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final J(Lu3/g$b;)Lu3/g;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/g$b<",
+            "*>;)",
+            "Lu3/g;"
+        }
+    .end annotation
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-static {p0, p1}, Lu3/g$a$a;->b(Lu3/g$a;Lu3/g$b;)Lu3/g;
 
-    const-string v1, "Horizontal(menuAlignment="
+    move-result-object p0
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return-object p0
+.end method
 
-    iget-object v1, p0, Lb0/d;->a:Lt0/g;
+.method public final e(Lu3/g;)Lu3/g;
+    .locals 0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-static {p0, p1}, Lu3/g$a$a;->c(Lu3/g$a;Lu3/g;)Lu3/g;
 
-    const-string v1, ", anchorAlignment="
+    move-result-object p0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    return-object p0
+.end method
 
-    iget-object v1, p0, Lb0/d;->b:Lt0/g;
+.method public final q(Lu3/g$b;)Lu3/g$a;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<E::",
+            "Lu3/g$a;",
+            ">(",
+            "Lu3/g$b<",
+            "TE;>;)TE;"
+        }
+    .end annotation
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string v1, ", offset="
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget p0, p0, Lb0/d;->c:I
-
-    const/16 v1, 0x29
-
-    invoke-static {v0, p0, v1}, LB/a;->q(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    invoke-static {p0, p1}, Lu3/g$a$a;->a(Lu3/g$a;Lu3/g$b;)Lu3/g$a;
 
     move-result-object p0
 

@@ -1,51 +1,85 @@
 .class public final LL0/g;
-.super Lx3/c;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "LL0/h;",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public i:J
-
-.field public synthetic j:Ljava/lang/Object;
-
-.field public final synthetic k:LL0/h;
-
-.field public l:I
+.field public final synthetic e:Lkotlin/jvm/internal/z;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lkotlin/jvm/internal/z<",
+            "LL0/h;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(LL0/h;Lx3/c;)V
+.method public constructor <init>(Lkotlin/jvm/internal/z;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/internal/z<",
+            "LL0/h;",
+            ">;)V"
+        }
+    .end annotation
 
-    iput-object p1, p0, LL0/g;->k:LL0/h;
+    iput-object p1, p0, LL0/g;->e:Lkotlin/jvm/internal/z;
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
-    iput-object p1, p0, LL0/g;->j:Ljava/lang/Object;
+    check-cast p1, LL0/h;
 
-    iget p1, p0, LL0/g;->l:I
+    iget-object p0, p0, LL0/g;->e:Lkotlin/jvm/internal/z;
 
-    const/high16 v0, -0x80000000
+    iget-object v0, p0, Lkotlin/jvm/internal/z;->d:Ljava/lang/Object;
 
-    or-int/2addr p1, v0
+    if-nez v0, :cond_0
 
-    iput p1, p0, LL0/g;->l:I
+    iget-boolean v1, p1, LL0/h;->t:Z
 
-    iget-object p1, p0, LL0/g;->k:LL0/h;
+    if-eqz v1, :cond_0
 
-    const-wide/16 v0, 0x0
+    iput-object p1, p0, Lkotlin/jvm/internal/z;->d:Ljava/lang/Object;
 
-    invoke-virtual {p1, v0, v1, p0}, LL0/h;->W(JLv3/c;)Ljava/lang/Object;
+    goto :goto_0
 
-    move-result-object p0
+    :cond_0
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    :cond_1
+    :goto_0
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     return-object p0
 .end method

@@ -3,22 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:I
 
-.field public final synthetic j:Lc/n;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lc/n;I)V
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
     .locals 0
 
-    iput p2, p0, Lc/m;->i:I
+    iput p1, p0, Lc/m;->d:I
 
-    iput-object p1, p0, Lc/m;->j:Lc/n;
+    iput-object p2, p0, Lc/m;->e:Ljava/lang/Object;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -27,45 +27,36 @@
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 3
+.method public final run()V
+    .locals 1
 
-    iget v0, p0, Lc/m;->i:I
+    iget v0, p0, Lc/m;->d:I
+
+    iget-object p0, p0, Lc/m;->e:Ljava/lang/Object;
 
     packed-switch v0, :pswitch_data_0
 
-    new-instance v0, Lc/A;
+    check-cast p0, Lcom/spark/noticeflow/liveupdate/hyper/HyperIslandEngine;
 
-    new-instance v1, LF2/b;
+    invoke-static {p0}, Lcom/spark/noticeflow/liveupdate/hyper/HyperIslandEngine;->y(Lcom/spark/noticeflow/liveupdate/hyper/HyperIslandEngine;)V
 
-    const/16 v2, 0xd
-
-    iget-object p0, p0, Lc/m;->j:Lc/n;
-
-    invoke-direct {v1, v2, p0}, LF2/b;-><init>(ILjava/lang/Object;)V
-
-    invoke-direct {v0, v1}, Lc/A;-><init>(Ljava/lang/Runnable;)V
-
-    return-object v0
+    return-void
 
     :pswitch_0
-    new-instance v0, Lh2/a;
+    check-cast p0, Lc/l$e;
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iget-object v0, p0, Lc/l$e;->e:Ljava/lang/Runnable;
 
-    iget-object p0, p0, Lc/m;->j:Lc/n;
+    if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lc/n;->getOnBackPressedDispatcher()Lc/A;
+    invoke-interface {v0}, Ljava/lang/Runnable;->run()V
 
-    move-result-object p0
+    const/4 v0, 0x0
 
-    iget-object p0, p0, Lc/A;->b:Lh2/c;
+    iput-object v0, p0, Lc/l$e;->e:Ljava/lang/Runnable;
 
-    invoke-virtual {p0, v0}, Lh2/c;->b(Lh2/g;)V
-
-    return-object v0
-
-    nop
+    :cond_0
+    return-void
 
     :pswitch_data_0
     .packed-switch 0x0

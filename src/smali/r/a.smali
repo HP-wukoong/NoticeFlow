@@ -1,161 +1,331 @@
-.class public abstract Lr/a;
-.super Ljava/lang/Object;
+.class public final Lr/a;
+.super Lr/T;
 .source "SourceFile"
 
+# interfaces
+.implements Ljava/util/Map;
 
-# static fields
-.field public static final a:[I
 
-.field public static final b:[J
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lr/a$a;,
+        Lr/a$c;,
+        Lr/a$e;,
+        Lr/a$d;,
+        Lr/a$f;,
+        Lr/a$b;
+    }
+.end annotation
 
-.field public static final c:[Ljava/lang/Object;
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<K:",
+        "Ljava/lang/Object;",
+        "V:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lr/T<",
+        "TK;TV;>;",
+        "Ljava/util/Map<",
+        "TK;TV;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public g:Lr/a$a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lr/a<",
+            "TK;TV;>.a;"
+        }
+    .end annotation
+.end field
+
+.field public h:Lr/a$c;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lr/a<",
+            "TK;TV;>.c;"
+        }
+    .end annotation
+.end field
+
+.field public i:Lr/a$e;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lr/a<",
+            "TK;TV;>.e;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
-    const/4 v0, 0x0
-
-    new-array v1, v0, [I
-
-    sput-object v1, Lr/a;->a:[I
-
-    new-array v1, v0, [J
-
-    sput-object v1, Lr/a;->b:[J
-
-    new-array v0, v0, [Ljava/lang/Object;
-
-    sput-object v0, Lr/a;->c:[Ljava/lang/Object;
+    invoke-direct {p0}, Lr/T;-><init>()V
 
     return-void
 .end method
 
-.method public static final a(II[I)I
-    .locals 3
 
-    const-string v0, "array"
+# virtual methods
+.method public final entrySet()Ljava/util/Set;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Set<",
+            "Ljava/util/Map$Entry<",
+            "TK;TV;>;>;"
+        }
+    .end annotation
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v0, p0, Lr/a;->g:Lr/a$a;
 
-    add-int/lit8 p0, p0, -0x1
+    if-nez v0, :cond_0
 
-    const/4 v0, 0x0
+    new-instance v0, Lr/a$a;
 
-    :goto_0
-    if-gt v0, p0, :cond_2
+    invoke-direct {v0, p0}, Lr/a$a;-><init>(Lr/a;)V
 
-    add-int v1, v0, p0
-
-    ushr-int/lit8 v1, v1, 0x1
-
-    aget v2, p2, v1
-
-    if-ge v2, p1, :cond_0
-
-    add-int/lit8 v0, v1, 0x1
-
-    goto :goto_0
+    iput-object v0, p0, Lr/a;->g:Lr/a$a;
 
     :cond_0
-    if-le v2, p1, :cond_1
+    return-object v0
+.end method
 
-    add-int/lit8 p0, v1, -0x1
+.method public final i(Ljava/util/Collection;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "*>;)Z"
+        }
+    .end annotation
 
-    goto :goto_0
+    invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :cond_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-super {p0, v0}, Lr/T;->containsKey(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const/4 p0, 0x0
+
+    return p0
 
     :cond_1
-    return v1
-
-    :cond_2
-    not-int p0, v0
+    const/4 p0, 0x1
 
     return p0
 .end method
 
-.method public static final b([JIJ)I
+.method public final j(Ljava/util/Collection;)Z
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Collection<",
+            "*>;)Z"
+        }
+    .end annotation
+
+    iget v0, p0, Lr/T;->f:I
+
+    invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-super {p0, v1}, Lr/T;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    goto :goto_0
+
+    :cond_0
+    iget p0, p0, Lr/T;->f:I
+
+    if-eq v0, p0, :cond_1
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final keySet()Ljava/util/Set;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Set<",
+            "TK;>;"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lr/a;->h:Lr/a$c;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Lr/a$c;
+
+    invoke-direct {v0, p0}, Lr/a$c;-><init>(Lr/a;)V
+
+    iput-object v0, p0, Lr/a;->h:Lr/a$c;
+
+    :cond_0
+    return-object v0
+.end method
+
+.method public final putAll(Ljava/util/Map;)V
     .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/Map<",
+            "+TK;+TV;>;)V"
+        }
+    .end annotation
 
-    const-string v0, "array"
+    iget v0, p0, Lr/T;->f:I
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-interface {p1}, Ljava/util/Map;->size()I
 
-    add-int/lit8 p1, p1, -0x1
+    move-result v1
 
-    const/4 v0, 0x0
+    add-int/2addr v1, v0
 
-    :goto_0
-    if-gt v0, p1, :cond_2
+    iget v0, p0, Lr/T;->f:I
 
-    add-int v1, v0, p1
+    iget-object v2, p0, Lr/T;->d:[I
 
-    ushr-int/lit8 v1, v1, 0x1
+    array-length v3, v2
 
-    aget-wide v2, p0, v1
+    if-ge v3, v1, :cond_0
 
-    cmp-long v2, v2, p2
+    invoke-static {v2, v1}, Ljava/util/Arrays;->copyOf([II)[I
 
-    if-gez v2, :cond_0
+    move-result-object v2
 
-    add-int/lit8 v0, v1, 0x1
+    const-string v3, "copyOf(...)"
 
-    goto :goto_0
+    invoke-static {v2, v3}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v2, p0, Lr/T;->d:[I
+
+    iget-object v2, p0, Lr/T;->e:[Ljava/lang/Object;
+
+    mul-int/lit8 v1, v1, 0x2
+
+    invoke-static {v2, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iput-object v1, p0, Lr/T;->e:[Ljava/lang/Object;
 
     :cond_0
-    if-lez v2, :cond_1
+    iget v1, p0, Lr/T;->f:I
 
-    add-int/lit8 p1, v1, -0x1
+    if-ne v1, v0, :cond_2
+
+    invoke-interface {p1}, Ljava/util/Map;->entrySet()Ljava/util/Set;
+
+    move-result-object p1
+
+    invoke-interface {p1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object p1
+
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/Map$Entry;
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v1, v0}, Lr/T;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     goto :goto_0
 
     :cond_1
-    return v1
+    return-void
 
     :cond_2
-    not-int p0, v0
+    new-instance p0, Ljava/util/ConcurrentModificationException;
 
-    return p0
+    invoke-direct {p0}, Ljava/util/ConcurrentModificationException;-><init>()V
+
+    throw p0
 .end method
 
-.method public static final c(Ljava/lang/String;)V
+.method public final values()Ljava/util/Collection;
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/Collection<",
+            "TV;>;"
+        }
+    .end annotation
 
-    const-string v0, "message"
+    iget-object v0, p0, Lr/a;->i:Lr/a$e;
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    if-nez v0, :cond_0
 
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    new-instance v0, Lr/a$e;
 
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p0}, Lr/a$e;-><init>(Lr/a;)V
 
-    throw v0
-.end method
+    iput-object v0, p0, Lr/a;->i:Lr/a$e;
 
-.method public static final d(Ljava/lang/String;)V
-    .locals 1
-
-    const-string v0, "message"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v0, Ljava/lang/IndexOutOfBoundsException;
-
-    invoke-direct {v0, p0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-.end method
-
-.method public static final e(Ljava/lang/String;)V
-    .locals 1
-
-    const-string v0, "message"
-
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v0, Ljava/util/NoSuchElementException;
-
-    invoke-direct {v0, p0}, Ljava/util/NoSuchElementException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    :cond_0
+    return-object v0
 .end method

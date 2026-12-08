@@ -4,24 +4,111 @@
 
 
 # instance fields
-.field public final a:I
+.field public final a:J
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public synthetic constructor <init>(J)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput p1, p0, Lo1/h;->a:I
+    iput-wide p1, p0, Lo1/h;->a:J
 
     return-void
+.end method
+
+.method public static final a(J)F
+    .locals 1
+
+    const/16 v0, 0x20
+
+    shr-long/2addr p0, v0
+
+    long-to-int p0, p0
+
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static final b(J)F
+    .locals 2
+
+    const-wide v0, 0xffffffffL
+
+    and-long/2addr p0, v0
+
+    long-to-int p0, p0
+
+    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static c(J)Ljava/lang/String;
+    .locals 2
+
+    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
+
+    cmp-long v0, p0, v0
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "("
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0, p1}, Lo1/h;->a(J)F
+
+    move-result v1
+
+    invoke-static {v1}, Lo1/f;->c(F)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", "
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {p0, p1}, Lo1/h;->b(J)F
+
+    move-result p0
+
+    invoke-static {p0}, Lo1/f;->c(F)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_0
+    const-string p0, "DpOffset.Unspecified"
+
+    return-object p0
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+    .locals 2
 
     instance-of v0, p1, Lo1/h;
 
@@ -32,11 +119,13 @@
     :cond_0
     check-cast p1, Lo1/h;
 
-    iget p1, p1, Lo1/h;->a:I
+    iget-wide v0, p1, Lo1/h;->a:J
 
-    iget p0, p0, Lo1/h;->a:I
+    iget-wide p0, p0, Lo1/h;->a:J
 
-    if-eq p0, p1, :cond_1
+    cmp-long p0, p0, v0
+
+    if-eqz p0, :cond_1
 
     :goto_0
     const/4 p0, 0x0
@@ -50,11 +139,11 @@
 .end method
 
 .method public final hashCode()I
-    .locals 0
+    .locals 2
 
-    iget p0, p0, Lo1/h;->a:I
+    iget-wide v0, p0, Lo1/h;->a:J
 
-    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
 
     move-result p0
 
@@ -62,45 +151,13 @@
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 1
+    .locals 2
 
-    const/4 v0, 0x1
+    iget-wide v0, p0, Lo1/h;->a:J
 
-    iget p0, p0, Lo1/h;->a:I
+    invoke-static {v0, v1}, Lo1/h;->c(J)Ljava/lang/String;
 
-    if-ne p0, v0, :cond_0
-
-    const-string p0, "LineHeightStyle.Trim.FirstLineTop"
-
-    return-object p0
-
-    :cond_0
-    const/16 v0, 0x10
-
-    if-ne p0, v0, :cond_1
-
-    const-string p0, "LineHeightStyle.Trim.LastLineBottom"
-
-    return-object p0
-
-    :cond_1
-    const/16 v0, 0x11
-
-    if-ne p0, v0, :cond_2
-
-    const-string p0, "LineHeightStyle.Trim.Both"
-
-    return-object p0
-
-    :cond_2
-    if-nez p0, :cond_3
-
-    const-string p0, "LineHeightStyle.Trim.None"
-
-    return-object p0
-
-    :cond_3
-    const-string p0, "Invalid"
+    move-result-object p0
 
     return-object p0
 .end method

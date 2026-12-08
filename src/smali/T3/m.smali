@@ -1,157 +1,93 @@
-.class public abstract LT3/m;
+.class public final LT3/m;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lu3/g;
 
-# static fields
-.field public static final a:LP3/d;
+
+# instance fields
+.field public final synthetic d:Lu3/g;
+
+.field public final e:Ljava/lang/Throwable;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Ljava/lang/Throwable;Lu3/g;)V
+    .locals 0
 
-    const-string v0, "kotlinx.coroutines.fast.service.loader"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sget v1, LT3/t;->a:I
+    iput-object p2, p0, LT3/m;->d:Lu3/g;
 
-    const/4 v1, 0x0
-
-    :try_start_0
-    invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v0
-    :try_end_0
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_0
-
-    goto :goto_0
-
-    :catch_0
-    move-object v0, v1
-
-    :goto_0
-    if-eqz v0, :cond_0
-
-    invoke-static {v0}, Ljava/lang/Boolean;->parseBoolean(Ljava/lang/String;)Z
-
-    :cond_0
-    const-class v0, Lkotlinx/coroutines/internal/MainDispatcherFactory;
-
-    invoke-virtual {v0}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
-
-    move-result-object v2
-
-    invoke-static {v0, v2}, Ljava/util/ServiceLoader;->load(Ljava/lang/Class;Ljava/lang/ClassLoader;)Ljava/util/ServiceLoader;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Ljava/util/ServiceLoader;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    const-string v2, "<this>"
-
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    new-instance v2, LC3/c;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v2, v3, v0}, LC3/c;-><init>(ILjava/lang/Object;)V
-
-    new-instance v0, LL3/a;
-
-    invoke-direct {v0, v2}, LL3/a;-><init>(LL3/g;)V
-
-    invoke-static {v0}, LL3/i;->X(LL3/g;)Ljava/util/List;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    move-result-object v0
-
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v2
-
-    if-nez v2, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v2
-
-    if-nez v2, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    move-object v2, v1
-
-    check-cast v2, Lkotlinx/coroutines/internal/MainDispatcherFactory;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    :cond_3
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lkotlinx/coroutines/internal/MainDispatcherFactory;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v2
-
-    if-nez v2, :cond_3
-
-    :goto_1
-    check-cast v1, Lkotlinx/coroutines/internal/MainDispatcherFactory;
-
-    if-eqz v1, :cond_5
-
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    move-result-object v0
-
-    if-eqz v0, :cond_4
-
-    new-instance v1, LP3/d;
-
-    invoke-static {v0}, LP3/f;->b(Landroid/os/Looper;)Landroid/os/Handler;
-
-    move-result-object v0
-
-    invoke-direct {v1, v0}, LP3/d;-><init>(Landroid/os/Handler;)V
-
-    sput-object v1, LT3/m;->a:LP3/d;
+    iput-object p1, p0, LT3/m;->e:Ljava/lang/Throwable;
 
     return-void
+.end method
 
-    :cond_4
-    new-instance v0, Ljava/lang/IllegalStateException;
 
-    const-string v1, "The main looper is not available"
+# virtual methods
+.method public final H(LE3/p;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    iget-object p0, p0, LT3/m;->d:Lu3/g;
 
-    throw v0
+    invoke-interface {p0, p1, p2}, Lu3/g;->H(LE3/p;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :cond_5
-    new-instance v0, Ljava/lang/IllegalStateException;
+    move-result-object p0
 
-    const-string v1, "Module with the Main dispatcher is missing. Add dependency providing the Main dispatcher, e.g. \'kotlinx-coroutines-android\' and ensure it has the same version as \'kotlinx-coroutines-core\'"
+    return-object p0
+.end method
 
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+.method public final J(Lu3/g$b;)Lu3/g;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lu3/g$b<",
+            "*>;)",
+            "Lu3/g;"
+        }
+    .end annotation
 
-    throw v0
+    iget-object p0, p0, LT3/m;->d:Lu3/g;
+
+    invoke-interface {p0, p1}, Lu3/g;->J(Lu3/g$b;)Lu3/g;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final e(Lu3/g;)Lu3/g;
+    .locals 0
+
+    iget-object p0, p0, LT3/m;->d:Lu3/g;
+
+    invoke-interface {p0, p1}, Lu3/g;->e(Lu3/g;)Lu3/g;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final q(Lu3/g$b;)Lu3/g$a;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "<E::",
+            "Lu3/g$a;",
+            ">(",
+            "Lu3/g$b<",
+            "TE;>;)TE;"
+        }
+    .end annotation
+
+    iget-object p0, p0, LT3/m;->d:Lu3/g;
+
+    invoke-interface {p0, p1}, Lu3/g;->q(Lu3/g$b;)Lu3/g$a;
+
+    move-result-object p0
+
+    return-object p0
 .end method

@@ -1,292 +1,101 @@
-.class public final LG1/b;
+.class public abstract LG1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final e:LG1/b;
-
-
 # instance fields
-.field public final a:I
-
-.field public final b:I
-
-.field public final c:I
-
-.field public final d:I
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
-
-    new-instance v0, LG1/b;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, v1, v1, v1}, LG1/b;-><init>(IIII)V
-
-    sput-object v0, LG1/b;->e:LG1/b;
-
-    return-void
-.end method
-
-.method public constructor <init>(IIII)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p1, p0, LG1/b;->a:I
-
-    iput p2, p0, LG1/b;->b:I
-
-    iput p3, p0, LG1/b;->c:I
-
-    iput p4, p0, LG1/b;->d:I
-
-    return-void
-.end method
-
-.method public static a(LG1/b;LG1/b;)LG1/b;
-    .locals 4
-
-    iget v0, p0, LG1/b;->a:I
-
-    iget v1, p1, LG1/b;->a:I
-
-    invoke-static {v0, v1}, Ljava/lang/Math;->min(II)I
-
-    move-result v0
-
-    iget v1, p0, LG1/b;->b:I
-
-    iget v2, p1, LG1/b;->b:I
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->min(II)I
-
-    move-result v1
-
-    iget v2, p0, LG1/b;->c:I
-
-    iget v3, p1, LG1/b;->c:I
-
-    invoke-static {v2, v3}, Ljava/lang/Math;->min(II)I
-
-    move-result v2
-
-    iget p0, p0, LG1/b;->d:I
-
-    iget p1, p1, LG1/b;->d:I
-
-    invoke-static {p0, p1}, Ljava/lang/Math;->min(II)I
-
-    move-result p0
-
-    invoke-static {v0, v1, v2, p0}, LG1/b;->b(IIII)LG1/b;
-
-    move-result-object p0
-
-    return-object p0
-.end method
-
-.method public static b(IIII)LG1/b;
-    .locals 1
-
-    if-nez p0, :cond_0
-
-    if-nez p1, :cond_0
-
-    if-nez p2, :cond_0
-
-    if-nez p3, :cond_0
-
-    sget-object p0, LG1/b;->e:LG1/b;
-
-    return-object p0
-
-    :cond_0
-    new-instance v0, LG1/b;
-
-    invoke-direct {v0, p0, p1, p2, p3}, LG1/b;-><init>(IIII)V
-
-    return-object v0
-.end method
-
-.method public static c(Landroid/graphics/Insets;)LG1/b;
-    .locals 3
-
-    iget v0, p0, Landroid/graphics/Insets;->left:I
-
-    iget v1, p0, Landroid/graphics/Insets;->top:I
-
-    iget v2, p0, Landroid/graphics/Insets;->right:I
-
-    iget p0, p0, Landroid/graphics/Insets;->bottom:I
-
-    invoke-static {v0, v1, v2, p0}, LG1/b;->b(IIII)LG1/b;
-
-    move-result-object p0
-
-    return-object p0
-.end method
+.field public a:Landroidx/appcompat/view/menu/f$a;
 
 
 # virtual methods
-.method public final d()Landroid/graphics/Insets;
-    .locals 3
+.method public a()Z
+    .locals 0
 
-    iget v0, p0, LG1/b;->c:I
+    const/4 p0, 0x0
 
-    iget v1, p0, LG1/b;->d:I
+    return p0
+.end method
 
-    iget v2, p0, LG1/b;->a:I
+.method public b()Z
+    .locals 0
 
-    iget p0, p0, LG1/b;->b:I
+    const/4 p0, 0x1
 
-    invoke-static {v2, p0, v0, v1}, Landroid/graphics/Insets;->of(IIII)Landroid/graphics/Insets;
+    return p0
+.end method
+
+.method public abstract c()Landroid/view/View;
+.end method
+
+.method public d(Landroidx/appcompat/view/menu/f;)Landroid/view/View;
+    .locals 0
+
+    invoke-virtual {p0}, LG1/b;->c()Landroid/view/View;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public e()Z
+    .locals 0
 
-    const/4 v0, 0x1
+    const/4 p0, 0x0
 
-    if-ne p0, p1, :cond_0
-
-    return v0
-
-    :cond_0
-    const/4 v1, 0x0
-
-    if-eqz p1, :cond_6
-
-    const-class v2, LG1/b;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    move-result-object v3
-
-    if-eq v2, v3, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    check-cast p1, LG1/b;
-
-    iget v2, p0, LG1/b;->d:I
-
-    iget v3, p1, LG1/b;->d:I
-
-    if-eq v2, v3, :cond_2
-
-    return v1
-
-    :cond_2
-    iget v2, p0, LG1/b;->a:I
-
-    iget v3, p1, LG1/b;->a:I
-
-    if-eq v2, v3, :cond_3
-
-    return v1
-
-    :cond_3
-    iget v2, p0, LG1/b;->c:I
-
-    iget v3, p1, LG1/b;->c:I
-
-    if-eq v2, v3, :cond_4
-
-    return v1
-
-    :cond_4
-    iget p0, p0, LG1/b;->b:I
-
-    iget p1, p1, LG1/b;->b:I
-
-    if-eq p0, p1, :cond_5
-
-    return v1
-
-    :cond_5
-    return v0
-
-    :cond_6
-    :goto_0
-    return v1
+    return p0
 .end method
 
-.method public final hashCode()I
-    .locals 2
+.method public f(Landroidx/appcompat/view/menu/k;)V
+    .locals 0
 
-    iget v0, p0, LG1/b;->a:I
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget v1, p0, LG1/b;->b:I
-
-    add-int/2addr v0, v1
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget v1, p0, LG1/b;->c:I
-
-    add-int/2addr v0, v1
-
-    mul-int/lit8 v0, v0, 0x1f
-
-    iget p0, p0, LG1/b;->d:I
-
-    add-int/2addr v0, p0
-
-    return v0
+    return-void
 .end method
 
-.method public final toString()Ljava/lang/String;
+.method public g()Z
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public h(Landroidx/appcompat/view/menu/f$a;)V
     .locals 2
+
+    iget-object v0, p0, LG1/b;->a:Landroidx/appcompat/view/menu/f$a;
+
+    if-eqz v0, :cond_0
 
     new-instance v0, Ljava/lang/StringBuilder;
 
-    const-string v1, "Insets{left="
+    const-string v1, "setVisibilityListener: Setting a new ActionProvider.VisibilityListener when one is already set. Are you reusing this "
 
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget v1, p0, LG1/b;->a:I
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    move-result-object v1
 
-    const-string v1, ", top="
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget v1, p0, LG1/b;->b:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, ", right="
+    move-result-object v1
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget v1, p0, LG1/b;->c:I
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    const-string v1, ", bottom="
+    const-string v1, " instance while it is still in use somewhere else?"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget p0, p0, LG1/b;->d:I
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    const/16 v1, 0x7d
+    move-result-object v0
 
-    invoke-static {v0, p0, v1}, LB/a;->q(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    const-string v1, "ActionProvider(support)"
 
-    move-result-object p0
+    invoke-static {v1, v0}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
 
-    return-object p0
+    :cond_0
+    iput-object p1, p0, LG1/b;->a:Landroidx/appcompat/view/menu/f$a;
+
+    return-void
 .end method

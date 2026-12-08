@@ -105,11 +105,9 @@
 
     move-result-object p1
 
-    new-instance v0, Lrikka/shizuku/e;
+    new-instance v0, Lrikka/shizuku/i;
 
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1, p0}, Lrikka/shizuku/e;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, p0}, Lrikka/shizuku/i;-><init>(Lrikka/shizuku/ShizukuRemoteProcess;)V
 
     const/4 v1, 0x0
 

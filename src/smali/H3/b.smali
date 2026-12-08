@@ -1,78 +1,43 @@
 .class public final LH3/b;
-.super Ljava/lang/ThreadLocal;
+.super LH3/a;
 .source "SourceFile"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final f:LH3/b$a;
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
-    iput p1, p0, LH3/b;->a:I
+    invoke-direct {p0}, LH3/c;-><init>()V
 
-    invoke-direct {p0}, Ljava/lang/ThreadLocal;-><init>()V
+    new-instance v0, LH3/b$a;
+
+    invoke-direct {v0}, Ljava/lang/ThreadLocal;-><init>()V
+
+    iput-object v0, p0, LH3/b;->f:LH3/b$a;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final initialValue()Ljava/lang/Object;
-    .locals 2
+.method public final g()Ljava/util/Random;
+    .locals 1
 
-    iget p0, p0, LH3/b;->a:I
+    iget-object p0, p0, LH3/b;->f:LH3/b$a;
 
-    packed-switch p0, :pswitch_data_0
-
-    new-instance p0, LT0/T;
-
-    invoke-static {}, Landroid/view/Choreographer;->getInstance()Landroid/view/Choreographer;
-
-    move-result-object v0
-
-    invoke-static {}, Landroid/os/Looper;->myLooper()Landroid/os/Looper;
-
-    move-result-object v1
-
-    if-eqz v1, :cond_0
-
-    invoke-static {v1}, Landroid/os/Handler;->createAsync(Landroid/os/Looper;)Landroid/os/Handler;
-
-    move-result-object v1
-
-    invoke-direct {p0, v0, v1}, LT0/T;-><init>(Landroid/view/Choreographer;Landroid/os/Handler;)V
-
-    iget-object v0, p0, LT0/T;->t:LT0/V;
-
-    invoke-static {p0, v0}, Lj0/k;->X(Lv3/f;Lv3/h;)Lv3/h;
+    invoke-virtual {p0}, Ljava/lang/ThreadLocal;->get()Ljava/lang/Object;
 
     move-result-object p0
 
-    return-object p0
+    const-string v0, "get(...)"
 
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    const-string v0, "no Looper on this thread"
-
-    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :pswitch_0
-    new-instance p0, Ljava/util/Random;
-
-    invoke-direct {p0}, Ljava/util/Random;-><init>()V
+    check-cast p0, Ljava/util/Random;
 
     return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

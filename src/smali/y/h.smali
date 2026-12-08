@@ -1,49 +1,40 @@
 .class public final Ly/h;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ly/C;
 
 
 # instance fields
-.field public i:F
+.field public final synthetic a:Ly/i;
 
-.field public j:Lt/k;
 
-.field public k:Lkotlin/jvm/internal/u;
+# direct methods
+.method public constructor <init>(Ly/i;)V
+    .locals 0
 
-.field public synthetic l:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public m:I
+    iput-object p1, p0, Ly/h;->a:Ly/i;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final a(F)V
+    .locals 0
 
-    iput-object p1, p0, Ly/h;->l:Ljava/lang/Object;
+    iget-object p0, p0, Ly/h;->a:Ly/i;
 
-    iget p1, p0, Ly/h;->m:I
+    iget-object p0, p0, Ly/i;->a:LL/z0;
 
-    const/high16 v0, -0x80000000
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    or-int/2addr p1, v0
+    move-result-object p1
 
-    iput p1, p0, Ly/h;->m:I
+    invoke-virtual {p0, p1}, LL/z0;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/4 v3, 0x0
-
-    const/4 v4, 0x0
-
-    const/4 v0, 0x0
-
-    const/4 v1, 0x0
-
-    const/4 v2, 0x0
-
-    move-object v5, p0
-
-    invoke-static/range {v0 .. v5}, Ly/j;->a(Lx/s0;FLt/k;Lt/t;LE3/c;Lx3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

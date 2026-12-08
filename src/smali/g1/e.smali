@@ -1,41 +1,69 @@
-.class public final Lg1/e;
-.super Landroid/text/style/MetricAffectingSpan;
+.class public abstract Lg1/e;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final i:F
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lg1/e$a;
+    }
+.end annotation
+
+
+# static fields
+.field public static final d:Lg1/c;
+
+.field public static final e:Lg1/n;
+
+.field public static final f:Lg1/n;
 
 
 # direct methods
-.method public constructor <init>(F)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
-    invoke-direct {p0}, Landroid/text/style/MetricAffectingSpan;-><init>()V
+    new-instance v0, Lg1/c;
 
-    iput p1, p0, Lg1/e;->i:F
+    invoke-direct {v0}, Lg1/r;-><init>()V
 
-    return-void
-.end method
+    sput-object v0, Lg1/e;->d:Lg1/c;
 
+    new-instance v0, Lg1/n;
 
-# virtual methods
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 0
+    const-string v1, "sans-serif"
 
-    iget p0, p0, Lg1/e;->i:F
+    const-string v2, "FontFamily.SansSerif"
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setLetterSpacing(F)V
+    invoke-direct {v0, v1, v2}, Lg1/n;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    return-void
-.end method
+    sput-object v0, Lg1/e;->e:Lg1/n;
 
-.method public final updateMeasureState(Landroid/text/TextPaint;)V
-    .locals 0
+    new-instance v0, Lg1/n;
 
-    iget p0, p0, Lg1/e;->i:F
+    const-string v1, "serif"
 
-    invoke-virtual {p1, p0}, Landroid/graphics/Paint;->setLetterSpacing(F)V
+    const-string v2, "FontFamily.Serif"
+
+    invoke-direct {v0, v1, v2}, Lg1/n;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v0, Lg1/n;
+
+    const-string v1, "monospace"
+
+    const-string v2, "FontFamily.Monospace"
+
+    invoke-direct {v0, v1, v2}, Lg1/n;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    sput-object v0, Lg1/e;->f:Lg1/n;
+
+    new-instance v0, Lg1/n;
+
+    const-string v1, "cursive"
+
+    const-string v2, "FontFamily.Cursive"
+
+    invoke-direct {v0, v1, v2}, Lg1/n;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method

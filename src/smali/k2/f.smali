@@ -1,86 +1,107 @@
-.class public final synthetic Lk2/f;
+.class public final Lk2/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/lang/Runnable;
 
+# static fields
+.field public static final a:Lk2/f;
 
-# instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Landroid/content/Context;
+.field public static final b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;I)V
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lk2/f;
+
+    invoke-direct {v0}, Lk2/f;-><init>()V
+
+    sput-object v0, Lk2/f;->a:Lk2/f;
+
+    const-class v0, Lk2/f;
+
+    invoke-static {v0}, Lkotlin/jvm/internal/A;->a(Ljava/lang/Class;)Lkotlin/jvm/internal/f;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lkotlin/jvm/internal/f;->e()Ljava/lang/String;
+
+    move-result-object v0
+
+    sput-object v0, Lk2/f;->b:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
     .locals 0
-
-    iput p2, p0, Lk2/f;->i:I
-
-    iput-object p1, p0, Lk2/f;->j:Landroid/content/Context;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
+.method public static a()I
+    .locals 3
 
-# virtual methods
-.method public final run()V
-    .locals 10
+    sget-object v0, Lk2/f;->b:Ljava/lang/String;
 
-    iget v0, p0, Lk2/f;->i:I
+    :try_start_0
+    invoke-static {}, Landroidx/window/extensions/WindowExtensionsProvider;->getWindowExtensions()Landroidx/window/extensions/WindowExtensions;
 
-    packed-switch v0, :pswitch_data_0
+    move-result-object v1
 
-    new-instance v0, Lk2/c;
+    invoke-interface {v1}, Landroidx/window/extensions/WindowExtensions;->getVendorApiLevel()I
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    move-result v0
+    :try_end_0
+    .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_0} :catch_2
+    .catch Ljava/lang/UnsupportedOperationException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Ljava/lang/NullPointerException; {:try_start_0 .. :try_end_0} :catch_0
 
-    sget-object v1, Lk2/e;->a:Lh1/b;
+    return v0
 
-    const/4 v2, 0x0
+    :catch_0
+    sget-object v1, Lk2/c;->a:Lk2/i;
 
-    iget-object p0, p0, Lk2/f;->j:Landroid/content/Context;
+    sget-object v2, Lk2/i;->d:Lk2/i;
 
-    invoke-static {p0, v0, v1, v2}, Lk2/e;->t(Landroid/content/Context;Ljava/util/concurrent/Executor;Lk2/d;Z)V
+    if-ne v1, v2, :cond_0
 
-    return-void
+    const-string v1, "Error with Extension implementation"
 
-    :pswitch_0
-    new-instance v3, Ljava/util/concurrent/ThreadPoolExecutor;
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    sget-object v8, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+    goto :goto_0
 
-    new-instance v9, Ljava/util/concurrent/LinkedBlockingQueue;
+    :catch_1
+    sget-object v1, Lk2/c;->a:Lk2/i;
 
-    invoke-direct {v9}, Ljava/util/concurrent/LinkedBlockingQueue;-><init>()V
+    sget-object v2, Lk2/i;->d:Lk2/i;
 
-    const/4 v4, 0x0
+    if-ne v1, v2, :cond_0
 
-    const/4 v5, 0x1
+    const-string v1, "Stub Extension"
 
-    const-wide/16 v6, 0x0
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    invoke-direct/range {v3 .. v9}, Ljava/util/concurrent/ThreadPoolExecutor;-><init>(IIJLjava/util/concurrent/TimeUnit;Ljava/util/concurrent/BlockingQueue;)V
+    goto :goto_0
 
-    new-instance v0, Lk2/f;
+    :catch_2
+    sget-object v1, Lk2/c;->a:Lk2/i;
 
-    const/4 v1, 0x1
+    sget-object v2, Lk2/i;->d:Lk2/i;
 
-    iget-object p0, p0, Lk2/f;->j:Landroid/content/Context;
+    if-ne v1, v2, :cond_0
 
-    invoke-direct {v0, p0, v1}, Lk2/f;-><init>(Landroid/content/Context;I)V
+    const-string v1, "Embedding extension version not found"
 
-    invoke-virtual {v3, v0}, Ljava/util/concurrent/ThreadPoolExecutor;->execute(Ljava/lang/Runnable;)V
+    invoke-static {v0, v1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
 
-    return-void
+    :cond_0
+    :goto_0
+    const/4 v0, 0x0
 
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return v0
 .end method

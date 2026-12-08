@@ -1,285 +1,161 @@
 .class public final Lt/T;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lz0/K;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public a:F
+.field public final synthetic e:Lb0/M1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lb0/M1<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public b:D
+.field public final synthetic f:Lb0/M1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lb0/M1<",
+            "Ljava/lang/Float;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public c:F
+.field public final synthetic g:Lb0/M1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lb0/M1<",
+            "Lz0/g0;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lu/c0$a$a;Lu/c0$a$a;Lu/c0$a$a;)V
+    .locals 0
+
+    iput-object p1, p0, Lt/T;->e:Lb0/M1;
+
+    iput-object p2, p0, Lt/T;->f:Lb0/M1;
+
+    iput-object p3, p0, Lt/T;->g:Lb0/M1;
+
+    const/4 p1, 0x1
+
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a(FFJ)J
-    .locals 20
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
-    move-object/from16 v0, p0
+    check-cast p1, Lz0/K;
 
-    move/from16 v1, p2
+    const/high16 v0, 0x3f800000    # 1.0f
 
-    iget v2, v0, Lt/T;->a:F
+    iget-object v1, p0, Lt/T;->e:Lb0/M1;
 
-    sub-float v2, p1, v2
+    if-eqz v1, :cond_0
 
-    move-wide/from16 v3, p3
+    invoke-interface {v1}, Lb0/M1;->getValue()Ljava/lang/Object;
 
-    long-to-double v3, v3
+    move-result-object v1
 
-    const-wide v5, 0x408f400000000000L    # 1000.0
+    check-cast v1, Ljava/lang/Number;
 
-    div-double/2addr v3, v5
+    invoke-virtual {v1}, Ljava/lang/Number;->floatValue()F
 
-    iget v5, v0, Lt/T;->c:F
-
-    float-to-double v6, v5
-
-    float-to-double v8, v5
-
-    mul-double/2addr v6, v8
-
-    neg-float v8, v5
-
-    float-to-double v8, v8
-
-    iget-wide v10, v0, Lt/T;->b:D
-
-    mul-double/2addr v8, v10
-
-    const/high16 v12, 0x3f800000    # 1.0f
-
-    cmpl-float v13, v5, v12
-
-    const/4 v14, 0x1
-
-    if-lez v13, :cond_0
-
-    int-to-double v12, v14
-
-    sub-double/2addr v6, v12
-
-    invoke-static {v6, v7}, Ljava/lang/Math;->sqrt(D)D
-
-    move-result-wide v5
-
-    mul-double/2addr v5, v10
-
-    add-double v10, v8, v5
-
-    sub-double/2addr v8, v5
-
-    float-to-double v5, v2
-
-    mul-double v12, v8, v5
-
-    float-to-double v1, v1
-
-    sub-double/2addr v12, v1
-
-    sub-double v1, v8, v10
-
-    div-double/2addr v12, v1
-
-    sub-double/2addr v5, v12
-
-    mul-double v1, v8, v3
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v14
-
-    mul-double/2addr v14, v5
-
-    mul-double/2addr v3, v10
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v16
-
-    mul-double v16, v16, v12
-
-    add-double v16, v16, v14
-
-    mul-double/2addr v5, v8
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v1
-
-    mul-double/2addr v1, v5
-
-    mul-double/2addr v12, v10
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v3
-
-    mul-double/2addr v3, v12
-
-    :goto_0
-    add-double/2addr v3, v1
-
-    goto :goto_1
-
-    :cond_0
-    cmpg-float v5, v5, v12
-
-    if-nez v5, :cond_1
-
-    float-to-double v5, v1
-
-    float-to-double v1, v2
-
-    mul-double v7, v10, v1
-
-    add-double/2addr v7, v5
-
-    neg-double v5, v10
-
-    mul-double/2addr v5, v3
-
-    mul-double/2addr v3, v7
-
-    add-double/2addr v3, v1
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v1
-
-    mul-double v16, v1, v3
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v1
-
-    mul-double/2addr v1, v3
-
-    iget-wide v3, v0, Lt/T;->b:D
-
-    neg-double v3, v3
-
-    mul-double/2addr v1, v3
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v3
-
-    mul-double/2addr v3, v7
+    move-result v1
 
     goto :goto_0
 
+    :cond_0
+    move v1, v0
+
+    :goto_0
+    invoke-interface {p1, v1}, Lz0/K;->e(F)V
+
+    iget-object v1, p0, Lt/T;->f:Lb0/M1;
+
+    if-eqz v1, :cond_1
+
+    invoke-interface {v1}, Lb0/M1;->getValue()Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Ljava/lang/Number;
+
+    invoke-virtual {v2}, Ljava/lang/Number;->floatValue()F
+
+    move-result v2
+
+    goto :goto_1
+
     :cond_1
-    int-to-double v12, v14
-
-    sub-double v5, v12, v6
-
-    invoke-static {v5, v6}, Ljava/lang/Math;->sqrt(D)D
-
-    move-result-wide v5
-
-    mul-double/2addr v5, v10
-
-    div-double/2addr v12, v5
-
-    neg-double v10, v8
-
-    float-to-double v14, v2
-
-    mul-double/2addr v10, v14
-
-    float-to-double v1, v1
-
-    add-double/2addr v10, v1
-
-    mul-double/2addr v10, v12
-
-    mul-double v1, v5, v3
-
-    mul-double/2addr v3, v8
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v12
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v16
-
-    mul-double v16, v16, v14
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v18
-
-    mul-double v18, v18, v10
-
-    add-double v18, v18, v16
-
-    mul-double v16, v18, v12
-
-    mul-double v8, v8, v16
-
-    invoke-static {v3, v4}, Ljava/lang/Math;->exp(D)D
-
-    move-result-wide v3
-
-    neg-double v12, v5
-
-    mul-double/2addr v12, v14
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->sin(D)D
-
-    move-result-wide v14
-
-    mul-double/2addr v14, v12
-
-    mul-double/2addr v5, v10
-
-    invoke-static {v1, v2}, Ljava/lang/Math;->cos(D)D
-
-    move-result-wide v1
-
-    mul-double/2addr v1, v5
-
-    add-double/2addr v1, v14
-
-    mul-double/2addr v1, v3
-
-    add-double v3, v1, v8
+    move v2, v0
 
     :goto_1
-    iget v0, v0, Lt/T;->a:F
+    invoke-interface {p1, v2}, Lz0/K;->r0(F)V
 
-    float-to-double v0, v0
+    if-eqz v1, :cond_2
 
-    add-double v0, v16, v0
+    invoke-interface {v1}, Lb0/M1;->getValue()Ljava/lang/Object;
 
-    double-to-float v0, v0
+    move-result-object v0
 
-    double-to-float v1, v3
+    check-cast v0, Ljava/lang/Number;
 
-    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v0
-
-    int-to-long v2, v0
-
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
 
     move-result v0
 
-    int-to-long v0, v0
+    :cond_2
+    invoke-interface {p1, v0}, Lz0/K;->W0(F)V
 
-    const/16 v4, 0x20
+    iget-object p0, p0, Lt/T;->g:Lb0/M1;
 
-    shl-long/2addr v2, v4
+    if-eqz p0, :cond_3
 
-    const-wide v4, 0xffffffffL
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
 
-    and-long/2addr v0, v4
+    move-result-object p0
 
-    or-long/2addr v0, v2
+    check-cast p0, Lz0/g0;
 
-    return-wide v0
+    iget-wide v0, p0, Lz0/g0;->a:J
+
+    goto :goto_2
+
+    :cond_3
+    sget-wide v0, Lz0/g0;->b:J
+
+    :goto_2
+    invoke-interface {p1, v0, v1}, Lz0/K;->Q0(J)V
+
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

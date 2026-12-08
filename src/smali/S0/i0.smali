@@ -1,71 +1,61 @@
 .class public final LS0/i0;
-.super Lkotlin/jvm/internal/n;
+.super Lw3/c;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/a;
+
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.ui.platform.ChainedPlatformTextInputInterceptor"
+    f = "PlatformTextInputModifierNode.kt"
+    l = {
+        0xdb
+    }
+    m = "textInputSession"
+    v = 0x1
+.end annotation
 
 
 # instance fields
-.field public final synthetic j:I
+.field public synthetic d:Ljava/lang/Object;
 
-.field public final synthetic k:LS0/j0;
+.field public final synthetic e:LS0/n0;
+
+.field public f:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LS0/j0;I)V
+.method public constructor <init>(LS0/n0;Lw3/c;)V
     .locals 0
 
-    iput p2, p0, LS0/i0;->j:I
+    iput-object p1, p0, LS0/i0;->e:LS0/n0;
 
-    iput-object p1, p0, LS0/i0;->k:LS0/j0;
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 2
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget v0, p0, LS0/i0;->j:I
+    iput-object p1, p0, LS0/i0;->d:Ljava/lang/Object;
 
-    packed-switch v0, :pswitch_data_0
+    iget p1, p0, LS0/i0;->f:I
 
-    iget-object p0, p0, LS0/i0;->k:LS0/j0;
+    const/high16 v0, -0x80000000
 
-    iget-object p0, p0, LS0/j0;->y:LS0/j0;
+    or-int/2addr p1, v0
 
-    if-eqz p0, :cond_0
+    iput p1, p0, LS0/i0;->f:I
 
-    invoke-virtual {p0}, LS0/j0;->B1()V
+    iget-object p1, p0, LS0/i0;->e:LS0/n0;
 
-    :cond_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    const/4 v0, 0x0
 
-    return-object p0
+    invoke-virtual {p1, v0, v0, p0}, LS0/n0;->a(LR0/o0;LE3/p;Lw3/c;)V
 
-    :pswitch_0
-    iget-object p0, p0, LS0/i0;->k:LS0/j0;
-
-    iget-object v0, p0, LS0/j0;->P:LA0/u;
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    iget-object v1, p0, LS0/j0;->O:LD0/b;
-
-    invoke-virtual {p0, v0, v1}, LS0/j0;->o1(LA0/u;LD0/b;)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lv3/a;->d:Lv3/a;
 
     return-object p0
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

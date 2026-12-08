@@ -1,25 +1,19 @@
-.class public abstract LC/a;
+.class public final synthetic LC/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # direct methods
-.method public static final a(Ljava/lang/String;)V
-    .locals 1
+.method public static a(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+    .locals 0
 
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0, p2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    throw v0
-.end method
+    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.method public static final b(Ljava/lang/String;)V
-    .locals 1
+    move-result-object p0
 
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    invoke-direct {v0, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    return-object p0
 .end method

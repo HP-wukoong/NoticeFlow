@@ -1,126 +1,88 @@
-.class public final LR/c;
-.super LS0/i;
+.class public final synthetic LR/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LS0/x0;
-.implements Ly0/g;
-.implements Ly0/u;
+.implements LE3/l;
 
 
 # instance fields
-.field public final A:LM0/L;
+.field public final synthetic d:I
 
-.field public y:LE3/a;
-
-.field public z:Z
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(LE3/a;)V
-    .locals 2
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
-    invoke-direct {p0}, LS0/i;-><init>()V
+    iput p1, p0, LR/c;->d:I
 
-    iput-object p1, p0, LR/c;->y:LE3/a;
+    iput-object p2, p0, LR/c;->e:Ljava/lang/Object;
 
-    new-instance p1, LF/g;
-
-    const/4 v0, 0x3
-
-    invoke-direct {p1, v0, p0}, LF/g;-><init>(ILjava/lang/Object;)V
-
-    sget-object v0, LM0/G;->a:LM0/n;
-
-    new-instance v0, LM0/L;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, v1, p1}, LM0/L;-><init>(Ljava/lang/Object;Ljava/lang/Object;Landroidx/compose/ui/input/pointer/PointerInputEventHandler;)V
-
-    invoke-virtual {p0, v0}, LS0/i;->n1(LS0/h;)LS0/h;
-
-    iput-object v0, p0, LR/c;->A:LM0/L;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final B0()V
-    .locals 0
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-    iget-object p0, p0, LR/c;->A:LM0/L;
+    iget v0, p0, LR/c;->d:I
 
-    invoke-virtual {p0}, LM0/L;->B0()V
+    iget-object p0, p0, LR/c;->e:Ljava/lang/Object;
 
-    return-void
-.end method
+    packed-switch v0, :pswitch_data_0
 
-.method public final f0(Ly0/x;)V
-    .locals 0
+    check-cast p0, LY2/p;
 
-    invoke-virtual {p1}, Ly0/x;->a()Z
+    check-cast p1, LL0/x;
 
-    move-result p1
+    const-string v0, "it"
 
-    iput-boolean p1, p0, LR/c;->z:Z
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    return-void
-.end method
+    iget-object p1, p0, LY2/p;->a:LP3/C;
 
-.method public final j(LM0/n;LM0/o;J)V
-    .locals 0
+    new-instance v0, LY2/o$b;
 
-    iget-object p0, p0, LR/c;->A:LM0/L;
+    const/4 v1, 0x0
 
-    invoke-virtual {p0, p1, p2, p3, p4}, LM0/L;->j(LM0/n;LM0/o;J)V
+    invoke-direct {v0, p0, v1}, LY2/o$b;-><init>(LY2/p;Lu3/e;)V
 
-    return-void
-.end method
+    const/4 p0, 0x3
 
-.method public final x()J
-    .locals 4
+    invoke-static {p1, v1, v0, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
-    sget-object v0, LR/b;->a:LS0/j;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    invoke-static {p0}, LS0/l;->w(LS0/h;)LS0/G;
+    return-object p0
+
+    :pswitch_0
+    check-cast p0, LR/d;
+
+    check-cast p1, LN/a;
+
+    iget-object v0, p0, LR/d;->t:LW/K0;
+
+    sget-object v1, LS0/L;->b:Lb0/N1;
+
+    invoke-static {p0, v1}, LR0/i;->a(LR0/h;Lb0/Z0;)Ljava/lang/Object;
 
     move-result-object p0
 
-    iget-object p0, p0, LS0/G;->F:Lp1/c;
+    invoke-virtual {v0, p1, p0}, LW/K0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
-    sget v1, LS0/E0;->b:I
+    return-object p0
 
-    iget v1, v0, LS0/j;->a:F
+    nop
 
-    invoke-interface {p0, v1}, Lp1/c;->c0(F)I
-
-    move-result v1
-
-    iget v2, v0, LS0/j;->b:F
-
-    invoke-interface {p0, v2}, Lp1/c;->c0(F)I
-
-    move-result v2
-
-    iget v3, v0, LS0/j;->c:F
-
-    invoke-interface {p0, v3}, Lp1/c;->c0(F)I
-
-    move-result v3
-
-    iget v0, v0, LS0/j;->d:F
-
-    invoke-interface {p0, v0}, Lp1/c;->c0(F)I
-
-    move-result p0
-
-    invoke-static {v1, v2, v3, p0}, LS0/g0;->h(IIII)J
-
-    move-result-wide v0
-
-    return-wide v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

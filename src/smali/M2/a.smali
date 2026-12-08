@@ -1,83 +1,56 @@
-.class public final LM2/a;
-.super LG3/a;
+.class public final synthetic LM2/a;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# instance fields
-.field public final d:Landroid/graphics/Typeface;
-
-.field public final e:LA0/v;
-
-.field public f:Z
-
-
-# direct methods
-.method public constructor <init>(LA0/v;Landroid/graphics/Typeface;)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p2, p0, LM2/a;->d:Landroid/graphics/Typeface;
-
-    iput-object p1, p0, LM2/a;->e:LA0/v;
-
-    return-void
-.end method
+# interfaces
+.implements LE3/a;
 
 
 # virtual methods
-.method public final P(I)V
-    .locals 0
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
 
-    iget-boolean p1, p0, LM2/a;->f:Z
+    const-class p0, [Ljava/lang/String;
 
-    if-nez p1, :cond_0
+    :try_start_0
+    const-class v0, Lrikka/shizuku/Shizuku;
 
-    iget-object p1, p0, LM2/a;->e:LA0/v;
+    const-string v1, "newProcess"
 
-    iget-object p1, p1, LA0/v;->j:Ljava/lang/Object;
+    const-class v2, Ljava/lang/String;
 
-    check-cast p1, LK2/b;
+    filled-new-array {p0, p0, v2}, [Ljava/lang/Class;
 
-    iget-object p0, p0, LM2/a;->d:Landroid/graphics/Typeface;
+    move-result-object p0
 
-    invoke-virtual {p1, p0}, LK2/b;->j(Landroid/graphics/Typeface;)Z
+    invoke-virtual {v0, v1, p0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
 
-    move-result p0
+    move-result-object p0
 
-    if-eqz p0, :cond_0
+    const/4 v0, 0x1
+
+    invoke-virtual {p0, v0}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    invoke-static {p0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    move-result-object p0
+
+    :goto_0
+    instance-of v0, p0, Lp3/n$a;
+
+    if-eqz v0, :cond_0
 
     const/4 p0, 0x0
 
-    invoke-virtual {p1, p0}, LK2/b;->h(Z)V
-
     :cond_0
-    return-void
-.end method
+    check-cast p0, Ljava/lang/reflect/Method;
 
-.method public final Q(Landroid/graphics/Typeface;Z)V
-    .locals 0
-
-    iget-boolean p2, p0, LM2/a;->f:Z
-
-    if-nez p2, :cond_0
-
-    iget-object p0, p0, LM2/a;->e:LA0/v;
-
-    iget-object p0, p0, LA0/v;->j:Ljava/lang/Object;
-
-    check-cast p0, LK2/b;
-
-    invoke-virtual {p0, p1}, LK2/b;->j(Landroid/graphics/Typeface;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    const/4 p1, 0x0
-
-    invoke-virtual {p0, p1}, LK2/b;->h(Z)V
-
-    :cond_0
-    return-void
+    return-object p0
 .end method

@@ -4,68 +4,159 @@
 
 
 # instance fields
-.field public final a:LN0/d;
+.field public final a:F
 
-.field public final b:LN0/d;
+.field public final b:F
 
-.field public c:J
+.field public final c:J
+
+.field public final d:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public constructor <init>(FFIJ)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    sget-object v0, LN0/c;->i:LN0/c;
+    iput p1, p0, LN0/b;->a:F
 
-    new-instance v0, LN0/d;
+    iput p2, p0, LN0/b;->b:F
 
-    invoke-direct {v0}, LN0/d;-><init>()V
+    iput-wide p4, p0, LN0/b;->c:J
 
-    iput-object v0, p0, LN0/b;->a:LN0/d;
-
-    new-instance v0, LN0/d;
-
-    invoke-direct {v0}, LN0/d;-><init>()V
-
-    iput-object v0, p0, LN0/b;->b:LN0/d;
+    iput p3, p0, LN0/b;->d:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(JJ)V
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
-    const/16 v0, 0x20
+    instance-of v0, p1, LN0/b;
 
-    shr-long v0, p3, v0
+    if-eqz v0, :cond_0
 
-    long-to-int v0, v0
+    check-cast p1, LN0/b;
 
-    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+    iget v0, p1, LN0/b;->a:F
+
+    iget v1, p0, LN0/b;->a:F
+
+    cmpg-float v0, v0, v1
+
+    if-nez v0, :cond_0
+
+    iget v0, p1, LN0/b;->b:F
+
+    iget v1, p0, LN0/b;->b:F
+
+    cmpg-float v0, v0, v1
+
+    if-nez v0, :cond_0
+
+    iget-wide v0, p1, LN0/b;->c:J
+
+    iget-wide v2, p0, LN0/b;->c:J
+
+    cmp-long v0, v0, v2
+
+    if-nez v0, :cond_0
+
+    iget p1, p1, LN0/b;->d:I
+
+    iget p0, p0, LN0/b;->d:I
+
+    if-ne p1, p0, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    iget v0, p0, LN0/b;->a:F
+
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
 
     move-result v0
 
-    iget-object v1, p0, LN0/b;->a:LN0/d;
+    const/16 v1, 0x1f
 
-    invoke-virtual {v1, v0, p1, p2}, LN0/d;->a(FJ)V
+    mul-int/2addr v0, v1
 
-    const-wide v0, 0xffffffffL
+    iget v2, p0, LN0/b;->b:F
 
-    and-long/2addr p3, v0
+    invoke-static {v2, v0, v1}, LA0/u;->a(FII)I
 
-    long-to-int p3, p3
+    move-result v0
 
-    invoke-static {p3}, Ljava/lang/Float;->intBitsToFloat(I)F
+    iget-wide v2, p0, LN0/b;->c:J
 
-    move-result p3
+    invoke-static {v0, v1, v2, v3}, Lb0/s;->a(IIJ)I
 
-    iget-object p0, p0, LN0/b;->b:LN0/d;
+    move-result v0
 
-    invoke-virtual {p0, p3, p1, p2}, LN0/d;->a(FJ)V
+    iget p0, p0, LN0/b;->d:I
 
-    return-void
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "RotaryScrollEvent(verticalScrollPixels="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget v1, p0, LN0/b;->a:F
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string v1, ",horizontalScrollPixels="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget v1, p0, LN0/b;->b:F
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    const-string v1, ",uptimeMillis="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-wide v1, p0, LN0/b;->c:J
+
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string v1, ",deviceId="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget p0, p0, LN0/b;->d:I
+
+    const/16 v1, 0x29
+
+    invoke-static {v0, p0, v1}, LC/a;->a(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

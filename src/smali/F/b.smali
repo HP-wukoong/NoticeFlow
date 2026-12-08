@@ -1,77 +1,456 @@
 .class public final LF/b;
-.super LF/H;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements LF/R0;
+.implements LF/T0;
+.implements Landroid/view/View$OnAttachStateChangeListener;
+.implements Ljava/lang/Runnable;
+.implements Landroid/view/Choreographer$FrameCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        LF/b$a;
+    }
+.end annotation
 
 
 # static fields
-.field public static final G:Lh0/L;
+.field public static k:J
 
 
 # instance fields
-.field public final F:Ld0/k0;
+.field public final d:Landroid/view/View;
+
+.field public final e:Ljava/util/PriorityQueue;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/PriorityQueue<",
+            "LF/U0;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public f:Z
+
+.field public final g:Landroid/view/Choreographer;
+
+.field public final h:LF/b$a;
+
+.field public i:Z
+
+.field public j:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(Landroid/view/View;)V
+    .locals 4
 
-    new-instance v0, LD/x;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v1, 0x2
+    iput-object p1, p0, LF/b;->d:Landroid/view/View;
 
-    invoke-direct {v0, v1}, LD/x;-><init>(I)V
+    new-instance v0, Ljava/util/PriorityQueue;
 
-    new-instance v1, LB/I0;
+    new-instance v1, LF/a;
 
-    const/4 v2, 0x4
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v1, v2}, LB/I0;-><init>(I)V
+    const/16 v2, 0xb
 
-    invoke-static {v0, v1}, Lq0/j;->b(LE3/e;LE3/c;)Lh0/L;
+    invoke-direct {v0, v2, v1}, Ljava/util/PriorityQueue;-><init>(ILjava/util/Comparator;)V
+
+    iput-object v0, p0, LF/b;->e:Ljava/util/PriorityQueue;
+
+    invoke-static {}, Landroid/view/Choreographer;->getInstance()Landroid/view/Choreographer;
 
     move-result-object v0
 
-    sput-object v0, LF/b;->G:Lh0/L;
+    iput-object v0, p0, LF/b;->g:Landroid/view/Choreographer;
 
-    return-void
-.end method
+    new-instance v0, LF/b$a;
 
-.method public constructor <init>(IFLE3/a;)V
-    .locals 0
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p1, p2}, LF/H;-><init>(IF)V
+    iput-object v0, p0, LF/b;->h:LF/b$a;
 
-    invoke-static {p3}, Ld0/q;->t(Ljava/lang/Object;)Ld0/k0;
+    sget-wide v0, LF/b;->k:J
 
-    move-result-object p1
+    const-wide/16 v2, 0x0
 
-    iput-object p1, p0, LF/b;->F:Ld0/k0;
+    cmp-long v0, v0, v2
 
+    if-nez v0, :cond_1
+
+    invoke-virtual {p1}, Landroid/view/View;->getDisplay()Landroid/view/Display;
+
+    move-result-object v0
+
+    invoke-virtual {p1}, Landroid/view/View;->isInEditMode()Z
+
+    move-result v1
+
+    if-nez v1, :cond_0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Landroid/view/Display;->getRefreshRate()F
+
+    move-result v0
+
+    const/high16 v1, 0x41f00000    # 30.0f
+
+    cmpl-float v1, v0, v1
+
+    if-ltz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/high16 v0, 0x42700000    # 60.0f
+
+    :goto_0
+    const v1, 0x3b9aca00
+
+    int-to-float v1, v1
+
+    div-float/2addr v1, v0
+
+    float-to-long v0, v1
+
+    sput-wide v0, LF/b;->k:J
+
+    :cond_1
+    invoke-virtual {p1, p0}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+
+    invoke-virtual {p1}, Landroid/view/View;->isAttachedToWindow()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, LF/b;->i:Z
+
+    :cond_2
     return-void
 .end method
 
 
 # virtual methods
-.method public final l()I
+.method public final b(LF/N0$a;)V
+    .locals 2
+
+    new-instance v0, LF/U0;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, v1, p1}, LF/U0;-><init>(ILF/N0$a;)V
+
+    iget-object p1, p0, LF/b;->e:Ljava/util/PriorityQueue;
+
+    invoke-virtual {p1, v0}, Ljava/util/PriorityQueue;->add(Ljava/lang/Object;)Z
+
+    iget-boolean p1, p0, LF/b;->f:Z
+
+    if-nez p1, :cond_0
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, LF/b;->f:Z
+
+    iget-object p1, p0, LF/b;->d:Landroid/view/View;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    return-void
+.end method
+
+.method public final c(LF/N0$a;)V
+    .locals 2
+
+    new-instance v0, LF/U0;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1, p1}, LF/U0;-><init>(ILF/N0$a;)V
+
+    iget-object p1, p0, LF/b;->e:Ljava/util/PriorityQueue;
+
+    invoke-virtual {p1, v0}, Ljava/util/PriorityQueue;->add(Ljava/lang/Object;)Z
+
+    iget-boolean p1, p0, LF/b;->f:Z
+
+    if-nez p1, :cond_0
+
+    iput-boolean v1, p0, LF/b;->f:Z
+
+    iget-object p1, p0, LF/b;->d:Landroid/view/View;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    return-void
+.end method
+
+.method public final d()Z
+    .locals 5
+
+    iget-object v0, p0, LF/b;->h:LF/b$a;
+
+    invoke-virtual {v0}, LF/b$a;->a()J
+
+    move-result-wide v1
+
+    const-string v3, "compose:lazy:prefetch:available_time_nanos"
+
+    invoke-static {v3, v1, v2}, Landroid/os/Trace;->setCounter(Ljava/lang/String;J)V
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v1, v1, v3
+
+    const/4 v2, 0x1
+
+    if-lez v1, :cond_1
+
+    iget-object p0, p0, LF/b;->e:Ljava/util/PriorityQueue;
+
+    invoke-virtual {p0}, Ljava/util/PriorityQueue;->peek()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    check-cast v1, LF/U0;
+
+    iget-object v1, v1, LF/U0;->b:LF/N0$a;
+
+    invoke-virtual {v1, v0}, LF/N0$a;->b(LF/Q0;)Z
+
+    move-result v1
+
+    const/4 v3, 0x0
+
+    if-eqz v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p0}, Ljava/util/PriorityQueue;->poll()Ljava/lang/Object;
+
+    move v2, v3
+
+    :goto_0
+    iput-boolean v3, v0, LF/b$a;->a:Z
+
+    :cond_1
+    return v2
+.end method
+
+.method public final doFrame(J)V
+    .locals 1
+
+    iget-boolean v0, p0, LF/b;->i:Z
+
+    if-eqz v0, :cond_0
+
+    iput-wide p1, p0, LF/b;->j:J
+
+    iget-object p1, p0, LF/b;->d:Landroid/view/View;
+
+    invoke-virtual {p1, p0}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
+
+    :cond_0
+    return-void
+.end method
+
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
     .locals 0
 
-    iget-object p0, p0, LF/b;->F:Ld0/k0;
+    const/4 p1, 0x1
 
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    iput-boolean p1, p0, LF/b;->i:Z
 
-    move-result-object p0
+    return-void
+.end method
 
-    check-cast p0, LE3/a;
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 0
 
-    invoke-interface {p0}, LE3/a;->invoke()Ljava/lang/Object;
+    const/4 p1, 0x0
 
-    move-result-object p0
+    iput-boolean p1, p0, LF/b;->i:Z
 
-    check-cast p0, Ljava/lang/Number;
+    iget-object p1, p0, LF/b;->d:Landroid/view/View;
 
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+    invoke-virtual {p1, p0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
-    move-result p0
+    iget-object p1, p0, LF/b;->g:Landroid/view/Choreographer;
 
-    return p0
+    invoke-virtual {p1, p0}, Landroid/view/Choreographer;->removeFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
+
+    return-void
+.end method
+
+.method public final run()V
+    .locals 11
+
+    iget-object v0, p0, LF/b;->e:Ljava/util/PriorityQueue;
+
+    invoke-virtual {v0}, Ljava/util/AbstractCollection;->isEmpty()Z
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_5
+
+    iget-boolean v1, p0, LF/b;->f:Z
+
+    if-eqz v1, :cond_5
+
+    iget-boolean v1, p0, LF/b;->i:Z
+
+    if-eqz v1, :cond_5
+
+    iget-object v1, p0, LF/b;->d:Landroid/view/View;
+
+    invoke-virtual {v1}, Landroid/view/View;->getWindowVisibility()I
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    goto :goto_3
+
+    :cond_0
+    sget-object v3, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
+
+    invoke-virtual {v1}, Landroid/view/View;->getDrawingTime()J
+
+    move-result-wide v4
+
+    invoke-virtual {v3, v4, v5}, Ljava/util/concurrent/TimeUnit;->toNanos(J)J
+
+    move-result-wide v3
+
+    invoke-static {}, Ljava/lang/System;->nanoTime()J
+
+    move-result-wide v5
+
+    const/4 v1, 0x2
+
+    int-to-long v7, v1
+
+    sget-wide v9, LF/b;->k:J
+
+    mul-long/2addr v7, v9
+
+    add-long/2addr v7, v3
+
+    cmp-long v1, v5, v7
+
+    if-lez v1, :cond_1
+
+    const/4 v1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    move v1, v2
+
+    :goto_0
+    iget-object v5, p0, LF/b;->h:LF/b$a;
+
+    iput-boolean v1, v5, LF/b$a;->a:Z
+
+    iget-wide v6, p0, LF/b;->j:J
+
+    invoke-static {v6, v7, v3, v4}, Ljava/lang/Math;->max(JJ)J
+
+    move-result-wide v3
+
+    sget-wide v6, LF/b;->k:J
+
+    add-long/2addr v3, v6
+
+    iput-wide v3, v5, LF/b$a;->b:J
+
+    move v1, v2
+
+    :goto_1
+    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+
+    move-result v3
+
+    if-nez v3, :cond_3
+
+    if-nez v1, :cond_3
+
+    iget-boolean v1, v5, LF/b$a;->a:Z
+
+    if-eqz v1, :cond_2
+
+    const-string v1, "compose:lazy:prefetch:idle_frame"
+
+    invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
+
+    :try_start_0
+    invoke-virtual {p0}, LF/b;->d()Z
+
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    goto :goto_1
+
+    :catchall_0
+    move-exception p0
+
+    invoke-static {}, Landroid/os/Trace;->endSection()V
+
+    throw p0
+
+    :cond_2
+    invoke-virtual {p0}, LF/b;->d()Z
+
+    move-result v1
+
+    goto :goto_1
+
+    :cond_3
+    if-eqz v1, :cond_4
+
+    iget-object v0, p0, LF/b;->g:Landroid/view/Choreographer;
+
+    invoke-virtual {v0, p0}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
+
+    goto :goto_2
+
+    :cond_4
+    iput-boolean v2, p0, LF/b;->f:Z
+
+    :goto_2
+    const-string p0, "compose:lazy:prefetch:available_time_nanos"
+
+    const-wide/16 v0, 0x0
+
+    invoke-static {p0, v0, v1}, Landroid/os/Trace;->setCounter(Ljava/lang/String;J)V
+
+    return-void
+
+    :cond_5
+    :goto_3
+    iput-boolean v2, p0, LF/b;->f:Z
+
+    return-void
 .end method

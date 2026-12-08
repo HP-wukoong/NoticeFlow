@@ -1,19 +1,23 @@
-.class public final Lu0/f;
+.class public interface abstract Lu0/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Landroid/view/autofill/AutofillValue;
+# virtual methods
+.method public abstract a(Landroid/view/autofill/AutofillId;J)LV0/b;
+.end method
 
+.method public abstract b(Landroid/view/ViewStructure;)V
+.end method
 
-# direct methods
-.method public constructor <init>(Landroid/view/autofill/AutofillValue;)V
-    .locals 0
+.method public abstract c(Landroid/view/autofill/AutofillId;Ljava/lang/String;)V
+.end method
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+.method public abstract d(J)Landroid/view/autofill/AutofillId;
+.end method
 
-    iput-object p1, p0, Lu0/f;->a:Landroid/view/autofill/AutofillValue;
+.method public abstract e(Landroid/view/autofill/AutofillId;)V
+.end method
 
-    return-void
+.method public abstract flush()V
 .end method

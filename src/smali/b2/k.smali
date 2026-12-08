@@ -4,14 +4,24 @@
 
 
 # instance fields
-.field public a:I
+.field public final a:I
 
-.field public b:Lb2/e;
+.field public final b:[B
 
-.field public c:I
+.field public final c:Z
 
-.field public d:I
 
-.field public e:I
+# direct methods
+.method public constructor <init>([BIZ)V
+    .locals 0
 
-.field public f:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p2, p0, Lb2/k;->a:I
+
+    iput-object p1, p0, Lb2/k;->b:[B
+
+    iput-boolean p3, p0, Lb2/k;->c:Z
+
+    return-void
+.end method

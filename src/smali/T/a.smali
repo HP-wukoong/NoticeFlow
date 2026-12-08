@@ -1,101 +1,116 @@
-.class public abstract LT/a;
-.super Ljava/lang/Object;
+.class final LT/a;
+.super LR0/T;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:J
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LR0/T<",
+        "LT/c;",
+        ">;"
+    }
+.end annotation
 
-.field public static final synthetic b:I
+
+# instance fields
+.field public final d:LE3/a;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/a<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(LE3/a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LE3/a<",
+            "Lp3/C;",
+            ">;)V"
+        }
+    .end annotation
 
-    const/high16 v0, 0x7fc00000    # Float.NaN
+    invoke-direct {p0}, LR0/T;-><init>()V
 
-    invoke-static {v0, v0}, LT/a;->a(FF)J
-
-    move-result-wide v0
-
-    sput-wide v0, LT/a;->a:J
+    iput-object p1, p0, LT/a;->d:LE3/a;
 
     return-void
 .end method
 
-.method public static a(FF)J
-    .locals 4
 
-    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+# virtual methods
+.method public final a()Ls0/h$c;
+    .locals 1
 
-    move-result p0
+    new-instance v0, LT/c;
 
-    int-to-long v0, p0
+    iget-object p0, p0, LT/a;->d:LE3/a;
 
-    invoke-static {p1}, Ljava/lang/Float;->floatToRawIntBits(F)I
+    invoke-direct {v0, p0}, LT/c;-><init>(LE3/a;)V
 
-    move-result p0
-
-    int-to-long p0, p0
-
-    const/16 v2, 0x20
-
-    shl-long/2addr v0, v2
-
-    const-wide v2, 0xffffffffL
-
-    and-long/2addr p0, v2
-
-    or-long/2addr p0, v0
-
-    return-wide p0
+    return-object v0
 .end method
 
-.method public static b(J)Ljava/lang/String;
+.method public final d(Ls0/h$c;)V
+    .locals 0
+
+    check-cast p1, LT/c;
+
+    iget-object p0, p0, LT/a;->d:LE3/a;
+
+    iput-object p0, p1, LT/c;->t:LE3/a;
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
     .locals 3
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    const/4 v0, 0x1
 
-    const-string v1, "InlineDensity(density="
+    if-ne p0, p1, :cond_0
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    return v0
 
-    const/16 v1, 0x20
+    :cond_0
+    instance-of v1, p1, LT/a;
 
-    shr-long v1, p0, v1
+    const/4 v2, 0x0
 
-    long-to-int v1, v1
+    if-nez v1, :cond_1
 
-    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+    return v2
 
-    move-result v1
+    :cond_1
+    check-cast p1, LT/a;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    iget-object p1, p1, LT/a;->d:LE3/a;
 
-    const-string v1, ", fontScale="
+    iget-object p0, p0, LT/a;->d:LE3/a;
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-ne p0, p1, :cond_2
 
-    const-wide v1, 0xffffffffL
+    return v0
 
-    and-long/2addr p0, v1
+    :cond_2
+    return v2
+.end method
 
-    long-to-int p0, p0
+.method public final hashCode()I
+    .locals 0
 
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
+    iget-object p0, p0, LT/a;->d:LE3/a;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
     move-result p0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x29
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
+    return p0
 .end method

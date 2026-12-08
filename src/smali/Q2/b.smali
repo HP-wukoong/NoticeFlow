@@ -3,135 +3,102 @@
 .source "SourceFile"
 
 # interfaces
-.implements LP1/o;
-
-
-# instance fields
-.field public final synthetic i:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-.field public final synthetic j:I
-
-
-# direct methods
-.method public synthetic constructor <init>(Lcom/google/android/material/sidesheet/SideSheetBehavior;I)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-object p1, p0, LQ2/b;->i:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    iput p2, p0, LQ2/b;->j:I
-
-    return-void
-.end method
+.implements LE3/q;
 
 
 # virtual methods
-.method public final a(Landroid/view/View;)Z
-    .locals 3
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 22
 
-    iget p1, p0, LQ2/b;->j:I
+    move-object/from16 v0, p1
 
-    const/4 v0, 0x1
+    check-cast v0, LC/I0;
 
-    if-eq p1, v0, :cond_4
+    move-object/from16 v1, p2
 
-    const/4 v1, 0x2
+    check-cast v1, Lb0/n;
 
-    if-ne p1, v1, :cond_0
+    move-object/from16 v2, p3
 
-    goto :goto_1
+    check-cast v2, Ljava/lang/Integer;
 
-    :cond_0
-    iget-object p0, p0, LQ2/b;->i:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+    invoke-virtual {v2}, Ljava/lang/Integer;->intValue()I
 
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p:Ljava/lang/ref/WeakReference;
+    move-result v2
 
-    if-eqz v1, :cond_3
+    const-string v3, "$this$TextButton"
 
-    invoke-virtual {v1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+    invoke-static {v0, v3}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object v1
+    and-int/lit8 v0, v2, 0x11
 
-    if-nez v1, :cond_1
+    const/16 v3, 0x10
+
+    const/4 v4, 0x1
+
+    if-eq v0, v3, :cond_0
+
+    move v0, v4
 
     goto :goto_0
 
-    :cond_1
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->p:Ljava/lang/ref/WeakReference;
+    :cond_0
+    const/4 v0, 0x0
 
-    invoke-virtual {v1}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
-
-    move-result-object v1
-
-    check-cast v1, Landroid/view/View;
-
-    new-instance v2, LF1/k;
-
-    invoke-direct {v2, p1, v0, p0}, LF1/k;-><init>(IILjava/lang/Object;)V
-
-    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object p0
-
-    if-eqz p0, :cond_2
-
-    invoke-interface {p0}, Landroid/view/ViewParent;->isLayoutRequested()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    sget-object p0, LO1/G;->a:[I
-
-    invoke-virtual {v1}, Landroid/view/View;->isAttachedToWindow()Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    invoke-virtual {v1, v2}, Landroid/view/View;->post(Ljava/lang/Runnable;)Z
-
-    return v0
-
-    :cond_2
-    invoke-virtual {v2}, LF1/k;->run()V
-
-    return v0
-
-    :cond_3
     :goto_0
-    invoke-virtual {p0, p1}, Lcom/google/android/material/sidesheet/SideSheetBehavior;->r(I)V
+    and-int/2addr v2, v4
 
-    return v0
+    invoke-interface {v1, v2, v0}, Lb0/n;->C(IZ)Z
 
-    :cond_4
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/16 v20, 0x0
+
+    const v21, 0x3fffe
+
+    move-object/from16 v18, v1
+
+    const-string v1, "\u0110\u1ed3ng \u00fd v\u00e0 ti\u1ebfp t\u1ee5c"
+
+    const/4 v2, 0x0
+
+    const-wide/16 v3, 0x0
+
+    const-wide/16 v5, 0x0
+
+    const/4 v7, 0x0
+
+    const-wide/16 v8, 0x0
+
+    const/4 v10, 0x0
+
+    const-wide/16 v11, 0x0
+
+    const/4 v13, 0x0
+
+    const/4 v14, 0x0
+
+    const/4 v15, 0x0
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    const/16 v19, 0x6
+
+    invoke-static/range {v1 .. v21}, LY/l2;->b(Ljava/lang/String;Ls0/h;JJLg1/l;JLn1/h;JIZIILc1/K0;Lb0/n;III)V
+
+    goto :goto_1
+
+    :cond_1
+    move-object/from16 v18, v1
+
+    invoke-interface/range {v18 .. v18}, Lb0/n;->g()V
+
     :goto_1
-    new-instance p0, Ljava/lang/IllegalArgumentException;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    const-string v2, "STATE_"
-
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    if-ne p1, v0, :cond_5
-
-    const-string p1, "DRAGGING"
-
-    goto :goto_2
-
-    :cond_5
-    const-string p1, "SETTLING"
-
-    :goto_2
-    const-string v0, " should not be set externally."
-
-    invoke-static {v1, p1, v0}, LB/a;->r(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p0
+    return-object v0
 .end method

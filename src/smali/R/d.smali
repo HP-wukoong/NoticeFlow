@@ -1,31 +1,20 @@
-.class public abstract LR/d;
-.super Ljava/lang/Object;
+.class public final LR/d;
+.super LR0/m;
 .source "SourceFile"
 
+# interfaces
+.implements LR0/h;
 
-# static fields
-.field public static final a:Z
+
+# instance fields
+.field public t:LW/K0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 0
 
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    const/4 p0, 0x0
 
-    const/16 v1, 0x22
-
-    if-lt v0, v1, :cond_0
-
-    const/4 v0, 0x1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    sput-boolean v0, LR/d;->a:Z
-
-    return-void
+    throw p0
 .end method

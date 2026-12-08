@@ -1,33 +1,69 @@
 .class public final LH/d;
-.super Lv/u;
+.super Lw3/c;
 .source "SourceFile"
 
 
+# annotations
+.annotation runtime Lw3/e;
+    c = "androidx.compose.foundation.relocation.BringIntoViewRequesterImpl"
+    f = "BringIntoViewRequester.kt"
+    l = {
+        0x66
+    }
+    m = "bringIntoView"
+    v = 0x1
+.end annotation
+
+
 # instance fields
-.field public V:Z
+.field public d:Ly0/c;
+
+.field public e:[Ljava/lang/Object;
+
+.field public f:I
+
+.field public g:I
+
+.field public synthetic h:Ljava/lang/Object;
+
+.field public final synthetic i:LH/e;
+
+.field public j:I
+
+
+# direct methods
+.method public constructor <init>(LH/e;Lw3/c;)V
+    .locals 0
+
+    iput-object p1, p0, LH/d;->i:LH/e;
+
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public final q1(La1/z;)V
-    .locals 3
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget-boolean p0, p0, LH/d;->V:Z
+    iput-object p1, p0, LH/d;->h:Ljava/lang/Object;
 
-    sget-object v0, La1/x;->a:[LK3/h;
+    iget p1, p0, LH/d;->j:I
 
-    sget-object v0, La1/v;->J:La1/y;
+    const/high16 v0, -0x80000000
 
-    sget-object v1, La1/x;->a:[LK3/h;
+    or-int/2addr p1, v0
 
-    const/16 v2, 0x17
+    iput p1, p0, LH/d;->j:I
 
-    aget-object v1, v1, v2
+    iget-object p1, p0, LH/d;->i:LH/e;
 
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0, p0}, LH/e;->a(Ly0/c;Lw3/c;)Ljava/lang/Object;
 
     move-result-object p0
 
-    invoke-interface {p1, v0, p0}, La1/z;->a(La1/y;Ljava/lang/Object;)V
-
-    return-void
+    return-object p0
 .end method

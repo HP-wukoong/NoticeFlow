@@ -1,24 +1,37 @@
-.class public final LF/K;
+.class public interface abstract LF/K;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lp1/c;
-
 
 # virtual methods
-.method public final c()F
+.method public a(Ljava/lang/Object;)I
     .locals 0
 
-    const/high16 p0, 0x3f800000    # 1.0f
+    const/4 p0, -0x1
 
     return p0
 .end method
 
-.method public final s()F
+.method public abstract b()I
+.end method
+
+.method public c(I)Ljava/lang/Object;
     .locals 0
 
-    const/high16 p0, 0x3f800000    # 1.0f
+    new-instance p0, LF/j;
 
-    return p0
+    invoke-direct {p0, p1}, LF/j;-><init>(I)V
+
+    return-object p0
+.end method
+
+.method public abstract d(ILjava/lang/Object;Lb0/n;I)V
+.end method
+
+.method public e(I)Ljava/lang/Object;
+    .locals 0
+
+    const/4 p0, 0x0
+
+    return-object p0
 .end method

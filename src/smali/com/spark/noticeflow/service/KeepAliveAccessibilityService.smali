@@ -18,19 +18,11 @@
 
 .field private static final TAG:Ljava/lang/String; = "KeepAliveA11y"
 
-.field private static final isRunning:LR3/t;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "LR3/t;"
-        }
-    .end annotation
-.end field
-
 
 # instance fields
 .field private aliveOverlayView:Landroid/view/View;
 
-.field private final windowManager$delegate:Lq3/d;
+.field private final windowManager$delegate:Lp3/h;
 
 
 # direct methods
@@ -41,21 +33,13 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService$Companion;-><init>(Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService$Companion;-><init>(Lkotlin/jvm/internal/h;)V
 
     sput-object v0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->Companion:Lcom/spark/noticeflow/service/KeepAliveAccessibilityService$Companion;
 
     const/16 v0, 0x8
 
     sput v0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->$stable:I
-
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    invoke-static {v0}, LR3/y;->b(Ljava/lang/Object;)LR3/I;
-
-    move-result-object v0
-
-    sput-object v0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->isRunning:LR3/t;
 
     return-void
 .end method
@@ -65,17 +49,17 @@
 
     invoke-direct {p0}, Landroid/accessibilityservice/AccessibilityService;-><init>()V
 
-    new-instance v0, LD/e;
+    new-instance v0, LR/q;
 
-    const/16 v1, 0x17
+    const/4 v1, 0x1
 
-    invoke-direct {v0, v1, p0}, LD/e;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LR/q;-><init>(ILjava/lang/Object;)V
 
-    invoke-static {v0}, Lk/a;->G(LE3/a;)Lq3/j;
+    invoke-static {v0}, LS3/G;->c(LE3/a;)Lp3/q;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->windowManager$delegate:Lq3/d;
+    iput-object v0, p0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->windowManager$delegate:Lp3/h;
 
     return-void
 .end method
@@ -88,14 +72,6 @@
     move-result-object p0
 
     return-object p0
-.end method
-
-.method public static final synthetic access$isRunning$cp()LR3/t;
-    .locals 1
-
-    sget-object v0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->isRunning:LR3/t;
-
-    return-object v0
 .end method
 
 .method private final addAliveOverlayView()V
@@ -191,9 +167,9 @@
 .method private final getWindowManager()Landroid/view/WindowManager;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->windowManager$delegate:Lq3/d;
+    iget-object p0, p0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->windowManager$delegate:Lp3/h;
 
-    invoke-interface {p0}, Lq3/d;->getValue()Ljava/lang/Object;
+    invoke-interface {p0}, Lp3/h;->getValue()Ljava/lang/Object;
 
     move-result-object p0
 
@@ -215,6 +191,8 @@
     move-result-object v1
 
     invoke-interface {v1, v0}, Landroid/view/ViewManager;->removeView(Landroid/view/View;)V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -263,7 +241,7 @@
 
     const-string v0, "null cannot be cast to non-null type android.view.WindowManager"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast p0, Landroid/view/WindowManager;
 
@@ -273,25 +251,100 @@
 
 # virtual methods
 .method public onAccessibilityEvent(Landroid/view/accessibility/AccessibilityEvent;)V
-    .locals 0
+    .locals 1
+
+    if-nez p1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
+
+    move-result p0
+
+    const/16 v0, 0x20
+
+    if-eq p0, v0, :cond_1
+
+    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityEvent;->getEventType()I
+
+    move-result p0
+
+    const/high16 v0, 0x400000
+
+    if-eq p0, v0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {p1}, Landroid/view/accessibility/AccessibilityEvent;->getPackageName()Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    const/4 p1, 0x0
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_2
+    move-object p0, p1
+
+    :goto_0
+    if-eqz p0, :cond_3
+
+    invoke-static {p0}, LM3/v;->a0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    :cond_3
+    if-nez p1, :cond_4
+
+    const-string p1, ""
+
+    :cond_4
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    if-nez p0, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    const-string p0, "com.spark.noticeflow"
+
+    invoke-virtual {p1, p0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_6
+
+    :goto_1
+    return-void
+
+    :cond_6
+    sput-object p1, Lb0/F1;->a:Ljava/lang/String;
+
+    invoke-static {}, Landroid/os/SystemClock;->elapsedRealtime()J
+
+    move-result-wide p0
+
+    sput-wide p0, Lb0/F1;->b:J
 
     return-void
 .end method
 
 .method public onDestroy()V
-    .locals 3
-
-    sget-object v0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->isRunning:LR3/t;
-
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    check-cast v0, LR3/I;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v2, v1}, LR3/I;->j(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .locals 2
 
     invoke-direct {p0}, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->removeAliveOverlayView()V
 
@@ -305,6 +358,8 @@
 
     :try_start_0
     invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/KeepAliveScheduler;->schedule(Landroid/content/Context;)V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -313,7 +368,7 @@
     :catchall_0
     move-exception v0
 
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {v0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     :cond_0
     :goto_0
@@ -333,18 +388,6 @@
 
     invoke-super {p0}, Landroid/accessibilityservice/AccessibilityService;->onServiceConnected()V
 
-    sget-object v0, Lcom/spark/noticeflow/service/KeepAliveAccessibilityService;->isRunning:LR3/t;
-
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    check-cast v0, LR3/I;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const/4 v2, 0x0
-
-    invoke-virtual {v0, v2, v1}, LR3/I;->j(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     const-string v0, "KeepAliveA11y"
 
     const-string v1, "accessibility connected"
@@ -355,7 +398,7 @@
 
     move-result-object v0
 
-    const/4 v1, -0x1
+    const v1, 0x400020
 
     iput v1, v0, Landroid/accessibilityservice/AccessibilityServiceInfo;->eventTypes:I
 
@@ -363,7 +406,7 @@
 
     iput v1, v0, Landroid/accessibilityservice/AccessibilityServiceInfo;->feedbackType:I
 
-    const/16 v1, 0x52
+    const/4 v1, 0x0
 
     iput v1, v0, Landroid/accessibilityservice/AccessibilityServiceInfo;->flags:I
 
@@ -383,7 +426,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/KeepAliveScheduler;->runRecovery(Landroid/content/Context;)V
+    invoke-virtual {v0, p0}, Lcom/spark/noticeflow/service/KeepAliveScheduler;->runRecovery(Landroid/content/Context;)Z
 
     :cond_0
     return-void

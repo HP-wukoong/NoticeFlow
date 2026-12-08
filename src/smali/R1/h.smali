@@ -2,90 +2,97 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/text/method/TransformationMethod;
+
 
 # instance fields
-.field public final a:LR1/f;
-
-.field public final b:Ljava/util/ArrayList;
-
-.field public c:LG1/b;
-
-.field public d:LG1/b;
-
-.field public e:I
+.field public final d:Landroid/text/method/TransformationMethod;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/ViewGroup;)V
-    .locals 4
+.method public constructor <init>(Landroid/text/method/TransformationMethod;)V
+    .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Ljava/util/ArrayList;
+    iput-object p1, p0, LR1/h;->d:Landroid/text/method/TransformationMethod;
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    return-void
+.end method
 
-    iput-object v0, p0, LR1/h;->b:Ljava/util/ArrayList;
 
-    sget-object v0, LG1/b;->e:LG1/b;
+# virtual methods
+.method public final getTransformation(Ljava/lang/CharSequence;Landroid/view/View;)Ljava/lang/CharSequence;
+    .locals 1
 
-    iput-object v0, p0, LR1/h;->c:LG1/b;
-
-    iput-object v0, p0, LR1/h;->d:LG1/b;
-
-    invoke-virtual {p1}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
-
-    move-result-object v0
-
-    instance-of v1, v0, Landroid/graphics/drawable/ColorDrawable;
-
-    const/4 v2, 0x0
-
-    if-eqz v1, :cond_0
-
-    check-cast v0, Landroid/graphics/drawable/ColorDrawable;
-
-    invoke-virtual {v0}, Landroid/graphics/drawable/ColorDrawable;->getColor()I
+    invoke-virtual {p2}, Landroid/view/View;->isInEditMode()Z
 
     move-result v0
 
-    goto :goto_0
+    if-eqz v0, :cond_0
+
+    return-object p1
 
     :cond_0
-    move v0, v2
+    iget-object p0, p0, LR1/h;->d:Landroid/text/method/TransformationMethod;
 
+    if-eqz p0, :cond_1
+
+    invoke-interface {p0, p1, p2}, Landroid/text/method/TransformationMethod;->getTransformation(Ljava/lang/CharSequence;Landroid/view/View;)Ljava/lang/CharSequence;
+
+    move-result-object p1
+
+    :cond_1
+    if-eqz p1, :cond_3
+
+    invoke-static {}, Landroidx/emoji2/text/d;->a()Landroidx/emoji2/text/d;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Landroidx/emoji2/text/d;->c()I
+
+    move-result p0
+
+    const/4 p2, 0x1
+
+    if-eq p0, p2, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    invoke-static {}, Landroidx/emoji2/text/d;->a()Landroidx/emoji2/text/d;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-interface {p1}, Ljava/lang/CharSequence;->length()I
+
+    move-result p2
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p0, v0, p2, v0, p1}, Landroidx/emoji2/text/d;->g(IIILjava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_3
     :goto_0
-    iput v0, p0, LR1/h;->e:I
+    return-object p1
+.end method
 
-    new-instance v0, LR1/f;
+.method public final onFocusChanged(Landroid/view/View;Ljava/lang/CharSequence;ZILandroid/graphics/Rect;)V
+    .locals 0
 
-    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+    iget-object p0, p0, LR1/h;->d:Landroid/text/method/TransformationMethod;
 
-    move-result-object v1
+    if-eqz p0, :cond_0
 
-    invoke-direct {v0, p0, v1, p1}, LR1/f;-><init>(LR1/h;Landroid/content/Context;Landroid/view/ViewGroup;)V
+    invoke-interface/range {p0 .. p5}, Landroid/text/method/TransformationMethod;->onFocusChanged(Landroid/view/View;Ljava/lang/CharSequence;ZILandroid/graphics/Rect;)V
 
-    iput-object v0, p0, LR1/h;->a:LR1/f;
-
-    const/4 v1, 0x1
-
-    invoke-virtual {v0, v1}, Landroid/view/View;->setWillNotDraw(Z)V
-
-    new-instance v1, LR1/e;
-
-    invoke-direct {v1, p0}, LR1/e;-><init>(Ljava/lang/Object;)V
-
-    sget-object v3, LO1/G;->a:[I
-
-    invoke-static {v0, v1}, LO1/A;->k(Landroid/view/View;LO1/n;)V
-
-    new-instance v1, LR1/g;
-
-    invoke-direct {v1, p0}, LR1/g;-><init>(LR1/h;)V
-
-    invoke-static {v0, v1}, LO1/G;->h(Landroid/view/View;LF2/e;)V
-
-    invoke-virtual {p1, v0, v2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
-
+    :cond_0
     return-void
 .end method

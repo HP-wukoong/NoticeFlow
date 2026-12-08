@@ -1,112 +1,82 @@
-.class public abstract Lz0/e;
+.class public final Lz0/e;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/view/View$OnAttachStateChangeListener;
+
+
+# instance fields
+.field public final synthetic d:Lz0/f;
+
 
 # direct methods
-.method public static final a(FFFFJ)Lz0/d;
-    .locals 17
+.method public constructor <init>(Lz0/f;)V
+    .locals 0
 
-    const/16 v0, 0x20
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    shr-long v1, p4, v0
+    iput-object p1, p0, Lz0/e;->d:Lz0/f;
 
-    long-to-int v1, v1
-
-    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v1
-
-    const-wide v2, 0xffffffffL
-
-    and-long v4, p4, v2
-
-    long-to-int v4, v4
-
-    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v4
-
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v1
-
-    int-to-long v5, v1
-
-    invoke-static {v4}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result v1
-
-    int-to-long v7, v1
-
-    shl-long v0, v5, v0
-
-    and-long/2addr v2, v7
-
-    or-long v9, v0, v2
-
-    new-instance v4, Lz0/d;
-
-    move-wide v11, v9
-
-    move-wide v13, v9
-
-    move-wide v15, v9
-
-    move/from16 v5, p0
-
-    move/from16 v6, p1
-
-    move/from16 v7, p2
-
-    move/from16 v8, p3
-
-    invoke-direct/range {v4 .. v16}, Lz0/d;-><init>(FFFFJJJJ)V
-
-    return-object v4
+    return-void
 .end method
 
-.method public static final b(Lz0/d;)Z
-    .locals 6
 
-    iget-wide v0, p0, Lz0/d;->e:J
+# virtual methods
+.method public final onViewAttachedToWindow(Landroid/view/View;)V
+    .locals 1
 
-    const/16 v2, 0x20
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
-    ushr-long v2, v0, v2
+    move-result-object p1
 
-    const-wide v4, 0xffffffffL
+    iget-object p0, p0, Lz0/e;->d:Lz0/f;
 
-    and-long/2addr v4, v0
+    iget-boolean v0, p0, Lz0/f;->c:Z
 
-    cmp-long v2, v2, v4
+    if-nez v0, :cond_0
 
-    if-nez v2, :cond_0
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
-    iget-wide v2, p0, Lz0/d;->f:J
+    move-result-object p1
 
-    cmp-long v2, v0, v2
+    iget-object v0, p0, Lz0/f;->d:Lz0/d;
 
-    if-nez v2, :cond_0
+    invoke-virtual {p1, v0}, Landroid/content/Context;->registerComponentCallbacks(Landroid/content/ComponentCallbacks;)V
 
-    iget-wide v2, p0, Lz0/d;->g:J
+    const/4 p1, 0x1
 
-    cmp-long v2, v0, v2
-
-    if-nez v2, :cond_0
-
-    iget-wide v2, p0, Lz0/d;->h:J
-
-    cmp-long p0, v0, v2
-
-    if-nez p0, :cond_0
-
-    const/4 p0, 0x1
-
-    return p0
+    iput-boolean p1, p0, Lz0/f;->c:Z
 
     :cond_0
-    const/4 p0, 0x0
+    return-void
+.end method
 
-    return p0
+.method public final onViewDetachedFromWindow(Landroid/view/View;)V
+    .locals 1
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    iget-object p0, p0, Lz0/e;->d:Lz0/f;
+
+    iget-boolean v0, p0, Lz0/f;->c:Z
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lz0/f;->d:Lz0/d;
+
+    invoke-virtual {p1, v0}, Landroid/content/Context;->unregisterComponentCallbacks(Landroid/content/ComponentCallbacks;)V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lz0/f;->c:Z
+
+    :cond_0
+    return-void
 .end method

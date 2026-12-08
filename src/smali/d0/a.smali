@@ -1,47 +1,27 @@
-.class public interface abstract Ld0/a;
+.class public final Ld0/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# virtual methods
-.method public abstract b(ILjava/lang/Object;)V
-.end method
+# instance fields
+.field public a:I
 
-.method public abstract f(Ljava/lang/Object;)V
-.end method
+.field public b:I
 
-.method public abstract g()V
-.end method
+.field public c:I
 
-.method public abstract h(ILjava/lang/Object;)V
-.end method
 
-.method public i()V
+# direct methods
+.method public constructor <init>(III)V
     .locals 0
 
-    return-void
-.end method
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.method public abstract j(III)V
-.end method
+    iput p1, p0, Ld0/a;->a:I
 
-.method public abstract k()Ljava/lang/Object;
-.end method
+    iput p2, p0, Ld0/a;->b:I
 
-.method public abstract l(II)V
-.end method
-
-.method public n(LE3/e;Ljava/lang/Object;)V
-    .locals 0
-
-    invoke-interface {p0}, Ld0/a;->k()Ljava/lang/Object;
-
-    move-result-object p0
-
-    invoke-interface {p1, p0, p2}, LE3/e;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    iput p3, p0, Ld0/a;->c:I
 
     return-void
-.end method
-
-.method public abstract p()V
 .end method

@@ -1,144 +1,359 @@
-.class public final Lo1/c;
+.class public interface abstract Lo1/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lo1/o;
-
-
-# instance fields
-.field public final a:J
-
-
-# direct methods
-.method public constructor <init>(J)V
-    .locals 2
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-wide p1, p0, Lo1/c;->a:J
-
-    const-wide/16 v0, 0x10
-
-    cmp-long p0, p1, v0
-
-    if-eqz p0, :cond_0
-
-    return-void
-
-    :cond_0
-    const-string p0, "ColorStyle value must be specified, use TextForegroundStyle.Unspecified instead."
-
-    invoke-static {p0}, Lj1/a;->a(Ljava/lang/String;)V
-
-    return-void
-.end method
-
 
 # virtual methods
-.method public final a()J
-    .locals 2
+.method public D0(J)F
+    .locals 4
 
-    iget-wide v0, p0, Lo1/c;->a:J
+    invoke-static {p1, p2}, Lo1/p;->b(J)J
 
+    move-result-wide v0
+
+    const-wide v2, 0x100000000L
+
+    invoke-static {v0, v1, v2, v3}, Lo1/q;->a(JJ)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "Only Sp can convert to Px"
+
+    invoke-static {v0}, Lo1/j;->b(Ljava/lang/String;)V
+
+    :cond_0
+    sget-object v0, Lp1/b;->a:[F
+
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result v0
+
+    const v1, 0x3f83d70a    # 1.03f
+
+    cmpl-float v0, v0, v1
+
+    if-ltz v0, :cond_2
+
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result v0
+
+    invoke-static {v0}, Lp1/b;->a(F)Lp1/a;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    invoke-static {p1, p2}, Lo1/p;->c(J)F
+
+    move-result p1
+
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result p0
+
+    mul-float/2addr p0, p1
+
+    return p0
+
+    :cond_1
+    invoke-static {p1, p2}, Lo1/p;->c(J)F
+
+    move-result p0
+
+    invoke-interface {v0, p0}, Lp1/a;->b(F)F
+
+    move-result p0
+
+    return p0
+
+    :cond_2
+    invoke-static {p1, p2}, Lo1/p;->c(J)F
+
+    move-result p1
+
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result p0
+
+    mul-float/2addr p0, p1
+
+    return p0
+.end method
+
+.method public D1(F)J
+    .locals 0
+
+    invoke-interface {p0, p1}, Lo1/c;->S1(F)F
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lo1/c;->V(F)J
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method public abstract H()F
+.end method
+
+.method public L1(I)F
+    .locals 0
+
+    int-to-float p1, p1
+
+    invoke-interface {p0}, Lo1/c;->getDensity()F
+
+    move-result p0
+
+    div-float/2addr p1, p0
+
+    return p1
+.end method
+
+.method public O0(F)I
+    .locals 0
+
+    invoke-interface {p0, p1}, Lo1/c;->a0(F)F
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Float;->isInfinite(F)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    const p0, 0x7fffffff
+
+    return p0
+
+    :cond_0
+    invoke-static {p0}, Ljava/lang/Math;->round(F)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public S1(F)F
+    .locals 0
+
+    invoke-interface {p0}, Lo1/c;->getDensity()F
+
+    move-result p0
+
+    div-float/2addr p1, p0
+
+    return p1
+.end method
+
+.method public V(F)J
+    .locals 3
+
+    sget-object v0, Lp1/b;->a:[F
+
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result v0
+
+    const v1, 0x3f83d70a    # 1.03f
+
+    cmpl-float v0, v0, v1
+
+    const-wide v1, 0x100000000L
+
+    if-ltz v0, :cond_1
+
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result v0
+
+    invoke-static {v0}, Lp1/b;->a(F)Lp1/a;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-interface {v0, p1}, Lp1/a;->a(F)F
+
+    move-result p0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result p0
+
+    div-float p0, p1, p0
+
+    :goto_0
+    invoke-static {p0, v1, v2}, LD3/a;->m(FJ)J
+
+    move-result-wide p0
+
+    return-wide p0
+
+    :cond_1
+    invoke-interface {p0}, Lo1/c;->H()F
+
+    move-result p0
+
+    div-float/2addr p1, p0
+
+    invoke-static {p1, v1, v2}, LD3/a;->m(FJ)J
+
+    move-result-wide p0
+
+    return-wide p0
+.end method
+
+.method public W(J)J
+    .locals 3
+
+    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
+
+    cmp-long v2, p1, v0
+
+    if-eqz v2, :cond_0
+
+    const/16 v0, 0x20
+
+    shr-long v0, p1, v0
+
+    long-to-int v0, v0
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v0
+
+    invoke-interface {p0, v0}, Lo1/c;->S1(F)F
+
+    move-result v0
+
+    const-wide v1, 0xffffffffL
+
+    and-long/2addr p1, v1
+
+    long-to-int p1, p1
+
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lo1/c;->S1(F)F
+
+    move-result p0
+
+    invoke-static {v0, p0}, Lo1/g;->a(FF)J
+
+    move-result-wide p0
+
+    return-wide p0
+
+    :cond_0
     return-wide v0
 .end method
 
-.method public final b()LA0/s;
+.method public a0(F)F
     .locals 0
 
-    const/4 p0, 0x0
-
-    return-object p0
-.end method
-
-.method public final c()F
-    .locals 2
-
-    iget-wide v0, p0, Lo1/c;->a:J
-
-    invoke-static {v0, v1}, LA0/w;->d(J)F
+    invoke-interface {p0}, Lo1/c;->getDensity()F
 
     move-result p0
+
+    mul-float/2addr p0, p1
 
     return p0
 .end method
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 5
+.method public e1(J)J
+    .locals 4
 
-    const/4 v0, 0x1
+    const-wide v0, 0x7fc000007fc00000L    # 2.247117487993712E307
 
-    if-ne p0, p1, :cond_0
+    cmp-long v2, p1, v0
 
-    return v0
+    if-eqz v2, :cond_0
+
+    invoke-static {p1, p2}, Lo1/i;->b(J)F
+
+    move-result v0
+
+    invoke-interface {p0, v0}, Lo1/c;->a0(F)F
+
+    move-result v0
+
+    invoke-static {p1, p2}, Lo1/i;->a(J)F
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lo1/c;->a0(F)F
+
+    move-result p0
+
+    invoke-static {v0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    move-result p1
+
+    int-to-long p1, p1
+
+    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    const/16 p0, 0x20
+
+    shl-long p0, p1, p0
+
+    const-wide v2, 0xffffffffL
+
+    and-long/2addr v0, v2
+
+    or-long/2addr p0, v0
+
+    return-wide p0
 
     :cond_0
-    instance-of v1, p1, Lo1/c;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    check-cast p1, Lo1/c;
-
-    iget-wide v3, p0, Lo1/c;->a:J
-
-    iget-wide p0, p1, Lo1/c;->a:J
-
-    invoke-static {v3, v4, p0, p1}, LA0/w;->c(JJ)Z
-
-    move-result p0
-
-    if-nez p0, :cond_2
-
-    return v2
-
-    :cond_2
-    return v0
+    return-wide v0
 .end method
 
-.method public final hashCode()I
-    .locals 2
+.method public abstract getDensity()F
+.end method
 
-    sget v0, LA0/w;->i:I
+.method public k1(J)F
+    .locals 4
 
-    iget-wide v0, p0, Lo1/c;->a:J
+    invoke-static {p1, p2}, Lo1/p;->b(J)J
 
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+    move-result-wide v0
+
+    const-wide v2, 0x100000000L
+
+    invoke-static {v0, v1, v2, v3}, Lo1/q;->a(JJ)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    const-string v0, "Only Sp can convert to Px"
+
+    invoke-static {v0}, Lo1/j;->b(Ljava/lang/String;)V
+
+    :cond_0
+    invoke-interface {p0, p1, p2}, Lo1/c;->D0(J)F
+
+    move-result p1
+
+    invoke-interface {p0, p1}, Lo1/c;->a0(F)F
 
     move-result p0
 
     return p0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    const-string v1, "ColorStyle(value="
-
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    iget-wide v1, p0, Lo1/c;->a:J
-
-    invoke-static {v1, v2}, LA0/w;->i(J)Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const/16 p0, 0x29
-
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    return-object p0
 .end method

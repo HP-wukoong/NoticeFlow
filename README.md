@@ -1,6 +1,6 @@
 # 实况通知 (NoticeFlow) – bản Việt hóa cho vivo X200 Pro mini
 
-Bản Việt hóa + sửa lỗi pin của app 实况通知 / NoticeFlow 3.2.0 (tác giả gốc: SparkWeiyang).
+Bản Việt hóa + sửa lỗi pin của app 实况通知 / NoticeFlow 3.12.0 (tác giả gốc: SparkWeiyang).
 Chủ dự án bản Việt hóa: **Nguyễn Hồ Hoài Phúc** (HP-wukoong).
 
 ## Cập nhật nhanh
@@ -15,7 +15,7 @@ Không tăng `version.txt` thì Actions chỉ build thử (tải APK ở mục A
 `tools/rebuild_from_apk.sh goc.apk` – kiểm tra APK nguyên vẹn, giải mã, Việt hóa (`tools/vi_map.json`), vá lỗi, ghi đè `src/`.
 Mỗi lần phát hành, Actions chạy thử app trên máy ảo Android 15; app crash thì **không** phát hành.
 
-> ⚠️ Bản 3.2.1 lỗi (crash khi mở) do file APK nguồn bị hỏng 64 KB trong classes.dex – đừng cài.
+> ⚠️ Bản 3.2.1 lỗi (crash khi mở) do file APK nguồn bị hỏng – đã thay bằng 3.12.1 dựng từ bản gốc 3.12.0.
 
 ## Build trên máy
 ```bash

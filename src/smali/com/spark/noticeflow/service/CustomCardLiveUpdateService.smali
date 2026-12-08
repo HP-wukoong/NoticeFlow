@@ -22,13 +22,17 @@
 
 .field public static final NOTIFICATION_ID:I = 0xfa1
 
-.field private static final SESSION_ID:Ljava/lang/String; = "internal:custom_card"
+.field private static final REQUEST_CODE_CLICK:I = 0x1005
+
+.field private static final REQUEST_CODE_SMALL_WINDOW:I = 0x1006
+
+.field public static final SESSION_ID:Ljava/lang/String; = "internal:custom_card"
 
 .field private static final TAG:Ljava/lang/String; = "CustomCard"
 
 
 # instance fields
-.field private final prefs$delegate:Lq3/d;
+.field private final prefs$delegate:Lp3/h;
 
 
 # direct methods
@@ -39,7 +43,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$Companion;-><init>(Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, v1}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$Companion;-><init>(Lkotlin/jvm/internal/h;)V
 
     sput-object v0, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->Companion:Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$Companion;
 
@@ -55,25 +59,25 @@
 
     invoke-direct {p0}, Landroid/app/Service;-><init>()V
 
-    new-instance v0, LD/e;
+    new-instance v0, LE/p;
 
-    const/16 v1, 0x16
+    const/4 v1, 0x2
 
-    invoke-direct {v0, v1, p0}, LD/e;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LE/p;-><init>(ILjava/lang/Object;)V
 
-    invoke-static {v0}, Lk/a;->G(LE3/a;)Lq3/j;
+    invoke-static {v0}, LS3/G;->c(LE3/a;)Lp3/q;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->prefs$delegate:Lq3/d;
+    iput-object v0, p0, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->prefs$delegate:Lp3/h;
 
     return-void
 .end method
 
-.method public static synthetic a(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)LX2/a;
+.method public static synthetic a(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 0
 
-    invoke-static {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->prefs_delegate$lambda$0(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)LX2/a;
+    invoke-static {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->prefs_delegate$lambda$0(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object p0
 
@@ -90,30 +94,46 @@
     return-object p0
 .end method
 
-.method public static final synthetic access$getPrefs(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)LX2/a;
+.method public static final synthetic access$getPrefs(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 0
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private final buildClickIntent()Landroid/app/PendingIntent;
-    .locals 5
+.method private final blackIconBitmap()Landroid/graphics/Bitmap;
+    .locals 1
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    const/16 p0, 0x60
+
+    sget-object v0, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
+
+    invoke-static {p0, p0, v0}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    move-result-object p0
+
+    const-string v0, "createBitmap(...)"
+
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/high16 v0, -0x1000000
+
+    invoke-virtual {p0, v0}, Landroid/graphics/Bitmap;->eraseColor(I)V
+
+    return-object p0
+.end method
+
+.method private final buildClickIntent()Landroid/app/PendingIntent;
+    .locals 6
+
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v0
 
-    iget-object v0, v0, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string v1, "custom_card_jump_enabled"
-
-    const/4 v2, 0x0
-
-    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardJumpEnabled()Z
 
     move-result v0
 
@@ -121,114 +141,84 @@
 
     if-nez v0, :cond_0
 
-    goto :goto_2
+    return-object v1
 
     :cond_0
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v0
 
-    iget-object v0, v0, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string v2, "custom_card_target_package"
-
-    const-string v3, ""
-
-    invoke-interface {v0, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardTargetPackage()Ljava/lang/String;
 
     move-result-object v0
 
-    if-nez v0, :cond_1
-
-    move-object v0, v3
-
-    :cond_1
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
     move-result v2
+
+    if-nez v2, :cond_1
+
+    return-object v1
+
+    :cond_1
+    :try_start_0
+    invoke-direct {p0, v0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->buildTargetLaunchIntent(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object v2
 
     if-nez v2, :cond_2
 
-    goto :goto_2
+    return-object v1
 
     :cond_2
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    move-result-object v2
+    move-result-object v3
 
-    iget-object v2, v2, LX2/a;->a:Landroid/content/SharedPreferences;
+    invoke-virtual {v3}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardOpenInSmallWindow()Z
 
-    const-string v4, "custom_card_target_activity"
+    move-result v3
 
-    invoke-interface {v2, v4, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    const/high16 v4, 0xc000000
 
-    move-result-object v2
+    if-nez v3, :cond_3
 
-    if-nez v2, :cond_3
+    const/16 v0, 0x1005
 
-    goto :goto_0
+    invoke-static {p0, v0, v2, v4}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+
+    move-result-object p0
+
+    return-object p0
 
     :cond_3
-    move-object v3, v2
+    new-instance v3, Landroid/content/Intent;
 
-    :goto_0
-    :try_start_0
-    invoke-virtual {v3}, Ljava/lang/String;->length()I
+    const-class v5, Lcom/spark/noticeflow/service/LiveUpdateClickProxyActivity;
 
-    move-result v2
+    invoke-direct {v3, p0, v5}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
 
-    if-lez v2, :cond_4
+    const/high16 v5, 0x10000000
 
-    new-instance v2, Landroid/content/Intent;
+    invoke-virtual {v3, v5}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
 
-    const-string v4, "android.intent.action.MAIN"
+    const-string v5, "source_package"
 
-    invoke-direct {v2, v4}, Landroid/content/Intent;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v3, v5, v0}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Ljava/lang/String;)Landroid/content/Intent;
 
-    const-string v4, "android.intent.category.LAUNCHER"
+    const-string v0, "open_freeform"
 
-    invoke-virtual {v2, v4}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
+    const/4 v5, 0x1
 
-    new-instance v4, Landroid/content/ComponentName;
+    invoke-virtual {v3, v0, v5}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Z)Landroid/content/Intent;
 
-    invoke-direct {v4, v0, v3}, Landroid/content/ComponentName;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    const-string v0, "original_intent"
 
-    invoke-virtual {v2, v4}, Landroid/content/Intent;->setComponent(Landroid/content/ComponentName;)Landroid/content/Intent;
+    invoke-virtual {v3, v0, v2}, Landroid/content/Intent;->putExtra(Ljava/lang/String;Landroid/os/Parcelable;)Landroid/content/Intent;
 
-    const/high16 v0, 0x10200000
+    const/16 v0, 0x1006
 
-    invoke-virtual {v2, v0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
-
-    goto :goto_1
-
-    :cond_4
-    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
-
-    move-result-object v2
-
-    invoke-virtual {v2, v0}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
-
-    move-result-object v2
-
-    if-eqz v2, :cond_5
-
-    const/high16 v0, 0x14000000
-
-    invoke-virtual {v2, v0}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
-
-    goto :goto_1
-
-    :cond_5
-    move-object v2, v1
-
-    :goto_1
-    if-eqz v2, :cond_6
-
-    const/4 v0, 0x1
-
-    const/high16 v3, 0xc000000
-
-    invoke-static {p0, v0, v2, v3}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
+    invoke-static {p0, v0, v3, v4}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
 
     move-result-object p0
     :try_end_0
@@ -237,21 +227,66 @@
     return-object p0
 
     :catch_0
-    :cond_6
-    :goto_2
     return-object v1
 .end method
 
-.method private final getPrefs()LX2/a;
+.method private final buildTargetLaunchIntent(Ljava/lang/String;)Landroid/content/Intent;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->prefs$delegate:Lq3/d;
-
-    invoke-interface {p0}, Lq3/d;->getValue()Ljava/lang/Object;
+    invoke-virtual {p0}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
 
     move-result-object p0
 
-    check-cast p0, LX2/a;
+    invoke-virtual {p0, p1}, Landroid/content/pm/PackageManager;->getLaunchIntentForPackage(Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_0
+
+    const/high16 p1, 0x14000000
+
+    invoke-virtual {p0, p1}, Landroid/content/Intent;->addFlags(I)Landroid/content/Intent;
+
+    return-object p0
+
+    :cond_0
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method private final dismissSelf()V
+    .locals 3
+
+    sget-object v0, LP3/T;->a:LW3/c;
+
+    invoke-static {v0}, LP3/D;->a(Lu3/g;)LU3/c;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$dismissSelf$1;
+
+    const/4 v2, 0x0
+
+    invoke-direct {v1, p0, v2}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$dismissSelf$1;-><init>(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;Lu3/e;)V
+
+    const/4 p0, 0x3
+
+    invoke-static {v0, v2, v1, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
+
+    return-void
+.end method
+
+.method private final getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
+    .locals 0
+
+    iget-object p0, p0, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->prefs$delegate:Lp3/h;
+
+    invoke-interface {p0}, Lp3/h;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     return-object p0
 .end method
@@ -259,7 +294,7 @@
 .method private final loadIconBitmap(Ljava/lang/String;)Landroid/graphics/Bitmap;
     .locals 3
 
-    invoke-static {p1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
     move-result v0
 
@@ -281,7 +316,7 @@
 
     const-string v2, "file"
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -313,6 +348,8 @@
     const/4 v2, 0x1
 
     invoke-virtual {v0, p1, v2}, Landroid/content/ContentResolver;->takePersistableUriPermission(Landroid/net/Uri;I)V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -322,7 +359,7 @@
     move-exception v0
 
     :try_start_2
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {v0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     :goto_0
     invoke-virtual {p0}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
@@ -365,7 +402,7 @@
     move-exception v0
 
     :try_start_6
-    invoke-static {p0, p1}, La/a;->r(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {p0, p1}, LB3/b;->a(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     throw v0
     :try_end_6
@@ -383,24 +420,24 @@
     return-object v1
 .end method
 
-.method private static final prefs_delegate$lambda$0(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)LX2/a;
+.method private static final prefs_delegate$lambda$0(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;)Lcom/spark/noticeflow/feature/FeaturePreferences;
     .locals 1
 
-    new-instance v0, LX2/a;
+    new-instance v0, Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    invoke-direct {v0, p0}, LX2/a;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p0}, Lcom/spark/noticeflow/feature/FeaturePreferences;-><init>(Landroid/content/Context;)V
 
     return-object v0
 .end method
 
 .method private final publishCustomCard()V
-    .locals 14
+    .locals 13
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LX2/a;->g()Z
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardEnabled()Z
 
     move-result v0
 
@@ -409,40 +446,48 @@
     return-void
 
     :cond_0
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    sget-object v0, Lcom/spark/noticeflow/liveupdate/IslandRouter;->Companion:Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;
+
+    invoke-virtual {p0}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    const-string v2, "getApplicationContext(...)"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {v0, v1}, Lcom/spark/noticeflow/liveupdate/IslandRouter$Companion;->get(Landroid/content/Context;)Lcom/spark/noticeflow/liveupdate/IslandRouter;
 
     move-result-object v0
 
-    iget-object v0, v0, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string v1, "custom_card_island_blank_mode"
-
-    const/4 v2, 0x0
-
-    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getBoolean(Ljava/lang/String;Z)Z
+    invoke-virtual {v0}, Lcom/spark/noticeflow/liveupdate/IslandRouter;->shouldYieldShellCard()Z
 
     move-result v0
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    if-eqz v0, :cond_1
 
-    move-result-object v1
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->dismissSelf()V
 
-    iget-object v1, v1, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string v2, "custom_card_title"
-
-    const-string v3, ""
-
-    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    if-nez v1, :cond_1
-
-    move-object v1, v3
+    return-void
 
     :cond_1
-    invoke-static {v1}, LM3/i;->Q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardBlankMode()Z
+
+    move-result v0
+
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardTitle()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, LM3/v;->a0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v1
 
@@ -450,24 +495,15 @@
 
     move-result-object v1
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
     move-result-object v2
 
-    iget-object v2, v2, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string v4, "custom_card_text"
-
-    invoke-interface {v2, v4, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardText()Ljava/lang/String;
 
     move-result-object v2
 
-    if-nez v2, :cond_2
-
-    move-object v2, v3
-
-    :cond_2
-    invoke-static {v2}, LM3/i;->Q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    invoke-static {v2}, LM3/v;->a0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     move-result-object v2
 
@@ -475,241 +511,220 @@
 
     move-result-object v2
 
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
 
-    move-result-object v4
+    move-result-object v3
 
-    iget-object v4, v4, LX2/a;->a:Landroid/content/SharedPreferences;
+    invoke-virtual {v3}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardCriticalText()Ljava/lang/String;
 
-    const-string v5, "custom_card_critical_text"
+    move-result-object v3
 
-    invoke-interface {v4, v5, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, LM3/v;->a0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
-    move-result-object v4
+    move-result-object v3
 
-    if-nez v4, :cond_3
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
-    move-object v4, v3
+    move-result-object v3
 
-    :cond_3
-    invoke-static {v4}, LM3/i;->Q0(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+    const-string v4, "\u2007"
 
-    move-result-object v4
+    if-eqz v0, :cond_2
 
-    invoke-virtual {v4}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object v4
-
-    const-string v5, "\u2007"
-
-    if-eqz v0, :cond_4
-
-    move-object v9, v5
+    move-object v8, v4
 
     goto :goto_1
 
+    :cond_2
+    invoke-static {v1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_5
+
+    invoke-static {v2}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_4
+
+    invoke-static {v3}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_3
+
+    move-object v5, v4
+
+    goto :goto_0
+
+    :cond_3
+    move-object v5, v3
+
+    goto :goto_0
+
     :cond_4
-    invoke-static {v1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_7
-
-    invoke-static {v2}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_6
-
-    invoke-static {v4}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_5
-
-    const-string v6, "Th\u1ebb t\u00f9y ch\u1ec9nh"
+    move-object v5, v2
 
     goto :goto_0
 
     :cond_5
-    move-object v6, v4
-
-    goto :goto_0
-
-    :cond_6
-    move-object v6, v2
-
-    goto :goto_0
-
-    :cond_7
-    move-object v6, v1
+    move-object v5, v1
 
     :goto_0
-    move-object v9, v6
+    move-object v8, v5
 
     :goto_1
-    if-eqz v0, :cond_8
+    if-eqz v0, :cond_6
 
-    move-object v10, v5
+    move-object v9, v4
 
     goto :goto_3
 
+    :cond_6
+    invoke-static {v2}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_8
+
+    invoke-static {v1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_7
+
+    move-object v5, v4
+
+    goto :goto_2
+
+    :cond_7
+    move-object v5, v1
+
+    goto :goto_2
+
     :cond_8
-    invoke-static {v2}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_a
-
-    invoke-static {v1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_9
-
-    move-object v6, v5
-
-    goto :goto_2
-
-    :cond_9
-    move-object v6, v1
-
-    goto :goto_2
-
-    :cond_a
-    move-object v6, v2
+    move-object v5, v2
 
     :goto_2
-    move-object v10, v6
+    move-object v9, v5
 
     :goto_3
-    if-eqz v0, :cond_b
+    if-eqz v0, :cond_9
 
-    move-object v11, v5
+    move-object v10, v4
 
     goto :goto_6
 
-    :cond_b
-    invoke-static {v4}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
+    :cond_9
+    invoke-static {v3}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
-    move-result v6
+    move-result v5
 
-    if-eqz v6, :cond_e
+    if-eqz v5, :cond_c
 
-    const/16 v4, 0x8
+    const/16 v3, 0x8
 
-    invoke-static {v4, v1}, LM3/i;->P0(ILjava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-static {v1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_d
-
-    invoke-static {v4, v2}, LM3/i;->P0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v3, v1}, LM3/w;->f0(ILjava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v1}, LM3/i;->D0(Ljava/lang/CharSequence;)Z
+    invoke-static {v1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v5
+
+    if-eqz v5, :cond_b
+
+    invoke-static {v3, v2}, LM3/w;->f0(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
     move-result v2
 
-    if-eqz v2, :cond_c
+    if-eqz v2, :cond_a
 
     goto :goto_4
 
-    :cond_c
-    move-object v5, v1
+    :cond_a
+    move-object v4, v1
 
     :goto_4
-    move-object v4, v5
+    move-object v3, v4
 
     goto :goto_5
 
-    :cond_d
-    move-object v4, v1
-
-    :cond_e
-    :goto_5
-    move-object v11, v4
-
-    :goto_6
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()LX2/a;
-
-    move-result-object v1
-
-    iget-object v1, v1, LX2/a;->a:Landroid/content/SharedPreferences;
-
-    const-string v2, "custom_card_icon_uri"
-
-    invoke-interface {v1, v2, v3}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v1
-
-    if-nez v1, :cond_f
-
-    goto :goto_7
-
-    :cond_f
+    :cond_b
     move-object v3, v1
 
-    :goto_7
-    invoke-direct {p0, v3}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->loadIconBitmap(Ljava/lang/String;)Landroid/graphics/Bitmap;
+    :cond_c
+    :goto_5
+    move-object v10, v3
+
+    :goto_6
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->getPrefs()Lcom/spark/noticeflow/feature/FeaturePreferences;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/spark/noticeflow/feature/FeaturePreferences;->getCustomCardIconUri()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-direct {p0, v1}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->loadIconBitmap(Ljava/lang/String;)Landroid/graphics/Bitmap;
 
     move-result-object v1
 
     const/4 v2, 0x0
 
-    if-eqz v1, :cond_10
+    if-eqz v1, :cond_d
 
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->isRecycled()Z
 
     move-result v3
 
-    if-nez v3, :cond_10
+    if-nez v3, :cond_d
 
-    goto :goto_8
+    goto :goto_7
 
-    :cond_10
+    :cond_d
     move-object v1, v2
 
+    :goto_7
+    if-eqz v1, :cond_e
+
+    if-nez v0, :cond_e
+
     :goto_8
-    if-eqz v1, :cond_11
-
-    if-nez v0, :cond_11
-
-    :goto_9
-    move-object v12, v1
-
-    goto :goto_a
-
-    :cond_11
-    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->transparentIconBitmap()Landroid/graphics/Bitmap;
-
-    move-result-object v1
+    move-object v11, v1
 
     goto :goto_9
 
-    :goto_a
-    sget-object v0, LO3/J;->a:LV3/e;
+    :cond_e
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->blackIconBitmap()Landroid/graphics/Bitmap;
 
-    invoke-static {v0}, LO3/A;->a(Lv3/h;)LT3/c;
+    move-result-object v1
+
+    goto :goto_8
+
+    :goto_9
+    sget-object v0, LP3/T;->a:LW3/c;
+
+    invoke-static {v0}, LP3/D;->a(Lu3/g;)LU3/c;
 
     move-result-object v0
 
-    new-instance v7, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$publishCustomCard$1;
+    new-instance v6, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$publishCustomCard$1;
 
-    const/4 v13, 0x0
+    const/4 v12, 0x0
 
-    move-object v8, p0
+    move-object v7, p0
 
-    invoke-direct/range {v7 .. v13}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$publishCustomCard$1;-><init>(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;Lv3/c;)V
+    invoke-direct/range {v6 .. v12}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$publishCustomCard$1;-><init>(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Landroid/graphics/Bitmap;Lu3/e;)V
 
     const/4 p0, 0x3
 
-    invoke-static {v0, v2, v7, p0}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-static {v0, v2, v6, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
     return-void
 .end method
@@ -717,7 +732,7 @@
 .method private final startForegroundCompat()V
     .locals 4
 
-    invoke-static {p0}, Lo3/d;->d(Landroid/app/Service;)Landroid/app/Notification;
+    invoke-static {p0}, Lk3/i;->a(Landroid/app/Service;)Landroid/app/Notification;
 
     move-result-object v0
 
@@ -740,7 +755,7 @@
     invoke-virtual {p0, v3, v0}, Landroid/app/Service;->startForeground(ILandroid/app/Notification;)V
 
     :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    sget-object p0, Lp3/C;->a:Lp3/C;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -749,12 +764,12 @@
     :catchall_0
     move-exception p0
 
-    invoke-static {p0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {p0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     move-result-object p0
 
     :goto_1
-    invoke-static {p0}, Lq3/i;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {p0}, Lp3/n;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     move-result-object p0
 
@@ -783,7 +798,7 @@
 
     const-string v0, "createBitmap(...)"
 
-    invoke-static {p0, v0}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -811,12 +826,14 @@
 .end method
 
 .method public onDestroy()V
-    .locals 4
+    .locals 1
 
     const/4 v0, 0x2
 
     :try_start_0
     invoke-virtual {p0, v0}, Landroid/app/Service;->stopForeground(I)V
+
+    sget-object v0, Lp3/C;->a:Lp3/C;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -825,24 +842,10 @@
     :catchall_0
     move-exception v0
 
-    invoke-static {v0}, Lj0/k;->y(Ljava/lang/Throwable;)Lq3/h;
+    invoke-static {v0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
 
     :goto_0
-    sget-object v0, LO3/J;->a:LV3/e;
-
-    invoke-static {v0}, LO3/A;->a(Lv3/h;)LT3/c;
-
-    move-result-object v0
-
-    new-instance v1, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$onDestroy$2;
-
-    const/4 v2, 0x0
-
-    invoke-direct {v1, p0, v2}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService$onDestroy$2;-><init>(Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;Lv3/c;)V
-
-    const/4 v3, 0x3
-
-    invoke-static {v0, v2, v1, v3}, LO3/A;->q(LO3/y;Lv3/h;LE3/e;I)LO3/q0;
+    invoke-direct {p0}, Lcom/spark/noticeflow/service/CustomCardLiveUpdateService;->dismissSelf()V
 
     invoke-super {p0}, Landroid/app/Service;->onDestroy()V
 

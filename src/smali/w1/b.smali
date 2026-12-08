@@ -1,59 +1,30 @@
-.class public final Lw1/b;
+.class public interface abstract Lw1/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroid/os/IInterface;
 
-# instance fields
-.field public final a:Lw1/d;
 
-.field public b:Lw1/d;
-
-.field public c:Lw1/d;
-
-.field public d:Lw1/d;
-
-.field public e:Lw1/d;
-
-.field public f:Lw1/d;
-
-.field public g:Lw1/d;
-
-.field public h:Ljava/util/ArrayList;
-
-.field public i:I
-
-.field public j:I
-
-.field public k:F
-
-.field public final l:I
-
-.field public final m:Z
-
-.field public n:Z
-
-.field public o:Z
-
-.field public p:Z
-
-.field public q:Z
+# static fields
+.field public static final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lw1/d;IZ)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 3
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/16 v0, 0x24
 
-    const/4 v0, 0x0
+    const/16 v1, 0x2e
 
-    iput v0, p0, Lw1/b;->k:F
+    const-string v2, "androidx$core$app$unusedapprestrictions$IUnusedAppRestrictionsBackportCallback"
 
-    iput-object p1, p0, Lw1/b;->a:Lw1/d;
+    invoke-virtual {v2, v0, v1}, Ljava/lang/String;->replace(CC)Ljava/lang/String;
 
-    iput p2, p0, Lw1/b;->l:I
+    move-result-object v0
 
-    iput-boolean p3, p0, Lw1/b;->m:Z
+    sput-object v0, Lw1/b;->b:Ljava/lang/String;
 
     return-void
 .end method

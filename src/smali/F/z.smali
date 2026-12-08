@@ -3,22 +3,79 @@
 .source "SourceFile"
 
 # interfaces
-.implements LF/y;
+.implements Ljava/util/Comparator;
 
 
-# static fields
-.field public static final a:LF/z;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:LF/N;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(LF/N;)V
+    .locals 0
 
-    new-instance v0, LF/z;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, LF/z;->a:LF/z;
+    iput-object p1, p0, LF/z;->a:LF/N;
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;TT;)I"
+        }
+    .end annotation
+
+    check-cast p1, LF/Y;
+
+    invoke-interface {p1}, LF/Y;->getKey()Ljava/lang/Object;
+
+    move-result-object p1
+
+    iget-object p0, p0, LF/z;->a:LF/N;
+
+    invoke-interface {p0, p1}, LF/N;->a(Ljava/lang/Object;)I
+
+    move-result p1
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    check-cast p2, LF/Y;
+
+    invoke-interface {p2}, LF/Y;->getKey()Ljava/lang/Object;
+
+    move-result-object p2
+
+    invoke-interface {p0, p2}, LF/N;->a(Ljava/lang/Object;)I
+
+    move-result p0
+
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Ljava/lang/Integer;->compareTo(Ljava/lang/Object;)I
+
+    move-result p0
+
+    return p0
 .end method

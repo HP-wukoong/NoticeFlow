@@ -1,98 +1,187 @@
-.class public abstract LG0/b;
+.class public final LG0/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:[I
-
-.field public static final b:[I
-
-.field public static final c:[I
-
-.field public static final d:[I
+# instance fields
+.field public final a:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
-    const/16 v0, 0x9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-array v0, v0, [I
-
-    fill-array-data v0, :array_0
-
-    sput-object v0, LG0/b;->a:[I
-
-    const/16 v0, 0x8
-
-    new-array v0, v0, [I
-
-    fill-array-data v0, :array_1
-
-    sput-object v0, LG0/b;->b:[I
-
-    const/16 v0, 0xe
-
-    new-array v0, v0, [I
-
-    fill-array-data v0, :array_2
-
-    sput-object v0, LG0/b;->c:[I
-
-    const v0, 0x1010003
-
-    const v1, 0x1010405
-
-    filled-new-array {v0, v1}, [I
-
-    move-result-object v0
-
-    sput-object v0, LG0/b;->d:[I
+    iput p1, p0, LG0/b;->a:I
 
     return-void
+.end method
 
-    :array_0
-    .array-data 4
-        0x1010003
-        0x1010121
-        0x1010155
-        0x1010159
-        0x101031f
-        0x10103ea
-        0x10103fb
-        0x1010402
-        0x1010403
-    .end array-data
 
-    :array_1
-    .array-data 4
-        0x1010003
-        0x10101b5
-        0x10101b6
-        0x1010324
-        0x1010325
-        0x1010326
-        0x101045a
-        0x101045b
-    .end array-data
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 1
 
-    :array_2
-    .array-data 4
-        0x1010003
-        0x1010404
-        0x1010405
-        0x1010406
-        0x1010407
-        0x1010408
-        0x1010409
-        0x101040a
-        0x101040b
-        0x101040c
-        0x101040d
-        0x10104cb
-        0x10104cc
-        0x101051e
-    .end array-data
+    instance-of v0, p1, LG0/b;
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    check-cast p1, LG0/b;
+
+    iget p1, p1, LG0/b;->a:I
+
+    iget p0, p0, LG0/b;->a:I
+
+    if-eq p0, p1, :cond_1
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget p0, p0, LG0/b;->a:I
+
+    invoke-static {p0}, Ljava/lang/Integer;->hashCode(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    const/16 v0, 0x10
+
+    iget p0, p0, LG0/b;->a:I
+
+    if-ne p0, v0, :cond_0
+
+    const-string p0, "Confirm"
+
+    return-object p0
+
+    :cond_0
+    const/4 v0, 0x6
+
+    if-ne p0, v0, :cond_1
+
+    const-string p0, "ContextClick"
+
+    return-object p0
+
+    :cond_1
+    const/16 v0, 0xd
+
+    if-ne p0, v0, :cond_2
+
+    const-string p0, "GestureEnd"
+
+    return-object p0
+
+    :cond_2
+    const/16 v0, 0x17
+
+    if-ne p0, v0, :cond_3
+
+    const-string p0, "GestureThresholdActivate"
+
+    return-object p0
+
+    :cond_3
+    const/4 v0, 0x3
+
+    if-ne p0, v0, :cond_4
+
+    const-string p0, "KeyboardTap"
+
+    return-object p0
+
+    :cond_4
+    if-nez p0, :cond_5
+
+    const-string p0, "LongPress"
+
+    return-object p0
+
+    :cond_5
+    const/16 v0, 0x11
+
+    if-ne p0, v0, :cond_6
+
+    const-string p0, "Reject"
+
+    return-object p0
+
+    :cond_6
+    const/16 v0, 0x1b
+
+    if-ne p0, v0, :cond_7
+
+    const-string p0, "SegmentFrequentTick"
+
+    return-object p0
+
+    :cond_7
+    const/16 v0, 0x1a
+
+    if-ne p0, v0, :cond_8
+
+    const-string p0, "SegmentTick"
+
+    return-object p0
+
+    :cond_8
+    const/16 v0, 0x9
+
+    if-ne p0, v0, :cond_9
+
+    const-string p0, "TextHandleMove"
+
+    return-object p0
+
+    :cond_9
+    const/16 v0, 0x16
+
+    if-ne p0, v0, :cond_a
+
+    const-string p0, "ToggleOff"
+
+    return-object p0
+
+    :cond_a
+    const/16 v0, 0x15
+
+    if-ne p0, v0, :cond_b
+
+    const-string p0, "ToggleOn"
+
+    return-object p0
+
+    :cond_b
+    const/4 v0, 0x1
+
+    if-ne p0, v0, :cond_c
+
+    const-string p0, "VirtualKey"
+
+    return-object p0
+
+    :cond_c
+    const-string p0, "Invalid"
+
+    return-object p0
 .end method

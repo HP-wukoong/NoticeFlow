@@ -1,56 +1,38 @@
 .class public final Ls1/b;
-.super Lkotlin/jvm/internal/n;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements Lb0/J;
 
 
 # instance fields
-.field public final synthetic j:Ls1/w;
-
-.field public final synthetic k:LE3/a;
-
-.field public final synthetic l:Ls1/v;
-
-.field public final synthetic m:Lp1/m;
+.field public final synthetic a:Ls1/K;
 
 
 # direct methods
-.method public constructor <init>(Ls1/w;LE3/a;Ls1/v;Lp1/m;)V
+.method public constructor <init>(Ls1/K;)V
     .locals 0
 
-    iput-object p1, p0, Ls1/b;->j:Ls1/w;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Ls1/b;->k:LE3/a;
-
-    iput-object p3, p0, Ls1/b;->l:Ls1/v;
-
-    iput-object p4, p0, Ls1/b;->m:Lp1/m;
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    iput-object p1, p0, Ls1/b;->a:Ls1/K;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 3
+.method public final dispose()V
+    .locals 0
 
-    iget-object v0, p0, Ls1/b;->l:Ls1/v;
+    iget-object p0, p0, Ls1/b;->a:Ls1/K;
 
-    iget-object v1, p0, Ls1/b;->m:Lp1/m;
+    invoke-virtual {p0}, Landroid/app/Dialog;->dismiss()V
 
-    iget-object v2, p0, Ls1/b;->j:Ls1/w;
+    iget-object p0, p0, Ls1/K;->k:Ls1/I;
 
-    iget-object p0, p0, Ls1/b;->k:LE3/a;
+    invoke-virtual {p0}, LS0/b;->f()V
 
-    invoke-virtual {v2, p0, v0, v1}, Ls1/w;->d(LE3/a;Ls1/v;Lp1/m;)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
+    return-void
 .end method

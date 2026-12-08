@@ -1,11 +1,11 @@
 .class final Lcom/spark/noticeflow/service/LyricsLiveUpdateService$publishLoop$1;
-.super Lx3/c;
+.super Lw3/c;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->publishLoop(Lv3/c;)Ljava/lang/Object;
+    value = Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->publishLoop(Lu3/e;)Ljava/lang/Object;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -13,12 +13,12 @@
     name = null
 .end annotation
 
-.annotation runtime Lx3/e;
+.annotation runtime Lw3/e;
     c = "com.spark.noticeflow.service.LyricsLiveUpdateService"
     f = "LyricsLiveUpdateService.kt"
     l = {
-        0x84,
-        0x86
+        0xc1,
+        0xc3
     }
     m = "publishLoop"
     v = 0x2
@@ -36,20 +36,22 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Lv3/c;)V
+.method public constructor <init>(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Lu3/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Lcom/spark/noticeflow/service/LyricsLiveUpdateService;",
-            "Lv3/c;",
-            ")V"
+            "Lu3/e<",
+            "-",
+            "Lcom/spark/noticeflow/service/LyricsLiveUpdateService$publishLoop$1;",
+            ">;)V"
         }
     .end annotation
 
     iput-object p1, p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$publishLoop$1;->this$0:Lcom/spark/noticeflow/service/LyricsLiveUpdateService;
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    invoke-direct {p0, p2}, Lw3/c;-><init>(Lu3/e;)V
 
     return-void
 .end method
@@ -71,7 +73,7 @@
 
     iget-object p1, p0, Lcom/spark/noticeflow/service/LyricsLiveUpdateService$publishLoop$1;->this$0:Lcom/spark/noticeflow/service/LyricsLiveUpdateService;
 
-    invoke-static {p1, p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$publishLoop(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Lv3/c;)Ljava/lang/Object;
+    invoke-static {p1, p0}, Lcom/spark/noticeflow/service/LyricsLiveUpdateService;->access$publishLoop(Lcom/spark/noticeflow/service/LyricsLiveUpdateService;Lu3/e;)Ljava/lang/Object;
 
     move-result-object p0
 

@@ -4,90 +4,148 @@
 
 
 # instance fields
-.field public final a:J
+.field public a:I
 
-.field public final b:J
-
-.field public final c:F
-
-.field public final d:J
-
-.field public final e:J
-
-
-# direct methods
-.method public constructor <init>(JJFJJ)V
-    .locals 0
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput-wide p1, p0, LM0/c;->a:J
-
-    iput-wide p3, p0, LM0/c;->b:J
-
-    iput p5, p0, LM0/c;->c:F
-
-    iput-wide p6, p0, LM0/c;->d:J
-
-    iput-wide p8, p0, LM0/c;->e:J
-
-    return-void
-.end method
+.field public b:[J
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 3
+.method public final a(J)V
+    .locals 4
 
-    new-instance v0, Ljava/lang/StringBuilder;
+    invoke-virtual {p0, p1, p2}, LM0/c;->b(J)Z
 
-    const-string v1, "HistoricalChange(uptimeMillis="
+    move-result v0
 
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    if-nez v0, :cond_1
 
-    iget-wide v1, p0, LM0/c;->a:J
+    iget v0, p0, LM0/c;->a:I
 
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    iget-object v1, p0, LM0/c;->b:[J
 
-    const-string v1, ", position="
+    array-length v2, v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    if-lt v0, v2, :cond_0
 
-    iget-wide v1, p0, LM0/c;->b:J
+    add-int/lit8 v2, v0, 0x1
 
-    invoke-static {v1, v2}, Lz0/b;->g(J)Ljava/lang/String;
+    array-length v3, v1
+
+    mul-int/lit8 v3, v3, 0x2
+
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v1, v2}, Ljava/util/Arrays;->copyOf([JI)[J
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const-string v2, "copyOf(...)"
 
-    const-string v1, ", scaleFactor="
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-object v1, p0, LM0/c;->b:[J
 
-    iget v1, p0, LM0/c;->c:F
+    :cond_0
+    aput-wide p1, v1, v0
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+    iget p1, p0, LM0/c;->a:I
 
-    const-string v1, ", panOffset="
+    if-lt v0, p1, :cond_1
 
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    add-int/lit8 v0, v0, 0x1
 
-    iget-wide v1, p0, LM0/c;->d:J
+    iput v0, p0, LM0/c;->a:I
 
-    invoke-static {v1, v2}, Lz0/b;->g(J)Ljava/lang/String;
+    :cond_1
+    return-void
+.end method
 
-    move-result-object p0
+.method public final b(J)Z
+    .locals 5
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget v0, p0, LM0/c;->a:I
 
-    const/16 p0, 0x29
+    const/4 v1, 0x0
 
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+    move v2, v1
 
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    :goto_0
+    if-ge v2, v0, :cond_1
 
-    move-result-object p0
+    iget-object v3, p0, LM0/c;->b:[J
 
-    return-object p0
+    aget-wide v3, v3, v2
+
+    cmp-long v3, v3, p1
+
+    if-nez v3, :cond_0
+
+    const/4 p0, 0x1
+
+    return p0
+
+    :cond_0
+    add-int/lit8 v2, v2, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    return v1
+.end method
+
+.method public final c(J)V
+    .locals 4
+
+    iget v0, p0, LM0/c;->a:I
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v0, :cond_2
+
+    iget-object v2, p0, LM0/c;->b:[J
+
+    aget-wide v2, v2, v1
+
+    cmp-long v2, p1, v2
+
+    if-nez v2, :cond_1
+
+    iget p1, p0, LM0/c;->a:I
+
+    add-int/lit8 p1, p1, -0x1
+
+    :goto_1
+    if-ge v1, p1, :cond_0
+
+    iget-object p2, p0, LM0/c;->b:[J
+
+    add-int/lit8 v0, v1, 0x1
+
+    aget-wide v2, p2, v0
+
+    aput-wide v2, p2, v1
+
+    move v1, v0
+
+    goto :goto_1
+
+    :cond_0
+    iget p1, p0, LM0/c;->a:I
+
+    add-int/lit8 p1, p1, -0x1
+
+    iput p1, p0, LM0/c;->a:I
+
+    return-void
+
+    :cond_1
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    return-void
 .end method

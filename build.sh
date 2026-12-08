@@ -16,6 +16,7 @@ mkdir -p .tools dist
 rm -rf .work && mkdir .work && cp -r src .work/src
 # version token + apktool.yml
 grep -rl '__APP_VERSION__' .work/src/smali | xargs -r sed -i "s/__APP_VERSION__/${VER}/g"
+grep -rl '__APP_VERSION_CODE__' .work/src/smali | xargs -r sed -i "s/__APP_VERSION_CODE__/$(printf '0x%x' "$CODE")/g"
 sed -i -E "s/^(\s*versionCode:).*/\1 ${CODE}/; s/^(\s*versionName:).*/\1 ${VER}/" .work/src/apktool.yml
 
 java -jar .tools/apktool.jar b .work/src -o .work/unsigned.apk

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->ApplicationPickerSubPage(Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;LE3/a;Ld0/k;I)V
+    value = Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->ApplicationPickerSubPage(Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;LE3/a;Lb0/n;I)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,10 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LE3/c;"
+        "LE3/l<",
+        "Ljava/lang/Integer;",
+        "Ljava/lang/Object;",
+        ">;"
     }
 .end annotation
 

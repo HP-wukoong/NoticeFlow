@@ -1,74 +1,56 @@
 .class public final Ls1/x;
-.super Lkotlin/jvm/internal/n;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements LE3/l;
 
 
-# instance fields
-.field public final synthetic j:Lkotlin/jvm/internal/w;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "LZ0/J;",
+        "Lp3/C;",
+        ">;"
+    }
+.end annotation
 
-.field public final synthetic k:Ls1/y;
 
-.field public final synthetic l:Lp1/k;
-
-.field public final synthetic m:J
-
-.field public final synthetic n:J
+# static fields
+.field public static final e:Ls1/x;
 
 
 # direct methods
-.method public constructor <init>(Lkotlin/jvm/internal/w;Ls1/y;Lp1/k;JJ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    iput-object p1, p0, Ls1/x;->j:Lkotlin/jvm/internal/w;
+    new-instance v0, Ls1/x;
 
-    iput-object p2, p0, Ls1/x;->k:Ls1/y;
+    const/4 v1, 0x1
 
-    iput-object p3, p0, Ls1/x;->l:Lp1/k;
+    invoke-direct {v0, v1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
-    iput-wide p4, p0, Ls1/x;->m:J
-
-    iput-wide p6, p0, Ls1/x;->n:J
-
-    const/4 p1, 0x0
-
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    sput-object v0, Ls1/x;->e:Ls1/x;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 8
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-    iget-object v0, p0, Ls1/x;->k:Ls1/y;
+    check-cast p1, LZ0/J;
 
-    invoke-virtual {v0}, Ls1/y;->getPositionProvider()Ls1/A;
+    sget-object p0, LZ0/G;->a:[LK3/h;
 
-    move-result-object v1
+    sget-object p0, LZ0/C;->x:LZ0/I;
 
-    invoke-virtual {v0}, Ls1/y;->getParentLayoutDirection()Lp1/m;
+    sget-object v0, Lp3/C;->a:Lp3/C;
 
-    move-result-object v5
+    invoke-interface {p1, p0, v0}, LZ0/J;->a(LZ0/I;Ljava/lang/Object;)V
 
-    iget-wide v6, p0, Ls1/x;->n:J
-
-    iget-object v2, p0, Ls1/x;->l:Lp1/k;
-
-    iget-wide v3, p0, Ls1/x;->m:J
-
-    invoke-interface/range {v1 .. v7}, Ls1/A;->g(Lp1/k;JLp1/m;J)J
-
-    move-result-wide v0
-
-    iget-object p0, p0, Ls1/x;->j:Lkotlin/jvm/internal/w;
-
-    iput-wide v0, p0, Lkotlin/jvm/internal/w;->i:J
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
+    return-object v0
 .end method

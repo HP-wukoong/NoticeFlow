@@ -3,14 +3,22 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lq2/b;
+.implements Lf2/b;
 
 
 # annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/profileinstaller/ProfileInstallerInitializer$a;
+    }
+.end annotation
+
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "Lq2/b;"
+        "Lf2/b<",
+        "Landroidx/profileinstaller/ProfileInstallerInitializer$a;",
+        ">;"
     }
 .end annotation
 
@@ -28,6 +36,16 @@
 # virtual methods
 .method public final a()Ljava/util/List;
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "Ljava/lang/Class<",
+            "+",
+            "Lf2/b<",
+            "*>;>;>;"
+        }
+    .end annotation
 
     sget-object p0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
 
@@ -45,17 +63,15 @@
 
     move-result-object v0
 
-    new-instance v1, LP3/e;
+    new-instance v1, Lb2/f;
 
-    invoke-direct {v1, p0, p1}, LP3/e;-><init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
+    invoke-direct {v1, p0, p1}, Lb2/f;-><init>(Landroidx/profileinstaller/ProfileInstallerInitializer;Landroid/content/Context;)V
 
     invoke-virtual {v0, v1}, Landroid/view/Choreographer;->postFrameCallback(Landroid/view/Choreographer$FrameCallback;)V
 
-    new-instance p0, Lh1/b;
+    new-instance p0, Landroidx/profileinstaller/ProfileInstallerInitializer$a;
 
-    const/4 p1, 0x5
-
-    invoke-direct {p0, p1}, Lh1/b;-><init>(I)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-object p0
 .end method

@@ -15,10 +15,20 @@
 
 
 # direct methods
-.method public constructor <init>(Lkotlin/jvm/internal/g;)V
+.method private constructor <init>()V
     .locals 0
 
+    .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/h;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager$Companion;-><init>()V
 
     return-void
 .end method
@@ -30,7 +40,7 @@
 
     const-string v0, "context"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-static {}, Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;->access$getInstance$cp()Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;
 
@@ -55,11 +65,11 @@
 
     const-string v1, "getApplicationContext(...)"
 
-    invoke-static {p1, v1}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, v1}, Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;-><init>(Landroid/content/Context;Lkotlin/jvm/internal/g;)V
+    invoke-direct {v0, p1, v1}, Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;-><init>(Landroid/content/Context;Lkotlin/jvm/internal/h;)V
 
     invoke-static {v0}, Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;->access$setInstance$cp(Lcom/spark/noticeflow/sdk/host/SdkWhitelistManager;)V
     :try_end_0

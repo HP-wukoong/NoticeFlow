@@ -1,57 +1,45 @@
 .class public final LR3/w;
-.super Lx3/c;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # instance fields
-.field public i:LR3/x;
-
-.field public j:LR3/f;
-
-.field public k:LR3/z;
-
-.field public l:LO3/c0;
-
-.field public synthetic m:Ljava/lang/Object;
-
-.field public final synthetic n:LR3/x;
-
-.field public o:I
+.field public final a:LP3/R0;
 
 
 # direct methods
-.method public constructor <init>(LR3/x;Lv3/c;)V
+.method public constructor <init>(LP3/R0;)V
     .locals 0
 
-    iput-object p1, p0, LR3/w;->n:LR3/x;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, LR3/w;->a:LP3/R0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-    iput-object p1, p0, LR3/w;->m:Ljava/lang/Object;
+    new-instance v0, Ljava/lang/StringBuilder;
 
-    iget p1, p0, LR3/w;->o:I
+    const-string v1, "WaiterEB("
 
-    const/high16 v0, -0x80000000
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    or-int/2addr p1, v0
+    iget-object p0, p0, LR3/w;->a:LP3/R0;
 
-    iput p1, p0, LR3/w;->o:I
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LR3/w;->n:LR3/x;
+    const/16 p0, 0x29
 
-    const/4 v0, 0x0
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    invoke-static {p1, v0, p0}, LR3/x;->k(LR3/x;LR3/f;Lv3/c;)V
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    sget-object p0, Lw3/a;->i:Lw3/a;
+    move-result-object p0
 
     return-object p0
 .end method

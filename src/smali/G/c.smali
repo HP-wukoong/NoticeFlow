@@ -1,157 +1,154 @@
-.class public final LG/c;
+.class public final synthetic LG/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
+
 
 # instance fields
-.field public final a:Le0/e;
+.field public final synthetic d:I
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    iput p1, p0, LG/c;->d:I
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    new-instance v0, Le0/e;
-
-    const/16 v1, 0x10
-
-    new-array v1, v1, [LG/e;
-
-    invoke-direct {v0, v1}, Le0/e;-><init>([Ljava/lang/Object;)V
-
-    iput-object v0, p0, LG/c;->a:Le0/e;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lz0/c;Lx3/c;)Ljava/lang/Object;
-    .locals 8
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    instance-of v0, p2, LG/b;
+    iget p0, p0, LG/c;->d:I
 
-    if-eqz v0, :cond_0
+    packed-switch p0, :pswitch_data_0
 
-    move-object v0, p2
+    check-cast p1, Lo1/h;
 
-    check-cast v0, LG/b;
+    new-instance p0, Lu/o;
 
-    iget v1, v0, LG/b;->o:I
+    iget-wide v0, p1, Lo1/h;->a:J
 
-    const/high16 v2, -0x80000000
+    invoke-static {v0, v1}, Lo1/h;->a(J)F
 
-    and-int v3, v1, v2
+    move-result v0
 
-    if-eqz v3, :cond_0
+    iget-wide v1, p1, Lo1/h;->a:J
 
-    sub-int/2addr v1, v2
+    invoke-static {v1, v2}, Lo1/h;->b(J)F
 
-    iput v1, v0, LG/b;->o:I
+    move-result p1
 
-    goto :goto_0
-
-    :cond_0
-    new-instance v0, LG/b;
-
-    invoke-direct {v0, p0, p2}, LG/b;-><init>(LG/c;Lx3/c;)V
-
-    :goto_0
-    iget-object p2, v0, LG/b;->m:Ljava/lang/Object;
-
-    sget-object v1, Lw3/a;->i:Lw3/a;
-
-    iget v2, v0, LG/b;->o:I
-
-    const/4 v3, 0x1
-
-    if-eqz v2, :cond_2
-
-    if-ne v2, v3, :cond_1
-
-    iget p0, v0, LG/b;->l:I
-
-    iget p1, v0, LG/b;->k:I
-
-    iget-object v2, v0, LG/b;->j:[Ljava/lang/Object;
-
-    iget-object v4, v0, LG/b;->i:Lz0/c;
-
-    invoke-static {p2}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    move-object p2, v4
-
-    goto :goto_2
-
-    :cond_1
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_2
-    invoke-static {p2}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    iget-object p0, p0, LG/c;->a:Le0/e;
-
-    iget-object p2, p0, Le0/e;->i:[Ljava/lang/Object;
-
-    iget p0, p0, Le0/e;->k:I
-
-    const/4 v2, 0x0
-
-    move-object v7, p2
-
-    move-object p2, p1
-
-    move p1, v2
-
-    move-object v2, v7
-
-    :goto_1
-    if-ge p1, p0, :cond_4
-
-    aget-object v4, v2, p1
-
-    check-cast v4, LG/e;
-
-    new-instance v5, LD/e;
-
-    const/4 v6, 0x2
-
-    invoke-direct {v5, v6, p2}, LD/e;-><init>(ILjava/lang/Object;)V
-
-    iput-object p2, v0, LG/b;->i:Lz0/c;
-
-    iput-object v2, v0, LG/b;->j:[Ljava/lang/Object;
-
-    iput p1, v0, LG/b;->k:I
-
-    iput p0, v0, LG/b;->l:I
-
-    iput v3, v0, LG/b;->o:I
-
-    invoke-static {v4, v5, v0}, LX/b;->h(LS0/h;LE3/a;Lx3/c;)Ljava/lang/Object;
-
-    move-result-object v4
-
-    if-ne v4, v1, :cond_3
-
-    return-object v1
-
-    :cond_3
-    :goto_2
-    add-int/2addr p1, v3
-
-    goto :goto_1
-
-    :cond_4
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    invoke-direct {p0, v0, p1}, Lu/o;-><init>(FF)V
 
     return-object p0
+
+    :pswitch_0
+    check-cast p1, Lio/github/proify/lyricon/lyric/model/LyricWord;
+
+    invoke-static {p1}, Lio/github/proify/lyricon/lyric/model/RichLyricLine;->b(Lio/github/proify/lyricon/lyric/model/LyricWord;)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_1
+    check-cast p1, Ljava/lang/String;
+
+    invoke-static {p1}, Lcom/spark/noticeflow/ui/screens/FeaturesScreenKt;->a0(Ljava/lang/String;)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    const-string p0, "null cannot be cast to non-null type kotlin.Int"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast p1, Ljava/lang/Integer;
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p0
+
+    new-instance p1, Lc1/i;
+
+    invoke-direct {p1, p0}, Lc1/i;-><init>(I)V
+
+    return-object p1
+
+    :pswitch_3
+    check-cast p1, Ljava/lang/String;
+
+    invoke-static {p1}, Lcom/spark/noticeflow/sdk/observability/SdkMetricsRegistry;->d(Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicLong;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_4
+    check-cast p1, Ljava/util/List;
+
+    new-instance p0, LG/e;
+
+    const/4 v0, 0x0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v0
+
+    const-string v1, "null cannot be cast to non-null type kotlin.Int"
+
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v0, Ljava/lang/Integer;
+
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    invoke-interface {p1, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    const-string v2, "null cannot be cast to non-null type kotlin.Float"
+
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/n;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    check-cast v1, Ljava/lang/Float;
+
+    invoke-virtual {v1}, Ljava/lang/Float;->floatValue()F
+
+    move-result v1
+
+    new-instance v2, LG/d;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v3, p1}, LG/d;-><init>(ILjava/lang/Object;)V
+
+    invoke-direct {p0, v0, v1, v2}, LG/e;-><init>(IFLE3/a;)V
+
+    return-object p0
+
+    nop
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

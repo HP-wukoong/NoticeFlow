@@ -3,21 +3,31 @@
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Ljava/util/List;
+# static fields
+.field public static final a:Ls0/c;
 
-.field public final b:Z
+.field public static final b:Ls0/c;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;Z)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ls0/c;
 
-    iput-object p1, p0, Ls0/a;->a:Ljava/util/List;
+    const/high16 v1, -0x40800000    # -1.0f
 
-    iput-boolean p2, p0, Ls0/a;->b:Z
+    invoke-direct {v0, v1}, Ls0/c;-><init>(F)V
+
+    sput-object v0, Ls0/a;->a:Ls0/c;
+
+    new-instance v0, Ls0/c;
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    invoke-direct {v0, v1}, Ls0/c;-><init>(F)V
+
+    sput-object v0, Ls0/a;->b:Ls0/c;
 
     return-void
 .end method

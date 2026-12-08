@@ -3,6 +3,14 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/profileinstaller/ProfileInstallReceiver$a;
+    }
+.end annotation
+
+
 # direct methods
 .method public constructor <init>()V
     .locals 0
@@ -34,19 +42,17 @@
 
     if-eqz v1, :cond_1
 
-    new-instance p2, Lk2/c;
+    new-instance p2, Lb2/e;
 
     invoke-direct {p2}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lb2/d;
+    new-instance v0, Landroidx/profileinstaller/ProfileInstallReceiver$a;
 
-    const/4 v1, 0x6
-
-    invoke-direct {v0, v1, p0}, Lb2/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, p0}, Landroidx/profileinstaller/ProfileInstallReceiver$a;-><init>(Landroidx/profileinstaller/ProfileInstallReceiver;)V
 
     const/4 p0, 0x1
 
-    invoke-static {p1, p2, v0, p0}, Lk2/e;->t(Landroid/content/Context;Ljava/util/concurrent/Executor;Lk2/d;Z)V
+    invoke-static {p1, p2, v0, p0}, Landroidx/profileinstaller/c;->b(Landroid/content/Context;Ljava/util/concurrent/Executor;Landroidx/profileinstaller/c$c;Z)V
 
     return-void
 
@@ -85,11 +91,9 @@
 
     if-eqz v0, :cond_2
 
-    new-instance p2, Lb2/d;
+    new-instance p2, Landroidx/profileinstaller/ProfileInstallReceiver$a;
 
-    const/4 v0, 0x6
-
-    invoke-direct {p2, v0, p0}, Lb2/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p2, p0}, Landroidx/profileinstaller/ProfileInstallReceiver$a;-><init>(Landroidx/profileinstaller/ProfileInstallReceiver;)V
 
     invoke-virtual {p1}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
 
@@ -116,9 +120,9 @@
 
     move-result-object p1
 
-    invoke-static {p0, p1}, Lk2/e;->e(Landroid/content/pm/PackageInfo;Ljava/io/File;)V
+    invoke-static {p0, p1}, Landroidx/profileinstaller/c;->a(Landroid/content/pm/PackageInfo;Ljava/io/File;)V
 
-    invoke-virtual {p2, v3, v4}, Lb2/d;->j(ILjava/lang/Object;)V
+    invoke-virtual {p2, v3, v4}, Landroidx/profileinstaller/ProfileInstallReceiver$a;->b(ILjava/lang/Object;)V
 
     goto/16 :goto_1
 
@@ -127,7 +131,7 @@
 
     const/4 p1, 0x7
 
-    invoke-virtual {p2, p1, p0}, Lb2/d;->j(ILjava/lang/Object;)V
+    invoke-virtual {p2, p1, p0}, Landroidx/profileinstaller/ProfileInstallReceiver$a;->b(ILjava/lang/Object;)V
 
     goto/16 :goto_1
 
@@ -208,11 +212,9 @@
 
     move-result-object p2
 
-    new-instance v0, Lb2/d;
+    new-instance v0, Landroidx/profileinstaller/ProfileInstallReceiver$a;
 
-    const/4 v1, 0x6
-
-    invoke-direct {v0, v1, p0}, Lb2/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, p0}, Landroidx/profileinstaller/ProfileInstallReceiver$a;-><init>(Landroidx/profileinstaller/ProfileInstallReceiver;)V
 
     const-string p0, "DROP_SHADER_CACHE"
 
@@ -248,7 +250,7 @@
     move-result-object p0
 
     :goto_0
-    invoke-static {p0}, Lk2/e;->c(Ljava/io/File;)Z
+    invoke-static {p0}, Landroidx/profileinstaller/a;->a(Ljava/io/File;)Z
 
     move-result p0
 
@@ -256,21 +258,21 @@
 
     const/16 p0, 0xe
 
-    invoke-virtual {v0, p0, v4}, Lb2/d;->j(ILjava/lang/Object;)V
+    invoke-virtual {v0, p0, v4}, Landroidx/profileinstaller/ProfileInstallReceiver$a;->b(ILjava/lang/Object;)V
 
     return-void
 
     :cond_6
     const/16 p0, 0xf
 
-    invoke-virtual {v0, p0, v4}, Lb2/d;->j(ILjava/lang/Object;)V
+    invoke-virtual {v0, p0, v4}, Landroidx/profileinstaller/ProfileInstallReceiver$a;->b(ILjava/lang/Object;)V
 
     return-void
 
     :cond_7
     const/16 p0, 0x10
 
-    invoke-virtual {v0, p0, v4}, Lb2/d;->j(ILjava/lang/Object;)V
+    invoke-virtual {v0, p0, v4}, Landroidx/profileinstaller/ProfileInstallReceiver$a;->b(ILjava/lang/Object;)V
 
     :cond_8
     :goto_1

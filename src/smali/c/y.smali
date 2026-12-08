@@ -1,11 +1,23 @@
-.class public final Lc/y;
-.super Lh2/g;
+.class public Lc/y;
+.super Lc/x;
 .source "SourceFile"
 
 
 # virtual methods
-.method public final b(Z)V
+.method public b(Landroid/view/Window;)V
     .locals 0
+
+    const-string p0, "window"
+
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/view/Window;->getAttributes()Landroid/view/WindowManager$LayoutParams;
+
+    move-result-object p0
+
+    const/4 p1, 0x3
+
+    iput p1, p0, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
 
     return-void
 .end method

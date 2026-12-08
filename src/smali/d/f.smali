@@ -1,121 +1,89 @@
-.class public abstract Ld/f;
+.class public final synthetic Ld/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
 
-# static fields
-.field public static final a:Landroid/view/ViewGroup$LayoutParams;
+
+# instance fields
+.field public final synthetic d:Le/c;
+
+.field public final synthetic e:Ld/m;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(Le/c;Ld/m;)V
+    .locals 0
 
-    new-instance v0, Landroid/view/ViewGroup$LayoutParams;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v1, -0x2
+    iput-object p1, p0, Ld/f;->d:Le/c;
 
-    invoke-direct {v0, v1, v1}, Landroid/view/ViewGroup$LayoutParams;-><init>(II)V
-
-    sput-object v0, Ld/f;->a:Landroid/view/ViewGroup$LayoutParams;
+    iput-object p2, p0, Ld/f;->e:Ld/m;
 
     return-void
 .end method
 
-.method public static a(Lc/l;Ln0/f;)V
-    .locals 3
 
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
-    move-result-object v0
+    check-cast p1, Lb0/K;
 
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+    iget-object p1, p0, Ld/f;->d:Le/c;
 
-    move-result-object v0
+    iget-object v0, p1, Le/c;->a:LY1/c;
 
-    const v1, 0x1020002
+    iget-object p0, p0, Ld/f;->e:Ld/m;
 
-    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+    if-eqz v0, :cond_0
 
-    move-result-object v0
+    iget-object v1, p0, Ld/m;->b:Le/a;
 
-    check-cast v0, Landroid/view/ViewGroup;
-
-    const/4 v1, 0x0
-
-    invoke-virtual {v0, v1}, Landroid/view/ViewGroup;->getChildAt(I)Landroid/view/View;
-
-    move-result-object v0
-
-    instance-of v1, v0, LT0/h0;
-
-    const/4 v2, 0x0
-
-    if-eqz v1, :cond_0
-
-    check-cast v0, LT0/h0;
+    invoke-static {v0, v1}, LY1/c;->a(LY1/c;LY1/e;)V
 
     goto :goto_0
 
     :cond_0
-    move-object v0, v2
+    iget-object v0, p1, Le/c;->b:Lc/E;
 
-    :goto_0
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0, v2}, LT0/b;->setParentCompositionContext(Ld0/n;)V
+    iget-object v1, p0, Ld/m;->a:Le/b;
 
-    invoke-virtual {v0, p1}, LT0/h0;->setContent(LE3/e;)V
+    const-string v2, "onBackPressedCallback"
 
-    return-void
+    invoke-static {v1, v2}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v2, Lc/C;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v3, v1}, Lc/C;-><init>(Landroidx/lifecycle/p;Lc/B;)V
+
+    invoke-virtual {v1, v2}, Lc/B;->createNavigationEventHandler$activity(LY1/g;)Lc/B$a;
+
+    move-result-object v1
+
+    iget-object v0, v0, Lc/E;->b:LY1/c;
+
+    invoke-static {v0, v1}, LY1/c;->a(LY1/c;LY1/e;)V
+
+    :goto_0
+    new-instance v0, Ld/i;
+
+    invoke-direct {v0, p1, p0}, Ld/i;-><init>(Le/c;Ld/m;)V
+
+    return-object v0
 
     :cond_1
-    new-instance v0, LT0/h0;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-direct {v0, p0}, LT0/h0;-><init>(Lc/l;)V
+    const-string p1, "Unreachable"
 
-    invoke-virtual {v0, v2}, LT0/b;->setParentCompositionContext(Ld0/n;)V
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p1}, LT0/h0;->setContent(LE3/e;)V
-
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object p1
-
-    invoke-virtual {p1}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    move-result-object p1
-
-    invoke-static {p1}, Landroidx/lifecycle/I;->e(Landroid/view/View;)Landroidx/lifecycle/u;
-
-    move-result-object v1
-
-    if-nez v1, :cond_2
-
-    invoke-static {p1, p0}, Landroidx/lifecycle/I;->h(Landroid/view/View;Landroidx/lifecycle/u;)V
-
-    :cond_2
-    invoke-static {p1}, Landroidx/lifecycle/I;->f(Landroid/view/View;)Landroidx/lifecycle/T;
-
-    move-result-object v1
-
-    if-nez v1, :cond_3
-
-    invoke-static {p1, p0}, Landroidx/lifecycle/I;->i(Landroid/view/View;Landroidx/lifecycle/T;)V
-
-    :cond_3
-    invoke-static {p1}, Lk/a;->B(Landroid/view/View;)Ln2/g;
-
-    move-result-object v1
-
-    if-nez v1, :cond_4
-
-    invoke-static {p1, p0}, Lk/a;->Q(Landroid/view/View;Ln2/g;)V
-
-    :cond_4
-    sget-object p1, Ld/f;->a:Landroid/view/ViewGroup$LayoutParams;
-
-    invoke-virtual {p0, v0, p1}, Lc/l;->setContentView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    return-void
+    throw p0
 .end method

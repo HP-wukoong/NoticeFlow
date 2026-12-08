@@ -1,68 +1,87 @@
-.class public interface abstract Ls2/l;
+.class public final Ls2/l;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LC2/h;
+.implements LP0/G;
 
-# static fields
-.field public static final d:LB/c;
 
-.field public static final e:LB/c;
-
-.field public static final f:LB/c;
-
-.field public static final g:LB/c;
-
-.field public static final h:LB/c;
+# instance fields
+.field public final d:LS3/M;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>()V
+    .locals 3
 
-    new-instance v0, LB/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/16 v1, 0x17
+    sget-wide v0, Ls2/x;->a:J
 
-    invoke-direct {v0, v1}, LB/c;-><init>(I)V
+    new-instance v2, Lo1/a;
 
-    sput-object v0, Ls2/l;->d:LB/c;
+    invoke-direct {v2, v0, v1}, Lo1/a;-><init>(J)V
 
-    new-instance v0, LB/c;
+    invoke-static {v2}, LS3/N;->a(Ljava/lang/Object;)LS3/M;
 
-    const/16 v1, 0x18
+    move-result-object v0
 
-    invoke-direct {v0, v1}, LB/c;-><init>(I)V
-
-    sput-object v0, Ls2/l;->e:LB/c;
-
-    new-instance v0, LB/c;
-
-    const/16 v1, 0x19
-
-    invoke-direct {v0, v1}, LB/c;-><init>(I)V
-
-    sput-object v0, Ls2/l;->f:LB/c;
-
-    new-instance v0, LB/c;
-
-    const/16 v1, 0x1a
-
-    invoke-direct {v0, v1}, LB/c;-><init>(I)V
-
-    sput-object v0, Ls2/l;->g:LB/c;
-
-    new-instance v0, LB/c;
-
-    const/16 v1, 0x1b
-
-    invoke-direct {v0, v1}, LB/c;-><init>(I)V
-
-    sput-object v0, Ls2/l;->h:LB/c;
+    iput-object v0, p0, Ls2/l;->d:LS3/M;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public abstract a(Ls2/k;Ls2/m;)V
+.method public final c(LP0/X;LP0/U;J)LP0/W;
+    .locals 2
+
+    new-instance v0, Lo1/a;
+
+    invoke-direct {v0, p3, p4}, Lo1/a;-><init>(J)V
+
+    iget-object p0, p0, Ls2/l;->d:LS3/M;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p0, v1, v0}, LS3/M;->i(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    invoke-interface {p2, p3, p4}, LP0/U;->i(J)LP0/r0;
+
+    move-result-object p0
+
+    iget p2, p0, LP0/r0;->d:I
+
+    iget p3, p0, LP0/r0;->e:I
+
+    new-instance p4, Ls2/l$a;
+
+    invoke-direct {p4, p0}, Ls2/l$a;-><init>(LP0/r0;)V
+
+    sget-object p0, Lq3/x;->d:Lq3/x;
+
+    invoke-interface {p1, p2, p3, p0, p4}, LP0/X;->D(IILjava/util/Map;LE3/l;)LP0/W;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final g(Lr2/l;)Ljava/lang/Object;
+    .locals 1
+
+    new-instance v0, Lh4/g;
+
+    iget-object p0, p0, Ls2/l;->d:LS3/M;
+
+    invoke-direct {v0, p0}, Lh4/g;-><init>(LS3/M;)V
+
+    invoke-static {v0, p1}, LL/n0;->e(LS3/e;Lw3/c;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method

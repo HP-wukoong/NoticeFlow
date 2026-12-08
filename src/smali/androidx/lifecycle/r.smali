@@ -1,23 +1,27 @@
-.class public abstract Landroidx/lifecycle/r;
+.class public interface abstract Landroidx/lifecycle/r;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Landroidx/lifecycle/p;
 
-# static fields
-.field public static final a:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 2
+# virtual methods
+.method public bridge synthetic getLifecycle()Landroidx/lifecycle/l;
+    .locals 0
 
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+    .line 1
+    invoke-interface {p0}, Landroidx/lifecycle/r;->getLifecycle()Landroidx/lifecycle/q;
 
-    const/4 v1, 0x0
+    move-result-object p0
 
-    invoke-direct {v0, v1}, Ljava/util/concurrent/atomic/AtomicBoolean;-><init>(Z)V
+    return-object p0
+.end method
 
-    sput-object v0, Landroidx/lifecycle/r;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    return-void
+.method public abstract getLifecycle()Landroidx/lifecycle/q;
 .end method

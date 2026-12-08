@@ -1,391 +1,205 @@
 .class public final LM3/d;
-.super Lr3/d;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/util/Iterator;
+.implements LF3/a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Iterator<",
+        "Ljava/lang/String;",
+        ">;",
+        "LF3/a;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final d:Ljava/lang/CharSequence;
 
-.field public final j:Ljava/lang/Object;
+.field public e:I
+
+.field public f:I
+
+.field public g:I
+
+.field public h:I
 
 
 # direct methods
-.method public constructor <init>(LM3/e;)V
+.method public constructor <init>(Ljava/lang/CharSequence;)V
     .locals 1
 
-    const/4 v0, 0x0
+    const-string v0, "string"
 
-    iput v0, p0, LM3/d;->i:I
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 2
-    iput-object p1, p0, LM3/d;->j:Ljava/lang/Object;
-
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/util/List;)V
-    .locals 1
-
-    const/4 v0, 0x1
-
-    iput v0, p0, LM3/d;->i:I
-
-    const-string v0, "delegate"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    iput-object p1, p0, LM3/d;->j:Ljava/lang/Object;
+    iput-object p1, p0, LM3/d;->d:Ljava/lang/CharSequence;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()I
-    .locals 1
+.method public final hasNext()Z
+    .locals 9
 
-    iget v0, p0, LM3/d;->i:I
+    iget v0, p0, LM3/d;->e:I
 
-    packed-switch v0, :pswitch_data_0
-
-    iget-object p0, p0, LM3/d;->j:Ljava/lang/Object;
-
-    check-cast p0, Ljava/util/List;
-
-    invoke-interface {p0}, Ljava/util/List;->size()I
-
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    iget-object p0, p0, LM3/d;->j:Ljava/lang/Object;
-
-    check-cast p0, LM3/e;
-
-    iget-object p0, p0, LM3/e;->a:Ljava/util/regex/Matcher;
-
-    invoke-virtual {p0}, Ljava/util/regex/Matcher;->groupCount()I
-
-    move-result p0
-
-    add-int/lit8 p0, p0, 0x1
-
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public bridge contains(Ljava/lang/Object;)Z
-    .locals 1
-
-    iget v0, p0, LM3/d;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-super {p0, p1}, Lr3/a;->contains(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    instance-of v0, p1, Ljava/lang/String;
-
-    if-nez v0, :cond_0
-
-    const/4 p0, 0x0
-
-    goto :goto_0
-
-    :cond_0
-    check-cast p1, Ljava/lang/String;
-
-    invoke-super {p0, p1}, Lr3/a;->contains(Ljava/lang/Object;)Z
-
-    move-result p0
-
-    :goto_0
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final get(I)Ljava/lang/Object;
-    .locals 4
-
-    iget v0, p0, LM3/d;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, LM3/d;->j:Ljava/lang/Object;
-
-    check-cast v0, Ljava/util/List;
-
-    if-ltz p1, :cond_0
-
-    invoke-static {p0}, Lj0/k;->G(Ljava/util/List;)I
-
-    move-result v1
-
-    if-gt p1, v1, :cond_0
-
-    invoke-static {p0}, Lj0/k;->G(Ljava/util/List;)I
-
-    move-result p0
-
-    sub-int/2addr p0, p1
-
-    invoke-interface {v0, p0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-
-    :cond_0
-    new-instance v0, Ljava/lang/IndexOutOfBoundsException;
-
-    const-string v1, "Element index "
-
-    const-string v2, " must be in range ["
-
-    invoke-static {p1, v1, v2}, LB/a;->s(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    move-result-object p1
-
-    new-instance v1, LJ3/d;
-
-    invoke-static {p0}, Lj0/k;->G(Ljava/util/List;)I
-
-    move-result p0
+    const/4 v1, 0x0
 
     const/4 v2, 0x1
 
-    const/4 v3, 0x0
+    if-eqz v0, :cond_1
 
-    invoke-direct {v1, v3, p0, v2}, LJ3/b;-><init>(III)V
+    if-ne v0, v2, :cond_0
 
-    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    return v2
 
-    const-string p0, "]."
-
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
-
-    invoke-direct {v0, p0}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
-
-    throw v0
-
-    :pswitch_0
-    iget-object p0, p0, LM3/d;->j:Ljava/lang/Object;
-
-    check-cast p0, LM3/e;
-
-    iget-object p0, p0, LM3/e;->a:Ljava/util/regex/Matcher;
-
-    invoke-virtual {p0, p1}, Ljava/util/regex/Matcher;->group(I)Ljava/lang/String;
-
-    move-result-object p0
-
-    if-nez p0, :cond_1
-
-    const-string p0, ""
+    :cond_0
+    return v1
 
     :cond_1
-    return-object p0
+    iget v0, p0, LM3/d;->h:I
 
-    nop
+    const/4 v3, 0x2
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
+    if-gez v0, :cond_2
 
-.method public bridge indexOf(Ljava/lang/Object;)I
-    .locals 1
+    iput v3, p0, LM3/d;->e:I
 
-    iget v0, p0, LM3/d;->i:I
+    return v1
 
-    packed-switch v0, :pswitch_data_0
+    :cond_2
+    iget-object v0, p0, LM3/d;->d:Ljava/lang/CharSequence;
 
-    invoke-super {p0, p1}, Lr3/d;->indexOf(Ljava/lang/Object;)I
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
-    move-result p0
+    move-result v1
 
-    return p0
+    iget v4, p0, LM3/d;->f:I
 
-    :pswitch_0
-    instance-of v0, p1, Ljava/lang/String;
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
-    if-nez v0, :cond_0
+    move-result v5
 
-    const/4 p0, -0x1
+    :goto_0
+    if-ge v4, v5, :cond_5
+
+    invoke-interface {v0, v4}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v6
+
+    const/16 v7, 0xd
+
+    const/16 v8, 0xa
+
+    if-eq v6, v8, :cond_3
+
+    if-eq v6, v7, :cond_3
+
+    add-int/lit8 v4, v4, 0x1
 
     goto :goto_0
 
-    :cond_0
-    check-cast p1, Ljava/lang/String;
+    :cond_3
+    if-ne v6, v7, :cond_4
 
-    invoke-super {p0, p1}, Lr3/d;->indexOf(Ljava/lang/Object;)I
+    add-int/lit8 v1, v4, 0x1
 
-    move-result p0
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
 
-    :goto_0
-    return p0
+    move-result v5
 
-    nop
+    if-ge v1, v5, :cond_4
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-interface {v0, v1}, Ljava/lang/CharSequence;->charAt(I)C
+
+    move-result v0
+
+    if-ne v0, v8, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    move v3, v2
+
+    :goto_1
+    move v1, v4
+
+    goto :goto_2
+
+    :cond_5
+    const/4 v3, -0x1
+
+    :goto_2
+    iput v2, p0, LM3/d;->e:I
+
+    iput v3, p0, LM3/d;->h:I
+
+    iput v1, p0, LM3/d;->g:I
+
+    return v2
 .end method
 
-.method public iterator()Ljava/util/Iterator;
-    .locals 2
+.method public final next()Ljava/lang/Object;
+    .locals 3
 
-    iget v0, p0, LM3/d;->i:I
+    invoke-virtual {p0}, LM3/d;->hasNext()Z
 
-    packed-switch v0, :pswitch_data_0
+    move-result v0
 
-    invoke-super {p0}, Lr3/d;->iterator()Ljava/util/Iterator;
+    if-eqz v0, :cond_0
+
+    const/4 v0, 0x0
+
+    iput v0, p0, LM3/d;->e:I
+
+    iget v0, p0, LM3/d;->g:I
+
+    iget v1, p0, LM3/d;->f:I
+
+    iget v2, p0, LM3/d;->h:I
+
+    add-int/2addr v2, v0
+
+    iput v2, p0, LM3/d;->f:I
+
+    iget-object p0, p0, LM3/d;->d:Ljava/lang/CharSequence;
+
+    invoke-interface {p0, v1, v0}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 
-    :pswitch_0
-    new-instance v0, Lr0/B;
+    :cond_0
+    new-instance p0, Ljava/util/NoSuchElementException;
 
-    const/4 v1, 0x0
+    invoke-direct {p0}, Ljava/util/NoSuchElementException;-><init>()V
 
-    invoke-direct {v0, p0, v1}, Lr0/B;-><init>(LM3/d;I)V
-
-    return-object v0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    throw p0
 .end method
 
-.method public bridge lastIndexOf(Ljava/lang/Object;)I
+.method public final remove()V
     .locals 1
 
-    iget v0, p0, LM3/d;->i:I
+    new-instance p0, Ljava/lang/UnsupportedOperationException;
 
-    packed-switch v0, :pswitch_data_0
+    const-string v0, "Operation is not supported for read-only collection"
 
-    invoke-super {p0, p1}, Lr3/d;->lastIndexOf(Ljava/lang/Object;)I
+    invoke-direct {p0, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
-    move-result p0
-
-    return p0
-
-    :pswitch_0
-    instance-of v0, p1, Ljava/lang/String;
-
-    if-nez v0, :cond_0
-
-    const/4 p0, -0x1
-
-    goto :goto_0
-
-    :cond_0
-    check-cast p1, Ljava/lang/String;
-
-    invoke-super {p0, p1}, Lr3/d;->lastIndexOf(Ljava/lang/Object;)I
-
-    move-result p0
-
-    :goto_0
-    return p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public listIterator()Ljava/util/ListIterator;
-    .locals 2
-
-    iget v0, p0, LM3/d;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-super {p0}, Lr3/d;->listIterator()Ljava/util/ListIterator;
-
-    move-result-object p0
-
-    return-object p0
-
-    .line 1
-    :pswitch_0
-    new-instance v0, Lr0/B;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, p0, v1}, Lr0/B;-><init>(LM3/d;I)V
-
-    return-object v0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public listIterator(I)Ljava/util/ListIterator;
-    .locals 1
-
-    iget v0, p0, LM3/d;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-super {p0, p1}, Lr3/d;->listIterator(I)Ljava/util/ListIterator;
-
-    move-result-object p0
-
-    return-object p0
-
-    .line 2
-    :pswitch_0
-    new-instance v0, Lr0/B;
-
-    invoke-direct {v0, p0, p1}, Lr0/B;-><init>(LM3/d;I)V
-
-    return-object v0
-
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
+    throw p0
 .end method

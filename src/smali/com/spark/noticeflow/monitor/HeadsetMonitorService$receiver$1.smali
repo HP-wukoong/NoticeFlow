@@ -15,14 +15,14 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+.field final synthetic this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
 
 
 # direct methods
 .method public constructor <init>(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->a:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+    iput-object p1, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
 
     invoke-direct {p0}, Landroid/content/BroadcastReceiver;-><init>()V
 
@@ -31,7 +31,7 @@
 
 
 # virtual methods
-.method public final onReceive(Landroid/content/Context;Landroid/content/Intent;)V
+.method public onReceive(Landroid/content/Context;Landroid/content/Intent;)V
     .locals 3
 
     const/4 p1, 0x0
@@ -50,7 +50,7 @@
     :goto_0
     const-string v1, "android.bluetooth.device.action.ACL_CONNECTED"
 
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -70,7 +70,7 @@
     :goto_1
     const-string v2, "android.bluetooth.device.action.ACL_DISCONNECTED"
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v0
 
@@ -85,7 +85,7 @@
 
     if-lt v0, v2, :cond_3
 
-    invoke-static {p2}, Lh3/a;->a(Landroid/content/Intent;)Ljava/lang/Object;
+    invoke-static {p2}, Lcom/spark/noticeflow/monitor/m;->a(Landroid/content/Intent;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -108,9 +108,9 @@
     goto :goto_3
 
     :cond_4
-    iget-object p0, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->a:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+    iget-object v2, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
 
-    invoke-static {p0, v0}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->a(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;Landroid/bluetooth/BluetoothDevice;)Z
+    invoke-static {v2, v0}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->access$isAudioDevice(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;Landroid/bluetooth/BluetoothDevice;)Z
 
     move-result v2
 
@@ -124,35 +124,53 @@
 
     move-result-object p2
 
-    invoke-static {p2, v1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p2
 
     if-eqz p2, :cond_6
 
-    invoke-static {p0, v0}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->b(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;Landroid/bluetooth/BluetoothDevice;)V
+    iget-object p0, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+
+    invoke-static {p0, v0}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->access$publishConnected(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;Landroid/bluetooth/BluetoothDevice;)V
 
     return-void
 
     :cond_6
-    iget-object p2, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->l:Lh3/f;
+    iget-object p2, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+
+    invoke-static {p2}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->access$getAutoDismissRunnable$p(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;)Ljava/lang/Runnable;
+
+    move-result-object p2
 
     if-eqz p2, :cond_7
 
-    iget-object v0, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->k:Landroid/os/Handler;
+    iget-object v0, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+
+    invoke-static {v0}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->access$getMainHandler$p(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;)Landroid/os/Handler;
+
+    move-result-object v0
 
     invoke-virtual {v0, p2}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
 
     :cond_7
-    iput-object p1, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->l:Lh3/f;
+    iget-object p2, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
 
-    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/MonitorForegroundService;->getPublisher()Lh3/o;
+    invoke-static {p2, p1}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->access$setAutoDismissRunnable$p(Lcom/spark/noticeflow/monitor/HeadsetMonitorService;Ljava/lang/Runnable;)V
+
+    iget-object p1, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
+
+    invoke-virtual {p1}, Lcom/spark/noticeflow/monitor/MonitorForegroundService;->getPublisher()Lcom/spark/noticeflow/monitor/MonitorPublisher;
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->i:Lh3/l;
+    iget-object p0, p0, Lcom/spark/noticeflow/monitor/HeadsetMonitorService$receiver$1;->this$0:Lcom/spark/noticeflow/monitor/HeadsetMonitorService;
 
-    invoke-virtual {p1, p0}, Lh3/o;->a(Lh3/l;)V
+    invoke-virtual {p0}, Lcom/spark/noticeflow/monitor/HeadsetMonitorService;->getFeature()Lcom/spark/noticeflow/monitor/MonitorFeature;
+
+    move-result-object p0
+
+    invoke-virtual {p1, p0}, Lcom/spark/noticeflow/monitor/MonitorPublisher;->dismiss(Lcom/spark/noticeflow/monitor/MonitorFeature;)V
 
     return-void
 .end method

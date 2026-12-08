@@ -1,0 +1,25 @@
+.class public final Lm3/C;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lb0/L;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Lm3/B;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v1, Lb0/L;
+
+    invoke-direct {v1, v0}, Lb0/L;-><init>(LE3/a;)V
+
+    sput-object v1, Lm3/C;->a:Lb0/L;
+
+    return-void
+.end method

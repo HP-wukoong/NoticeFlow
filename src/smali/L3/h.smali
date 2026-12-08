@@ -1,26 +1,79 @@
 .class public final LL3/h;
-.super Ljava/lang/Object;
+.super LL3/i;
 .source "SourceFile"
 
 # interfaces
 .implements Ljava/util/Iterator;
-.implements Lv3/c;
+.implements Lu3/e;
 .implements LF3/a;
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LL3/i<",
+        "TT;>;",
+        "Ljava/util/Iterator<",
+        "TT;>;",
+        "Lu3/e<",
+        "Lp3/C;",
+        ">;",
+        "LF3/a;"
+    }
+.end annotation
+
+
 # instance fields
-.field public i:I
+.field public d:I
 
-.field public j:Ljava/lang/Object;
+.field public e:Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "TT;"
+        }
+    .end annotation
+.end field
 
-.field public k:Lv3/c;
+.field public f:Lu3/e;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu3/e<",
+            "-",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # virtual methods
-.method public final a()Ljava/lang/RuntimeException;
+.method public final a(Ljava/lang/Object;Lu3/e;)V
+    .locals 0
+
+    iput-object p1, p0, LL3/h;->e:Ljava/lang/Object;
+
+    const/4 p1, 0x3
+
+    iput p1, p0, LL3/h;->d:I
+
+    iput-object p2, p0, LL3/h;->f:Lu3/e;
+
+    sget-object p0, Lv3/a;->d:Lv3/a;
+
+    const-string p0, "frame"
+
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final b()Ljava/lang/RuntimeException;
     .locals 3
 
-    iget v0, p0, LL3/h;->i:I
+    iget v0, p0, LL3/h;->d:I
 
     const/4 v1, 0x4
 
@@ -38,7 +91,7 @@
 
     invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    iget p0, p0, LL3/h;->i:I
+    iget p0, p0, LL3/h;->d:I
 
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -67,26 +120,10 @@
     return-object p0
 .end method
 
-.method public final b(Ljava/lang/Object;Lx3/h;)V
+.method public final getContext()Lu3/g;
     .locals 0
 
-    iput-object p1, p0, LL3/h;->j:Ljava/lang/Object;
-
-    const/4 p1, 0x3
-
-    iput p1, p0, LL3/h;->i:I
-
-    iput-object p2, p0, LL3/h;->k:Lv3/c;
-
-    sget-object p0, Lw3/a;->i:Lw3/a;
-
-    return-void
-.end method
-
-.method public final getContext()Lv3/h;
-    .locals 0
-
-    sget-object p0, Lv3/i;->i:Lv3/i;
+    sget-object p0, Lu3/h;->d:Lu3/h;
 
     return-object p0
 .end method
@@ -95,7 +132,7 @@
     .locals 3
 
     :goto_0
-    iget v0, p0, LL3/h;->i:I
+    iget v0, p0, LL3/h;->d:I
 
     const/4 v1, 0x0
 
@@ -122,7 +159,7 @@
     return p0
 
     :cond_0
-    invoke-virtual {p0}, LL3/h;->a()Ljava/lang/RuntimeException;
+    invoke-virtual {p0}, LL3/h;->b()Ljava/lang/RuntimeException;
 
     move-result-object p0
 
@@ -132,32 +169,37 @@
     return v2
 
     :cond_2
-    invoke-static {v1}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    invoke-static {v1}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
     throw v1
 
     :cond_3
     const/4 v0, 0x5
 
-    iput v0, p0, LL3/h;->i:I
+    iput v0, p0, LL3/h;->d:I
 
-    iget-object v0, p0, LL3/h;->k:Lv3/c;
+    iget-object v0, p0, LL3/h;->f:Lu3/e;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    invoke-static {v0}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
-    iput-object v1, p0, LL3/h;->k:Lv3/c;
+    iput-object v1, p0, LL3/h;->f:Lu3/e;
 
-    sget-object v1, Lq3/m;->a:Lq3/m;
+    sget-object v1, Lp3/C;->a:Lp3/C;
 
-    invoke-interface {v0, v1}, Lv3/c;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {v0, v1}, Lu3/e;->resumeWith(Ljava/lang/Object;)V
 
     goto :goto_0
 .end method
 
 .method public final next()Ljava/lang/Object;
     .locals 4
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
 
-    iget v0, p0, LL3/h;->i:I
+    iget v0, p0, LL3/h;->d:I
 
     if-eqz v0, :cond_2
 
@@ -177,25 +219,25 @@
 
     const/4 v0, 0x0
 
-    iput v0, p0, LL3/h;->i:I
+    iput v0, p0, LL3/h;->d:I
 
-    iget-object v0, p0, LL3/h;->j:Ljava/lang/Object;
+    iget-object v0, p0, LL3/h;->e:Ljava/lang/Object;
 
-    iput-object v3, p0, LL3/h;->j:Ljava/lang/Object;
+    iput-object v3, p0, LL3/h;->e:Ljava/lang/Object;
 
     return-object v0
 
     :cond_0
-    invoke-virtual {p0}, LL3/h;->a()Ljava/lang/RuntimeException;
+    invoke-virtual {p0}, LL3/h;->b()Ljava/lang/RuntimeException;
 
     move-result-object p0
 
     throw p0
 
     :cond_1
-    iput v1, p0, LL3/h;->i:I
+    iput v1, p0, LL3/h;->d:I
 
-    invoke-static {v3}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    invoke-static {v3}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
     throw v3
 
@@ -235,11 +277,11 @@
 .method public final resumeWith(Ljava/lang/Object;)V
     .locals 0
 
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
 
     const/4 p1, 0x4
 
-    iput p1, p0, LL3/h;->i:I
+    iput p1, p0, LL3/h;->d:I
 
     return-void
 .end method

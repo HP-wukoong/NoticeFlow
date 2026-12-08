@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt;->OnboardingScreen(LE3/a;Ld0/k;I)V
+    value = Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt;->OnboardingScreen(LE3/a;Lb0/n;I)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -21,12 +21,14 @@
 
 .field private final granted:Z
 
-.field private final icon:LF0/f;
+.field private final icon:LE0/d;
 
 .field private final onAction:LE3/a;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "LE3/a;"
+            "LE3/a<",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 .end field
@@ -35,40 +37,41 @@
 
 
 # direct methods
-.method public constructor <init>(LF0/f;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)V
+.method public constructor <init>(LE0/d;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LF0/f;",
+            "LE0/d;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             "Z",
             "Ljava/lang/String;",
-            "LE3/a;",
-            ")V"
+            "LE3/a<",
+            "Lp3/C;",
+            ">;)V"
         }
     .end annotation
 
     const-string v0, "icon"
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "title"
 
-    invoke-static {p2, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "body"
 
-    invoke-static {p3, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "onAction"
 
-    invoke-static {p6, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iput-object p1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
     iput-object p2, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->title:Ljava/lang/String;
 
@@ -83,14 +86,14 @@
     return-void
 .end method
 
-.method public static synthetic copy$default(Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;LF0/f;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;ILjava/lang/Object;)Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
+.method public static synthetic copy$default(Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;LE0/d;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;ILjava/lang/Object;)Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
     .locals 0
 
     and-int/lit8 p8, p7, 0x1
 
     if-eqz p8, :cond_0
 
-    iget-object p1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object p1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
     :cond_0
     and-int/lit8 p8, p7, 0x2
@@ -142,7 +145,7 @@
 
     move-object p2, p0
 
-    invoke-virtual/range {p2 .. p8}, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->copy(LF0/f;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
+    invoke-virtual/range {p2 .. p8}, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->copy(LE0/d;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
 
     move-result-object p0
 
@@ -151,10 +154,10 @@
 
 
 # virtual methods
-.method public final component1()LF0/f;
+.method public final component1()LE0/d;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object p0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
     return-object p0
 .end method
@@ -196,7 +199,9 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LE3/a;"
+            "LE3/a<",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 
@@ -205,37 +210,38 @@
     return-object p0
 .end method
 
-.method public final copy(LF0/f;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
+.method public final copy(LE0/d;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
     .locals 7
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LF0/f;",
+            "LE0/d;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
             "Z",
             "Ljava/lang/String;",
-            "LE3/a;",
-            ")",
+            "LE3/a<",
+            "Lp3/C;",
+            ">;)",
             "Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;"
         }
     .end annotation
 
     const-string p0, "icon"
 
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "title"
 
-    invoke-static {p2, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "body"
 
-    invoke-static {p3, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string p0, "onAction"
 
-    invoke-static {p6, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, p0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
     new-instance v0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
 
@@ -251,7 +257,7 @@
 
     move-object v6, p6
 
-    invoke-direct/range {v0 .. v6}, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;-><init>(LF0/f;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)V
+    invoke-direct/range {v0 .. v6}, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;-><init>(LE0/d;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/String;LE3/a;)V
 
     return-object v0
 .end method
@@ -277,11 +283,11 @@
     :cond_1
     check-cast p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;
 
-    iget-object v1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object v1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
-    iget-object v3, p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object v3, p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -294,7 +300,7 @@
 
     iget-object v3, p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->title:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -307,7 +313,7 @@
 
     iget-object v3, p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->body:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -329,7 +335,7 @@
 
     iget-object v3, p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->actionLabel:Ljava/lang/String;
 
-    invoke-static {v1, v3}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -342,7 +348,7 @@
 
     iget-object p1, p1, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->onAction:LE3/a;
 
-    invoke-static {p0, p1}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result p0
 
@@ -378,10 +384,10 @@
     return p0
 .end method
 
-.method public final getIcon()LF0/f;
+.method public final getIcon()LE0/d;
     .locals 0
 
-    iget-object p0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object p0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
     return-object p0
 .end method
@@ -391,7 +397,9 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LE3/a;"
+            "LE3/a<",
+            "Lp3/C;",
+            ">;"
         }
     .end annotation
 
@@ -411,9 +419,9 @@
 .method public hashCode()I
     .locals 3
 
-    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
-    invoke-virtual {v0}, LF0/f;->hashCode()I
+    invoke-virtual {v0}, LE0/d;->hashCode()I
 
     move-result v0
 
@@ -423,19 +431,19 @@
 
     iget-object v2, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->title:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LB/a;->d(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LV/w;->a(IILjava/lang/String;)I
 
     move-result v0
 
     iget-object v2, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->body:Ljava/lang/String;
 
-    invoke-static {v0, v1, v2}, LB/a;->d(IILjava/lang/String;)I
+    invoke-static {v0, v1, v2}, LV/w;->a(IILjava/lang/String;)I
 
     move-result v0
 
     iget-boolean v2, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->granted:Z
 
-    invoke-static {v0, v1, v2}, LB/a;->e(IIZ)I
+    invoke-static {v0, v1, v2}, Lt/y0;->a(IIZ)I
 
     move-result v0
 
@@ -471,7 +479,7 @@
 .method public toString()Ljava/lang/String;
     .locals 7
 
-    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LF0/f;
+    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->icon:LE0/d;
 
     iget-object v1, p0, Lcom/spark/noticeflow/ui/screens/OnboardingScreenKt$OnboardingScreen$OnboardStep;->title:Ljava/lang/String;
 

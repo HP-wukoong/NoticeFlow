@@ -1,111 +1,143 @@
-.class public final synthetic Lb0/M;
+.class public final Lb0/M;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/e;
+.implements Lb0/R1;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Lb0/R1<",
+        "TT;>;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:J
-
-.field public final synthetic k:Ld1/O;
-
-.field public final synthetic l:LE3/e;
-
-.field public final synthetic m:I
+.field public final a:Lb0/C0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lb0/C0<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(JLd1/O;LE3/e;II)V
+.method public constructor <init>(Lb0/C0;)V
     .locals 0
-
-    iput p6, p0, Lb0/M;->i:I
-
-    iput-wide p1, p0, Lb0/M;->j:J
-
-    iput-object p3, p0, Lb0/M;->k:Ld1/O;
-
-    iput-object p4, p0, Lb0/M;->l:LE3/e;
-
-    iput p5, p0, Lb0/M;->m:I
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lb0/C0<",
+            "TT;>;)V"
+        }
+    .end annotation
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lb0/M;->a:Lb0/C0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 7
+.method public final a(Lb0/V0;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lb0/V0;",
+            ")TT;"
+        }
+    .end annotation
 
-    iget v0, p0, Lb0/M;->i:I
+    iget-object p0, p0, Lb0/M;->a:Lb0/C0;
 
-    packed-switch v0, :pswitch_data_0
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
 
-    move-object v5, p1
-
-    check-cast v5, Ld0/k;
-
-    check-cast p2, Ljava/lang/Integer;
-
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    iget p1, p0, Lb0/M;->m:I
-
-    or-int/lit8 p1, p1, 0x1
-
-    invoke-static {p1}, Ld0/q;->C(I)I
-
-    move-result v6
-
-    iget-wide v1, p0, Lb0/M;->j:J
-
-    iget-object v3, p0, Lb0/M;->k:Ld1/O;
-
-    iget-object v4, p0, Lb0/M;->l:LE3/e;
-
-    invoke-static/range {v1 .. v6}, Lb0/X;->b(JLd1/O;LE3/e;Ld0/k;I)V
-
-    :goto_0
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    move-result-object p0
 
     return-object p0
+.end method
 
-    :pswitch_0
-    move-object v4, p1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
-    check-cast v4, Ld0/k;
+    const/4 v0, 0x1
 
-    check-cast p2, Ljava/lang/Integer;
+    if-ne p0, p1, :cond_0
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    return v0
 
-    iget p1, p0, Lb0/M;->m:I
+    :cond_0
+    instance-of v1, p1, Lb0/M;
 
-    or-int/lit8 p1, p1, 0x1
+    const/4 v2, 0x0
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+    if-nez v1, :cond_1
 
-    move-result v5
+    return v2
 
-    iget-wide v0, p0, Lb0/M;->j:J
+    :cond_1
+    check-cast p1, Lb0/M;
 
-    iget-object v2, p0, Lb0/M;->k:Ld1/O;
+    iget-object p0, p0, Lb0/M;->a:Lb0/C0;
 
-    iget-object v3, p0, Lb0/M;->l:LE3/e;
+    iget-object p1, p1, Lb0/M;->a:Lb0/C0;
 
-    invoke-static/range {v0 .. v5}, Lb0/j;->b(JLd1/O;LE3/e;Ld0/k;I)V
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
 
-    goto :goto_0
+    move-result p0
 
-    nop
+    if-nez p0, :cond_2
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return v2
+
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 0
+
+    iget-object p0, p0, Lb0/M;->a:Lb0/C0;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "DynamicValueHolder(state="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object p0, p0, Lb0/M;->a:Lb0/C0;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const/16 p0, 0x29
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
 .end method

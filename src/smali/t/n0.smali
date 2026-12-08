@@ -2,63 +2,140 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ld0/y;
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lt/n0$a;
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final a:F
 
-.field public final synthetic b:Lt/l0;
+.field public final b:Lo1/c;
+
+.field public final c:F
 
 
 # direct methods
-.method public synthetic constructor <init>(Lt/l0;I)V
+.method public constructor <init>(FLo1/c;)V
     .locals 0
 
-    iput p2, p0, Lt/n0;->a:I
-
-    iput-object p1, p0, Lt/n0;->b:Lt/l0;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, Lt/n0;->a:F
+
+    iput-object p2, p0, Lt/n0;->b:Lo1/c;
+
+    invoke-interface {p2}, Lo1/c;->getDensity()F
+
+    move-result p1
+
+    sget p2, Lt/o0;->a:F
+
+    const p2, 0x43c10b3d
+
+    mul-float/2addr p1, p2
+
+    const/high16 p2, 0x43200000    # 160.0f
+
+    mul-float/2addr p1, p2
+
+    const p2, 0x3f570a3d    # 0.84f
+
+    mul-float/2addr p1, p2
+
+    iput p1, p0, Lt/n0;->c:F
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final dispose()V
-    .locals 1
+.method public final a(F)Lt/n0$a;
+    .locals 9
 
-    iget v0, p0, Lt/n0;->a:I
+    invoke-virtual {p0, p1}, Lt/n0;->b(F)D
 
-    packed-switch v0, :pswitch_data_0
+    move-result-wide v0
 
-    iget-object p0, p0, Lt/n0;->b:Lt/l0;
+    sget v2, Lt/o0;->a:F
 
-    invoke-virtual {p0}, Lt/l0;->i()V
+    float-to-double v2, v2
 
-    iget-object p0, p0, Lt/l0;->a:Lt/K;
+    const-wide/high16 v4, 0x3ff0000000000000L    # 1.0
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sub-double v4, v2, v4
 
-    return-void
+    new-instance v6, Lt/n0$a;
 
-    :pswitch_0
-    iget-object p0, p0, Lt/n0;->b:Lt/l0;
+    iget v7, p0, Lt/n0;->a:F
 
-    invoke-virtual {p0}, Lt/l0;->i()V
+    iget p0, p0, Lt/n0;->c:F
 
-    iget-object p0, p0, Lt/l0;->a:Lt/K;
+    mul-float/2addr v7, p0
 
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    float-to-double v7, v7
 
-    return-void
+    div-double/2addr v2, v4
 
-    nop
+    mul-double/2addr v2, v0
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    invoke-static {v2, v3}, Ljava/lang/Math;->exp(D)D
+
+    move-result-wide v2
+
+    mul-double/2addr v2, v7
+
+    double-to-float p0, v2
+
+    div-double/2addr v0, v4
+
+    invoke-static {v0, v1}, Ljava/lang/Math;->exp(D)D
+
+    move-result-wide v0
+
+    const-wide v2, 0x408f400000000000L    # 1000.0
+
+    mul-double/2addr v0, v2
+
+    double-to-long v0, v0
+
+    invoke-direct {v6, p1, p0, v0, v1}, Lt/n0$a;-><init>(FFJ)V
+
+    return-object v6
+.end method
+
+.method public final b(F)D
+    .locals 2
+
+    sget-object v0, Lt/b;->a:[F
+
+    iget v0, p0, Lt/n0;->a:F
+
+    iget p0, p0, Lt/n0;->c:F
+
+    mul-float/2addr v0, p0
+
+    const p0, 0x3eb33333    # 0.35f
+
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    move-result p1
+
+    mul-float/2addr p1, p0
+
+    float-to-double p0, p1
+
+    float-to-double v0, v0
+
+    div-double/2addr p0, v0
+
+    invoke-static {p0, p1}, Ljava/lang/Math;->log(D)D
+
+    move-result-wide p0
+
+    return-wide p0
 .end method

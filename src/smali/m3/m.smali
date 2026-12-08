@@ -1,92 +1,270 @@
-.class public final synthetic Lm3/m;
-.super Ljava/lang/Object;
+.class final Lm3/m;
+.super LR0/T;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LR0/T<",
+        "Lm3/l;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic i:Ljava/lang/String;
+.field public final d:Lm3/z;
 
-.field public final synthetic j:F
+.field public final e:Lm3/A;
 
-.field public final synthetic k:LE3/c;
-
-.field public final synthetic l:LJ3/a;
-
-.field public final synthetic m:Ljava/lang/String;
-
-.field public final synthetic n:Z
-
-.field public final synthetic o:I
-
-.field public final synthetic p:I
+.field public final f:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "Lm3/p;",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;FLE3/c;LJ3/a;Ljava/lang/String;ZII)V
+.method public constructor <init>(Lm3/z;Lm3/A;LE3/l;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lm3/z;",
+            "Lm3/A;",
+            "LE3/l<",
+            "-",
+            "Lm3/p;",
+            "Lp3/C;",
+            ">;)V"
+        }
+    .end annotation
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, LR0/T;-><init>()V
 
-    iput-object p1, p0, Lm3/m;->i:Ljava/lang/String;
+    iput-object p1, p0, Lm3/m;->d:Lm3/z;
 
-    iput p2, p0, Lm3/m;->j:F
+    iput-object p2, p0, Lm3/m;->e:Lm3/A;
 
-    iput-object p3, p0, Lm3/m;->k:LE3/c;
-
-    iput-object p4, p0, Lm3/m;->l:LJ3/a;
-
-    iput-object p5, p0, Lm3/m;->m:Ljava/lang/String;
-
-    iput-boolean p6, p0, Lm3/m;->n:Z
-
-    iput p7, p0, Lm3/m;->o:I
-
-    iput p8, p0, Lm3/m;->p:I
+    iput-object p3, p0, Lm3/m;->f:LE3/l;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 9
+.method public final a()Ls0/h$c;
+    .locals 3
 
-    move-object v6, p1
+    new-instance v0, Lm3/l;
 
-    check-cast v6, Ld0/k;
+    iget-object v1, p0, Lm3/m;->e:Lm3/A;
 
-    check-cast p2, Ljava/lang/Integer;
+    iget-object v2, p0, Lm3/m;->f:LE3/l;
 
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object p0, p0, Lm3/m;->d:Lm3/z;
 
-    iget p1, p0, Lm3/m;->o:I
+    invoke-direct {v0, p0, v1, v2}, Lm3/l;-><init>(Lm3/z;Lm3/A;LE3/l;)V
 
-    or-int/lit8 p1, p1, 0x1
+    return-object v0
+.end method
 
-    invoke-static {p1}, Ld0/q;->C(I)I
+.method public final d(Ls0/h$c;)V
+    .locals 2
 
-    move-result v7
+    check-cast p1, Lm3/l;
 
-    iget-object v0, p0, Lm3/m;->i:Ljava/lang/String;
+    const-string v0, "node"
 
-    iget v1, p0, Lm3/m;->j:F
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iget-object v2, p0, Lm3/m;->k:LE3/c;
+    iget-object v0, p0, Lm3/m;->d:Lm3/z;
 
-    iget-object v3, p0, Lm3/m;->l:LJ3/a;
+    iput-object v0, p1, Lm3/l;->r:Lm3/z;
 
-    iget-object v4, p0, Lm3/m;->m:Ljava/lang/String;
+    const-string v0, "value"
 
-    iget-boolean v5, p0, Lm3/m;->n:Z
+    iget-object v1, p0, Lm3/m;->e:Lm3/A;
 
-    iget v8, p0, Lm3/m;->p:I
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    invoke-static/range {v0 .. v8}, Lm3/e;->k(Ljava/lang/String;FLE3/c;LJ3/a;Ljava/lang/String;ZLd0/k;II)V
+    iget-object v0, p1, Lm3/l;->w:Lm3/A;
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    invoke-static {v0, v1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p1, Lm3/l;->w:Lm3/A;
+
+    invoke-virtual {p1, v0, v1}, Lm3/l;->l2(Lm3/A;Lm3/A;)V
+
+    iput-object v1, p1, Lm3/l;->w:Lm3/A;
+
+    :cond_0
+    iget-object p0, p0, Lm3/m;->f:LE3/l;
+
+    iput-object p0, p1, Lm3/l;->s:LE3/l;
+
+    invoke-virtual {p1}, Lm3/l;->E0()V
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Lm3/m;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, Lm3/m;
+
+    iget-object v1, p0, Lm3/m;->d:Lm3/z;
+
+    iget-object v3, p1, Lm3/m;->d:Lm3/z;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget-object v1, p0, Lm3/m;->e:Lm3/A;
+
+    iget-object v3, p1, Lm3/m;->e:Lm3/A;
+
+    invoke-static {v1, v3}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_3
+
+    return v2
+
+    :cond_3
+    iget-object p0, p0, Lm3/m;->f:LE3/l;
+
+    iget-object p1, p1, Lm3/m;->f:LE3/l;
+
+    invoke-static {p0, p1}, Lkotlin/jvm/internal/n;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    move-result p0
+
+    if-nez p0, :cond_4
+
+    return v2
+
+    :cond_4
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    const/4 v0, 0x0
+
+    iget-object v1, p0, Lm3/m;->d:Lm3/z;
+
+    if-nez v1, :cond_0
+
+    move v1, v0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    move-result v1
+
+    :goto_0
+    mul-int/lit8 v1, v1, 0x1f
+
+    iget-object v2, p0, Lm3/m;->e:Lm3/A;
+
+    invoke-virtual {v2}, Lm3/A;->hashCode()I
+
+    move-result v2
+
+    add-int/2addr v2, v1
+
+    mul-int/lit8 v2, v2, 0x1f
+
+    iget-object p0, p0, Lm3/m;->f:LE3/l;
+
+    if-nez p0, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    :goto_1
+    add-int/2addr v2, v0
+
+    return v2
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "HazeEffectNodeElement(state="
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v1, p0, Lm3/m;->d:Lm3/z;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", style="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lm3/m;->e:Lm3/A;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string v1, ", block="
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Lm3/m;->f:LE3/l;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ")"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
 
     return-object p0
 .end method

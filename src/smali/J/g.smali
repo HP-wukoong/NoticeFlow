@@ -1,37 +1,43 @@
-.class public abstract LJ/g;
+.class public final LJ/g;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # static fields
-.field public static final a:Ld0/t;
-
-.field public static final b:Ld0/t;
+.field public static final a:LJ/f;
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, LD/E;
+    new-instance v0, LJ/e;
 
-    const/4 v1, 0x1
+    const/16 v1, 0x32
 
-    invoke-direct {v0, v1}, LD/E;-><init>(I)V
+    int-to-float v1, v1
 
-    new-instance v1, Ld0/t;
+    invoke-direct {v0, v1}, LJ/e;-><init>(F)V
 
-    invoke-direct {v1, v0}, Ld0/t;-><init>(LE3/a;)V
+    new-instance v1, LJ/f;
 
-    sput-object v1, LJ/g;->a:Ld0/t;
+    invoke-direct {v1, v0, v0, v0, v0}, LJ/b;-><init>(LJ/c;LJ/c;LJ/c;LJ/c;)V
 
-    new-instance v0, Ld0/t;
-
-    sget-object v1, LJ/f;->i:LJ/f;
-
-    invoke-direct {v0, v1}, Ld0/t;-><init>(LE3/a;)V
-
-    sput-object v0, LJ/g;->b:Ld0/t;
+    sput-object v1, LJ/g;->a:LJ/f;
 
     return-void
+.end method
+
+.method public static final a(F)LJ/f;
+    .locals 1
+
+    new-instance v0, LJ/d;
+
+    invoke-direct {v0, p0}, LJ/d;-><init>(F)V
+
+    new-instance p0, LJ/f;
+
+    invoke-direct {p0, v0, v0, v0, v0}, LJ/b;-><init>(LJ/c;LJ/c;LJ/c;LJ/c;)V
+
+    return-object p0
 .end method

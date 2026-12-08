@@ -1,112 +1,110 @@
 .class public final LW3/b;
-.super Ljava/lang/Object;
+.super LP3/d0;
 .source "SourceFile"
 
 # interfaces
-.implements LO3/j;
-.implements LO3/A0;
+.implements Ljava/util/concurrent/Executor;
 
 
-# instance fields
-.field public final i:LO3/l;
+# static fields
+.field public static final f:LW3/b;
 
-.field public final synthetic j:LW3/c;
+.field public static final g:LP3/A;
 
 
 # direct methods
-.method public constructor <init>(LW3/c;LO3/l;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LW3/b;
 
-    iput-object p1, p0, LW3/b;->j:LW3/c;
+    invoke-direct {v0}, LP3/d0;-><init>()V
 
-    iput-object p2, p0, LW3/b;->i:LO3/l;
+    sput-object v0, LW3/b;->f:LW3/b;
+
+    sget-object v0, LW3/j;->f:LW3/j;
+
+    sget v1, LU3/w;->a:I
+
+    const/16 v2, 0x40
+
+    if-ge v2, v1, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    move v1, v2
+
+    :goto_0
+    const/16 v2, 0xc
+
+    const-string v3, "kotlinx.coroutines.io.parallelism"
+
+    invoke-static {v1, v2, v3}, LJ0/i;->e(IILjava/lang/String;)I
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, LW3/j;->U(I)LP3/A;
+
+    move-result-object v0
+
+    sput-object v0, LW3/b;->g:LP3/A;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(LT3/q;I)V
+.method public final S(Lu3/g;Ljava/lang/Runnable;)V
     .locals 0
 
-    iget-object p0, p0, LW3/b;->i:LO3/l;
+    sget-object p0, LW3/b;->g:LP3/A;
 
-    invoke-virtual {p0, p1, p2}, LO3/l;->a(LT3/q;I)V
+    invoke-virtual {p0, p1, p2}, LP3/A;->S(Lu3/g;Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public final getContext()Lv3/h;
+.method public final U(I)LP3/A;
     .locals 0
 
-    iget-object p0, p0, LW3/b;->i:LO3/l;
+    const/4 p0, 0x1
 
-    iget-object p0, p0, LO3/l;->m:Lv3/h;
+    sget-object p1, LW3/j;->f:LW3/j;
 
-    return-object p0
-.end method
-
-.method public final k(Ljava/lang/Object;LE3/f;)LT3/s;
-    .locals 2
-
-    check-cast p1, Lq3/m;
-
-    new-instance p2, LO3/k;
-
-    const/4 v0, 0x3
-
-    iget-object v1, p0, LW3/b;->j:LW3/c;
-
-    invoke-direct {p2, v0, v1, p0}, LO3/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    iget-object p0, p0, LW3/b;->i:LO3/l;
-
-    invoke-virtual {p0, p1, p2}, LO3/l;->D(Ljava/lang/Object;LE3/f;)LT3/s;
+    invoke-virtual {p1, p0}, LW3/j;->U(I)LP3/A;
 
     move-result-object p0
 
-    if-eqz p0, :cond_0
-
-    sget-object p1, LW3/c;->g:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    const/4 p2, 0x0
-
-    invoke-virtual {p1, v1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->set(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    :cond_0
     return-object p0
 .end method
 
-.method public final r(Ljava/lang/Throwable;)Z
-    .locals 0
+.method public final close()V
+    .locals 1
 
-    iget-object p0, p0, LW3/b;->i:LO3/l;
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    invoke-virtual {p0, p1}, LO3/l;->r(Ljava/lang/Throwable;)Z
+    const-string v0, "Cannot be invoked on Dispatchers.IO"
 
-    move-result p0
+    invoke-direct {p0, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    return p0
+    throw p0
 .end method
 
-.method public final resumeWith(Ljava/lang/Object;)V
-    .locals 0
+.method public final execute(Ljava/lang/Runnable;)V
+    .locals 1
 
-    iget-object p0, p0, LW3/b;->i:LO3/l;
+    sget-object v0, Lu3/h;->d:Lu3/h;
 
-    invoke-virtual {p0, p1}, LO3/l;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {p0, v0, p1}, LW3/b;->S(Lu3/g;Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public final v(Ljava/lang/Object;)V
+.method public final toString()Ljava/lang/String;
     .locals 0
 
-    iget-object p0, p0, LW3/b;->i:LO3/l;
+    const-string p0, "Dispatchers.IO"
 
-    invoke-virtual {p0, p1}, LO3/l;->v(Ljava/lang/Object;)V
-
-    return-void
+    return-object p0
 .end method

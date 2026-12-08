@@ -24,7 +24,7 @@
     return p0
 .end method
 
-.method public setOnFitSystemWindowsListener(Ln/T;)V
+.method public setOnFitSystemWindowsListener(Lo/u;)V
     .locals 0
 
     return-void

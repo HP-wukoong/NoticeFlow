@@ -1,328 +1,480 @@
-.class public abstract LC1/b;
-.super Landroid/app/Activity;
+.class public final LC1/b;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements Landroidx/lifecycle/u;
-.implements LO1/e;
-
-
-# instance fields
-.field private final extraDataMap:Lq/P;
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "Lq/P;"
-        }
-    .end annotation
-.end field
-
-.field private final lifecycleRegistry:Landroidx/lifecycle/w;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
-
-    invoke-direct {p0}, Landroid/app/Activity;-><init>()V
-
-    new-instance v0, Lq/P;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1}, Lq/P;-><init>(I)V
-
-    iput-object v0, p0, LC1/b;->extraDataMap:Lq/P;
-
-    new-instance v0, Landroidx/lifecycle/w;
-
-    const/4 v1, 0x1
-
-    invoke-direct {v0, p0, v1}, Landroidx/lifecycle/w;-><init>(Landroidx/lifecycle/u;Z)V
-
-    iput-object v0, p0, LC1/b;->lifecycleRegistry:Landroidx/lifecycle/w;
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public dispatchKeyEvent(Landroid/view/KeyEvent;)Z
-    .locals 2
-
-    const-string v0, "event"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    move-result-object v0
-
-    const-string v1, "window.decorView"
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    sget-object v0, LO1/G;->a:[I
-
-    invoke-interface {p0, p1}, LO1/e;->superDispatchKeyEvent(Landroid/view/KeyEvent;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
-    .locals 2
-
-    const-string v0, "event"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    invoke-virtual {p0}, Landroid/app/Activity;->getWindow()Landroid/view/Window;
-
-    move-result-object v0
-
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    move-result-object v0
-
-    const-string v1, "window.decorView"
-
-    invoke-static {v0, v1}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    sget-object v0, LO1/G;->a:[I
-
-    invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyShortcutEvent(Landroid/view/KeyEvent;)Z
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public getExtraData(Ljava/lang/Class;)LC1/a;
-    .locals 1
+.method public static final varargs a([Lp3/l;)Landroid/os/Bundle;
+    .locals 9
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "<T:",
-            "LC1/a;",
-            ">(",
-            "Ljava/lang/Class<",
-            "TT;>;)TT;"
+            "([",
+            "Lp3/l<",
+            "Ljava/lang/String;",
+            "+",
+            "Ljava/lang/Object;",
+            ">;)",
+            "Landroid/os/Bundle;"
         }
     .end annotation
 
-    .annotation runtime Lq3/a;
-    .end annotation
+    new-instance v0, Landroid/os/Bundle;
 
-    const-string v0, "extraDataClass"
+    array-length v1, p0
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Landroid/os/Bundle;-><init>(I)V
 
-    iget-object p0, p0, LC1/b;->extraDataMap:Lq/P;
+    array-length v1, p0
 
-    invoke-virtual {p0, p1}, Lq/P;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    const/4 v2, 0x0
+
+    :goto_0
+    if-ge v2, v1, :cond_1d
+
+    aget-object v3, p0, v2
+
+    iget-object v4, v3, Lp3/l;->d:Ljava/lang/Object;
+
+    check-cast v4, Ljava/lang/String;
+
+    iget-object v3, v3, Lp3/l;->e:Ljava/lang/Object;
+
+    if-nez v3, :cond_0
+
+    const/4 v3, 0x0
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    goto/16 :goto_1
+
+    :cond_0
+    instance-of v5, v3, Ljava/lang/Boolean;
+
+    if-eqz v5, :cond_1
+
+    check-cast v3, Ljava/lang/Boolean;
+
+    invoke-virtual {v3}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v3
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
+
+    goto/16 :goto_1
+
+    :cond_1
+    instance-of v5, v3, Ljava/lang/Byte;
+
+    if-eqz v5, :cond_2
+
+    check-cast v3, Ljava/lang/Number;
+
+    invoke-virtual {v3}, Ljava/lang/Number;->byteValue()B
+
+    move-result v3
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putByte(Ljava/lang/String;B)V
+
+    goto/16 :goto_1
+
+    :cond_2
+    instance-of v5, v3, Ljava/lang/Character;
+
+    if-eqz v5, :cond_3
+
+    check-cast v3, Ljava/lang/Character;
+
+    invoke-virtual {v3}, Ljava/lang/Character;->charValue()C
+
+    move-result v3
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putChar(Ljava/lang/String;C)V
+
+    goto/16 :goto_1
+
+    :cond_3
+    instance-of v5, v3, Ljava/lang/Double;
+
+    if-eqz v5, :cond_4
+
+    check-cast v3, Ljava/lang/Number;
+
+    invoke-virtual {v3}, Ljava/lang/Number;->doubleValue()D
+
+    move-result-wide v5
+
+    invoke-virtual {v0, v4, v5, v6}, Landroid/os/BaseBundle;->putDouble(Ljava/lang/String;D)V
+
+    goto/16 :goto_1
+
+    :cond_4
+    instance-of v5, v3, Ljava/lang/Float;
+
+    if-eqz v5, :cond_5
+
+    check-cast v3, Ljava/lang/Number;
+
+    invoke-virtual {v3}, Ljava/lang/Number;->floatValue()F
+
+    move-result v3
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
+
+    goto/16 :goto_1
+
+    :cond_5
+    instance-of v5, v3, Ljava/lang/Integer;
+
+    if-eqz v5, :cond_6
+
+    check-cast v3, Ljava/lang/Number;
+
+    invoke-virtual {v3}, Ljava/lang/Number;->intValue()I
+
+    move-result v3
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
+
+    goto/16 :goto_1
+
+    :cond_6
+    instance-of v5, v3, Ljava/lang/Long;
+
+    if-eqz v5, :cond_7
+
+    check-cast v3, Ljava/lang/Number;
+
+    invoke-virtual {v3}, Ljava/lang/Number;->longValue()J
+
+    move-result-wide v5
+
+    invoke-virtual {v0, v4, v5, v6}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
+
+    goto/16 :goto_1
+
+    :cond_7
+    instance-of v5, v3, Ljava/lang/Short;
+
+    if-eqz v5, :cond_8
+
+    check-cast v3, Ljava/lang/Number;
+
+    invoke-virtual {v3}, Ljava/lang/Number;->shortValue()S
+
+    move-result v3
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putShort(Ljava/lang/String;S)V
+
+    goto/16 :goto_1
+
+    :cond_8
+    instance-of v5, v3, Landroid/os/Bundle;
+
+    if-eqz v5, :cond_9
+
+    check-cast v3, Landroid/os/Bundle;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putBundle(Ljava/lang/String;Landroid/os/Bundle;)V
+
+    goto/16 :goto_1
+
+    :cond_9
+    instance-of v5, v3, Ljava/lang/CharSequence;
+
+    if-eqz v5, :cond_a
+
+    check-cast v3, Ljava/lang/CharSequence;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putCharSequence(Ljava/lang/String;Ljava/lang/CharSequence;)V
+
+    goto/16 :goto_1
+
+    :cond_a
+    instance-of v5, v3, Landroid/os/Parcelable;
+
+    if-eqz v5, :cond_b
+
+    check-cast v3, Landroid/os/Parcelable;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
+    goto/16 :goto_1
+
+    :cond_b
+    instance-of v5, v3, [Z
+
+    if-eqz v5, :cond_c
+
+    check-cast v3, [Z
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putBooleanArray(Ljava/lang/String;[Z)V
+
+    goto/16 :goto_1
+
+    :cond_c
+    instance-of v5, v3, [B
+
+    if-eqz v5, :cond_d
+
+    check-cast v3, [B
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putByteArray(Ljava/lang/String;[B)V
+
+    goto/16 :goto_1
+
+    :cond_d
+    instance-of v5, v3, [C
+
+    if-eqz v5, :cond_e
+
+    check-cast v3, [C
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putCharArray(Ljava/lang/String;[C)V
+
+    goto/16 :goto_1
+
+    :cond_e
+    instance-of v5, v3, [D
+
+    if-eqz v5, :cond_f
+
+    check-cast v3, [D
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putDoubleArray(Ljava/lang/String;[D)V
+
+    goto/16 :goto_1
+
+    :cond_f
+    instance-of v5, v3, [F
+
+    if-eqz v5, :cond_10
+
+    check-cast v3, [F
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putFloatArray(Ljava/lang/String;[F)V
+
+    goto/16 :goto_1
+
+    :cond_10
+    instance-of v5, v3, [I
+
+    if-eqz v5, :cond_11
+
+    check-cast v3, [I
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putIntArray(Ljava/lang/String;[I)V
+
+    goto/16 :goto_1
+
+    :cond_11
+    instance-of v5, v3, [J
+
+    if-eqz v5, :cond_12
+
+    check-cast v3, [J
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putLongArray(Ljava/lang/String;[J)V
+
+    goto/16 :goto_1
+
+    :cond_12
+    instance-of v5, v3, [S
+
+    if-eqz v5, :cond_13
+
+    check-cast v3, [S
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putShortArray(Ljava/lang/String;[S)V
+
+    goto/16 :goto_1
+
+    :cond_13
+    instance-of v5, v3, [Ljava/lang/Object;
+
+    const/16 v6, 0x22
+
+    const-string v7, " for key \""
+
+    if-eqz v5, :cond_18
+
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v5
+
+    invoke-virtual {v5}, Ljava/lang/Class;->getComponentType()Ljava/lang/Class;
+
+    move-result-object v5
+
+    invoke-static {v5}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    const-class v8, Landroid/os/Parcelable;
+
+    invoke-virtual {v8, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_14
+
+    check-cast v3, [Landroid/os/Parcelable;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putParcelableArray(Ljava/lang/String;[Landroid/os/Parcelable;)V
+
+    goto/16 :goto_1
+
+    :cond_14
+    const-class v8, Ljava/lang/String;
+
+    invoke-virtual {v8, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_15
+
+    check-cast v3, [Ljava/lang/String;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/BaseBundle;->putStringArray(Ljava/lang/String;[Ljava/lang/String;)V
+
+    goto :goto_1
+
+    :cond_15
+    const-class v8, Ljava/lang/CharSequence;
+
+    invoke-virtual {v8, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_16
+
+    check-cast v3, [Ljava/lang/CharSequence;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putCharSequenceArray(Ljava/lang/String;[Ljava/lang/CharSequence;)V
+
+    goto :goto_1
+
+    :cond_16
+    const-class v8, Ljava/io/Serializable;
+
+    invoke-virtual {v8, v5}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_17
+
+    check-cast v3, Ljava/io/Serializable;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putSerializable(Ljava/lang/String;Ljava/io/Serializable;)V
+
+    goto :goto_1
+
+    :cond_17
+    invoke-virtual {v5}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
 
     move-result-object p0
 
-    if-nez p0, :cond_0
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    const/4 p0, 0x0
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    return-object p0
+    const-string v2, "Illegal value array type "
 
-    :cond_0
-    new-instance p0, Ljava/lang/ClassCastException;
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    throw p0
-.end method
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public getLifecycle()Landroidx/lifecycle/p;
-    .locals 0
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, LC1/b;->lifecycleRegistry:Landroidx/lifecycle/w;
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
-    return-object p0
-.end method
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-.method public onCreate(Landroid/os/Bundle;)V
-    .locals 0
+    move-result-object p0
 
-    invoke-super {p0, p1}, Landroid/app/Activity;->onCreate(Landroid/os/Bundle;)V
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    sget p1, Landroidx/lifecycle/E;->i:I
+    throw v0
 
-    invoke-static {p0}, Landroidx/lifecycle/C;->b(Landroid/app/Activity;)V
+    :cond_18
+    instance-of v5, v3, Ljava/io/Serializable;
 
-    return-void
-.end method
+    if-eqz v5, :cond_19
 
-.method public onSaveInstanceState(Landroid/os/Bundle;)V
-    .locals 3
+    check-cast v3, Ljava/io/Serializable;
 
-    const-string v0, "outState"
-
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    iget-object v0, p0, LC1/b;->lifecycleRegistry:Landroidx/lifecycle/w;
-
-    sget-object v1, Landroidx/lifecycle/o;->i:Landroidx/lifecycle/o;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v1, Landroidx/lifecycle/o;->k:Landroidx/lifecycle/o;
-
-    const-string v2, "setCurrentState"
-
-    invoke-virtual {v0, v2}, Landroidx/lifecycle/w;->d(Ljava/lang/String;)V
-
-    invoke-virtual {v0, v1}, Landroidx/lifecycle/w;->f(Landroidx/lifecycle/o;)V
-
-    invoke-super {p0, p1}, Landroid/app/Activity;->onSaveInstanceState(Landroid/os/Bundle;)V
-
-    return-void
-.end method
-
-.method public putExtraData(LC1/a;)V
-    .locals 0
-    .annotation runtime Lq3/a;
-    .end annotation
-
-    const-string p0, "extraData"
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
-
-    const/4 p0, 0x0
-
-    throw p0
-.end method
-
-.method public final shouldDumpInternalState([Ljava/lang/String;)Z
-    .locals 2
-
-    const/4 p0, 0x0
-
-    const/4 v0, 0x1
-
-    if-eqz p1, :cond_3
-
-    array-length v1, p1
-
-    if-nez v1, :cond_0
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putSerializable(Ljava/lang/String;Ljava/io/Serializable;)V
 
     goto :goto_1
 
-    :cond_0
-    aget-object p1, p1, p0
+    :cond_19
+    instance-of v5, v3, Landroid/os/IBinder;
 
-    invoke-virtual {p1}, Ljava/lang/String;->hashCode()I
+    if-eqz v5, :cond_1a
 
-    move-result v1
+    check-cast v3, Landroid/os/IBinder;
 
-    sparse-switch v1, :sswitch_data_0
-
-    goto :goto_1
-
-    :sswitch_0
-    const-string v1, "--autofill"
-
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putBinder(Ljava/lang/String;Landroid/os/IBinder;)V
 
     goto :goto_1
 
-    :cond_1
-    :goto_0
-    move p0, v0
+    :cond_1a
+    instance-of v5, v3, Landroid/util/Size;
+
+    if-eqz v5, :cond_1b
+
+    check-cast v3, Landroid/util/Size;
+
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putSize(Ljava/lang/String;Landroid/util/Size;)V
 
     goto :goto_1
 
-    :sswitch_1
-    const-string v1, "--contentcapture"
+    :cond_1b
+    instance-of v5, v3, Landroid/util/SizeF;
 
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-eqz v5, :cond_1c
 
-    move-result p1
+    check-cast v3, Landroid/util/SizeF;
 
-    if-nez p1, :cond_1
+    invoke-virtual {v0, v4, v3}, Landroid/os/Bundle;->putSizeF(Ljava/lang/String;Landroid/util/SizeF;)V
 
-    goto :goto_1
-
-    :sswitch_2
-    const-string v1, "--list-dumpables"
-
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_2
-
-    goto :goto_1
-
-    :sswitch_3
-    const-string v1, "--dump-dumpable"
-
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x21
-
-    if-lt p1, v1, :cond_3
-
-    goto :goto_0
-
-    :sswitch_4
-    const-string v1, "--translation"
-
-    invoke-virtual {p1, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_1
-
-    :cond_3
     :goto_1
-    xor-int/2addr p0, v0
+    add-int/lit8 v2, v2, 0x1
 
-    return p0
+    goto/16 :goto_0
 
-    nop
+    :cond_1c
+    invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    :sswitch_data_0
-    .sparse-switch
-        -0x2673d6ef -> :sswitch_4
-        0x5fd0f67 -> :sswitch_3
-        0x1c2b8816 -> :sswitch_2
-        0x4519f64d -> :sswitch_1
-        0x56b9c952 -> :sswitch_0
-    .end sparse-switch
-.end method
+    move-result-object p0
 
-.method public superDispatchKeyEvent(Landroid/view/KeyEvent;)Z
-    .locals 1
+    invoke-virtual {p0}, Ljava/lang/Class;->getCanonicalName()Ljava/lang/String;
 
-    const-string v0, "event"
+    move-result-object p0
 
-    invoke-static {p1, v0}, Lkotlin/jvm/internal/m;->f(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v0, Ljava/lang/IllegalArgumentException;
 
-    invoke-super {p0, p1}, Landroid/app/Activity;->dispatchKeyEvent(Landroid/view/KeyEvent;)Z
+    new-instance v1, Ljava/lang/StringBuilder;
 
-    move-result p0
+    const-string v2, "Illegal value type "
 
-    return p0
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1, v6}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_1d
+    return-object v0
 .end method

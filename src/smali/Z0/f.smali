@@ -1,49 +1,78 @@
 .class public final LZ0/f;
-.super Lx3/c;
+.super Ls0/h$c;
 .source "SourceFile"
+
+# interfaces
+.implements LR0/E0;
 
 
 # instance fields
-.field public synthetic i:Ljava/lang/Object;
+.field public r:Z
 
-.field public final synthetic j:LZ0/g;
+.field public final s:Z
 
-.field public k:I
+.field public t:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "-",
+            "LZ0/J;",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public constructor <init>(LZ0/g;Lx3/c;)V
+.method public constructor <init>(ZZLE3/l;)V
     .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(ZZ",
+            "LE3/l<",
+            "-",
+            "LZ0/J;",
+            "Lp3/C;",
+            ">;)V"
+        }
+    .end annotation
 
-    iput-object p1, p0, LZ0/f;->j:LZ0/g;
+    invoke-direct {p0}, Ls0/h$c;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-boolean p1, p0, LZ0/f;->r:Z
+
+    iput-boolean p2, p0, LZ0/f;->s:Z
+
+    iput-object p3, p0, LZ0/f;->t:LE3/l;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final V1(LZ0/J;)V
+    .locals 0
 
-    iput-object p1, p0, LZ0/f;->i:Ljava/lang/Object;
+    iget-object p0, p0, LZ0/f;->t:LE3/l;
 
-    iget p1, p0, LZ0/f;->k:I
+    invoke-interface {p0, p1}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    const/high16 v0, -0x80000000
+    return-void
+.end method
 
-    or-int/2addr p1, v0
+.method public final u1()Z
+    .locals 0
 
-    iput p1, p0, LZ0/f;->k:I
+    iget-boolean p0, p0, LZ0/f;->s:Z
 
-    iget-object p1, p0, LZ0/f;->j:LZ0/g;
+    return p0
+.end method
 
-    const/4 v0, 0x0
+.method public final z1()Z
+    .locals 0
 
-    invoke-virtual {p1, v0, p0}, LZ0/g;->b(FLx3/c;)Ljava/lang/Object;
+    iget-boolean p0, p0, LZ0/f;->r:Z
 
-    move-result-object p0
-
-    return-object p0
+    return p0
 .end method

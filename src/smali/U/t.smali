@@ -2,25 +2,14 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/g;
 
-
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+# direct methods
+.method public static bridge synthetic a(Landroid/view/inputmethod/CursorAnchorInfo$Builder;Landroid/view/inputmethod/EditorBoundsInfo;)Landroid/view/inputmethod/CursorAnchorInfo$Builder;
     .locals 0
 
-    check-cast p1, Lv3/h;
+    invoke-virtual {p0, p1}, Landroid/view/inputmethod/CursorAnchorInfo$Builder;->setEditorBoundsInfo(Landroid/view/inputmethod/EditorBoundsInfo;)Landroid/view/inputmethod/CursorAnchorInfo$Builder;
 
-    check-cast p2, Landroid/content/Context;
-
-    check-cast p3, LU/v;
-
-    check-cast p4, Lk1/b;
-
-    new-instance p0, LU/s;
-
-    invoke-direct {p0, p1, p2, p3, p4}, LU/s;-><init>(Lv3/h;Landroid/content/Context;LU/v;Lk1/b;)V
+    move-result-object p0
 
     return-object p0
 .end method

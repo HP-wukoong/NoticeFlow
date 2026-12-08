@@ -1,27 +1,13 @@
-.class public abstract LU/N;
+.class public final synthetic LU/N;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:Ld0/t;
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public static bridge synthetic a(Ljava/lang/Object;)Landroid/view/inputmethod/SelectGesture;
+    .locals 0
 
-    new-instance v0, LD/E;
+    check-cast p0, Landroid/view/inputmethod/SelectGesture;
 
-    const/4 v1, 0x5
-
-    invoke-direct {v0, v1}, LD/E;-><init>(I)V
-
-    new-instance v1, Ld0/t;
-
-    invoke-direct {v1, v0}, Ld0/t;-><init>(LE3/a;)V
-
-    sput-object v1, LU/N;->a:Ld0/t;
-
-    return-void
+    return-object p0
 .end method

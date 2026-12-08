@@ -1,86 +1,271 @@
-.class public final synthetic LV2/a;
+.class public final LV2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/f;
+.implements Lz0/K;
 
 
 # instance fields
-.field public final synthetic i:Lm3/o;
+.field public d:J
 
-.field public final synthetic j:Z
+.field public e:F
 
-.field public final synthetic k:Z
+.field public f:F
 
-.field public final synthetic l:Lcom/spark/noticeflow/MainActivity;
+.field public g:F
 
-.field public final synthetic m:Landroid/content/SharedPreferences;
+.field public h:F
 
-.field public final synthetic n:Ld0/b0;
-
-.field public final synthetic o:Ld0/b0;
+.field public i:Lz0/d0;
 
 
-# direct methods
-.method public synthetic constructor <init>(Lm3/o;ZZLcom/spark/noticeflow/MainActivity;Landroid/content/SharedPreferences;Ld0/b0;Ld0/b0;)V
-    .locals 0
+# virtual methods
+.method public final A0(Lz0/d0;)V
+    .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "<set-?>"
 
-    iput-object p1, p0, LV2/a;->i:Lm3/o;
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    iput-boolean p2, p0, LV2/a;->j:Z
-
-    iput-boolean p3, p0, LV2/a;->k:Z
-
-    iput-object p4, p0, LV2/a;->l:Lcom/spark/noticeflow/MainActivity;
-
-    iput-object p5, p0, LV2/a;->m:Landroid/content/SharedPreferences;
-
-    iput-object p6, p0, LV2/a;->n:Ld0/b0;
-
-    iput-object p7, p0, LV2/a;->o:Ld0/b0;
+    iput-object p1, p0, LV2/a;->i:Lz0/d0;
 
     return-void
 .end method
 
+.method public final A1()F
+    .locals 0
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 10
+    iget p0, p0, LV2/a;->h:F
 
-    move-object v7, p1
+    return p0
+.end method
 
-    check-cast v7, LB/j0;
+.method public final E()F
+    .locals 0
 
-    move-object v8, p2
+    iget p0, p0, LV2/a;->g:F
 
-    check-cast v8, Ld0/k;
+    return p0
+.end method
 
-    check-cast p3, Ljava/lang/Integer;
+.method public final H()F
+    .locals 0
 
-    invoke-virtual {p3}, Ljava/lang/Integer;->intValue()I
+    iget p0, p0, LV2/a;->f:F
 
-    move-result v9
+    return p0
+.end method
 
-    iget-object v0, p0, LV2/a;->i:Lm3/o;
+.method public final I(Lz0/y;)V
+    .locals 0
 
-    iget-boolean v1, p0, LV2/a;->j:Z
+    return-void
+.end method
 
-    iget-boolean v2, p0, LV2/a;->k:Z
+.method public final I0(Z)V
+    .locals 0
 
-    iget-object v3, p0, LV2/a;->l:Lcom/spark/noticeflow/MainActivity;
+    return-void
+.end method
 
-    iget-object v4, p0, LV2/a;->m:Landroid/content/SharedPreferences;
+.method public final J(F)V
+    .locals 0
 
-    iget-object v5, p0, LV2/a;->n:Ld0/b0;
+    return-void
+.end method
 
-    iget-object v6, p0, LV2/a;->o:Ld0/b0;
+.method public final P0()V
+    .locals 0
 
-    invoke-static/range {v0 .. v9}, Lcom/spark/noticeflow/MainActivity;->n(Lm3/o;ZZLcom/spark/noticeflow/MainActivity;Landroid/content/SharedPreferences;Ld0/b0;Ld0/b0;LB/j0;Ld0/k;I)Lq3/m;
+    return-void
+.end method
 
-    move-result-object p0
+.method public final Q0(J)V
+    .locals 0
 
-    return-object p0
+    return-void
+.end method
+
+.method public final R0(F)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final T0(J)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final W0(F)V
+    .locals 0
+
+    iput p1, p0, LV2/a;->h:F
+
+    return-void
+.end method
+
+.method public final a()J
+    .locals 2
+
+    iget-wide v0, p0, LV2/a;->d:J
+
+    return-wide v0
+.end method
+
+.method public final c(LB0/b;Lo1/c;LE3/l;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LB0/b;",
+            "Lo1/c;",
+            "LE3/l<",
+            "-",
+            "Lz0/K;",
+            "Lp3/C;",
+            ">;)V"
+        }
+    .end annotation
+
+    const-string v0, "<this>"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "density"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "layerBlock"
+
+    invoke-static {p3, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object v0, p1, LB0/b;->a:Ljava/lang/Object;
+
+    check-cast v0, LB0/a$b;
+
+    invoke-virtual {v0}, LB0/a$b;->d()J
+
+    move-result-wide v0
+
+    iput-wide v0, p0, LV2/a;->d:J
+
+    invoke-interface {p2}, Lo1/c;->getDensity()F
+
+    move-result v0
+
+    iput v0, p0, LV2/a;->e:F
+
+    invoke-interface {p2}, Lo1/c;->H()F
+
+    move-result p2
+
+    iput p2, p0, LV2/a;->f:F
+
+    invoke-interface {p3, p0}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    iget p2, p0, LV2/a;->g:F
+
+    iget p0, p0, LV2/a;->h:F
+
+    const/4 p3, 0x0
+
+    cmpg-float v0, p2, p3
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    cmpg-float p3, p0, p3
+
+    if-nez p3, :cond_1
+
+    :goto_0
+    return-void
+
+    :cond_1
+    const/high16 p3, 0x3f800000    # 1.0f
+
+    div-float p2, p3, p2
+
+    div-float/2addr p3, p0
+
+    const-wide/16 v0, 0x0
+
+    invoke-virtual {p1, p2, p3, v0, v1}, LB0/b;->d(FFJ)V
+
+    return-void
+.end method
+
+.method public final e(F)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final g1(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final getDensity()F
+    .locals 0
+
+    iget p0, p0, LV2/a;->e:F
+
+    return p0
+.end method
+
+.method public final i0()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final j0(F)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final l(I)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final m(Lz0/Z;)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final m0(J)V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final r()V
+    .locals 0
+
+    return-void
+.end method
+
+.method public final r0(F)V
+    .locals 0
+
+    iput p1, p0, LV2/a;->g:F
+
+    return-void
+.end method
+
+.method public final s1(F)V
+    .locals 0
+
+    return-void
 .end method

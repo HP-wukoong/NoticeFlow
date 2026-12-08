@@ -1,42 +1,35 @@
-.class public final LR2/a;
+.class public final synthetic LR2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/os/Handler$Callback;
 
+# direct methods
+.method public static bridge synthetic a(Landroid/graphics/RuntimeShader;FFFF)V
+    .locals 6
 
-# virtual methods
-.method public final handleMessage(Landroid/os/Message;)Z
+    const-string v1, "crop"
+
+    move-object v0, p0
+
+    move v2, p1
+
+    move v3, p2
+
+    move v4, p3
+
+    move v5, p4
+
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/RuntimeShader;->setFloatUniform(Ljava/lang/String;FFFF)V
+
+    return-void
+.end method
+
+.method public static bridge synthetic b(Landroid/graphics/RuntimeShader;I)V
     .locals 1
 
-    iget p0, p1, Landroid/os/Message;->what:I
+    const-string v0, "color"
 
-    if-eqz p0, :cond_1
+    invoke-virtual {p0, v0, p1}, Landroid/graphics/RuntimeShader;->setColorUniform(Ljava/lang/String;I)V
 
-    const/4 v0, 0x1
-
-    if-eq p0, v0, :cond_0
-
-    const/4 p0, 0x0
-
-    return p0
-
-    :cond_0
-    iget-object p0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
-
-    invoke-static {p0}, Lt/G;->c(Ljava/lang/Object;)Ljava/lang/ClassCastException;
-
-    move-result-object p0
-
-    throw p0
-
-    :cond_1
-    iget-object p0, p1, Landroid/os/Message;->obj:Ljava/lang/Object;
-
-    invoke-static {p0}, Lt/G;->c(Ljava/lang/Object;)Ljava/lang/ClassCastException;
-
-    move-result-object p0
-
-    throw p0
+    return-void
 .end method

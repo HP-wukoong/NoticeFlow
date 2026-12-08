@@ -1,127 +1,113 @@
-.class public abstract LT2/a;
+.class public final LT2/a;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
 # static fields
-.field public static final a:[I
-
-.field public static final b:[I
+.field public static final a:Lz0/z;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 3
 
-    const/high16 v0, 0x1010000
+    const/16 v0, 0x14
 
-    const v1, 0x7f030451
+    new-array v0, v0, [F
 
-    filled-new-array {v0, v1}, [I
+    fill-array-data v0, :array_0
 
-    move-result-object v0
+    new-instance v1, Lz0/z;
 
-    sput-object v0, LT2/a;->a:[I
+    new-instance v2, Landroid/graphics/ColorMatrixColorFilter;
 
-    const v0, 0x7f0302ed
+    invoke-direct {v2, v0}, Landroid/graphics/ColorMatrixColorFilter;-><init>([F)V
 
-    filled-new-array {v0}, [I
+    invoke-direct {v1, v2}, Lz0/y;-><init>(Landroid/graphics/ColorFilter;)V
 
-    move-result-object v0
+    iput-object v0, v1, Lz0/z;->b:[F
 
-    sput-object v0, LT2/a;->b:[I
+    sput-object v1, LT2/a;->a:Lz0/z;
 
     return-void
+
+    :array_0
+    .array-data 4
+        0x3fb25e35    # 1.3935f
+        -0x4148f5c3    # -0.3575f
+        -0x42ec8b44    # -0.036f
+        0x0
+        0x0
+        -0x4225e354    # -0.1065f
+        0x3f923d71    # 1.1425f
+        -0x42ec8b44    # -0.036f
+        0x0
+        0x0
+        -0x4225e354    # -0.1065f
+        -0x4148f5c3    # -0.3575f
+        0x3fbb645a    # 1.464f
+        0x0
+        0x0
+        0x0
+        0x0
+        0x0
+        0x3f800000    # 1.0f
+        0x0
+    .end array-data
 .end method
 
-.method public static a(Landroid/content/Context;Landroid/util/AttributeSet;II)Landroid/content/Context;
-    .locals 2
+.method public static final a(LR2/g;)V
+    .locals 3
 
-    sget-object v0, LT2/a;->b:[I
+    const-string v0, "<this>"
 
-    invoke-virtual {p0, p1, v0, p2, p3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+    invoke-static {p0, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result-object p2
+    const-string v0, "colorFilter"
 
-    const/4 p3, 0x0
+    sget-object v1, LT2/a;->a:Lz0/z;
 
-    invoke-virtual {p2, p3, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
+    invoke-static {v1, v0}, Lkotlin/jvm/internal/n;->f(Ljava/lang/Object;Ljava/lang/String;)V
 
-    move-result v0
+    invoke-interface {p0}, LR2/g;->P()Lz0/Z;
 
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    move-result-object v0
 
-    instance-of p2, p0, Ll/a;
+    iget-object v1, v1, Lz0/y;->a:Landroid/graphics/ColorFilter;
 
-    const/4 v1, 0x1
+    const-string v2, "createColorFilterEffect(...)"
 
-    if-eqz p2, :cond_0
+    if-eqz v0, :cond_0
 
-    move-object p2, p0
+    invoke-virtual {v0}, Lz0/Z;->a()Landroid/graphics/RenderEffect;
 
-    check-cast p2, Ll/a;
+    move-result-object v0
 
-    iget p2, p2, Ll/a;->a:I
+    invoke-static {v1, v0}, Landroid/graphics/RenderEffect;->createColorFilterEffect(Landroid/graphics/ColorFilter;Landroid/graphics/RenderEffect;)Landroid/graphics/RenderEffect;
 
-    if-ne p2, v0, :cond_0
+    move-result-object v0
 
-    move p2, v1
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v1, Lz0/n;
+
+    invoke-direct {v1, v0}, Lz0/n;-><init>(Landroid/graphics/RenderEffect;)V
 
     goto :goto_0
 
     :cond_0
-    move p2, p3
+    invoke-static {v1}, Landroid/graphics/RenderEffect;->createColorFilterEffect(Landroid/graphics/ColorFilter;)Landroid/graphics/RenderEffect;
+
+    move-result-object v0
+
+    invoke-static {v0, v2}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    new-instance v1, Lz0/n;
+
+    invoke-direct {v1, v0}, Lz0/n;-><init>(Landroid/graphics/RenderEffect;)V
 
     :goto_0
-    if-eqz v0, :cond_4
+    invoke-interface {p0, v1}, LR2/g;->m(Lz0/Z;)V
 
-    if-eqz p2, :cond_1
-
-    goto :goto_2
-
-    :cond_1
-    new-instance p2, Ll/a;
-
-    invoke-direct {p2, p0}, Landroid/content/ContextWrapper;-><init>(Landroid/content/Context;)V
-
-    iput v0, p2, Ll/a;->a:I
-
-    sget-object v0, LT2/a;->a:[I
-
-    invoke-virtual {p0, p1, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p3, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    move-result p1
-
-    invoke-virtual {p0, v1, p3}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    move-result p3
-
-    invoke-virtual {p0}, Landroid/content/res/TypedArray;->recycle()V
-
-    if-eqz p1, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    move p1, p3
-
-    :goto_1
-    if-eqz p1, :cond_3
-
-    invoke-virtual {p2}, Ll/a;->getTheme()Landroid/content/res/Resources$Theme;
-
-    move-result-object p0
-
-    invoke-virtual {p0, p1, v1}, Landroid/content/res/Resources$Theme;->applyStyle(IZ)V
-
-    :cond_3
-    return-object p2
-
-    :cond_4
-    :goto_2
-    return-object p0
+    return-void
 .end method

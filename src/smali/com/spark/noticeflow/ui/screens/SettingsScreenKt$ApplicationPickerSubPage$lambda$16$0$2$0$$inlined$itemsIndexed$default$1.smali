@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LE3/l;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->ApplicationPickerSubPage(Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;LE3/a;Ld0/k;I)V
+    value = Lcom/spark/noticeflow/ui/screens/SettingsScreenKt;->ApplicationPickerSubPage(Lcom/spark/noticeflow/ui/screens/ApplicationPickerMode;LE3/a;Lb0/n;I)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -19,7 +19,10 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LE3/c;"
+        "LE3/l<",
+        "Ljava/lang/Integer;",
+        "Ljava/lang/Object;",
+        ">;"
     }
 .end annotation
 
@@ -27,14 +30,14 @@
 # instance fields
 .field final synthetic $items:Ljava/util/List;
 
-.field final synthetic $key:LE3/e;
+.field final synthetic $key:LE3/p;
 
 
 # direct methods
-.method public constructor <init>(LE3/e;Ljava/util/List;)V
+.method public constructor <init>(LE3/p;Ljava/util/List;)V
     .locals 0
 
-    iput-object p1, p0, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt$ApplicationPickerSubPage$lambda$16$0$2$0$$inlined$itemsIndexed$default$1;->$key:LE3/e;
+    iput-object p1, p0, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt$ApplicationPickerSubPage$lambda$16$0$2$0$$inlined$itemsIndexed$default$1;->$key:LE3/p;
 
     iput-object p2, p0, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt$ApplicationPickerSubPage$lambda$16$0$2$0$$inlined$itemsIndexed$default$1;->$items:Ljava/util/List;
 
@@ -49,7 +52,7 @@
     .locals 2
 
     .line 2
-    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt$ApplicationPickerSubPage$lambda$16$0$2$0$$inlined$itemsIndexed$default$1;->$key:LE3/e;
+    iget-object v0, p0, Lcom/spark/noticeflow/ui/screens/SettingsScreenKt$ApplicationPickerSubPage$lambda$16$0$2$0$$inlined$itemsIndexed$default$1;->$key:LE3/p;
 
     invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -61,7 +64,7 @@
 
     move-result-object p0
 
-    invoke-interface {v0, v1, p0}, LE3/e;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, p0}, LE3/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 

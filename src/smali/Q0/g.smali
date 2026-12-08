@@ -1,27 +1,38 @@
-.class public abstract LQ0/g;
+.class public interface abstract LQ0/g;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Ls0/h$b;
 
-# static fields
-.field public static final a:Ln0/f;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "Ls0/h$b;"
+    }
+.end annotation
 
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 4
+# virtual methods
+.method public abstract getKey()LQ0/h;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "LQ0/h<",
+            "TT;>;"
+        }
+    .end annotation
+.end method
 
-    new-instance v0, Ln0/f;
-
-    const v1, 0x2637f2a9
-
-    const/4 v2, 0x0
-
-    sget-object v3, LQ0/f;->j:LQ0/f;
-
-    invoke-direct {v0, v1, v2, v3}, Ln0/f;-><init>(IZLq3/c;)V
-
-    sput-object v0, LQ0/g;->a:Ln0/f;
-
-    return-void
+.method public abstract getValue()Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TT;"
+        }
+    .end annotation
 .end method

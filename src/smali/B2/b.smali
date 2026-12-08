@@ -1,471 +1,124 @@
-.class public final LB2/b;
-.super LU/M;
+.class public final enum LB2/b;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LB2/b;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final enum f:LB2/b;
+
+.field public static final enum g:LB2/b;
+
+.field public static final synthetic h:[LB2/b;
+
+
 # instance fields
-.field public A:I
+.field public final d:Z
 
-.field public final synthetic B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-.field public z:I
+.field public final e:Z
 
 
 # direct methods
-.method public constructor <init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 7
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LB2/b;
 
-    iput-object p1, p0, LB2/b;->B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    const/4 p1, -0x1
-
-    iput p1, p0, LB2/b;->A:I
-
-    return-void
-.end method
-
-
-# virtual methods
-.method public final d(Landroid/view/View;I)I
-    .locals 3
-
-    sget-object v0, LO1/G;->a:[I
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutDirection()I
-
-    move-result v0
-
-    const/4 v1, 0x1
-
-    if-ne v0, v1, :cond_0
-
-    move v0, v1
-
-    goto :goto_0
-
-    :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    iget-object v2, p0, LB2/b;->B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    iget v2, v2, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:I
-
-    if-nez v2, :cond_2
-
-    if-eqz v0, :cond_1
-
-    iget v0, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p1
-
-    sub-int/2addr v0, p1
-
-    iget p0, p0, LB2/b;->z:I
-
-    goto :goto_2
-
-    :cond_1
-    iget v0, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p0
-
-    :goto_1
-    add-int/2addr p0, v0
-
-    goto :goto_2
-
-    :cond_2
-    if-ne v2, v1, :cond_4
-
-    if-eqz v0, :cond_3
-
-    iget v0, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p0
-
-    goto :goto_1
-
-    :cond_3
-    iget v0, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p1
-
-    sub-int/2addr v0, p1
-
-    iget p0, p0, LB2/b;->z:I
-
-    goto :goto_2
-
-    :cond_4
-    iget v0, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result v1
-
-    sub-int/2addr v0, v1
-
-    iget p0, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p1
-
-    add-int/2addr p0, p1
-
-    :goto_2
-    invoke-static {v0, p2}, Ljava/lang/Math;->max(II)I
-
-    move-result p1
-
-    invoke-static {p1, p0}, Ljava/lang/Math;->min(II)I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final e(Landroid/view/View;I)I
-    .locals 0
-
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final r(Landroid/view/View;)I
-    .locals 0
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p0
-
-    return p0
-.end method
-
-.method public final t(Landroid/view/View;I)V
-    .locals 0
-
-    iput p2, p0, LB2/b;->A:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p2
-
-    iput p2, p0, LB2/b;->z:I
-
-    invoke-virtual {p1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    move-result-object p1
-
-    if-eqz p1, :cond_0
-
-    iget-object p0, p0, LB2/b;->B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    const/4 p2, 0x1
-
-    iput-boolean p2, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:Z
-
-    invoke-interface {p1, p2}, Landroid/view/ViewParent;->requestDisallowInterceptTouchEvent(Z)V
-
-    const/4 p1, 0x0
-
-    iput-boolean p1, p0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->c:Z
-
-    :cond_0
-    return-void
-.end method
-
-.method public final u(I)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final v(Landroid/view/View;II)V
-    .locals 3
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result p3
-
-    int-to-float p3, p3
-
-    iget-object v0, p0, LB2/b;->B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    iget v1, v0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->e:F
-
-    mul-float/2addr p3, v1
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result v1
-
-    int-to-float v1, v1
-
-    iget v0, v0, Lcom/google/android/material/behavior/SwipeDismissBehavior;->f:F
-
-    mul-float/2addr v1, v0
-
-    iget p0, p0, LB2/b;->z:I
-
-    sub-int/2addr p2, p0
-
-    invoke-static {p2}, Ljava/lang/Math;->abs(I)I
-
-    move-result p0
-
-    int-to-float p0, p0
-
-    cmpg-float p2, p0, p3
-
-    const/high16 v0, 0x3f800000    # 1.0f
-
-    if-gtz p2, :cond_0
-
-    invoke-virtual {p1, v0}, Landroid/view/View;->setAlpha(F)V
-
-    return-void
-
-    :cond_0
-    cmpl-float p2, p0, v1
+    const-string v1, "ENABLED"
 
     const/4 v2, 0x0
 
-    if-ltz p2, :cond_1
+    const/4 v3, 0x1
 
-    invoke-virtual {p1, v2}, Landroid/view/View;->setAlpha(F)V
+    invoke-direct {v0, v1, v2, v3, v3}, LB2/b;-><init>(Ljava/lang/String;IZZ)V
+
+    sput-object v0, LB2/b;->f:LB2/b;
+
+    new-instance v1, LB2/b;
+
+    const-string v4, "READ_ONLY"
+
+    invoke-direct {v1, v4, v3, v3, v2}, LB2/b;-><init>(Ljava/lang/String;IZZ)V
+
+    new-instance v4, LB2/b;
+
+    const-string v5, "WRITE_ONLY"
+
+    const/4 v6, 0x2
+
+    invoke-direct {v4, v5, v6, v2, v3}, LB2/b;-><init>(Ljava/lang/String;IZZ)V
+
+    new-instance v3, LB2/b;
+
+    const-string v5, "DISABLED"
+
+    const/4 v6, 0x3
+
+    invoke-direct {v3, v5, v6, v2, v2}, LB2/b;-><init>(Ljava/lang/String;IZZ)V
+
+    sput-object v3, LB2/b;->g:LB2/b;
+
+    filled-new-array {v0, v1, v4, v3}, [LB2/b;
+
+    move-result-object v0
+
+    sput-object v0, LB2/b;->h:[LB2/b;
+
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
+.end method
 
-    :cond_1
-    sub-float/2addr p0, p3
+.method public constructor <init>(Ljava/lang/String;IZZ)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(ZZ)V"
+        }
+    .end annotation
 
-    sub-float/2addr v1, p3
+    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    div-float/2addr p0, v1
+    iput-boolean p3, p0, LB2/b;->d:Z
 
-    sub-float p0, v0, p0
-
-    invoke-static {v2, p0}, Ljava/lang/Math;->max(FF)F
-
-    move-result p0
-
-    invoke-static {p0, v0}, Ljava/lang/Math;->min(FF)F
-
-    move-result p0
-
-    invoke-virtual {p1, p0}, Landroid/view/View;->setAlpha(F)V
+    iput-boolean p4, p0, LB2/b;->e:Z
 
     return-void
 .end method
 
-.method public final w(Landroid/view/View;FF)V
-    .locals 8
+.method public static valueOf(Ljava/lang/String;)LB2/b;
+    .locals 1
 
-    const/4 p3, -0x1
+    const-class v0, LB2/b;
 
-    iput p3, p0, LB2/b;->A:I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
+    move-result-object p0
 
-    move-result p3
+    check-cast p0, LB2/b;
 
-    const/4 v0, 0x0
-
-    cmpl-float v1, p2, v0
-
-    const/4 v2, 0x0
-
-    iget-object v3, p0, LB2/b;->B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    const/4 v4, 0x1
-
-    if-eqz v1, :cond_5
-
-    sget-object v5, LO1/G;->a:[I
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutDirection()I
-
-    move-result v5
-
-    if-ne v5, v4, :cond_0
-
-    move v5, v4
-
-    goto :goto_0
-
-    :cond_0
-    move v5, v2
-
-    :goto_0
-    iget v6, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->d:I
-
-    const/4 v7, 0x2
-
-    if-ne v6, v7, :cond_1
-
-    goto :goto_1
-
-    :cond_1
-    if-nez v6, :cond_3
-
-    if-eqz v5, :cond_2
-
-    cmpg-float v1, p2, v0
-
-    if-gez v1, :cond_8
-
-    goto :goto_1
-
-    :cond_2
-    if-lez v1, :cond_8
-
-    goto :goto_1
-
-    :cond_3
-    if-ne v6, v4, :cond_8
-
-    if-eqz v5, :cond_4
-
-    if-lez v1, :cond_8
-
-    goto :goto_1
-
-    :cond_4
-    cmpg-float v1, p2, v0
-
-    if-gez v1, :cond_8
-
-    goto :goto_1
-
-    :cond_5
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result v1
-
-    iget v5, p0, LB2/b;->z:I
-
-    sub-int/2addr v1, v5
-
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    move-result v5
-
-    int-to-float v5, v5
-
-    const/high16 v6, 0x3f000000    # 0.5f
-
-    mul-float/2addr v5, v6
-
-    invoke-static {v5}, Ljava/lang/Math;->round(F)I
-
-    move-result v5
-
-    invoke-static {v1}, Ljava/lang/Math;->abs(I)I
-
-    move-result v1
-
-    if-lt v1, v5, :cond_8
-
-    :goto_1
-    cmpg-float p2, p2, v0
-
-    if-ltz p2, :cond_7
-
-    invoke-virtual {p1}, Landroid/view/View;->getLeft()I
-
-    move-result p2
-
-    iget v0, p0, LB2/b;->z:I
-
-    if-ge p2, v0, :cond_6
-
-    goto :goto_2
-
-    :cond_6
-    add-int/2addr v0, p3
-
-    goto :goto_3
-
-    :cond_7
-    :goto_2
-    iget p0, p0, LB2/b;->z:I
-
-    sub-int v0, p0, p3
-
-    :goto_3
-    move v2, v4
-
-    goto :goto_4
-
-    :cond_8
-    iget v0, p0, LB2/b;->z:I
-
-    :goto_4
-    iget-object p0, v3, Lcom/google/android/material/behavior/SwipeDismissBehavior;->a:LW1/d;
-
-    invoke-virtual {p1}, Landroid/view/View;->getTop()I
-
-    move-result p2
-
-    invoke-virtual {p0, v0, p2}, LW1/d;->o(II)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_9
-
-    new-instance p0, LB2/c;
-
-    invoke-direct {p0, v3, p1, v2}, LB2/c;-><init>(Lcom/google/android/material/behavior/SwipeDismissBehavior;Landroid/view/View;Z)V
-
-    sget-object p2, LO1/G;->a:[I
-
-    invoke-virtual {p1, p0}, Landroid/view/View;->postOnAnimation(Ljava/lang/Runnable;)V
-
-    :cond_9
-    return-void
+    return-object p0
 .end method
 
-.method public final z(Landroid/view/View;I)Z
-    .locals 2
+.method public static values()[LB2/b;
+    .locals 1
 
-    iget v0, p0, LB2/b;->A:I
+    sget-object v0, LB2/b;->h:[LB2/b;
 
-    const/4 v1, -0x1
+    invoke-virtual {v0}, [Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    if-eq v0, v1, :cond_0
+    move-result-object v0
 
-    if-ne v0, p2, :cond_1
+    check-cast v0, [LB2/b;
 
-    :cond_0
-    iget-object p0, p0, LB2/b;->B:Lcom/google/android/material/behavior/SwipeDismissBehavior;
-
-    invoke-virtual {p0, p1}, Lcom/google/android/material/behavior/SwipeDismissBehavior;->r(Landroid/view/View;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_1
-
-    const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    const/4 p0, 0x0
-
-    return p0
+    return-object v0
 .end method

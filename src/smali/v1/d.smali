@@ -1,37 +1,39 @@
 .class public final Lv1/d;
-.super Lv1/c;
+.super Lv1/g;
 .source "SourceFile"
 
 
-# direct methods
-.method public constructor <init>(LA1/h;)V
+# instance fields
+.field public b:Ljava/lang/CharSequence;
+
+
+# virtual methods
+.method public final a(Lv1/h;)V
     .locals 1
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget-object p1, p1, Lv1/h;->a:Landroid/app/Notification$Builder;
 
-    const/4 v0, 0x0
+    new-instance v0, Landroid/app/Notification$BigTextStyle;
 
-    iput-object v0, p0, Lv1/c;->a:Lv1/i;
+    invoke-direct {v0, p1}, Landroid/app/Notification$BigTextStyle;-><init>(Landroid/app/Notification$Builder;)V
 
-    const/4 v0, 0x0
+    const/4 p1, 0x0
 
-    iput v0, p0, Lv1/c;->b:F
+    invoke-virtual {v0, p1}, Landroid/app/Notification$BigTextStyle;->setBigContentTitle(Ljava/lang/CharSequence;)Landroid/app/Notification$BigTextStyle;
 
-    new-instance v0, Ljava/util/ArrayList;
+    move-result-object p1
 
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    iget-object p0, p0, Lv1/d;->b:Ljava/lang/CharSequence;
 
-    iput-object v0, p0, Lv1/c;->c:Ljava/util/ArrayList;
-
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Lv1/c;->e:Z
-
-    new-instance v0, Lv1/j;
-
-    invoke-direct {v0, p0, p1}, Lv1/j;-><init>(Lv1/d;LA1/h;)V
-
-    iput-object v0, p0, Lv1/c;->d:Lv1/b;
+    invoke-virtual {p1, p0}, Landroid/app/Notification$BigTextStyle;->bigText(Ljava/lang/CharSequence;)Landroid/app/Notification$BigTextStyle;
 
     return-void
+.end method
+
+.method public final b()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "androidx.core.app.NotificationCompat$BigTextStyle"
+
+    return-object p0
 .end method

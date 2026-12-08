@@ -1,33 +1,17 @@
-.class public final LE/C;
+.class public interface abstract LE/C;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# instance fields
-.field public final a:Ljava/lang/Object;
-
-.field public final b:Ljava/lang/Object;
-
-.field public c:I
-
-.field public d:Ln0/f;
-
-.field public final synthetic e:LE/D;
-
-
-# direct methods
-.method public constructor <init>(LE/D;ILjava/lang/Object;Ljava/lang/Object;)V
+# virtual methods
+.method public a(ILE3/l;LE3/l;Lm0/h;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance p0, Ljava/lang/IllegalStateException;
 
-    iput-object p1, p0, LE/C;->e:LE/D;
+    const-string p1, "The method is not implemented"
 
-    iput-object p3, p0, LE/C;->a:Ljava/lang/Object;
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    iput-object p4, p0, LE/C;->b:Ljava/lang/Object;
-
-    iput p2, p0, LE/C;->c:I
-
-    return-void
+    throw p0
 .end method

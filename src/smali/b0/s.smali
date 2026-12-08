@@ -1,226 +1,31 @@
-.class public final Lb0/s;
-.super Lx3/i;
+.class public final synthetic Lb0/s;
+.super Ljava/lang/Object;
 .source "SourceFile"
-
-# interfaces
-.implements LE3/e;
-
-
-# instance fields
-.field public final synthetic i:I
-
-.field public j:I
-
-.field public final synthetic k:La0/t2;
 
 
 # direct methods
-.method public synthetic constructor <init>(La0/t2;Lv3/c;I)V
+.method public static a(IIJ)I
     .locals 0
 
-    iput p3, p0, Lb0/s;->i:I
+    invoke-static {p2, p3}, Ljava/lang/Long;->hashCode(J)I
 
-    iput-object p1, p0, Lb0/s;->k:La0/t2;
+    move-result p2
 
-    const/4 p1, 0x2
+    add-int/2addr p2, p0
 
-    invoke-direct {p0, p1, p2}, Lx3/i;-><init>(ILv3/c;)V
+    mul-int/2addr p2, p1
 
-    return-void
+    return p2
 .end method
 
+.method public static b(Ljava/lang/String;)Lp3/g;
+    .locals 0
 
-# virtual methods
-.method public final create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-    .locals 1
+    invoke-static {p0}, Lb0/o;->b(Ljava/lang/String;)Ljava/lang/Void;
 
-    iget p1, p0, Lb0/s;->i:I
+    new-instance p0, Lp3/g;
 
-    packed-switch p1, :pswitch_data_0
-
-    new-instance p1, Lb0/s;
-
-    iget-object p0, p0, Lb0/s;->k:La0/t2;
-
-    const/4 v0, 0x1
-
-    invoke-direct {p1, p0, p2, v0}, Lb0/s;-><init>(La0/t2;Lv3/c;I)V
-
-    return-object p1
-
-    :pswitch_0
-    new-instance p1, Lb0/s;
-
-    iget-object p0, p0, Lb0/s;->k:La0/t2;
-
-    const/4 v0, 0x0
-
-    invoke-direct {p1, p0, p2, v0}, Lb0/s;-><init>(La0/t2;Lv3/c;I)V
-
-    return-object p1
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    iget v0, p0, Lb0/s;->i:I
-
-    check-cast p1, LO3/y;
-
-    check-cast p2, Lv3/c;
-
-    packed-switch v0, :pswitch_data_0
-
-    invoke-virtual {p0, p1, p2}, Lb0/s;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    check-cast p0, Lb0/s;
-
-    sget-object p1, Lq3/m;->a:Lq3/m;
-
-    invoke-virtual {p0, p1}, Lb0/s;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
+    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
 
     return-object p0
-
-    :pswitch_0
-    invoke-virtual {p0, p1, p2}, Lb0/s;->create(Ljava/lang/Object;Lv3/c;)Lv3/c;
-
-    move-result-object p0
-
-    check-cast p0, Lb0/s;
-
-    sget-object p1, Lq3/m;->a:Lq3/m;
-
-    invoke-virtual {p0, p1}, Lb0/s;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-
-    iget v0, p0, Lb0/s;->i:I
-
-    packed-switch v0, :pswitch_data_0
-
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    iget v1, p0, Lb0/s;->j:I
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_1
-
-    if-ne v1, v2, :cond_0
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    goto :goto_0
-
-    :cond_0
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_1
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    sget-object p1, Lv/b0;->j:Lv/b0;
-
-    iput v2, p0, Lb0/s;->j:I
-
-    iget-object v1, p0, Lb0/s;->k:La0/t2;
-
-    invoke-virtual {v1, p1, p0}, La0/t2;->c(Lv/b0;Lx3/i;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    if-ne p0, v0, :cond_2
-
-    goto :goto_1
-
-    :cond_2
-    :goto_0
-    sget-object v0, Lq3/m;->a:Lq3/m;
-
-    :goto_1
-    return-object v0
-
-    :pswitch_0
-    sget-object v0, Lw3/a;->i:Lw3/a;
-
-    iget v1, p0, Lb0/s;->j:I
-
-    const/4 v2, 0x1
-
-    if-eqz v1, :cond_4
-
-    if-ne v1, v2, :cond_3
-
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    goto :goto_2
-
-    :cond_3
-    new-instance p0, Ljava/lang/IllegalStateException;
-
-    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
-
-    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    throw p0
-
-    :cond_4
-    invoke-static {p1}, Lj0/k;->j0(Ljava/lang/Object;)V
-
-    iput v2, p0, Lb0/s;->j:I
-
-    sget-object p1, Lv/b0;->i:Lv/b0;
-
-    iget-object v1, p0, Lb0/s;->k:La0/t2;
-
-    invoke-virtual {v1, p1, p0}, La0/t2;->c(Lv/b0;Lx3/i;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    if-ne p0, v0, :cond_5
-
-    goto :goto_3
-
-    :cond_5
-    :goto_2
-    sget-object v0, Lq3/m;->a:Lq3/m;
-
-    :goto_3
-    return-object v0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
 .end method

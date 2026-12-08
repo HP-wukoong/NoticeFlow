@@ -1,83 +1,23 @@
-.class public abstract LU/J;
+.class public final synthetic LU/J;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 
-# static fields
-.field public static final a:F
-
-.field public static final b:F
-
-.field public static final c:La1/y;
-
-
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public static bridge synthetic a(Landroid/window/BackEvent;)F
+    .locals 0
 
-    const/16 v0, 0x19
+    invoke-virtual {p0}, Landroid/window/BackEvent;->getTouchY()F
 
-    int-to-float v0, v0
+    move-result p0
 
-    sput v0, LU/J;->a:F
-
-    sput v0, LU/J;->b:F
-
-    new-instance v0, La1/y;
-
-    const-string v1, "SelectionHandleInfo"
-
-    invoke-direct {v0, v1}, La1/y;-><init>(Ljava/lang/String;)V
-
-    sput-object v0, LU/J;->c:La1/y;
-
-    return-void
+    return p0
 .end method
 
-.method public static final a(J)J
-    .locals 6
+.method public static bridge synthetic b(Ljava/lang/Object;)Z
+    .locals 0
 
-    const/16 v0, 0x20
+    instance-of p0, p0, Landroid/view/inputmethod/InsertGesture;
 
-    shr-long v1, p0, v0
-
-    long-to-int v1, v1
-
-    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result v1
-
-    const-wide v2, 0xffffffffL
-
-    and-long/2addr p0, v2
-
-    long-to-int p0, p0
-
-    invoke-static {p0}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    move-result p0
-
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    sub-float/2addr p0, p1
-
-    invoke-static {v1}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result p1
-
-    int-to-long v4, p1
-
-    invoke-static {p0}, Ljava/lang/Float;->floatToRawIntBits(F)I
-
-    move-result p0
-
-    int-to-long p0, p0
-
-    shl-long v0, v4, v0
-
-    and-long/2addr p0, v2
-
-    or-long/2addr p0, v0
-
-    return-wide p0
+    return p0
 .end method

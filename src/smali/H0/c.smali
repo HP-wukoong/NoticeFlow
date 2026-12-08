@@ -3,185 +3,46 @@
 .source "SourceFile"
 
 # interfaces
-.implements LH0/a;
+.implements LH0/b;
 
 
 # instance fields
-.field public final a:Landroid/view/View;
+.field public final a:Lb0/Q0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
+.method public constructor <init>(ILS0/q$c;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LH0/c;->a:Landroid/view/View;
+    new-instance p2, LH0/a;
+
+    invoke-direct {p2, p1}, LH0/a;-><init>(I)V
+
+    invoke-static {p2}, Lb0/F1;->d(Ljava/lang/Object;)Lb0/Q0;
+
+    move-result-object p1
+
+    iput-object p1, p0, LH0/c;->a:Lb0/Q0;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 5
+.method public final a()I
+    .locals 0
 
-    const/4 v0, -0x1
+    iget-object p0, p0, LH0/c;->a:Lb0/Q0;
 
-    const/4 v1, 0x0
+    invoke-virtual {p0}, Lb0/D1;->getValue()Ljava/lang/Object;
 
-    const/4 v2, 0x6
+    move-result-object p0
 
-    const/16 v3, 0x10
+    check-cast p0, LH0/a;
 
-    if-ne p1, v3, :cond_0
+    iget p0, p0, LH0/a;->a:I
 
-    goto :goto_0
-
-    :cond_0
-    if-ne p1, v2, :cond_1
-
-    move v3, v2
-
-    goto :goto_0
-
-    :cond_1
-    const/16 v3, 0xd
-
-    if-ne p1, v3, :cond_2
-
-    goto :goto_0
-
-    :cond_2
-    const/16 v3, 0x17
-
-    if-ne p1, v3, :cond_3
-
-    goto :goto_0
-
-    :cond_3
-    const/4 v3, 0x3
-
-    if-ne p1, v3, :cond_4
-
-    goto :goto_0
-
-    :cond_4
-    if-nez p1, :cond_5
-
-    move v3, v1
-
-    goto :goto_0
-
-    :cond_5
-    const/16 v3, 0x11
-
-    if-ne p1, v3, :cond_6
-
-    goto :goto_0
-
-    :cond_6
-    const/16 v3, 0x1b
-
-    if-ne p1, v3, :cond_7
-
-    goto :goto_0
-
-    :cond_7
-    const/16 v3, 0x1a
-
-    if-ne p1, v3, :cond_8
-
-    goto :goto_0
-
-    :cond_8
-    const/16 v3, 0x9
-
-    if-ne p1, v3, :cond_9
-
-    goto :goto_0
-
-    :cond_9
-    const/16 v3, 0x16
-
-    if-ne p1, v3, :cond_a
-
-    goto :goto_0
-
-    :cond_a
-    const/16 v3, 0x15
-
-    if-ne p1, v3, :cond_b
-
-    goto :goto_0
-
-    :cond_b
-    const/4 v3, 0x1
-
-    if-ne p1, v3, :cond_c
-
-    goto :goto_0
-
-    :cond_c
-    move v3, v0
-
-    :goto_0
-    sget-object p1, LO1/G;->a:[I
-
-    if-ne v3, v0, :cond_d
-
-    move v1, v0
-
-    goto :goto_2
-
-    :cond_d
-    sget p1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v4, 0x22
-
-    if-ge p1, v4, :cond_e
-
-    packed-switch v3, :pswitch_data_0
-
-    goto :goto_1
-
-    :pswitch_0
-    const/4 v1, 0x4
-
-    goto :goto_2
-
-    :pswitch_1
-    move v1, v2
-
-    goto :goto_2
-
-    :cond_e
-    :goto_1
-    move v1, v3
-
-    :goto_2
-    :pswitch_2
-    if-ne v1, v0, :cond_f
-
-    return-void
-
-    :cond_f
-    iget-object p0, p0, LH0/c;->a:Landroid/view/View;
-
-    invoke-virtual {p0, v1}, Landroid/view/View;->performHapticFeedback(I)Z
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x15
-        :pswitch_1
-        :pswitch_0
-        :pswitch_1
-        :pswitch_0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return p0
 .end method

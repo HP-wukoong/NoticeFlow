@@ -3,12 +3,13 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lm/h;
+.implements Landroidx/appcompat/view/menu/e$b;
+.implements Landroidx/appcompat/view/menu/i;
 .implements Landroid/widget/AdapterView$OnItemClickListener;
 
 
 # static fields
-.field public static final i:[I
+.field public static final d:[I
 
 
 # direct methods
@@ -23,7 +24,7 @@
 
     move-result-object v0
 
-    sput-object v0, Landroidx/appcompat/view/menu/ExpandedMenuView;->i:[I
+    sput-object v0, Landroidx/appcompat/view/menu/ExpandedMenuView;->d:[I
 
     return-void
 .end method
@@ -35,17 +36,15 @@
 
     invoke-virtual {p0, p0}, Landroid/widget/AdapterView;->setOnItemClickListener(Landroid/widget/AdapterView$OnItemClickListener;)V
 
-    sget-object v0, Landroidx/appcompat/view/menu/ExpandedMenuView;->i:[I
+    sget-object v0, Landroidx/appcompat/view/menu/ExpandedMenuView;->d:[I
 
     const v1, 0x1010074
 
-    invoke-static {p1, p2, v0, v1}, LC0/b;->D(Landroid/content/Context;Landroid/util/AttributeSet;[II)LC0/b;
+    invoke-static {p1, p2, v0, v1}, Lo/I;->d(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lo/I;
 
     move-result-object p1
 
-    iget-object p2, p1, LC0/b;->c:Ljava/lang/Object;
-
-    check-cast p2, Landroid/content/res/TypedArray;
+    iget-object p2, p1, Lo/I;->b:Landroid/content/res/TypedArray;
 
     const/4 v0, 0x0
 
@@ -55,7 +54,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p1, v0}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1, v0}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v0
 
@@ -70,21 +69,21 @@
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {p1, v0}, LC0/b;->j(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1, v0}, Lo/I;->b(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p2
 
     invoke-virtual {p0, p2}, Landroid/widget/ListView;->setDivider(Landroid/graphics/drawable/Drawable;)V
 
     :cond_1
-    invoke-virtual {p1}, LC0/b;->F()V
+    invoke-virtual {p1}, Lo/I;->e()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Lm/j;)Z
+.method public final a(Landroidx/appcompat/view/menu/f;)Z
     .locals 0
 
     const/4 p0, 0x0
@@ -117,15 +116,15 @@
 
     invoke-virtual {p0}, Landroid/widget/ListView;->getAdapter()Landroid/widget/ListAdapter;
 
-    move-result-object p0
+    move-result-object p1
 
-    invoke-interface {p0, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
+    invoke-interface {p1, p3}, Landroid/widget/Adapter;->getItem(I)Ljava/lang/Object;
 
-    move-result-object p0
+    move-result-object p1
 
-    check-cast p0, Lm/j;
+    check-cast p1, Landroidx/appcompat/view/menu/f;
 
-    const/4 p0, 0x0
+    invoke-virtual {p0, p1}, Landroidx/appcompat/view/menu/ExpandedMenuView;->a(Landroidx/appcompat/view/menu/f;)Z
 
-    throw p0
+    return-void
 .end method

@@ -46,9 +46,9 @@
         }
     .end annotation
 
-    check-cast p1, Lq3/f;
+    check-cast p1, Lp3/l;
 
-    iget-object p0, p1, Lq3/f;->i:Ljava/lang/Object;
+    iget-object p0, p1, Lp3/l;->d:Ljava/lang/Object;
 
     check-cast p0, Ljava/lang/Number;
 
@@ -60,9 +60,9 @@
 
     move-result-object p0
 
-    check-cast p2, Lq3/f;
+    check-cast p2, Lp3/l;
 
-    iget-object p1, p2, Lq3/f;->i:Ljava/lang/Object;
+    iget-object p1, p2, Lp3/l;->d:Ljava/lang/Object;
 
     check-cast p1, Ljava/lang/Number;
 

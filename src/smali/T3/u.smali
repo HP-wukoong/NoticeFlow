@@ -1,322 +1,206 @@
-.class public LT3/u;
+.class public final synthetic LT3/u;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-
-# static fields
-.field public static final synthetic b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+# interfaces
+.implements LE3/p;
 
 
 # instance fields
-.field private volatile synthetic _size$volatile:I
+.field public final synthetic d:I
 
-.field public a:[LO3/Q;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
-    const-class v0, LT3/u;
+    iput p1, p0, LT3/u;->d:I
 
-    const-string v1, "_size$volatile"
+    iput-object p2, p0, LT3/u;->e:Ljava/lang/Object;
 
-    invoke-static {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
-    move-result-object v0
-
-    sput-object v0, LT3/u;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(LO3/Q;)V
-    .locals 4
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
-    move-object v0, p0
+    iget v0, p0, LT3/u;->d:I
 
-    check-cast v0, LO3/S;
+    iget-object p0, p0, LT3/u;->e:Ljava/lang/Object;
 
-    invoke-virtual {p1, v0}, LO3/Q;->c(LO3/S;)V
+    packed-switch v0, :pswitch_data_0
 
-    iget-object v0, p0, LT3/u;->a:[LO3/Q;
+    check-cast p0, Ly/x0;
 
-    sget-object v1, LT3/u;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+    check-cast p1, Ljava/lang/Float;
 
-    if-nez v0, :cond_0
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
-    const/4 v0, 0x4
+    move-result p1
 
-    new-array v0, v0, [LO3/Q;
+    check-cast p2, Ljava/lang/Float;
 
-    iput-object v0, p0, LT3/u;->a:[LO3/Q;
+    invoke-virtual {p2}, Ljava/lang/Float;->floatValue()F
 
-    goto :goto_0
+    move-result p2
 
-    :cond_0
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v2
-
-    array-length v3, v0
-
-    if-lt v2, v3, :cond_1
-
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v2
-
-    mul-int/lit8 v2, v2, 0x2
-
-    invoke-static {v0, v2}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
+    invoke-virtual {p0}, Ls0/h$c;->X1()LP3/C;
 
     move-result-object v0
 
-    const-string v2, "copyOf(...)"
+    new-instance v1, Ly/A0;
 
-    invoke-static {v0, v2}, Lkotlin/jvm/internal/m;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v2, 0x0
 
-    check-cast v0, [LO3/Q;
+    invoke-direct {v1, p0, p1, p2, v2}, Ly/A0;-><init>(Ly/x0;FFLu3/e;)V
 
-    iput-object v0, p0, LT3/u;->a:[LO3/Q;
+    const/4 p0, 0x3
 
-    :cond_1
-    :goto_0
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
+    invoke-static {v0, v2, v1, p0}, Lq3/K;->b(LP3/C;Lu3/g;LE3/p;I)LP3/D0;
 
-    move-result v2
+    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
-    add-int/lit8 v3, v2, 0x1
+    return-object p0
 
-    invoke-virtual {v1, p0, v3}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->set(Ljava/lang/Object;I)V
+    :pswitch_0
+    check-cast p0, LT3/s;
 
-    aput-object p1, v0, v2
+    check-cast p1, Ljava/lang/Integer;
 
-    iput v2, p1, LO3/Q;->j:I
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
-    invoke-virtual {p0, v2}, LT3/u;->c(I)V
+    move-result p1
 
-    return-void
-.end method
+    check-cast p2, Lu3/g$a;
 
-.method public final b(I)LO3/Q;
-    .locals 8
+    invoke-interface {p2}, Lu3/g$a;->getKey()Lu3/g$b;
 
-    iget-object v0, p0, LT3/u;->a:[LO3/Q;
+    move-result-object v0
 
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    iget-object p0, p0, LT3/s;->e:Lu3/g;
 
-    sget-object v1, LT3/u;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+    invoke-interface {p0, v0}, Lu3/g;->q(Lu3/g$b;)Lu3/g$a;
 
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
+    move-result-object p0
 
-    move-result v2
+    sget-object v1, LP3/m0$a;->d:LP3/m0$a;
 
-    const/4 v3, -0x1
+    if-eq v0, v1, :cond_1
 
-    add-int/2addr v2, v3
+    if-eq p2, p0, :cond_0
 
-    invoke-virtual {v1, p0, v2}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->set(Ljava/lang/Object;I)V
-
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v2
-
-    if-ge p1, v2, :cond_4
-
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v2
-
-    invoke-virtual {p0, p1, v2}, LT3/u;->d(II)V
-
-    add-int/lit8 v2, p1, -0x1
-
-    div-int/lit8 v2, v2, 0x2
-
-    if-lez p1, :cond_0
-
-    aget-object v4, v0, p1
-
-    invoke-static {v4}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    aget-object v5, v0, v2
-
-    invoke-static {v5}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v4, v5}, LO3/Q;->compareTo(Ljava/lang/Object;)I
-
-    move-result v4
-
-    if-gez v4, :cond_0
-
-    invoke-virtual {p0, p1, v2}, LT3/u;->d(II)V
-
-    invoke-virtual {p0, v2}, LT3/u;->c(I)V
+    const/high16 p1, -0x80000000
 
     goto :goto_2
 
     :cond_0
-    :goto_0
-    mul-int/lit8 v2, p1, 0x2
-
-    add-int/lit8 v4, v2, 0x1
-
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result v5
-
-    if-lt v4, v5, :cond_1
+    add-int/lit8 p1, p1, 0x1
 
     goto :goto_2
 
     :cond_1
-    iget-object v5, p0, LT3/u;->a:[LO3/Q;
+    check-cast p0, LP3/m0;
 
-    invoke-static {v5}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    check-cast p2, LP3/m0;
 
-    add-int/lit8 v2, v2, 0x2
+    :goto_0
+    const/4 v0, 0x0
 
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
+    if-nez p2, :cond_2
 
-    move-result v6
-
-    if-ge v2, v6, :cond_2
-
-    aget-object v6, v5, v2
-
-    invoke-static {v6}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    aget-object v7, v5, v4
-
-    invoke-static {v7}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v6, v7}, LO3/Q;->compareTo(Ljava/lang/Object;)I
-
-    move-result v6
-
-    if-gez v6, :cond_2
+    move-object p2, v0
 
     goto :goto_1
 
     :cond_2
-    move v2, v4
-
-    :goto_1
-    aget-object v4, v5, p1
-
-    invoke-static {v4}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    aget-object v5, v5, v2
-
-    invoke-static {v5}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-virtual {v4, v5}, LO3/Q;->compareTo(Ljava/lang/Object;)I
-
-    move-result v4
-
-    if-gtz v4, :cond_3
-
-    goto :goto_2
-
-    :cond_3
-    invoke-virtual {p0, p1, v2}, LT3/u;->d(II)V
-
-    move p1, v2
-
-    goto :goto_0
-
-    :cond_4
-    :goto_2
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result p1
-
-    aget-object p1, v0, p1
-
-    invoke-static {p1}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    const/4 v2, 0x0
-
-    invoke-virtual {p1, v2}, LO3/Q;->c(LO3/S;)V
-
-    iput v3, p1, LO3/Q;->j:I
-
-    invoke-virtual {v1, p0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->get(Ljava/lang/Object;)I
-
-    move-result p0
-
-    aput-object v2, v0, p0
-
-    return-object p1
-.end method
-
-.method public final c(I)V
-    .locals 3
-
-    :goto_0
-    if-gtz p1, :cond_0
+    if-ne p2, p0, :cond_3
 
     goto :goto_1
 
-    :cond_0
-    iget-object v0, p0, LT3/u;->a:[LO3/Q;
+    :cond_3
+    instance-of v1, p2, LU3/s;
 
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    add-int/lit8 v1, p1, -0x1
-
-    div-int/lit8 v1, v1, 0x2
-
-    aget-object v2, v0, v1
-
-    invoke-static {v2}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    aget-object v0, v0, p1
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    invoke-interface {v2, v0}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
-
-    move-result v0
-
-    if-gtz v0, :cond_1
+    if-nez v1, :cond_5
 
     :goto_1
-    return-void
+    if-ne p2, p0, :cond_4
 
-    :cond_1
-    invoke-virtual {p0, p1, v1}, LT3/u;->d(II)V
+    if-nez p0, :cond_0
 
-    move p1, v1
+    :goto_2
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_4
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Flow invariant is violated:\n\t\tEmission from another coroutine is detected.\n\t\tChild of "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p2, ", expected child of "
+
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    const-string p0, ".\n\t\tFlowCollector is not thread-safe and concurrent emissions are prohibited.\n\t\tTo mitigate this restriction please use \'channelFlow\' builder instead of \'flow\'"
+
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_5
+    check-cast p2, LU3/s;
+
+    sget-object v1, LP3/s0;->e:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+
+    invoke-virtual {v1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p2
+
+    check-cast p2, LP3/o;
+
+    if-eqz p2, :cond_6
+
+    invoke-interface {p2}, LP3/o;->getParent()LP3/m0;
+
+    move-result-object p2
 
     goto :goto_0
-.end method
 
-.method public final d(II)V
-    .locals 2
+    :cond_6
+    move-object p2, v0
 
-    iget-object p0, p0, LT3/u;->a:[LO3/Q;
+    goto :goto_0
 
-    invoke-static {p0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
+    nop
 
-    aget-object v0, p0, p2
-
-    invoke-static {v0}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    aget-object v1, p0, p1
-
-    invoke-static {v1}, Lkotlin/jvm/internal/m;->c(Ljava/lang/Object;)V
-
-    aput-object v0, p0, p1
-
-    aput-object v1, p0, p2
-
-    iput p1, v0, LO3/Q;->j:I
-
-    iput p2, v1, LO3/Q;->j:I
-
-    return-void
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

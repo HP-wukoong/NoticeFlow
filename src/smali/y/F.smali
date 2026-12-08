@@ -1,0 +1,151 @@
+.class public final Ly/F;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Ly/F$a;
+
+.field public static final b:Ly/F$b;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Ly/F$a;
+
+    const/4 v1, 0x3
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Lw3/i;-><init>(ILu3/e;)V
+
+    sput-object v0, Ly/F;->a:Ly/F$a;
+
+    new-instance v0, Ly/F$b;
+
+    invoke-direct {v0, v1, v2}, Lw3/i;-><init>(ILu3/e;)V
+
+    sput-object v0, Ly/F;->b:Ly/F$b;
+
+    return-void
+.end method
+
+.method public static a(Ls0/h;Ly/I;Ly/h0;ZLA/l;ZLE3/q;ZI)Ls0/h;
+    .locals 9
+
+    move/from16 v0, p8
+
+    and-int/lit8 v1, v0, 0x4
+
+    if-eqz v1, :cond_0
+
+    const/4 p3, 0x1
+
+    :cond_0
+    move v3, p3
+
+    and-int/lit8 p3, v0, 0x8
+
+    if-eqz p3, :cond_1
+
+    const/4 p4, 0x0
+
+    :cond_1
+    move-object v4, p4
+
+    and-int/lit8 p3, v0, 0x10
+
+    const/4 p4, 0x0
+
+    if-eqz p3, :cond_2
+
+    move v5, p4
+
+    goto :goto_0
+
+    :cond_2
+    move v5, p5
+
+    :goto_0
+    and-int/lit16 p3, v0, 0x80
+
+    if-eqz p3, :cond_3
+
+    move v8, p4
+
+    goto :goto_1
+
+    :cond_3
+    move/from16 v8, p7
+
+    :goto_1
+    new-instance v0, Ly/E;
+
+    sget-object v6, Ly/F;->a:Ly/F$a;
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move-object v7, p6
+
+    invoke-direct/range {v0 .. v8}, Ly/E;-><init>(Ly/I;Ly/h0;ZLA/l;ZLy/F$a;LE3/q;Z)V
+
+    invoke-interface {p0, v0}, Ls0/h;->H(Ls0/h;)Ls0/h;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final b(J)J
+    .locals 3
+
+    invoke-static {p0, p1}, Lo1/r;->b(J)F
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Float;->isNaN(F)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    move v0, v1
+
+    goto :goto_0
+
+    :cond_0
+    invoke-static {p0, p1}, Lo1/r;->b(J)F
+
+    move-result v0
+
+    :goto_0
+    invoke-static {p0, p1}, Lo1/r;->c(J)F
+
+    move-result v2
+
+    invoke-static {v2}, Ljava/lang/Float;->isNaN(F)Z
+
+    move-result v2
+
+    if-eqz v2, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    invoke-static {p0, p1}, Lo1/r;->c(J)F
+
+    move-result v1
+
+    :goto_1
+    invoke-static {v0, v1}, LP3/l;->a(FF)J
+
+    move-result-wide p0
+
+    return-wide p0
+.end method

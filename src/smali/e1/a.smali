@@ -1,40 +1,67 @@
-.class public final synthetic Le1/a;
-.super Ljava/lang/Object;
+.class public final Le1/a;
+.super Landroid/text/SegmentFinder;
 .source "SourceFile"
-
-# interfaces
-.implements Landroid/text/Layout$TextInclusionStrategy;
 
 
 # instance fields
-.field public final synthetic a:LB/J0;
+.field public final synthetic a:Le1/e;
 
 
 # direct methods
-.method public synthetic constructor <init>(LB/J0;)V
+.method public constructor <init>(Le1/e;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Le1/a;->a:Le1/e;
 
-    iput-object p1, p0, Le1/a;->a:LB/J0;
+    invoke-direct {p0}, Landroid/text/SegmentFinder;-><init>()V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final isSegmentInside(Landroid/graphics/RectF;Landroid/graphics/RectF;)Z
+.method public final nextEndBoundary(I)I
     .locals 0
 
-    iget-object p0, p0, Le1/a;->a:LB/J0;
+    iget-object p0, p0, Le1/a;->a:Le1/e;
 
-    invoke-virtual {p0, p1, p2}, LB/J0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, p1}, Le1/e;->b(I)I
 
-    move-result-object p0
+    move-result p0
 
-    check-cast p0, Ljava/lang/Boolean;
+    return p0
+.end method
 
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
+.method public final nextStartBoundary(I)I
+    .locals 0
+
+    iget-object p0, p0, Le1/a;->a:Le1/e;
+
+    invoke-virtual {p0, p1}, Le1/e;->c(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final previousEndBoundary(I)I
+    .locals 0
+
+    iget-object p0, p0, Le1/a;->a:Le1/e;
+
+    invoke-virtual {p0, p1}, Le1/e;->d(I)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public final previousStartBoundary(I)I
+    .locals 0
+
+    iget-object p0, p0, Le1/a;->a:Le1/e;
+
+    invoke-virtual {p0, p1}, Le1/e;->a(I)I
 
     move-result p0
 

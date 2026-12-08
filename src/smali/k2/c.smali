@@ -1,16 +1,19 @@
-.class public final synthetic Lk2/c;
+.class public final Lk2/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Ljava/util/concurrent/Executor;
+
+# static fields
+.field public static final a:Lk2/i;
 
 
-# virtual methods
-.method public final execute(Ljava/lang/Runnable;)V
-    .locals 0
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
 
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
+    sget-object v0, Lk2/i;->e:Lk2/i;
+
+    sput-object v0, Lk2/c;->a:Lk2/i;
 
     return-void
 .end method

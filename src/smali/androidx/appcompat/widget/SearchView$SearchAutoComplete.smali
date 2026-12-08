@@ -1,35 +1,48 @@
 .class public Landroidx/appcompat/widget/SearchView$SearchAutoComplete;
-.super Ln/m;
+.super Lo/c;
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Landroidx/appcompat/widget/SearchView;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "SearchAutoComplete"
+.end annotation
+
+
 # instance fields
-.field public m:I
+.field public h:I
 
-.field public n:Z
+.field public i:Landroidx/appcompat/widget/SearchView;
 
-.field public final o:LD2/g;
+.field public j:Z
+
+.field public final k:Landroidx/appcompat/widget/SearchView$SearchAutoComplete$a;
 
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
-    .locals 0
+    .locals 1
 
-    invoke-direct {p0, p1, p2}, Ln/m;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    const/4 v0, 0x0
 
-    new-instance p1, LD2/g;
+    invoke-direct {p0, p1, p2, v0}, Lo/c;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    const/16 p2, 0xd
+    new-instance p1, Landroidx/appcompat/widget/SearchView$SearchAutoComplete$a;
 
-    invoke-direct {p1, p2, p0}, LD2/g;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p0}, Landroidx/appcompat/widget/SearchView$SearchAutoComplete$a;-><init>(Landroidx/appcompat/widget/SearchView$SearchAutoComplete;)V
 
-    iput-object p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->o:LD2/g;
+    iput-object p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->k:Landroidx/appcompat/widget/SearchView$SearchAutoComplete$a;
 
     invoke-virtual {p0}, Landroid/widget/AutoCompleteTextView;->getThreshold()I
 
     move-result p1
 
-    iput p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->m:I
+    iput p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->h:I
 
     return-void
 .end method
@@ -99,7 +112,7 @@
 .method public final enoughToFilter()Z
     .locals 1
 
-    iget v0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->m:I
+    iget v0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->h:I
 
     if-lez v0, :cond_1
 
@@ -126,15 +139,15 @@
 .method public final onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
     .locals 1
 
-    invoke-super {p0, p1}, Ln/m;->onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
+    invoke-super {p0, p1}, Lo/c;->onCreateInputConnection(Landroid/view/inputmethod/EditorInfo;)Landroid/view/inputmethod/InputConnection;
 
     move-result-object p1
 
-    iget-boolean v0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->n:Z
+    iget-boolean v0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->j:Z
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->o:LD2/g;
+    iget-object v0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->k:Landroidx/appcompat/widget/SearchView$SearchAutoComplete$a;
 
     invoke-virtual {p0, v0}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
@@ -180,6 +193,12 @@
     .locals 0
 
     invoke-super {p0, p1, p2, p3}, Landroid/view/View;->onFocusChanged(ZILandroid/graphics/Rect;)V
+
+    iget-object p0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->i:Landroidx/appcompat/widget/SearchView;
+
+    iget-boolean p1, p0, Landroidx/appcompat/widget/SearchView;->t:Z
+
+    iput-boolean p1, p0, Landroidx/appcompat/widget/SearchView;->t:Z
 
     const/4 p0, 0x0
 
@@ -249,6 +268,10 @@
     goto :goto_0
 
     :cond_3
+    iget-object p0, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->i:Landroidx/appcompat/widget/SearchView;
+
+    invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView;->clearFocus()V
+
     const/4 p0, 0x0
 
     throw p0
@@ -263,18 +286,60 @@
 .end method
 
 .method public final onWindowFocusChanged(Z)V
-    .locals 0
+    .locals 2
 
     invoke-super {p0, p1}, Landroid/view/View;->onWindowFocusChanged(Z)V
 
+    if-eqz p1, :cond_0
+
+    iget-object p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->i:Landroidx/appcompat/widget/SearchView;
+
+    invoke-virtual {p1}, Landroid/view/View;->hasFocus()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+
+    move-result p1
+
     if-nez p1, :cond_0
 
-    return-void
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->j:Z
+
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    move-result-object v0
+
+    iget v0, v0, Landroid/content/res/Configuration;->orientation:I
+
+    const/4 v1, 0x2
+
+    if-ne v0, v1, :cond_0
+
+    invoke-static {p0, p1}, Landroidx/appcompat/widget/SearchView$a;->b(Landroidx/appcompat/widget/SearchView$SearchAutoComplete;I)V
+
+    invoke-virtual {p0}, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->enoughToFilter()Z
+
+    move-result p1
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p0}, Landroid/widget/AutoCompleteTextView;->showDropDown()V
 
     :cond_0
-    const/4 p0, 0x0
-
-    throw p0
+    return-void
 .end method
 
 .method public final performCompletion()V
@@ -304,13 +369,13 @@
 
     check-cast v0, Landroid/view/inputmethod/InputMethodManager;
 
-    iget-object v1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->o:LD2/g;
+    iget-object v1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->k:Landroidx/appcompat/widget/SearchView$SearchAutoComplete$a;
 
     const/4 v2, 0x0
 
     if-nez p1, :cond_0
 
-    iput-boolean v2, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->n:Z
+    iput-boolean v2, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->j:Z
 
     invoke-virtual {p0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
@@ -329,7 +394,7 @@
 
     if-eqz p1, :cond_1
 
-    iput-boolean v2, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->n:Z
+    iput-boolean v2, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->j:Z
 
     invoke-virtual {p0, v1}, Landroid/view/View;->removeCallbacks(Ljava/lang/Runnable;)Z
 
@@ -340,13 +405,15 @@
     :cond_1
     const/4 p1, 0x1
 
-    iput-boolean p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->n:Z
+    iput-boolean p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->j:Z
 
     return-void
 .end method
 
-.method public setSearchView(Ln/o0;)V
+.method public setSearchView(Landroidx/appcompat/widget/SearchView;)V
     .locals 0
+
+    iput-object p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->i:Landroidx/appcompat/widget/SearchView;
 
     return-void
 .end method
@@ -356,7 +423,7 @@
 
     invoke-super {p0, p1}, Landroid/widget/AutoCompleteTextView;->setThreshold(I)V
 
-    iput p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->m:I
+    iput p1, p0, Landroidx/appcompat/widget/SearchView$SearchAutoComplete;->h:I
 
     return-void
 .end method

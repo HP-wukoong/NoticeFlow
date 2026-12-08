@@ -1,120 +1,114 @@
-.class public final synthetic Lb0/b;
+.class public interface abstract Lb0/b;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/c;
 
-
-# instance fields
-.field public final synthetic i:I
-
-.field public final synthetic j:Ljava/lang/Object;
-
-.field public final synthetic k:I
-
-
-# direct methods
-.method public synthetic constructor <init>(IILQ0/d0;)V
-    .locals 0
-
-    .line 1
-    iput p2, p0, Lb0/b;->i:I
-
-    iput-object p3, p0, Lb0/b;->j:Ljava/lang/Object;
-
-    iput p1, p0, Lb0/b;->k:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(ILjava/util/Collection;)V
-    .locals 1
-
-    .line 2
-    const/4 v0, 0x2
-
-    iput v0, p0, Lb0/b;->i:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p1, p0, Lb0/b;->k:I
-
-    iput-object p2, p0, Lb0/b;->j:Ljava/lang/Object;
-
-    return-void
-.end method
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<N:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;"
+    }
+.end annotation
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public abstract a()Ljava/lang/Object;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()TN;"
+        }
+    .end annotation
+.end method
 
-    iget v0, p0, Lb0/b;->i:I
+.method public b(LE3/p;Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LE3/p<",
+            "-TN;",
+            "Ljava/lang/Object;",
+            "Lp3/C;",
+            ">;",
+            "Ljava/lang/Object;",
+            ")V"
+        }
+    .end annotation
 
-    packed-switch v0, :pswitch_data_0
-
-    iget-object v0, p0, Lb0/b;->j:Ljava/lang/Object;
-
-    check-cast v0, Ljava/util/Collection;
-
-    check-cast p1, Ljava/util/List;
-
-    iget p0, p0, Lb0/b;->k:I
-
-    invoke-interface {p1, p0, v0}, Ljava/util/List;->addAll(ILjava/util/Collection;)Z
-
-    move-result p0
-
-    invoke-static {p0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-interface {p0}, Lb0/b;->a()Ljava/lang/Object;
 
     move-result-object p0
 
-    return-object p0
+    invoke-interface {p1, p0, p2}, LE3/p;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    :pswitch_0
-    iget-object v0, p0, Lb0/b;->j:Ljava/lang/Object;
+    return-void
+.end method
 
-    check-cast v0, LQ0/d0;
+.method public abstract c(ILjava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(ITN;)V"
+        }
+    .end annotation
+.end method
 
-    check-cast p1, LQ0/c0;
+.method public abstract d(Ljava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TN;)V"
+        }
+    .end annotation
+.end method
 
-    iget p0, p0, Lb0/b;->k:I
+.method public e()V
+    .locals 1
 
-    neg-int p0, p0
+    invoke-interface {p0}, Lb0/b;->a()Ljava/lang/Object;
 
-    const/4 v1, 0x0
+    move-result-object p0
 
-    invoke-static {p1, v0, p0, v1}, LQ0/c0;->i(LQ0/c0;LQ0/d0;II)V
+    instance-of v0, p0, Lb0/j;
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    if-eqz v0, :cond_0
 
-    return-object p0
+    check-cast p0, Lb0/j;
 
-    :pswitch_1
-    iget-object v0, p0, Lb0/b;->j:Ljava/lang/Object;
+    goto :goto_0
 
-    check-cast v0, LQ0/d0;
+    :cond_0
+    const/4 p0, 0x0
 
-    check-cast p1, LQ0/c0;
+    :goto_0
+    if-eqz p0, :cond_1
 
-    const/4 v1, 0x0
+    invoke-interface {p0}, Lb0/j;->h()V
 
-    iget p0, p0, Lb0/b;->k:I
+    :cond_1
+    return-void
+.end method
 
-    neg-int p0, p0
+.method public abstract f(ILjava/lang/Object;)V
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(ITN;)V"
+        }
+    .end annotation
+.end method
 
-    invoke-static {p1, v0, v1, p0}, LQ0/c0;->i(LQ0/c0;LQ0/d0;II)V
+.method public g()V
+    .locals 0
 
-    sget-object p0, Lq3/m;->a:Lq3/m;
+    return-void
+.end method
 
-    return-object p0
+.method public abstract h(III)V
+.end method
 
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+.method public abstract i(II)V
+.end method
+
+.method public abstract j()V
 .end method

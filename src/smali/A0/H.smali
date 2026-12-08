@@ -1,74 +1,161 @@
-.class public interface abstract LA0/H;
+.class public final LA0/H;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Lp1/c;
+
+# instance fields
+.field public final a:F
+
+.field public final b:F
+
+
+# direct methods
+.method public constructor <init>(FF)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput p1, p0, LA0/H;->a:F
+
+    iput p2, p0, LA0/H;->b:F
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract C0(F)V
+.method public final a()[F
+    .locals 4
+
+    iget v0, p0, LA0/H;->a:F
+
+    iget p0, p0, LA0/H;->b:F
+
+    div-float v1, v0, p0
+
+    const/high16 v2, 0x3f800000    # 1.0f
+
+    sub-float v0, v2, v0
+
+    sub-float/2addr v0, p0
+
+    div-float/2addr v0, p0
+
+    const/4 p0, 0x3
+
+    new-array p0, p0, [F
+
+    const/4 v3, 0x0
+
+    aput v1, p0, v3
+
+    const/4 v1, 0x1
+
+    aput v2, p0, v1
+
+    const/4 v1, 0x2
+
+    aput v0, p0, v1
+
+    return-object p0
 .end method
 
-.method public abstract G0()F
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, LA0/H;
+
+    const/4 v2, 0x0
+
+    if-nez v1, :cond_1
+
+    return v2
+
+    :cond_1
+    check-cast p1, LA0/H;
+
+    iget v1, p0, LA0/H;->a:F
+
+    iget v3, p1, LA0/H;->a:F
+
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    return v2
+
+    :cond_2
+    iget p0, p0, LA0/H;->b:F
+
+    iget p1, p1, LA0/H;->b:F
+
+    invoke-static {p0, p1}, Ljava/lang/Float;->compare(FF)I
+
+    move-result p0
+
+    if-eqz p0, :cond_3
+
+    return v2
+
+    :cond_3
+    return v0
 .end method
 
-.method public abstract I()V
+.method public final hashCode()I
+    .locals 1
+
+    iget v0, p0, LA0/H;->a:F
+
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget p0, p0, LA0/H;->b:F
+
+    invoke-static {p0}, Ljava/lang/Float;->hashCode(F)I
+
+    move-result p0
+
+    add-int/2addr p0, v0
+
+    return p0
 .end method
 
-.method public abstract J(F)V
-.end method
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
-.method public abstract L(J)V
-.end method
+    new-instance v0, Ljava/lang/StringBuilder;
 
-.method public abstract Q(F)V
-.end method
+    const-string v1, "WhitePoint(x="
 
-.method public abstract T(I)V
-.end method
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-.method public abstract X(Z)V
-.end method
+    iget v1, p0, LA0/H;->a:F
 
-.method public abstract a()J
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-.method public abstract d0()V
-.end method
+    const-string v1, ", y="
 
-.method public abstract e0(J)V
-.end method
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public abstract g()V
-.end method
+    iget p0, p0, LA0/H;->b:F
 
-.method public abstract g0(F)V
-.end method
+    const/16 v1, 0x29
 
-.method public abstract h0(J)V
-.end method
+    invoke-static {v0, p0, v1}, Lt/a;->a(Ljava/lang/StringBuilder;FC)Ljava/lang/String;
 
-.method public abstract i0(F)V
-.end method
+    move-result-object p0
 
-.method public abstract l(F)V
-.end method
-
-.method public abstract m(LA0/U;)V
-.end method
-
-.method public abstract o()F
-.end method
-
-.method public abstract o0(LA0/Y;)V
-.end method
-
-.method public abstract s0(I)V
-.end method
-
-.method public abstract t0(LA0/x;)V
-.end method
-
-.method public abstract u(F)V
+    return-object p0
 .end method

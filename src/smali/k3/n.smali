@@ -1,51 +1,40 @@
-.class public final Lk3/n;
-.super Lx3/c;
+.class public final synthetic Lk3/n;
+.super Ljava/lang/Object;
 .source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
 # instance fields
-.field public i:Ld0/b0;
+.field public final synthetic d:Landroid/content/Context;
 
-.field public synthetic j:Ljava/lang/Object;
-
-.field public final synthetic k:LR3/m;
-
-.field public l:I
+.field public final synthetic e:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(LR3/m;Lv3/c;)V
+.method public synthetic constructor <init>(Landroid/content/Context;Ljava/lang/String;)V
     .locals 0
 
-    iput-object p1, p0, Lk3/n;->k:LR3/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-direct {p0, p2}, Lx3/c;-><init>(Lv3/c;)V
+    iput-object p1, p0, Lk3/n;->d:Landroid/content/Context;
+
+    iput-object p2, p0, Lk3/n;->e:Ljava/lang/String;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final run()V
     .locals 1
 
-    iput-object p1, p0, Lk3/n;->j:Ljava/lang/Object;
+    iget-object v0, p0, Lk3/n;->d:Landroid/content/Context;
 
-    iget p1, p0, Lk3/n;->l:I
+    iget-object p0, p0, Lk3/n;->e:Ljava/lang/String;
 
-    const/high16 v0, -0x80000000
+    invoke-static {v0, p0}, Lcom/spark/noticeflow/utils/Logger;->a(Landroid/content/Context;Ljava/lang/String;)V
 
-    or-int/2addr p1, v0
-
-    iput p1, p0, Lk3/n;->l:I
-
-    iget-object p1, p0, Lk3/n;->k:LR3/m;
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, v0, p0}, LR3/m;->a(Ljava/util/List;Lv3/c;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    return-object p0
+    return-void
 .end method

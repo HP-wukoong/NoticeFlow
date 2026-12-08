@@ -1,16 +1,19 @@
-.class public final LE/r;
-.super Ljava/lang/Object;
+.class public final synthetic LE/r;
+.super Lkotlin/jvm/internal/t;
 .source "SourceFile"
-
-# interfaces
-.implements LQ0/e;
 
 
 # virtual methods
-.method public final a()Z
+.method public final get()Ljava/lang/Object;
     .locals 0
 
-    const/4 p0, 0x0
+    iget-object p0, p0, Lkotlin/jvm/internal/d;->receiver:Ljava/lang/Object;
 
-    return p0
+    check-cast p0, Lb0/M1;
+
+    invoke-interface {p0}, Lb0/M1;->getValue()Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
 .end method

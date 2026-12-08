@@ -3,165 +3,64 @@
 .source "SourceFile"
 
 # interfaces
-.implements LE3/a;
+.implements LE3/p;
 
 
 # instance fields
-.field public final synthetic i:I
+.field public final synthetic d:Ls0/h;
 
-.field public final synthetic j:LS/f;
+.field public final synthetic e:Lb0/Z0;
+
+.field public final synthetic f:Lm0/h;
+
+.field public final synthetic g:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LS/f;I)V
+.method public synthetic constructor <init>(Ls0/h;Lb0/Z0;Lm0/h;I)V
     .locals 0
 
-    iput p2, p0, LS/d;->i:I
-
-    iput-object p1, p0, LS/d;->j:LS/f;
-
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LS/d;->d:Ls0/h;
+
+    iput-object p2, p0, LS/d;->e:Lb0/Z0;
+
+    iput-object p3, p0, LS/d;->f:Lm0/h;
+
+    iput p4, p0, LS/d;->g:I
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
-    iget v0, p0, LS/d;->i:I
+    check-cast p1, Lb0/n;
 
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Ljava/lang/Integer;
 
-    iget-object p0, p0, LS/d;->j:LS/f;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    iget-object v0, p0, LS/f;->A:LJ/V;
+    iget p2, p0, LS/d;->g:I
 
-    iget-object p0, p0, LS/f;->F:Ly0/s;
+    or-int/lit8 p2, p2, 0x1
 
-    invoke-virtual {v0}, LJ/V;->b()Z
+    invoke-static {p2}, LU3/i;->b(I)I
 
-    move-result v1
+    move-result p2
 
-    if-nez v1, :cond_0
+    iget-object v0, p0, LS/d;->d:Ls0/h;
 
-    invoke-static {p0}, Ly0/s;->a(Ly0/s;)V
+    iget-object v1, p0, LS/d;->e:Lb0/Z0;
 
-    goto :goto_0
+    iget-object p0, p0, LS/d;->f:Lm0/h;
 
-    :cond_0
-    iget-object p0, v0, LJ/V;->c:LT0/K0;
+    invoke-static {v0, v1, p0, p1, p2}, LS/g;->a(Ls0/h;Lb0/Z0;Lm0/h;Lb0/n;I)V
 
-    if-eqz p0, :cond_1
-
-    check-cast p0, LT0/n0;
-
-    invoke-virtual {p0}, LT0/n0;->b()V
-
-    :cond_1
-    :goto_0
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+    sget-object p0, Lp3/C;->a:Lp3/C;
 
     return-object p0
-
-    :pswitch_0
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    iget-object v0, p0, LS/f;->A:LJ/V;
-
-    iget-object v0, v0, LJ/V;->w:LJ/r;
-
-    iget-object p0, p0, LS/f;->E:Li1/k;
-
-    iget p0, p0, Li1/k;->e:I
-
-    iget-object v0, v0, LJ/r;->j:LJ/V;
-
-    iget-object v0, v0, LJ/V;->r:LC0/b;
-
-    invoke-virtual {v0, p0}, LC0/b;->H(I)Z
-
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    return-object p0
-
-    :pswitch_1
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    iget-object p0, p0, LS/f;->D:LU/d0;
-
-    invoke-virtual {p0}, LU/d0;->p()V
-
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    return-object p0
-
-    :pswitch_2
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    invoke-static {p0}, LS0/l;->s(LS0/h;)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    :pswitch_3
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    iget-object p0, p0, LS/f;->D:LU/d0;
-
-    invoke-virtual {p0}, LU/d0;->f()V
-
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    return-object p0
-
-    :pswitch_4
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    iget-object p0, p0, LS/f;->D:LU/d0;
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, LU/d0;->d(Z)LO3/q0;
-
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    return-object p0
-
-    :pswitch_5
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    iget-object p0, p0, LS/f;->D:LU/d0;
-
-    const/4 v0, 0x1
-
-    invoke-virtual {p0, v0}, LU/d0;->h(Z)V
-
-    sget-object p0, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    return-object p0
-
-    :pswitch_6
-    iget-object p0, p0, LS/d;->j:LS/f;
-
-    invoke-static {p0}, LS0/l;->s(LS0/h;)V
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

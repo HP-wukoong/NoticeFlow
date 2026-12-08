@@ -14,11 +14,13 @@
 
 
 # static fields
-.field private static final synthetic $ENTRIES:Ly3/a;
+.field private static final synthetic $ENTRIES:Lx3/a;
 
 .field private static final synthetic $VALUES:[Lcom/spark/noticeflow/service/NotificationRoute;
 
 .field public static final enum ADVANCED:Lcom/spark/noticeflow/service/NotificationRoute;
+
+.field public static final enum CALL:Lcom/spark/noticeflow/service/NotificationRoute;
 
 .field public static final enum NORMAL:Lcom/spark/noticeflow/service/NotificationRoute;
 
@@ -33,7 +35,7 @@
 
 # direct methods
 .method private static final synthetic $values()[Lcom/spark/noticeflow/service/NotificationRoute;
-    .locals 6
+    .locals 7
 
     sget-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->PROGRESS:Lcom/spark/noticeflow/service/NotificationRoute;
 
@@ -41,13 +43,15 @@
 
     sget-object v2, Lcom/spark/noticeflow/service/NotificationRoute;->PICKUP_CODE:Lcom/spark/noticeflow/service/NotificationRoute;
 
-    sget-object v3, Lcom/spark/noticeflow/service/NotificationRoute;->ONGOING:Lcom/spark/noticeflow/service/NotificationRoute;
+    sget-object v3, Lcom/spark/noticeflow/service/NotificationRoute;->CALL:Lcom/spark/noticeflow/service/NotificationRoute;
 
-    sget-object v4, Lcom/spark/noticeflow/service/NotificationRoute;->ADVANCED:Lcom/spark/noticeflow/service/NotificationRoute;
+    sget-object v4, Lcom/spark/noticeflow/service/NotificationRoute;->ONGOING:Lcom/spark/noticeflow/service/NotificationRoute;
 
-    sget-object v5, Lcom/spark/noticeflow/service/NotificationRoute;->NORMAL:Lcom/spark/noticeflow/service/NotificationRoute;
+    sget-object v5, Lcom/spark/noticeflow/service/NotificationRoute;->ADVANCED:Lcom/spark/noticeflow/service/NotificationRoute;
 
-    filled-new-array/range {v0 .. v5}, [Lcom/spark/noticeflow/service/NotificationRoute;
+    sget-object v6, Lcom/spark/noticeflow/service/NotificationRoute;->NORMAL:Lcom/spark/noticeflow/service/NotificationRoute;
+
+    filled-new-array/range {v0 .. v6}, [Lcom/spark/noticeflow/service/NotificationRoute;
 
     move-result-object v0
 
@@ -89,9 +93,19 @@
 
     new-instance v0, Lcom/spark/noticeflow/service/NotificationRoute;
 
-    const-string v1, "ONGOING"
+    const-string v1, "CALL"
 
     const/4 v2, 0x3
+
+    invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationRoute;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->CALL:Lcom/spark/noticeflow/service/NotificationRoute;
+
+    new-instance v0, Lcom/spark/noticeflow/service/NotificationRoute;
+
+    const-string v1, "ONGOING"
+
+    const/4 v2, 0x4
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationRoute;-><init>(Ljava/lang/String;I)V
 
@@ -101,7 +115,7 @@
 
     const-string v1, "ADVANCED"
 
-    const/4 v2, 0x4
+    const/4 v2, 0x5
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationRoute;-><init>(Ljava/lang/String;I)V
 
@@ -111,7 +125,7 @@
 
     const-string v1, "NORMAL"
 
-    const/4 v2, 0x5
+    const/4 v2, 0x6
 
     invoke-direct {v0, v1, v2}, Lcom/spark/noticeflow/service/NotificationRoute;-><init>(Ljava/lang/String;I)V
 
@@ -123,11 +137,11 @@
 
     sput-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->$VALUES:[Lcom/spark/noticeflow/service/NotificationRoute;
 
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     move-result-object v0
 
-    sput-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->$ENTRIES:Ly3/a;
+    sput-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->$ENTRIES:Lx3/a;
 
     return-void
 .end method
@@ -145,16 +159,18 @@
     return-void
 .end method
 
-.method public static getEntries()Ly3/a;
+.method public static getEntries()Lx3/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Ly3/a;"
+            "Lx3/a<",
+            "Lcom/spark/noticeflow/service/NotificationRoute;",
+            ">;"
         }
     .end annotation
 
-    sget-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->$ENTRIES:Ly3/a;
+    sget-object v0, Lcom/spark/noticeflow/service/NotificationRoute;->$ENTRIES:Lx3/a;
 
     return-object v0
 .end method

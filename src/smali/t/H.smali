@@ -2,102 +2,31 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements Lt/G;
+
 
 # instance fields
-.field public final a:Ljava/lang/Float;
-
-.field public b:Lt/v;
+.field public final a:Lb0/Q0;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Float;Lt/v;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 3
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lt/H;->a:Ljava/lang/Float;
+    new-instance v0, Lo1/m;
 
-    iput-object p2, p0, Lt/H;->b:Lt/v;
+    const-wide/16 v1, 0x0
+
+    invoke-direct {v0, v1, v2}, Lo1/m;-><init>(J)V
+
+    invoke-static {v0}, Lb0/F1;->d(Ljava/lang/Object;)Lb0/Q0;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lt/H;->a:Lb0/Q0;
 
     return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
-
-    const/4 v0, 0x1
-
-    if-ne p1, p0, :cond_0
-
-    return v0
-
-    :cond_0
-    instance-of v1, p1, Lt/H;
-
-    if-nez v1, :cond_1
-
-    goto :goto_0
-
-    :cond_1
-    check-cast p1, Lt/H;
-
-    iget-object v1, p1, Lt/H;->a:Ljava/lang/Float;
-
-    iget-object v2, p0, Lt/H;->a:Ljava/lang/Float;
-
-    invoke-virtual {v1, v2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_2
-
-    iget-object p1, p1, Lt/H;->b:Lt/v;
-
-    iget-object p0, p0, Lt/H;->b:Lt/v;
-
-    invoke-static {p1, p0}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p0
-
-    if-eqz p0, :cond_2
-
-    return v0
-
-    :cond_2
-    :goto_0
-    const/4 p0, 0x0
-
-    return p0
-.end method
-
-.method public final hashCode()I
-    .locals 3
-
-    iget-object v0, p0, Lt/H;->a:Ljava/lang/Float;
-
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
-    move-result v0
-
-    const/16 v1, 0x1f
-
-    mul-int/2addr v0, v1
-
-    const/4 v2, 0x0
-
-    invoke-static {v2, v0, v1}, Lt/G;->a(III)I
-
-    move-result v0
-
-    iget-object p0, p0, Lt/H;->b:Lt/v;
-
-    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
-
-    move-result p0
-
-    add-int/2addr p0, v0
-
-    return p0
 .end method

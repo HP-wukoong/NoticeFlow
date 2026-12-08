@@ -1,364 +1,635 @@
-.class public final La0/f;
-.super Ljava/lang/Object;
+.class public final enum La0/f;
+.super Ljava/lang/Enum;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "La0/f;",
+        ">;"
+    }
+.end annotation
 
 
-# instance fields
-.field public final synthetic i:LE3/e;
+# static fields
+.field public static final enum d:La0/f;
 
-.field public final synthetic j:LE3/e;
+.field public static final enum e:La0/f;
 
-.field public final synthetic k:J
+.field public static final enum f:La0/f;
 
-.field public final synthetic l:J
+.field public static final enum g:La0/f;
 
-.field public final synthetic m:J
+.field public static final enum h:La0/f;
 
-.field public final synthetic n:Ln0/f;
+.field public static final enum i:La0/f;
+
+.field public static final enum j:La0/f;
+
+.field public static final enum k:La0/f;
+
+.field public static final enum l:La0/f;
+
+.field public static final enum m:La0/f;
+
+.field public static final enum n:La0/f;
+
+.field public static final synthetic o:[La0/f;
 
 
 # direct methods
-.method public constructor <init>(LE3/e;LE3/e;JJJJLn0/f;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 50
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v1, La0/f;
 
-    iput-object p1, p0, La0/f;->i:LE3/e;
+    const-string v0, "Background"
 
-    iput-object p2, p0, La0/f;->j:LE3/e;
+    const/4 v2, 0x0
 
-    iput-wide p5, p0, La0/f;->k:J
+    invoke-direct {v1, v0, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    iput-wide p7, p0, La0/f;->l:J
+    new-instance v2, La0/f;
 
-    iput-wide p9, p0, La0/f;->m:J
+    const-string v0, "Error"
 
-    iput-object p11, p0, La0/f;->n:Ln0/f;
+    const/4 v3, 0x1
+
+    invoke-direct {v2, v0, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v2, La0/f;->d:La0/f;
+
+    new-instance v3, La0/f;
+
+    const-string v0, "ErrorContainer"
+
+    const/4 v4, 0x2
+
+    invoke-direct {v3, v0, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v4, La0/f;
+
+    const-string v0, "InverseOnSurface"
+
+    const/4 v5, 0x3
+
+    invoke-direct {v4, v0, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v5, La0/f;
+
+    const-string v0, "InversePrimary"
+
+    const/4 v6, 0x4
+
+    invoke-direct {v5, v0, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v6, La0/f;
+
+    const-string v0, "InverseSurface"
+
+    const/4 v7, 0x5
+
+    invoke-direct {v6, v0, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v7, La0/f;
+
+    const-string v0, "OnBackground"
+
+    const/4 v8, 0x6
+
+    invoke-direct {v7, v0, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v8, La0/f;
+
+    const-string v0, "OnError"
+
+    const/4 v9, 0x7
+
+    invoke-direct {v8, v0, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v9, La0/f;
+
+    const-string v0, "OnErrorContainer"
+
+    const/16 v10, 0x8
+
+    invoke-direct {v9, v0, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v10, La0/f;
+
+    const-string v0, "OnPrimary"
+
+    const/16 v11, 0x9
+
+    invoke-direct {v10, v0, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v10, La0/f;->e:La0/f;
+
+    new-instance v11, La0/f;
+
+    const-string v0, "OnPrimaryContainer"
+
+    const/16 v12, 0xa
+
+    invoke-direct {v11, v0, v12}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v12, La0/f;
+
+    const-string v0, "OnPrimaryFixed"
+
+    const/16 v13, 0xb
+
+    invoke-direct {v12, v0, v13}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v13, La0/f;
+
+    const-string v0, "OnPrimaryFixedVariant"
+
+    const/16 v14, 0xc
+
+    invoke-direct {v13, v0, v14}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v14, La0/f;
+
+    const-string v0, "OnSecondary"
+
+    const/16 v15, 0xd
+
+    invoke-direct {v14, v0, v15}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v15, La0/f;
+
+    const-string v0, "OnSecondaryContainer"
+
+    move-object/from16 v16, v1
+
+    const/16 v1, 0xe
+
+    invoke-direct {v15, v0, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v15, La0/f;->f:La0/f;
+
+    new-instance v0, La0/f;
+
+    const-string v1, "OnSecondaryFixed"
+
+    move-object/from16 v17, v2
+
+    const/16 v2, 0xf
+
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "OnSecondaryFixedVariant"
+
+    move-object/from16 v18, v0
+
+    const/16 v0, 0x10
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "OnSurface"
+
+    move-object/from16 v19, v1
+
+    const/16 v1, 0x11
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, La0/f;->g:La0/f;
+
+    new-instance v1, La0/f;
+
+    const-string v2, "OnSurfaceVariant"
+
+    move-object/from16 v20, v0
+
+    const/16 v0, 0x12
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, La0/f;->h:La0/f;
+
+    new-instance v0, La0/f;
+
+    const-string v2, "OnTertiary"
+
+    move-object/from16 v21, v1
+
+    const/16 v1, 0x13
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "OnTertiaryContainer"
+
+    move-object/from16 v22, v0
+
+    const/16 v0, 0x14
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "OnTertiaryFixed"
+
+    move-object/from16 v23, v1
+
+    const/16 v1, 0x15
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "OnTertiaryFixedVariant"
+
+    move-object/from16 v24, v0
+
+    const/16 v0, 0x16
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "Outline"
+
+    move-object/from16 v25, v1
+
+    const/16 v1, 0x17
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, La0/f;->i:La0/f;
+
+    new-instance v1, La0/f;
+
+    const-string v2, "OutlineVariant"
+
+    move-object/from16 v26, v0
+
+    const/16 v0, 0x18
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, La0/f;->j:La0/f;
+
+    new-instance v0, La0/f;
+
+    const-string v2, "Primary"
+
+    move-object/from16 v27, v1
+
+    const/16 v1, 0x19
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, La0/f;->k:La0/f;
+
+    new-instance v1, La0/f;
+
+    const-string v2, "PrimaryContainer"
+
+    move-object/from16 v28, v0
+
+    const/16 v0, 0x1a
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "PrimaryFixed"
+
+    move-object/from16 v29, v1
+
+    const/16 v1, 0x1b
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "PrimaryFixedDim"
+
+    move-object/from16 v30, v0
+
+    const/16 v0, 0x1c
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "Scrim"
+
+    move-object/from16 v31, v1
+
+    const/16 v1, 0x1d
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "Secondary"
+
+    move-object/from16 v32, v0
+
+    const/16 v0, 0x1e
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, La0/f;->l:La0/f;
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SecondaryContainer"
+
+    move-object/from16 v33, v1
+
+    const/16 v1, 0x1f
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v0, La0/f;->m:La0/f;
+
+    new-instance v1, La0/f;
+
+    const-string v2, "SecondaryFixed"
+
+    move-object/from16 v34, v0
+
+    const/16 v0, 0x20
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SecondaryFixedDim"
+
+    move-object/from16 v35, v1
+
+    const/16 v1, 0x21
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "Surface"
+
+    move-object/from16 v36, v0
+
+    const/16 v0, 0x22
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    sput-object v1, La0/f;->n:La0/f;
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SurfaceBright"
+
+    move-object/from16 v37, v1
+
+    const/16 v1, 0x23
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "SurfaceContainer"
+
+    move-object/from16 v38, v0
+
+    const/16 v0, 0x24
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SurfaceContainerHigh"
+
+    move-object/from16 v39, v1
+
+    const/16 v1, 0x25
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "SurfaceContainerHighest"
+
+    move-object/from16 v40, v0
+
+    const/16 v0, 0x26
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SurfaceContainerLow"
+
+    move-object/from16 v41, v1
+
+    const/16 v1, 0x27
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "SurfaceContainerLowest"
+
+    move-object/from16 v42, v0
+
+    const/16 v0, 0x28
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SurfaceDim"
+
+    move-object/from16 v43, v1
+
+    const/16 v1, 0x29
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "SurfaceTint"
+
+    move-object/from16 v44, v0
+
+    const/16 v0, 0x2a
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "SurfaceVariant"
+
+    move-object/from16 v45, v1
+
+    const/16 v1, 0x2b
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "Tertiary"
+
+    move-object/from16 v46, v0
+
+    const/16 v0, 0x2c
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "TertiaryContainer"
+
+    move-object/from16 v47, v1
+
+    const/16 v1, 0x2d
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v1, La0/f;
+
+    const-string v2, "TertiaryFixed"
+
+    move-object/from16 v48, v0
+
+    const/16 v0, 0x2e
+
+    invoke-direct {v1, v2, v0}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    new-instance v0, La0/f;
+
+    const-string v2, "TertiaryFixedDim"
+
+    move-object/from16 v49, v1
+
+    const/16 v1, 0x2f
+
+    invoke-direct {v0, v2, v1}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    move-object/from16 v1, v16
+
+    move-object/from16 v2, v17
+
+    move-object/from16 v16, v18
+
+    move-object/from16 v17, v19
+
+    move-object/from16 v18, v20
+
+    move-object/from16 v19, v21
+
+    move-object/from16 v20, v22
+
+    move-object/from16 v21, v23
+
+    move-object/from16 v22, v24
+
+    move-object/from16 v23, v25
+
+    move-object/from16 v24, v26
+
+    move-object/from16 v25, v27
+
+    move-object/from16 v26, v28
+
+    move-object/from16 v27, v29
+
+    move-object/from16 v28, v30
+
+    move-object/from16 v29, v31
+
+    move-object/from16 v30, v32
+
+    move-object/from16 v31, v33
+
+    move-object/from16 v32, v34
+
+    move-object/from16 v33, v35
+
+    move-object/from16 v34, v36
+
+    move-object/from16 v35, v37
+
+    move-object/from16 v36, v38
+
+    move-object/from16 v37, v39
+
+    move-object/from16 v38, v40
+
+    move-object/from16 v39, v41
+
+    move-object/from16 v40, v42
+
+    move-object/from16 v41, v43
+
+    move-object/from16 v42, v44
+
+    move-object/from16 v43, v45
+
+    move-object/from16 v44, v46
+
+    move-object/from16 v45, v47
+
+    move-object/from16 v46, v48
+
+    move-object/from16 v47, v49
+
+    move-object/from16 v48, v0
+
+    filled-new-array/range {v1 .. v48}, [La0/f;
+
+    move-result-object v0
+
+    sput-object v0, La0/f;->o:[La0/f;
+
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
 .end method
 
+.method public constructor <init>()V
+    .locals 0
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 13
+    const/4 p0, 0x0
 
-    move-object v4, p1
+    throw p0
+.end method
 
-    check-cast v4, Ld0/k;
+.method public static valueOf(Ljava/lang/String;)La0/f;
+    .locals 1
 
-    check-cast p2, Ljava/lang/Number;
+    const-class v0, La0/f;
 
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    move-result p1
+    move-result-object p0
 
-    and-int/lit8 p2, p1, 0x3
+    check-cast p0, La0/f;
 
-    const/4 v0, 0x2
+    return-object p0
+.end method
 
-    const/4 v6, 0x1
+.method public static values()[La0/f;
+    .locals 1
 
-    const/4 v7, 0x0
+    sget-object v0, La0/f;->o:[La0/f;
 
-    if-eq p2, v0, :cond_0
-
-    move p2, v6
-
-    goto :goto_0
-
-    :cond_0
-    move p2, v7
-
-    :goto_0
-    and-int/2addr p1, v6
-
-    move-object v8, v4
-
-    check-cast v8, Ld0/G;
-
-    iget-object v0, v8, Ld0/G;->a:LS0/H0;
-
-    invoke-virtual {v8, p1, p2}, Ld0/G;->P(IZ)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_9
-
-    sget-object p1, Lt0/n;->a:Lt0/n;
-
-    sget-object p2, La0/j;->e:LB/l0;
-
-    invoke-static {p1, p2}, LB/d;->n(Lt0/q;LB/j0;)Lt0/q;
-
-    move-result-object p1
-
-    sget-object p2, LB/j;->c:LB/e;
-
-    sget-object v0, Lt0/b;->u:Lt0/g;
-
-    invoke-static {p2, v0, v4, v7}, LB/w;->a(LB/i;Lt0/g;Ld0/k;I)LB/y;
-
-    move-result-object p2
-
-    invoke-static {v4}, Ld0/q;->q(Ld0/k;)I
-
-    move-result v0
-
-    invoke-virtual {v8}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v1
-
-    invoke-static {v4, p1}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object p1
-
-    sget-object v2, LS0/f;->b:LS0/e;
-
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v9, LS0/e;->b:LS0/z;
-
-    invoke-virtual {v8}, Ld0/G;->a0()V
-
-    iget-boolean v2, v8, Ld0/G;->S:Z
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {v8, v9}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v8}, Ld0/G;->k0()V
-
-    :goto_1
-    sget-object v10, LS0/e;->e:LS0/d;
-
-    invoke-static {v10, v4, p2}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object p2, LS0/e;->d:LS0/d;
-
-    invoke-static {p2, v4, v1}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v11, LS0/e;->f:LS0/d;
-
-    iget-boolean v1, v8, Ld0/G;->S:Z
-
-    if-nez v1, :cond_2
-
-    invoke-virtual {v8}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v1
-
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v2
-
-    invoke-static {v1, v2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result v1
-
-    if-nez v1, :cond_3
-
-    :cond_2
-    invoke-static {v0, v8, v0, v11}, LB/a;->w(ILd0/G;ILS0/d;)V
-
-    :cond_3
-    sget-object v12, LS0/e;->c:LS0/d;
-
-    invoke-static {v12, v4, p1}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    const p1, 0x14a0f326
-
-    invoke-virtual {v8, p1}, Ld0/G;->X(I)V
-
-    invoke-virtual {v8, v7}, Ld0/G;->q(Z)V
-
-    iget-object p1, p0, La0/f;->i:LE3/e;
-
-    if-nez p1, :cond_4
-
-    const p1, 0x14a59771
-
-    invoke-virtual {v8, p1}, Ld0/G;->X(I)V
-
-    :goto_2
-    invoke-virtual {v8, v7}, Ld0/G;->q(Z)V
-
-    goto :goto_3
-
-    :cond_4
-    const v0, 0x14a59772
-
-    invoke-virtual {v8, v0}, Ld0/G;->X(I)V
-
-    sget-object v0, Lc0/h;->f:Lc0/E;
-
-    invoke-static {v0, v4}, La0/v2;->a(Lc0/E;Ld0/k;)Ld1/O;
-
-    move-result-object v2
-
-    new-instance v0, La0/e;
-
-    const/4 v1, 0x0
-
-    invoke-direct {v0, v1, p1}, La0/e;-><init>(ILE3/e;)V
-
-    const p1, 0x43fb671
-
-    invoke-static {p1, v0, v4}, Ln0/k;->d(ILq3/c;Ld0/k;)Ln0/f;
-
-    move-result-object v3
-
-    const/16 v5, 0x180
-
-    iget-wide v0, p0, La0/f;->k:J
-
-    invoke-static/range {v0 .. v5}, Lb0/j;->b(JLd1/O;LE3/e;Ld0/k;I)V
-
-    goto :goto_2
-
-    :goto_3
-    iget-object p1, p0, La0/f;->j:LE3/e;
-
-    if-nez p1, :cond_5
-
-    const p1, 0x14b17479
-
-    invoke-virtual {v8, p1}, Ld0/G;->X(I)V
-
-    :goto_4
-    invoke-virtual {v8, v7}, Ld0/G;->q(Z)V
-
-    goto :goto_5
-
-    :cond_5
-    const v0, 0x14b1747a
-
-    invoke-virtual {v8, v0}, Ld0/G;->X(I)V
-
-    sget-object v0, Lc0/h;->h:Lc0/E;
-
-    invoke-static {v0, v4}, La0/v2;->a(Lc0/E;Ld0/k;)Ld1/O;
-
-    move-result-object v2
-
-    new-instance v0, La0/e;
-
-    const/4 v1, 0x1
-
-    invoke-direct {v0, v1, p1}, La0/e;-><init>(ILE3/e;)V
-
-    const p1, 0x2a0e58f2
-
-    invoke-static {p1, v0, v4}, Ln0/k;->d(ILq3/c;Ld0/k;)Ln0/f;
-
-    move-result-object v3
-
-    const/16 v5, 0x180
-
-    iget-wide v0, p0, La0/f;->l:J
-
-    invoke-static/range {v0 .. v5}, Lb0/j;->b(JLd1/O;LE3/e;Ld0/k;I)V
-
-    goto :goto_4
-
-    :goto_5
-    sget-object p1, Lt0/b;->w:Lt0/g;
-
-    new-instance v0, LB/L;
-
-    invoke-direct {v0, p1}, LB/L;-><init>(Lt0/g;)V
-
-    sget-object p1, Lt0/b;->i:Lt0/i;
-
-    invoke-static {p1, v7}, LB/o;->d(Lt0/d;Z)LQ0/P;
-
-    move-result-object p1
-
-    invoke-static {v4}, Ld0/q;->q(Ld0/k;)I
-
-    move-result v1
-
-    invoke-virtual {v8}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v2
-
-    invoke-static {v4, v0}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
     move-result-object v0
 
-    invoke-virtual {v8}, Ld0/G;->a0()V
+    check-cast v0, [La0/f;
 
-    iget-boolean v3, v8, Ld0/G;->S:Z
-
-    if-eqz v3, :cond_6
-
-    invoke-virtual {v8, v9}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_6
-
-    :cond_6
-    invoke-virtual {v8}, Ld0/G;->k0()V
-
-    :goto_6
-    invoke-static {v10, v4, p1}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {p2, v4, v2}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    iget-boolean p1, v8, Ld0/G;->S:Z
-
-    if-nez p1, :cond_7
-
-    invoke-virtual {v8}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object p1
-
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object p2
-
-    invoke-static {p1, p2}, Lkotlin/jvm/internal/m;->b(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    move-result p1
-
-    if-nez p1, :cond_8
-
-    :cond_7
-    invoke-static {v1, v8, v1, v11}, LB/a;->w(ILd0/G;ILS0/d;)V
-
-    :cond_8
-    invoke-static {v12, v4, v0}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object p1, Lc0/h;->b:Lc0/E;
-
-    invoke-static {p1, v4}, La0/v2;->a(Lc0/E;Ld0/k;)Ld1/O;
-
-    move-result-object v2
-
-    const/4 v5, 0x0
-
-    iget-wide v0, p0, La0/f;->m:J
-
-    iget-object v3, p0, La0/f;->n:Ln0/f;
-
-    invoke-static/range {v0 .. v5}, Lb0/j;->b(JLd1/O;LE3/e;Ld0/k;I)V
-
-    invoke-virtual {v8, v6}, Ld0/G;->q(Z)V
-
-    invoke-virtual {v8, v6}, Ld0/G;->q(Z)V
-
-    goto :goto_7
-
-    :cond_9
-    invoke-virtual {v8}, Ld0/G;->S()V
-
-    :goto_7
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
+    return-object v0
 .end method

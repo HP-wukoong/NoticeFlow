@@ -1,225 +1,185 @@
-.class public abstract Lt/w;
-.super Ljava/lang/Object;
+.class public final Lt/w;
+.super Lw3/i;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/p;
 
-# static fields
-.field public static final a:Lt/r;
 
-.field public static final b:Lt/r;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lw3/i;",
+        "LE3/p<",
+        "Lb0/X0<",
+        "Ljava/lang/Boolean;",
+        ">;",
+        "Lu3/e<",
+        "-",
+        "Lp3/C;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lw3/e;
+    c = "androidx.compose.animation.AnimatedVisibilityKt$AnimatedEnterExitImpl$shouldDisposeAfterExit$2$1"
+    f = "AnimatedVisibility.kt"
+    l = {
+        0x2ea
+    }
+    m = "invokeSuspend"
+    v = 0x1
+.end annotation
+
+
+# instance fields
+.field public d:I
+
+.field public synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Lu/c0;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lu/c0<",
+            "Lt/M;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final synthetic g:Lb0/C0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 12
+.method public constructor <init>(Lu/c0;Lb0/C0;Lu3/e;)V
+    .locals 0
 
-    new-instance v0, Lt/r;
+    iput-object p1, p0, Lt/w;->f:Lu/c0;
 
-    const/high16 v1, 0x3e800000    # 0.25f
+    iput-object p2, p0, Lt/w;->g:Lb0/C0;
 
-    const v2, 0x3dcccccd    # 0.1f
+    const/4 p1, 0x2
 
-    const/high16 v3, 0x3f800000    # 1.0f
-
-    invoke-direct {v0, v1, v2, v1, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const/4 v2, 0x0
-
-    const v4, 0x3f147ae1    # 0.58f
-
-    invoke-direct {v0, v2, v2, v4, v3}, Lt/r;-><init>(FFFF)V
-
-    sput-object v0, Lt/w;->a:Lt/r;
-
-    new-instance v0, Lt/r;
-
-    const v5, 0x3ed70a3d    # 0.42f
-
-    invoke-direct {v0, v5, v2, v3, v3}, Lt/r;-><init>(FFFF)V
-
-    sput-object v0, Lt/w;->b:Lt/r;
-
-    new-instance v0, Lt/r;
-
-    invoke-direct {v0, v5, v2, v4, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3df5c28f    # 0.12f
-
-    const v5, 0x3ec7ae14    # 0.39f
-
-    invoke-direct {v0, v4, v2, v5, v2}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3f1c28f6    # 0.61f
-
-    const v5, 0x3f6147ae    # 0.88f
-
-    invoke-direct {v0, v4, v3, v5, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3ebd70a4    # 0.37f
-
-    const v5, 0x3f2147ae    # 0.63f
-
-    invoke-direct {v0, v4, v2, v5, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3f2b851f    # 0.67f
-
-    const v5, 0x3ea3d70a    # 0.32f
-
-    invoke-direct {v0, v5, v2, v4, v2}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3ea8f5c3    # 0.33f
-
-    const v6, 0x3f2e147b    # 0.68f
-
-    invoke-direct {v0, v4, v3, v6, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3f266666    # 0.65f
-
-    const v7, 0x3eb33333    # 0.35f
-
-    invoke-direct {v0, v4, v2, v7, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3f47ae14    # 0.78f
-
-    const v7, 0x3f23d70a    # 0.64f
-
-    invoke-direct {v0, v7, v2, v4, v2}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3e6147ae    # 0.22f
-
-    const v8, 0x3eb851ec    # 0.36f
-
-    invoke-direct {v0, v4, v3, v8, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3f547ae1    # 0.83f
-
-    const v9, 0x3e2e147b    # 0.17f
-
-    invoke-direct {v0, v4, v2, v9, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v4, 0x3f0ccccd    # 0.55f
-
-    const v9, 0x3ee66666    # 0.45f
-
-    invoke-direct {v0, v4, v2, v3, v9}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    invoke-direct {v0, v2, v4, v9, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v10, 0x3f59999a    # 0.85f
-
-    const v11, 0x3e19999a    # 0.15f
-
-    invoke-direct {v0, v10, v2, v11, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v10, 0x3de147ae    # 0.11f
-
-    const/high16 v11, 0x3f000000    # 0.5f
-
-    invoke-direct {v0, v10, v2, v11, v2}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v10, 0x3f63d70a    # 0.89f
-
-    invoke-direct {v0, v11, v3, v10, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    invoke-direct {v0, v9, v2, v4, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const/high16 v4, 0x3f400000    # 0.75f
-
-    invoke-direct {v0, v11, v2, v4, v2}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    invoke-direct {v0, v1, v3, v11, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, 0x3f428f5c    # 0.76f
-
-    const v4, 0x3e75c28f    # 0.24f
-
-    invoke-direct {v0, v1, v2, v4, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, 0x3f333333    # 0.7f
-
-    const v4, 0x3f570a3d    # 0.84f
-
-    invoke-direct {v0, v1, v2, v4, v2}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, 0x3e23d70a    # 0.16f
-
-    const v4, 0x3e99999a    # 0.3f
-
-    invoke-direct {v0, v1, v3, v4, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, 0x3f5eb852    # 0.87f
-
-    const v4, 0x3e051eb8    # 0.13f
-
-    invoke-direct {v0, v1, v2, v4, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, 0x3f28f5c3    # 0.66f
-
-    const v4, -0x40f0a3d7    # -0.56f
-
-    invoke-direct {v0, v8, v2, v1, v4}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, 0x3eae147b    # 0.34f
-
-    const v2, 0x3fc7ae14    # 1.56f
-
-    invoke-direct {v0, v1, v2, v7, v3}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    const v1, -0x40e66666    # -0.6f
-
-    const v2, 0x3fcccccd    # 1.6f
-
-    invoke-direct {v0, v6, v1, v5, v2}, Lt/r;-><init>(FFFF)V
+    invoke-direct {p0, p1, p3}, Lw3/i;-><init>(ILu3/e;)V
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lu3/e<",
+            "*>;)",
+            "Lu3/e<",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, Lt/w;
+
+    iget-object v1, p0, Lt/w;->f:Lu/c0;
+
+    iget-object p0, p0, Lt/w;->g:Lb0/C0;
+
+    invoke-direct {v0, v1, p0, p2}, Lt/w;-><init>(Lu/c0;Lb0/C0;Lu3/e;)V
+
+    iput-object p1, v0, Lt/w;->e:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lb0/X0;
+
+    check-cast p2, Lu3/e;
+
+    invoke-virtual {p0, p1, p2}, Lt/w;->create(Ljava/lang/Object;Lu3/e;)Lu3/e;
+
+    move-result-object p0
+
+    check-cast p0, Lt/w;
+
+    sget-object p1, Lp3/C;->a:Lp3/C;
+
+    invoke-virtual {p0, p1}, Lt/w;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    sget-object v0, Lv3/a;->d:Lv3/a;
+
+    iget v1, p0, Lt/w;->d:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p0, Ljava/lang/IllegalStateException;
+
+    const-string p1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    invoke-static {p1}, Lp3/o;->b(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lt/w;->e:Ljava/lang/Object;
+
+    check-cast p1, Lb0/X0;
+
+    new-instance v1, Lt/w$a;
+
+    iget-object v3, p0, Lt/w;->f:Lu/c0;
+
+    invoke-direct {v1, v3}, Lt/w$a;-><init>(Lu/c0;)V
+
+    invoke-static {v1}, Lb0/F1;->g(LE3/a;)LS3/y;
+
+    move-result-object v1
+
+    new-instance v4, Lt/w$b;
+
+    iget-object v5, p0, Lt/w;->g:Lb0/C0;
+
+    invoke-direct {v4, p1, v3, v5}, Lt/w$b;-><init>(Lb0/X0;Lu/c0;Lb0/C0;)V
+
+    iput v2, p0, Lt/w;->d:I
+
+    invoke-virtual {v1, v4, p0}, LS3/a;->b(LS3/f;Lu3/e;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    if-ne p0, v0, :cond_2
+
+    return-object v0
+
+    :cond_2
+    :goto_0
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

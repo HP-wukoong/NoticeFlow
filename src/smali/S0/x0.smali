@@ -1,56 +1,91 @@
-.class public interface abstract LS0/x0;
+.class public final LS0/x0;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LS0/h;
+.implements Landroid/content/ComponentCallbacks2;
+.implements Landroid/view/ViewTreeObserver$OnWindowFocusChangeListener;
+
+
+# instance fields
+.field public final synthetic d:LS0/v0;
+
+
+# direct methods
+.method public constructor <init>(LS0/v0;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LS0/x0;->d:LS0/v0;
+
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract B0()V
-.end method
-
-.method public N0()Z
+.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
     .locals 0
 
-    const/4 p0, 0x0
+    iget-object p0, p0, LS0/x0;->d:LS0/v0;
 
-    return p0
-.end method
-
-.method public b()V
-    .locals 0
-
-    invoke-interface {p0}, LS0/x0;->B0()V
+    invoke-virtual {p0, p1}, LS0/v0;->d(Landroid/content/res/Configuration;)V
 
     return-void
 .end method
 
-.method public abstract j(LM0/n;LM0/o;J)V
-.end method
+.method public final onLowMemory()V
+    .locals 1
+    .annotation runtime Lp3/d;
+    .end annotation
 
-.method public p0()Z
-    .locals 0
+    iget-object p0, p0, LS0/x0;->d:LS0/v0;
 
-    const/4 p0, 0x0
+    iget-object v0, p0, LS0/v0;->f:LX0/a;
 
-    return p0
-.end method
+    iget-object v0, v0, LX0/a;->a:Ljava/util/HashMap;
 
-.method public u0()V
-    .locals 0
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
 
-    invoke-interface {p0}, LS0/x0;->B0()V
+    iget-object p0, p0, LS0/v0;->g:LX0/c;
+
+    invoke-virtual {p0}, LX0/c;->a()V
 
     return-void
 .end method
 
-.method public x()J
-    .locals 2
+.method public final onTrimMemory(I)V
+    .locals 0
 
-    sget p0, LS0/E0;->b:I
+    iget-object p0, p0, LS0/x0;->d:LS0/v0;
 
-    sget-wide v0, LS0/E0;->a:J
+    iget-object p1, p0, LS0/v0;->f:LX0/a;
 
-    return-wide v0
+    iget-object p1, p1, LX0/a;->a:Ljava/util/HashMap;
+
+    invoke-virtual {p1}, Ljava/util/HashMap;->clear()V
+
+    iget-object p0, p0, LS0/v0;->g:LX0/c;
+
+    invoke-virtual {p0}, LX0/c;->a()V
+
+    return-void
+.end method
+
+.method public final onWindowFocusChanged(Z)V
+    .locals 0
+
+    iget-object p0, p0, LS0/x0;->d:LS0/v0;
+
+    iget-object p0, p0, LS0/v0;->s:LS0/W0;
+
+    iget-object p0, p0, LS0/W0;->c:Lb0/Q0;
+
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object p1
+
+    invoke-virtual {p0, p1}, Lb0/D1;->setValue(Ljava/lang/Object;)V
+
+    return-void
 .end method

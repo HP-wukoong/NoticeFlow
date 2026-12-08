@@ -1,123 +1,88 @@
 .class public final Lt/e0;
-.super Ljava/lang/Object;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
 
 # interfaces
-.implements Ld0/Q0;
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Lo1/m;",
+        "Lo1/k;",
+        ">;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final i:Lt/i0;
-
-.field public j:LE3/c;
-
-.field public k:Lkotlin/jvm/internal/n;
-
-.field public final synthetic l:Lt/f0;
+.field public final synthetic e:Li3/l;
 
 
 # direct methods
-.method public constructor <init>(Lt/f0;Lt/i0;LE3/c;LE3/c;)V
+.method public constructor <init>(Li3/l;)V
     .locals 0
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt/e0;->e:Li3/l;
 
-    iput-object p1, p0, Lt/e0;->l:Lt/f0;
+    const/4 p1, 0x1
 
-    iput-object p2, p0, Lt/e0;->i:Lt/i0;
-
-    iput-object p3, p0, Lt/e0;->j:LE3/c;
-
-    check-cast p4, Lkotlin/jvm/internal/n;
-
-    iput-object p4, p0, Lt/e0;->k:Lkotlin/jvm/internal/n;
+    invoke-direct {p0, p1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Lt/g0;)V
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
-    iget-object v0, p0, Lt/e0;->k:Lkotlin/jvm/internal/n;
+    check-cast p1, Lo1/m;
 
-    invoke-interface {p1}, Lt/g0;->c()Ljava/lang/Object;
+    iget-wide v0, p1, Lo1/m;->a:J
 
-    move-result-object v1
+    const/16 p1, 0x20
 
-    invoke-interface {v0, v1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    shr-long/2addr v0, p1
 
-    move-result-object v0
+    long-to-int v0, v0
 
-    iget-object v1, p0, Lt/e0;->l:Lt/f0;
-
-    iget-object v1, v1, Lt/f0;->c:Lt/l0;
-
-    invoke-virtual {v1}, Lt/l0;->g()Z
-
-    move-result v1
-
-    iget-object v2, p0, Lt/e0;->i:Lt/i0;
-
-    if-eqz v1, :cond_0
-
-    iget-object v1, p0, Lt/e0;->k:Lkotlin/jvm/internal/n;
-
-    invoke-interface {p1}, Lt/g0;->b()Ljava/lang/Object;
-
-    move-result-object v3
-
-    invoke-interface {v1, v3}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object v1
-
-    iget-object p0, p0, Lt/e0;->j:LE3/c;
-
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Lt/y;
-
-    invoke-virtual {v2, v1, v0, p0}, Lt/i0;->f(Ljava/lang/Object;Ljava/lang/Object;Lt/y;)V
-
-    return-void
-
-    :cond_0
-    iget-object p0, p0, Lt/e0;->j:LE3/c;
-
-    invoke-interface {p0, p1}, LE3/c;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
-
-    move-result-object p0
-
-    check-cast p0, Lt/y;
-
-    invoke-virtual {v2, v0, p0}, Lt/i0;->g(Ljava/lang/Object;Lt/y;)V
-
-    return-void
-.end method
-
-.method public final getValue()Ljava/lang/Object;
-    .locals 1
-
-    iget-object v0, p0, Lt/e0;->l:Lt/f0;
-
-    iget-object v0, v0, Lt/f0;->c:Lt/l0;
-
-    invoke-virtual {v0}, Lt/l0;->f()Lt/g0;
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lt/e0;->a(Lt/g0;)V
+    iget-object p0, p0, Lt/e0;->e:Li3/l;
 
-    iget-object p0, p0, Lt/e0;->i:Lt/i0;
-
-    iget-object p0, p0, Lt/i0;->p:Ld0/k0;
-
-    invoke-virtual {p0}, Ld0/k0;->getValue()Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Li3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p0
 
-    return-object p0
+    check-cast p0, Ljava/lang/Number;
+
+    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    int-to-long v0, p0
+
+    shl-long p0, v0, p1
+
+    const/4 v0, 0x0
+
+    int-to-long v0, v0
+
+    const-wide v2, 0xffffffffL
+
+    and-long/2addr v0, v2
+
+    or-long/2addr p0, v0
+
+    new-instance v0, Lo1/k;
+
+    invoke-direct {v0, p0, p1}, Lo1/k;-><init>(J)V
+
+    return-object v0
 .end method

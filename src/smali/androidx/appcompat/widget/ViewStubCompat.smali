@@ -3,14 +3,30 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/appcompat/widget/ViewStubCompat$a;
+    }
+.end annotation
+
+
 # instance fields
-.field public i:I
+.field public d:I
 
-.field public j:I
+.field public e:I
 
-.field public k:Ljava/lang/ref/WeakReference;
+.field public f:Ljava/lang/ref/WeakReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ref/WeakReference<",
+            "Landroid/view/View;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public l:Landroid/view/LayoutInflater;
+.field public g:Landroid/view/LayoutInflater;
 
 
 # direct methods
@@ -21,9 +37,9 @@
 
     invoke-direct {p0, p1, p2, v0}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
-    iput v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->i:I
+    iput v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->d:I
 
-    sget-object v1, Lj/a;->u:[I
+    sget-object v1, Lj/a;->t:[I
 
     invoke-virtual {p1, p2, v1, v0, v0}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
 
@@ -37,7 +53,7 @@
 
     move-result p2
 
-    iput p2, p0, Landroidx/appcompat/widget/ViewStubCompat;->j:I
+    iput p2, p0, Landroidx/appcompat/widget/ViewStubCompat;->e:I
 
     const/4 p2, 0x1
 
@@ -45,7 +61,7 @@
 
     move-result v2
 
-    iput v2, p0, Landroidx/appcompat/widget/ViewStubCompat;->i:I
+    iput v2, p0, Landroidx/appcompat/widget/ViewStubCompat;->d:I
 
     invoke-virtual {p1, v0, v1}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
@@ -74,6 +90,11 @@
 
 .method public final draw(Landroid/graphics/Canvas;)V
     .locals 0
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "MissingSuperCall"
+        }
+    .end annotation
 
     return-void
 .end method
@@ -81,7 +102,7 @@
 .method public getInflatedId()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/ViewStubCompat;->j:I
+    iget p0, p0, Landroidx/appcompat/widget/ViewStubCompat;->e:I
 
     return p0
 .end method
@@ -89,7 +110,7 @@
 .method public getLayoutInflater()Landroid/view/LayoutInflater;
     .locals 0
 
-    iget-object p0, p0, Landroidx/appcompat/widget/ViewStubCompat;->l:Landroid/view/LayoutInflater;
+    iget-object p0, p0, Landroidx/appcompat/widget/ViewStubCompat;->g:Landroid/view/LayoutInflater;
 
     return-object p0
 .end method
@@ -97,7 +118,7 @@
 .method public getLayoutResource()I
     .locals 0
 
-    iget p0, p0, Landroidx/appcompat/widget/ViewStubCompat;->i:I
+    iget p0, p0, Landroidx/appcompat/widget/ViewStubCompat;->d:I
 
     return p0
 .end method
@@ -115,7 +136,7 @@
 .method public setInflatedId(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->j:I
+    iput p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->e:I
 
     return-void
 .end method
@@ -123,7 +144,7 @@
 .method public setLayoutInflater(Landroid/view/LayoutInflater;)V
     .locals 0
 
-    iput-object p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->l:Landroid/view/LayoutInflater;
+    iput-object p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->g:Landroid/view/LayoutInflater;
 
     return-void
 .end method
@@ -131,12 +152,12 @@
 .method public setLayoutResource(I)V
     .locals 0
 
-    iput p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->i:I
+    iput p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->d:I
 
     return-void
 .end method
 
-.method public setOnInflateListener(Ln/E0;)V
+.method public setOnInflateListener(Landroidx/appcompat/widget/ViewStubCompat$a;)V
     .locals 0
 
     return-void
@@ -145,7 +166,7 @@
 .method public setVisibility(I)V
     .locals 3
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->k:Ljava/lang/ref/WeakReference;
+    iget-object v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->f:Ljava/lang/ref/WeakReference;
 
     if-eqz v0, :cond_1
 
@@ -194,13 +215,13 @@
 
     if-eqz v0, :cond_8
 
-    iget v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->i:I
+    iget v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->d:I
 
     if-eqz v0, :cond_7
 
     check-cast p1, Landroid/view/ViewGroup;
 
-    iget-object v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->l:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Landroidx/appcompat/widget/ViewStubCompat;->g:Landroid/view/LayoutInflater;
 
     if-eqz v0, :cond_4
 
@@ -216,7 +237,7 @@
     move-result-object v0
 
     :goto_1
-    iget v1, p0, Landroidx/appcompat/widget/ViewStubCompat;->i:I
+    iget v1, p0, Landroidx/appcompat/widget/ViewStubCompat;->d:I
 
     const/4 v2, 0x0
 
@@ -224,7 +245,7 @@
 
     move-result-object v0
 
-    iget v1, p0, Landroidx/appcompat/widget/ViewStubCompat;->j:I
+    iget v1, p0, Landroidx/appcompat/widget/ViewStubCompat;->e:I
 
     const/4 v2, -0x1
 
@@ -257,7 +278,7 @@
 
     invoke-direct {p1, v0}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    iput-object p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->k:Ljava/lang/ref/WeakReference;
+    iput-object p1, p0, Landroidx/appcompat/widget/ViewStubCompat;->f:Ljava/lang/ref/WeakReference;
 
     return-void
 

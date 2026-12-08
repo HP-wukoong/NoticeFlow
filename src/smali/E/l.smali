@@ -1,38 +1,17 @@
-.class public final LE/l;
+.class public interface abstract LE/l;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements LE/P;
-
-
-# static fields
-.field public static final a:LE/l;
-
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    new-instance v0, LE/l;
-
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    sput-object v0, LE/l;->a:LE/l;
-
-    return-void
-.end method
+.implements LF/K;
 
 
 # virtual methods
-.method public final a()V
-    .locals 0
-
-    return-void
+.method public abstract f()LE/e;
 .end method
 
-.method public final cancel()V
-    .locals 0
+.method public abstract g()LF/N;
+.end method
 
-    return-void
+.method public abstract h()Lr/s;
 .end method

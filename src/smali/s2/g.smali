@@ -1,190 +1,50 @@
 .class public final Ls2/g;
-.super Landroid/animation/AnimatorListenerAdapter;
+.super Ljava/lang/Object;
 .source "SourceFile"
 
 # interfaces
-.implements Ls2/k;
+.implements LD2/a;
 
 
 # instance fields
-.field public final a:Landroid/view/View;
-
-.field public b:Z
+.field public final synthetic a:Ls2/f;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/View;)V
-    .locals 1
+.method public constructor <init>(Ls2/f;)V
+    .locals 0
 
-    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    const/4 v0, 0x0
-
-    iput-boolean v0, p0, Ls2/g;->b:Z
-
-    iput-object p1, p0, Ls2/g;->a:Landroid/view/View;
+    iput-object p1, p0, Ls2/g;->a:Ls2/f;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 2
+.method public final b(Landroid/graphics/drawable/Drawable;)V
+    .locals 1
 
-    iget-object p0, p0, Ls2/g;->a:Landroid/view/View;
+    new-instance v0, Ls2/f$b$c;
 
-    invoke-virtual {p0}, Landroid/view/View;->getVisibility()I
+    iget-object p0, p0, Ls2/g;->a:Ls2/f;
 
-    move-result v0
+    if-eqz p1, :cond_0
 
-    if-nez v0, :cond_0
+    invoke-virtual {p0, p1}, Ls2/f;->j(Landroid/graphics/drawable/Drawable;)LD0/c;
 
-    sget-object v0, Ls2/t;->a:Ls2/b;
-
-    invoke-virtual {p0}, Landroid/view/View;->getTransitionAlpha()F
-
-    move-result v0
+    move-result-object p1
 
     goto :goto_0
 
     :cond_0
-    const/4 v0, 0x0
-
-    :goto_0
-    const v1, 0x7f0801ca
-
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    move-result-object v0
-
-    invoke-virtual {p0, v1, v0}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final b(Ls2/m;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final c()V
-    .locals 2
-
-    const v0, 0x7f0801ca
-
-    const/4 v1, 0x0
-
-    iget-object p0, p0, Ls2/g;->a:Landroid/view/View;
-
-    invoke-virtual {p0, v0, v1}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
-
-    return-void
-.end method
-
-.method public final d(Ls2/m;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final e(Ls2/m;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final f(Ls2/m;)V
-    .locals 0
-
-    return-void
-.end method
-
-.method public final onAnimationCancel(Landroid/animation/Animator;)V
-    .locals 0
-
-    sget-object p1, Ls2/t;->a:Ls2/b;
-
-    iget-object p0, p0, Ls2/g;->a:Landroid/view/View;
-
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTransitionAlpha(F)V
-
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;)V
-    .locals 1
-
-    const/4 v0, 0x0
-
-    .line 1
-    invoke-virtual {p0, p1, v0}, Ls2/g;->onAnimationEnd(Landroid/animation/Animator;Z)V
-
-    return-void
-.end method
-
-.method public final onAnimationEnd(Landroid/animation/Animator;Z)V
-    .locals 1
-
-    .line 2
-    iget-boolean p1, p0, Ls2/g;->b:Z
-
-    iget-object p0, p0, Ls2/g;->a:Landroid/view/View;
-
-    if-eqz p1, :cond_0
-
     const/4 p1, 0x0
 
-    const/4 v0, 0x0
+    :goto_0
+    invoke-direct {v0, p1}, Ls2/f$b$c;-><init>(LD0/c;)V
 
-    .line 3
-    invoke-virtual {p0, p1, v0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
+    invoke-virtual {p0, v0}, Ls2/f;->k(Ls2/f$b;)V
 
-    :cond_0
-    if-nez p2, :cond_1
-
-    .line 4
-    sget-object p1, Ls2/t;->a:Ls2/b;
-
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    .line 5
-    invoke-virtual {p0, p1}, Landroid/view/View;->setTransitionAlpha(F)V
-
-    :cond_1
-    return-void
-.end method
-
-.method public final onAnimationStart(Landroid/animation/Animator;)V
-    .locals 1
-
-    iget-object p1, p0, Ls2/g;->a:Landroid/view/View;
-
-    invoke-virtual {p1}, Landroid/view/View;->hasOverlappingRendering()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_0
-
-    invoke-virtual {p1}, Landroid/view/View;->getLayerType()I
-
-    move-result v0
-
-    if-nez v0, :cond_0
-
-    const/4 v0, 0x1
-
-    iput-boolean v0, p0, Ls2/g;->b:Z
-
-    const/4 p0, 0x2
-
-    const/4 v0, 0x0
-
-    invoke-virtual {p1, p0, v0}, Landroid/view/View;->setLayerType(ILandroid/graphics/Paint;)V
-
-    :cond_0
     return-void
 .end method

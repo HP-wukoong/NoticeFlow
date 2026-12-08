@@ -2,82 +2,28 @@
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements Landroid/text/style/LineHeightSpan;
 
-
-# instance fields
-.field public final i:F
+# static fields
+.field public static final a:Lg1/t;
 
 
 # direct methods
-.method public constructor <init>(F)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lg1/t;
 
-    iput p1, p0, Lg1/g;->i:F
+    invoke-direct {v0}, Lg1/t;-><init>()V
 
-    return-void
-.end method
+    sput-object v0, Lg1/g;->a:Lg1/t;
 
+    new-instance v0, Lr/o;
 
-# virtual methods
-.method public final chooseHeight(Ljava/lang/CharSequence;IIIILandroid/graphics/Paint$FontMetricsInt;)V
-    .locals 0
+    const/16 v1, 0x10
 
-    iget p1, p6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
+    invoke-direct {v0, v1}, Lr/o;-><init>(I)V
 
-    iget p2, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
-
-    sub-int/2addr p1, p2
-
-    if-gtz p1, :cond_0
-
-    return-void
-
-    :cond_0
-    iget p0, p0, Lg1/g;->i:F
-
-    float-to-double p2, p0
-
-    invoke-static {p2, p3}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide p2
-
-    double-to-float p0, p2
-
-    float-to-int p0, p0
-
-    int-to-float p2, p0
-
-    const/high16 p3, 0x3f800000    # 1.0f
-
-    mul-float/2addr p2, p3
-
-    int-to-float p1, p1
-
-    div-float/2addr p2, p1
-
-    iget p1, p6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    int-to-double p3, p1
-
-    float-to-double p1, p2
-
-    mul-double/2addr p3, p1
-
-    invoke-static {p3, p4}, Ljava/lang/Math;->ceil(D)D
-
-    move-result-wide p1
-
-    double-to-int p1, p1
-
-    iput p1, p6, Landroid/graphics/Paint$FontMetricsInt;->descent:I
-
-    sub-int/2addr p1, p0
-
-    iput p1, p6, Landroid/graphics/Paint$FontMetricsInt;->ascent:I
+    invoke-static {}, Lr/N;->b()Lr/E;
 
     return-void
 .end method

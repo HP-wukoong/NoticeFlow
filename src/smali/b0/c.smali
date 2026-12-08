@@ -1,89 +1,72 @@
-.class public abstract Lb0/c;
+.class public final synthetic Lb0/c;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
+# interfaces
+.implements LE3/l;
 
-# static fields
-.field public static final a:F
 
-.field public static final b:F
-
-.field public static final c:Lt0/q;
-
-.field public static final d:Lt0/q;
+# instance fields
+.field public final synthetic d:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(J)V
+    .locals 0
 
-    const/16 v0, 0xa
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    int-to-float v0, v0
+    iput-wide p1, p0, Lb0/c;->d:J
 
-    sput v0, Lb0/c;->a:F
+    return-void
+.end method
 
-    sput v0, Lb0/c;->b:F
 
-    new-instance v1, Lb0/a;
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
-    const/4 v2, 0x0
+    iget-wide v0, p0, Lb0/c;->d:J
 
-    invoke-direct {v1, v2}, Lb0/a;-><init>(I)V
+    check-cast p1, Lb0/d$a;
 
-    sget-object v2, Lt0/n;->a:Lt0/n;
+    iget-object p0, p1, Lb0/d$a;->b:LE3/l;
 
-    invoke-static {v2, v1}, LQ0/x;->k(Lt0/q;LE3/f;)Lt0/q;
+    if-nez p0, :cond_0
 
-    move-result-object v1
+    goto :goto_1
 
-    new-instance v3, La0/f1;
+    :cond_0
+    iget-object p1, p1, Lb0/d$a;->a:LP3/j;
 
-    const/4 v4, 0x2
+    if-eqz p1, :cond_1
 
-    invoke-direct {v3, v4}, La0/f1;-><init>(I)V
-
-    const/4 v4, 0x1
-
-    invoke-static {v1, v4, v3}, La1/p;->a(Lt0/q;ZLE3/c;)Lt0/q;
-
-    move-result-object v1
-
-    const/4 v3, 0x2
-
-    const/4 v5, 0x0
-
-    invoke-static {v1, v0, v5, v3}, LB/d;->q(Lt0/q;FFI)Lt0/q;
-
-    move-result-object v1
-
-    sput-object v1, Lb0/c;->c:Lt0/q;
-
-    new-instance v1, Lb0/a;
-
-    const/4 v3, 0x1
-
-    invoke-direct {v1, v3}, Lb0/a;-><init>(I)V
-
-    invoke-static {v2, v1}, LQ0/x;->k(Lt0/q;LE3/f;)Lt0/q;
-
-    move-result-object v1
-
-    new-instance v2, La0/f1;
-
-    const/4 v3, 0x2
-
-    invoke-direct {v2, v3}, La0/f1;-><init>(I)V
-
-    invoke-static {v1, v4, v2}, La1/p;->a(Lt0/q;ZLE3/c;)Lt0/q;
-
-    move-result-object v1
-
-    invoke-static {v1, v5, v0, v4}, LB/d;->q(Lt0/q;FFI)Lt0/q;
+    :try_start_0
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     move-result-object v0
 
-    sput-object v0, Lb0/c;->d:Lt0/q;
+    invoke-interface {p0, v0}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    return-void
+    move-result-object p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p0
+
+    invoke-static {p0}, Lp3/o;->a(Ljava/lang/Throwable;)Lp3/n$a;
+
+    move-result-object p0
+
+    :goto_0
+    invoke-virtual {p1, p0}, LP3/j;->resumeWith(Ljava/lang/Object;)V
+
+    :cond_1
+    :goto_1
+    sget-object p0, Lp3/C;->a:Lp3/C;
+
+    return-object p0
 .end method

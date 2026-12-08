@@ -1,114 +1,164 @@
 .class public final LZ0/b;
-.super Lkotlin/jvm/internal/n;
+.super LR0/T;
 .source "SourceFile"
 
 # interfaces
-.implements LE3/c;
+.implements LZ0/t;
 
 
-# static fields
-.field public static final k:LZ0/b;
-
-.field public static final l:LZ0/b;
-
-.field public static final m:LZ0/b;
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LR0/T<",
+        "LZ0/f;",
+        ">;",
+        "LZ0/t;"
+    }
+.end annotation
 
 
 # instance fields
-.field public final synthetic j:I
+.field public final d:Z
+
+.field public final e:LE3/l;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LE3/l<",
+            "LZ0/J;",
+            "Lp3/C;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 3
-
-    new-instance v0, LZ0/b;
-
-    const/4 v1, 0x1
-
-    const/4 v2, 0x0
-
-    invoke-direct {v0, v1, v2}, LZ0/b;-><init>(II)V
-
-    sput-object v0, LZ0/b;->k:LZ0/b;
-
-    new-instance v0, LZ0/b;
-
-    const/4 v2, 0x1
-
-    invoke-direct {v0, v1, v2}, LZ0/b;-><init>(II)V
-
-    sput-object v0, LZ0/b;->l:LZ0/b;
-
-    new-instance v0, LZ0/b;
-
-    const/4 v2, 0x2
-
-    invoke-direct {v0, v1, v2}, LZ0/b;-><init>(II)V
-
-    sput-object v0, LZ0/b;->m:LZ0/b;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(II)V
+.method public constructor <init>(LE3/l;Z)V
     .locals 0
 
-    iput p2, p0, LZ0/b;->j:I
+    invoke-direct {p0}, LR0/T;-><init>()V
 
-    invoke-direct {p0, p1}, Lkotlin/jvm/internal/n;-><init>(I)V
+    iput-boolean p2, p0, LZ0/b;->d:Z
+
+    iput-object p1, p0, LZ0/b;->e:LE3/l;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public final a()Ls0/h$c;
+    .locals 3
 
-    iget p0, p0, LZ0/b;->j:I
+    new-instance v0, LZ0/f;
 
-    packed-switch p0, :pswitch_data_0
+    const/4 v1, 0x0
 
-    check-cast p1, LZ0/i;
+    iget-object v2, p0, LZ0/b;->e:LE3/l;
 
-    iget-object p0, p1, LZ0/i;->c:Lp1/k;
+    iget-boolean p0, p0, LZ0/b;->d:Z
 
-    invoke-virtual {p0}, Lp1/k;->b()I
+    invoke-direct {v0, p0, v1, v2}, LZ0/f;-><init>(ZZLE3/l;)V
+
+    return-object v0
+.end method
+
+.method public final d(Ls0/h$c;)V
+    .locals 1
+
+    check-cast p1, LZ0/f;
+
+    iget-boolean v0, p0, LZ0/b;->d:Z
+
+    iput-boolean v0, p1, LZ0/f;->r:Z
+
+    iget-object p0, p0, LZ0/b;->e:LE3/l;
+
+    iput-object p0, p1, LZ0/f;->t:LE3/l;
+
+    return-void
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 2
+
+    if-ne p0, p1, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    instance-of v0, p1, LZ0/b;
+
+    if-nez v0, :cond_1
+
+    goto :goto_0
+
+    :cond_1
+    check-cast p1, LZ0/b;
+
+    iget-boolean v0, p1, LZ0/b;->d:Z
+
+    iget-boolean v1, p0, LZ0/b;->d:Z
+
+    if-eq v1, v0, :cond_2
+
+    goto :goto_0
+
+    :cond_2
+    iget-object p0, p0, LZ0/b;->e:LE3/l;
+
+    iget-object p1, p1, LZ0/b;->e:LE3/l;
+
+    if-eq p0, p1, :cond_3
+
+    :goto_0
+    const/4 p0, 0x0
+
+    return p0
+
+    :cond_3
+    :goto_1
+    const/4 p0, 0x1
+
+    return p0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    iget-boolean v0, p0, LZ0/b;->d:Z
+
+    invoke-static {v0}, Ljava/lang/Boolean;->hashCode(Z)I
+
+    move-result v0
+
+    mul-int/lit8 v0, v0, 0x1f
+
+    iget-object p0, p0, LZ0/b;->e:LE3/l;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
 
     move-result p0
 
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    add-int/2addr p0, v0
 
-    move-result-object p0
+    return p0
+.end method
 
-    return-object p0
+.method public final k()LZ0/q;
+    .locals 2
 
-    :pswitch_0
-    check-cast p1, LZ0/i;
+    new-instance v0, LZ0/q;
 
-    iget p0, p1, LZ0/i;->b:I
+    invoke-direct {v0}, LZ0/q;-><init>()V
 
-    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-boolean v1, p0, LZ0/b;->d:Z
 
-    move-result-object p0
+    iput-boolean v1, v0, LZ0/q;->f:Z
 
-    return-object p0
+    iget-object p0, p0, LZ0/b;->e:LE3/l;
 
-    :pswitch_1
-    check-cast p1, Ljava/lang/Number;
+    invoke-interface {p0, v0}, LE3/l;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
-
-    sget-object p0, Lq3/m;->a:Lq3/m;
-
-    return-object p0
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

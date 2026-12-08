@@ -1,47 +1,50 @@
-.class public abstract Lt/x;
-.super Ljava/lang/Object;
+.class public final Lt/x;
+.super Lkotlin/jvm/internal/p;
 .source "SourceFile"
+
+# interfaces
+.implements LE3/l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/jvm/internal/p;",
+        "LE3/l<",
+        "Ljava/lang/Boolean;",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
 
 
 # static fields
-.field public static final a:Lt/r;
-
-.field public static final b:LB/c;
+.field public static final e:Lt/x;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 2
 
-    new-instance v0, Lt/r;
+    new-instance v0, Lt/x;
 
-    const v1, 0x3ecccccd    # 0.4f
+    const/4 v1, 0x1
 
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, Lkotlin/jvm/internal/p;-><init>(I)V
 
-    const v3, 0x3e4ccccd    # 0.2f
-
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    invoke-direct {v0, v1, v2, v3, v4}, Lt/r;-><init>(FFFF)V
-
-    sput-object v0, Lt/x;->a:Lt/r;
-
-    new-instance v0, Lt/r;
-
-    invoke-direct {v0, v2, v2, v3, v4}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, Lt/r;
-
-    invoke-direct {v0, v1, v2, v4, v4}, Lt/r;-><init>(FFFF)V
-
-    new-instance v0, LB/c;
-
-    const/16 v1, 0x1d
-
-    invoke-direct {v0, v1}, LB/c;-><init>(I)V
-
-    sput-object v0, Lt/x;->b:LB/c;
+    sput-object v0, Lt/x;->e:Lt/x;
 
     return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Ljava/lang/Boolean;
+
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    return-object p1
 .end method

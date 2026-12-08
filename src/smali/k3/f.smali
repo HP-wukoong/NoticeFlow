@@ -1,1044 +1,575 @@
-.class public final synthetic Lk3/f;
+.class public final Lk3/f;
 .super Ljava/lang/Object;
 .source "SourceFile"
 
-# interfaces
-.implements LE3/e;
 
+# static fields
+.field public static final a:Lk3/f;
 
-# instance fields
-.field public final synthetic i:La0/Q;
+.field public static final b:Ljava/util/Set;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/Set<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
 
-.field public final synthetic j:Ljava/lang/String;
-
-.field public final synthetic k:Z
-
-.field public final synthetic l:LA0/w;
-
-.field public final synthetic m:J
-
-.field public final synthetic n:Ljava/util/List;
-
-.field public final synthetic o:Ljava/util/List;
+.field public static final c:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lk3/J;",
+            ">;"
+        }
+    .end annotation
+.end field
 
 
 # direct methods
-.method public synthetic constructor <init>(La0/Q;Ljava/lang/String;ZLA0/w;JLjava/util/List;Ljava/util/List;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 15
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lk3/f;
 
-    iput-object p1, p0, Lk3/f;->i:La0/Q;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p2, p0, Lk3/f;->j:Ljava/lang/String;
+    sput-object v0, Lk3/f;->a:Lk3/f;
 
-    iput-boolean p3, p0, Lk3/f;->k:Z
+    const-string v0, "noticeflow_hyper"
 
-    iput-object p4, p0, Lk3/f;->l:LA0/w;
+    invoke-static {v0}, Lq3/K;->h(Ljava/lang/Object;)Ljava/util/Set;
 
-    iput-wide p5, p0, Lk3/f;->m:J
+    move-result-object v0
 
-    iput-object p7, p0, Lk3/f;->n:Ljava/util/List;
+    sput-object v0, Lk3/f;->b:Ljava/util/Set;
 
-    iput-object p8, p0, Lk3/f;->o:Ljava/util/List;
+    new-instance v0, Lk3/d;
+
+    const-string v1, "Khuy\u00ean d\u00f9ng | Kh\u00f4ng c\u1ea7n m\u00e3"
+
+    const-string v2, "https://github.com/HP-wukoong/noticeflow/releases"
+
+    const-string v3, "GitHub Releases"
+
+    invoke-direct {v0, v3, v1, v2}, Lk3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v1, Lk3/d;
+
+    const-string v2, "M\u00e3 tr\u00edch xu\u1ea5t e7v4"
+
+    const-string v3, "https://pan.xunlei.com/s/VOmrdQ4iWYrJVeVU5JyAF70xA1?pwd=e7v4#"
+
+    const-string v4, "Xunlei Drive"
+
+    invoke-direct {v1, v4, v2, v3}, Lk3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v2, Lk3/d;
+
+    const-string v3, "Kh\u00f4ng gi\u1edbi h\u1ea1n t\u1ed1c \u0111\u1ed9"
+
+    const-string v4, "https://yun.139.com/shareweb/#/w/i/2yA8F6iWZrzhk"
+
+    const-string v5, "China Mobile Cloud"
+
+    invoke-direct {v2, v5, v3, v4}, Lk3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    filled-new-array {v0, v1, v2}, [Lk3/d;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lq3/o;->g([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v12
+
+    new-instance v1, Lk3/J;
+
+    const-string v0, "com.spark.noticeflow"
+
+    invoke-static {v0}, Lq3/o;->f(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v9
+
+    const-string v10, ""
+
+    const-string v11, ""
+
+    const-string v2, "noticeflow"
+
+    const-string v3, "\u5b9e\u51b5\u901a\u77e5"
+
+    const-string v4, "B\u1ea3n chu\u1ea9n"
+
+    const-string v5, "\u5b9e\u51b5\u901a\u77e5 B\u1ea3n chu\u1ea9n"
+
+    const-string v6, "\u0110\u01b0a tin nh\u1eafn, l\u1eddi b\u00e0i h\u00e1t, c\u00f4ng su\u1ea5t s\u1ea1c, tr\u1ea1ng th\u00e1i m\u00e1y v\u00e0 l\u1ecbch h\u1eb9n l\u00ean v\u00f9ng Live Update c\u1ee7a h\u1ec7 th\u1ed1ng"
+
+    const-string v7, "C\u00f4ng c\u1ee5 th\u00f4ng b\u00e1o tr\u1ef1c ti\u1ebfp cho Android 16 Live Update: ph\u00e2n lu\u1ed3ng th\u00f4ng b\u00e1o/m\u00e3 OTP/ti\u1ebfn \u0111\u1ed9 l\u00ean \u0111\u1ea3o, l\u1eddi b\u00e0i h\u00e1t nhi\u1ec1u ngu\u1ed3n v\u00e0 l\u1ea5y m\u00e0u b\u00eca, \u0111o c\u00f4ng su\u1ea5t s\u1ea1c v\u00e0 nhi\u1ec7t \u0111\u1ed9, b\u1eadt t\u1eaft t\u1eebng \u0111\u1ea3o t\u00f9y \u00fd."
+
+    const-string v8, "https://skcts.top/assets/icon-noticeflow.png"
+
+    invoke-direct/range {v1 .. v12}, Lk3/J;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    move-object v0, v1
+
+    new-instance v1, Lk3/J;
+
+    const-string v2, "com.spark.key"
+
+    invoke-static {v2}, Lq3/o;->f(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v9
+
+    const-string v10, ""
+
+    const-string v11, ""
+
+    const-string v2, "sidekey"
+
+    const-string v3, "Ph\u00edm c\u1ea1nh"
+
+    const-string v4, ""
+
+    const-string v5, "Ph\u00edm c\u1ea1nh"
+
+    const-string v6, "Bi\u1ebfn ph\u00edm v\u1eadt l\u00fd th\u00e0nh thao t\u00e1c nhanh"
+
+    const-string v7, "Nh\u1eadn di\u1ec7n ph\u00edm c\u1ea1nh, ph\u00edm im l\u1eb7ng, c\u1ea7n g\u1ea1t 3 n\u1ea5c v\u00e0 g\u00f5 m\u1eb7t l\u01b0ng, m\u1ed7i l\u1ea7n b\u1ea5m ch\u1ec9 ch\u1ea1y m\u1ed9t thao t\u00e1c, h\u1ed7 tr\u1ee3 theo d\u00f5i ph\u00edm, th\u1eddi gian ch\u1edd v\u00e0 t\u00f9y ch\u1ec9nh theo m\u00e1y."
+
+    const-string v8, "https://skcts.top/assets/icon-sidekey.png"
+
+    invoke-direct/range {v1 .. v12}, Lk3/J;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    move-object v13, v1
+
+    new-instance v1, Lk3/J;
+
+    const-string v2, "moe.shizuku.privileged.api"
+
+    const-string v3, "moe.shizuku.manager"
+
+    filled-new-array {v2, v3}, [Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-static {v2}, Lq3/o;->g([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v9
+
+    const-string v10, ""
+
+    const-string v11, ""
+
+    const-string v2, "szknext"
+
+    const-string v3, "Shizuku NEXT"
+
+    const-string v4, ""
+
+    const-string v5, "Shizuku NEXT"
+
+    const-string v6, "K\u00edch ho\u1ea1t m\u1ed9t l\u1ea7n, trao quy\u1ec1n h\u1ec7 th\u1ed1ng cho app"
+
+    const-string v7, "Shizuku b\u1ea3n n\u00e2ng cao: k\u00edch ho\u1ea1t b\u1eb1ng g\u1ee1 l\u1ed7i kh\u00f4ng d\u00e2y ho\u1eb7c ADB m\u00e1y t\u00ednh, c\u1ea5p quy\u1ec1n t\u1eebng app, nhi\u1ec1u c\u00e1ch gi\u1eef ch\u1ea1y n\u1ec1n v\u00e0 t\u1ef1 kh\u1edfi \u0111\u1ed9ng, x\u00e1c nh\u1eadn l\u1ea1i l\u1ec7nh nguy hi\u1ec3m."
+
+    const-string v8, "https://skcts.top/assets/icon-shizukunext.png"
+
+    invoke-direct/range {v1 .. v12}, Lk3/J;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    move-object v14, v1
+
+    new-instance v1, Lk3/J;
+
+    const-string v2, "com.spark.net"
+
+    invoke-static {v2}, Lq3/o;->f(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v9
+
+    const-string v10, ""
+
+    const-string v11, ""
+
+    const-string v2, "netmanager"
+
+    const-string v3, "NetManager"
+
+    const-string v4, ""
+
+    const-string v5, "NetManager"
+
+    const-string v6, "Ch\u1eb7n qu\u1ea3ng c\u00e1o c\u1ee5c b\u1ed9 ch\u1ec9 qua DNS v\u00e0 theo d\u00f5i m\u1ea1ng"
+
+    const-string v7, "C\u00f4ng c\u1ee5 ch\u1eb7n qu\u1ea3ng c\u00e1o DNS c\u1ee5c b\u1ed9: ch\u1ec9 x\u1eed l\u00fd truy v\u1ea5n DNS, kh\u00f4ng chi\u1ebfm to\u00e0n b\u1ed9 l\u01b0u l\u01b0\u1ee3ng, kh\u00f4ng \u1ea3nh h\u01b0\u1edfng VPN c\u00f3 s\u1eb5n; t\u00edch h\u1ee3p b\u1ed9 l\u1ecdc ch\u1ecdn l\u1ecdc v\u00e0 danh s\u00e1ch anti-AD, k\u00e8m theo d\u00f5i m\u1ea1ng v\u00e0 th\u00f4ng b\u00e1o t\u1ed1c \u0111\u1ed9 m\u1ea1ng."
+
+    const-string v8, "https://skcts.top/assets/icon-netmanager.png"
+
+    invoke-direct/range {v1 .. v12}, Lk3/J;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    filled-new-array {v0, v13, v14, v1}, [Lk3/J;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lq3/o;->g([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Lk3/f;->c:Ljava/util/List;
 
     return-void
 .end method
 
+.method public static a(Ljava/lang/String;)Ljava/util/List;
+    .locals 27
 
-# virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 51
-
-    move-object/from16 v0, p0
-
-    move-object/from16 v13, p1
-
-    check-cast v13, Ld0/k;
-
-    move-object/from16 v1, p2
-
-    check-cast v1, Ljava/lang/Integer;
-
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
-
-    move-result v1
-
-    and-int/lit8 v2, v1, 0x3
-
-    const/4 v3, 0x2
-
-    const/4 v4, 0x0
-
-    const/4 v5, 0x1
-
-    if-eq v2, v3, :cond_0
-
-    move v2, v5
-
-    goto :goto_0
-
-    :cond_0
-    move v2, v4
-
-    :goto_0
-    and-int/2addr v1, v5
-
-    move-object v3, v13
-
-    check-cast v3, Ld0/G;
-
-    iget-object v6, v3, Ld0/G;->a:LS0/H0;
-
-    invoke-virtual {v3, v1, v2}, Ld0/G;->P(IZ)Z
-
-    move-result v1
-
-    if-eqz v1, :cond_15
-
-    sget-object v1, LB/j;->c:LB/e;
-
-    sget-object v2, Lt0/b;->u:Lt0/g;
-
-    invoke-static {v1, v2, v13, v4}, LB/w;->a(LB/i;Lt0/g;Ld0/k;I)LB/y;
-
-    move-result-object v6
-
-    iget-wide v7, v3, Ld0/G;->T:J
-
-    invoke-static {v7, v8}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result v7
-
-    invoke-virtual {v3}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v8
-
-    sget-object v9, Lt0/n;->a:Lt0/n;
-
-    invoke-static {v13, v9}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object v10
-
-    sget-object v11, LS0/f;->b:LS0/e;
-
-    invoke-virtual {v11}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    sget-object v11, LS0/e;->b:LS0/z;
-
-    invoke-virtual {v3}, Ld0/G;->a0()V
-
-    iget-boolean v12, v3, Ld0/G;->S:Z
-
-    if-eqz v12, :cond_1
-
-    invoke-virtual {v3, v11}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_1
-
-    :cond_1
-    invoke-virtual {v3}, Ld0/G;->k0()V
-
-    :goto_1
-    sget-object v12, LS0/e;->e:LS0/d;
-
-    invoke-static {v12, v13, v6}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v6, LS0/e;->d:LS0/d;
-
-    invoke-static {v6, v13, v8}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v7}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    move-result-object v7
-
-    sget-object v8, LS0/e;->f:LS0/d;
-
-    invoke-static {v8, v13, v7}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v7, LS0/e;->g:LS0/c;
-
-    invoke-static {v13, v7}, Ld0/q;->w(Ld0/k;LE3/c;)V
-
-    sget-object v14, LS0/e;->c:LS0/d;
-
-    invoke-static {v14, v13, v10}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    const/high16 v10, 0x3f800000    # 1.0f
-
-    invoke-static {v9, v10}, LB/v0;->b(Lt0/q;F)Lt0/q;
-
-    move-result-object v15
-
-    sget-object v4, LB/j;->e:LB/f;
-
-    sget-object v5, Lt0/b;->s:Lt0/h;
-
-    const/16 v10, 0x36
-
-    invoke-static {v4, v5, v13, v10}, LB/p0;->a(LB/g;Lt0/h;Ld0/k;I)LB/r0;
-
-    move-result-object v4
-
-    move-object v5, v9
-
-    iget-wide v9, v3, Ld0/G;->T:J
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result v9
-
-    invoke-virtual {v3}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v10
-
-    invoke-static {v13, v15}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object v15
-
-    invoke-virtual {v3}, Ld0/G;->a0()V
-
-    move-object/from16 v17, v5
-
-    iget-boolean v5, v3, Ld0/G;->S:Z
-
-    if-eqz v5, :cond_2
-
-    invoke-virtual {v3, v11}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_2
-
-    :cond_2
-    invoke-virtual {v3}, Ld0/G;->k0()V
-
-    :goto_2
-    invoke-static {v12, v13, v4}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v6, v13, v10}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v9, v13, v8, v13, v7}, LB/a;->v(ILd0/k;LS0/d;Ld0/k;LS0/c;)V
-
-    invoke-static {v14, v13, v15}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    float-to-double v9, v4
-
-    const-wide/16 v21, 0x0
-
-    cmpl-double v5, v9, v21
-
-    if-lez v5, :cond_3
-
-    goto :goto_3
-
-    :cond_3
-    const-string v5, "invalid weight; must be greater than zero"
-
-    invoke-static {v5}, LC/a;->a(Ljava/lang/String;)V
-
-    :goto_3
-    new-instance v5, LB/b0;
-
-    const/4 v9, 0x1
-
-    invoke-direct {v5, v4, v9}, LB/b0;-><init>(FZ)V
-
-    const/4 v10, 0x0
-
-    invoke-static {v1, v2, v13, v10}, LB/w;->a(LB/i;Lt0/g;Ld0/k;I)LB/y;
-
-    move-result-object v1
-
-    iget-wide v9, v3, Ld0/G;->T:J
-
-    invoke-static {v9, v10}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result v2
-
-    invoke-virtual {v3}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v9
-
-    invoke-static {v13, v5}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object v5
-
-    invoke-virtual {v3}, Ld0/G;->a0()V
-
-    iget-boolean v10, v3, Ld0/G;->S:Z
-
-    if-eqz v10, :cond_4
-
-    invoke-virtual {v3, v11}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_4
-
-    :cond_4
-    invoke-virtual {v3}, Ld0/G;->k0()V
-
-    :goto_4
-    invoke-static {v12, v13, v1}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v6, v13, v9}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v2, v13, v8, v13, v7}, LB/a;->v(ILd0/k;LS0/d;Ld0/k;LS0/c;)V
-
-    invoke-static {v14, v13, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    sget-object v1, La0/v2;->a:Ld0/R0;
-
-    move-object v2, v13
-
-    check-cast v2, Ld0/G;
-
-    invoke-virtual {v2, v1}, Ld0/G;->k(Ld0/r0;)Ljava/lang/Object;
-
-    move-result-object v5
-
-    check-cast v5, La0/u2;
-
-    iget-object v5, v5, La0/u2;->n:Ld1/O;
-
-    iget-object v9, v0, Lk3/f;->i:La0/Q;
-
-    move-object v10, v3
-
-    move/from16 v16, v4
-
-    iget-wide v3, v9, La0/Q;->s:J
-
-    const/16 v19, 0x0
-
-    const v20, 0x1fffa
-
-    move-object v15, v1
-
-    iget-object v1, v0, Lk3/f;->j:Ljava/lang/String;
-
-    move-object/from16 v18, v2
-
-    const/4 v2, 0x0
-
-    move-object/from16 v23, v6
-
-    move/from16 v24, v16
-
-    move-object/from16 v16, v5
-
-    const-wide/16 v5, 0x0
-
-    move-object/from16 v25, v7
-
-    const/4 v7, 0x0
-
-    move-object/from16 v26, v8
-
-    move-object/from16 v27, v9
-
-    const-wide/16 v8, 0x0
-
-    move-object/from16 v28, v10
-
-    move-object/from16 v29, v11
-
-    const-wide/16 v10, 0x0
-
-    move-object/from16 v30, v12
-
-    const/4 v12, 0x0
-
-    move-object/from16 v31, v17
-
-    move-object/from16 v17, v13
-
-    const/4 v13, 0x0
-
-    move-object/from16 v32, v14
-
-    const/4 v14, 0x0
-
-    move-object/from16 v33, v15
-
-    const/4 v15, 0x0
-
-    move-object/from16 v34, v18
-
-    const/16 v18, 0x0
-
-    move-object/from16 v38, v23
-
-    move-object/from16 v40, v25
-
-    move-object/from16 v39, v26
-
-    move-object/from16 v44, v27
-
-    move-object/from16 v35, v28
-
-    move-object/from16 v36, v29
-
-    move-object/from16 v37, v30
-
-    move-object/from16 v47, v31
-
-    move-object/from16 v41, v32
-
-    move-object/from16 v42, v33
-
-    move-object/from16 v43, v34
-
-    invoke-static/range {v1 .. v20}, La0/i2;->b(Ljava/lang/String;Lt0/q;JJLh1/l;JJIZIILd1/O;Ld0/k;III)V
-
-    move-object/from16 v13, v17
-
-    iget-boolean v9, v0, Lk3/f;->k:Z
-
-    iget-object v10, v0, Lk3/f;->l:LA0/w;
-
-    iget-wide v11, v0, Lk3/f;->m:J
-
-    const/16 v14, 0xc
-
-    if-eqz v9, :cond_6
-
-    if-eqz v10, :cond_6
-
-    const v1, 0x62c7cf73
-
-    move-object/from16 v15, v35
-
-    invoke-virtual {v15, v1}, Ld0/G;->X(I)V
-
-    const/4 v1, 0x4
-
-    int-to-float v1, v1
-
-    move-object/from16 v2, v47
-
-    invoke-static {v2, v1}, LB/v0;->c(Lt0/q;F)Lt0/q;
-
-    move-result-object v1
-
-    invoke-static {v13, v1}, LB/d;->e(Ld0/k;Lt0/q;)V
-
-    int-to-float v1, v14
-
-    invoke-static {v1}, LB/j;->g(F)LB/h;
-
-    move-result-object v1
-
-    sget-object v3, Lt0/b;->r:Lt0/h;
-
-    const/4 v4, 0x6
-
-    invoke-static {v1, v3, v13, v4}, LB/p0;->a(LB/g;Lt0/h;Ld0/k;I)LB/r0;
-
-    move-result-object v1
-
-    iget-wide v5, v15, Ld0/G;->T:J
-
-    invoke-static {v5, v6}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result v3
-
-    invoke-virtual {v15}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v5
-
-    invoke-static {v13, v2}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object v6
-
-    invoke-virtual {v15}, Ld0/G;->a0()V
-
-    iget-boolean v7, v15, Ld0/G;->S:Z
-
-    if-eqz v7, :cond_5
-
-    move-object/from16 v7, v36
-
-    invoke-virtual {v15, v7}, Ld0/G;->l(LE3/a;)V
-
-    :goto_5
-    move-object/from16 v8, v37
-
-    goto :goto_6
-
-    :cond_5
-    move-object/from16 v7, v36
-
-    invoke-virtual {v15}, Ld0/G;->k0()V
-
-    goto :goto_5
-
-    :goto_6
-    invoke-static {v8, v13, v1}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    move-object/from16 v1, v38
-
-    invoke-static {v1, v13, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    move-object/from16 v5, v39
-
-    move-object/from16 v14, v40
-
-    invoke-static {v3, v13, v5, v13, v14}, LB/a;->v(ILd0/k;LS0/d;Ld0/k;LS0/c;)V
-
-    move-object/from16 v3, v41
-
-    invoke-static {v3, v13, v6}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    const-string v6, "C\u00f4ng su\u1ea5t"
-
-    invoke-static {v6, v11, v12, v13, v4}, Lj0/k;->d(Ljava/lang/String;JLd0/k;I)V
-
-    const-string v6, "Pin"
-
-    move-object/from16 v29, v7
-
-    move-object/from16 v30, v8
-
-    iget-wide v7, v10, LA0/w;->a:J
-
-    invoke-static {v6, v7, v8, v13, v4}, Lj0/k;->d(Ljava/lang/String;JLd0/k;I)V
-
-    const/4 v4, 0x1
-
-    invoke-virtual {v15, v4}, Ld0/G;->q(Z)V
-
-    const/4 v6, 0x0
-
-    invoke-virtual {v15, v6}, Ld0/G;->q(Z)V
-
-    goto :goto_7
-
-    :cond_6
-    move-object/from16 v15, v35
-
-    move-object/from16 v29, v36
-
-    move-object/from16 v30, v37
-
-    move-object/from16 v1, v38
-
-    move-object/from16 v5, v39
-
-    move-object/from16 v14, v40
-
-    move-object/from16 v3, v41
-
-    move-object/from16 v2, v47
-
-    const/4 v4, 0x1
-
-    const/4 v6, 0x0
-
-    const v7, 0x62cc13d6
-
-    invoke-virtual {v15, v7}, Ld0/G;->X(I)V
-
-    invoke-virtual {v15, v6}, Ld0/G;->q(Z)V
-
-    :goto_7
-    invoke-virtual {v15, v4}, Ld0/G;->q(Z)V
-
-    move-object/from16 v38, v1
-
-    invoke-static {}, LU/P;->j()LF0/f;
-
-    move-result-object v1
-
-    move/from16 v46, v4
-
-    move-object/from16 v39, v5
-
-    move-object/from16 v7, v44
-
-    iget-wide v4, v7, La0/Q;->s:J
-
-    const/16 v8, 0x12
-
-    int-to-float v8, v8
-
-    invoke-static {v2, v8}, LB/v0;->h(Lt0/q;F)Lt0/q;
-
-    move-result-object v8
-
-    move-object/from16 v27, v7
-
-    const/16 v7, 0x1b0
-
-    move-object/from16 v32, v3
-
-    move-object v3, v8
-
-    const/4 v8, 0x0
-
-    move-object/from16 v31, v2
-
-    const-string v2, "Xoay ngang \u0111\u1ec3 ph\u00f3ng to"
-
-    move/from16 v19, v9
-
-    move-object/from16 v16, v10
-
-    move-wide/from16 v17, v11
-
-    move-object v6, v13
-
-    move-object/from16 v48, v27
-
-    move-object/from16 v13, v29
-
-    move-object/from16 v10, v30
-
-    move-object/from16 v9, v31
-
-    move-object/from16 v11, v38
-
-    move-object/from16 v12, v39
-
-    move/from16 v0, v46
-
-    invoke-static/range {v1 .. v8}, La0/k0;->b(LF0/f;Ljava/lang/String;Lt0/q;JLd0/k;II)V
-
-    invoke-virtual {v15, v0}, Ld0/G;->q(Z)V
-
-    const/16 v1, 0xc
-
-    int-to-float v1, v1
-
-    invoke-static {v9, v1}, LB/v0;->c(Lt0/q;F)Lt0/q;
-
-    move-result-object v1
-
-    invoke-static {v6, v1}, LB/d;->e(Ld0/k;Lt0/q;)V
-
-    const/high16 v4, 0x3f800000    # 1.0f
-
-    invoke-static {v9, v4}, LB/v0;->b(Lt0/q;F)Lt0/q;
-
-    move-result-object v1
-
-    const/16 v2, 0x60
-
-    int-to-float v2, v2
-
-    invoke-static {v1, v2}, LB/v0;->c(Lt0/q;F)Lt0/q;
-
-    move-result-object v1
-
-    sget-object v2, Lt0/b;->m:Lt0/i;
-
-    const/4 v3, 0x0
-
-    invoke-static {v2, v3}, LB/o;->d(Lt0/d;Z)LQ0/P;
-
-    move-result-object v2
-
-    iget-wide v4, v15, Ld0/G;->T:J
-
-    invoke-static {v4, v5}, Ljava/lang/Long;->hashCode(J)I
-
-    move-result v4
-
-    invoke-virtual {v15}, Ld0/G;->m()Ld0/o0;
-
-    move-result-object v5
-
-    invoke-static {v6, v1}, Lt0/a;->c(Ld0/k;Lt0/q;)Lt0/q;
-
-    move-result-object v1
-
-    invoke-virtual {v15}, Ld0/G;->a0()V
-
-    iget-boolean v7, v15, Ld0/G;->S:Z
-
-    if-eqz v7, :cond_7
-
-    invoke-virtual {v15, v13}, Ld0/G;->l(LE3/a;)V
-
-    goto :goto_8
-
-    :cond_7
-    invoke-virtual {v15}, Ld0/G;->k0()V
-
-    :goto_8
-    invoke-static {v10, v6, v2}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v11, v6, v5}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
-
-    invoke-static {v4, v6, v12, v6, v14}, LB/a;->v(ILd0/k;LS0/d;Ld0/k;LS0/c;)V
-
-    move-object/from16 v2, v32
-
-    invoke-static {v2, v6, v1}, Ld0/q;->A(LE3/e;Ld0/k;Ljava/lang/Object;)V
+    new-instance v0, Lorg/json/JSONObject;
 
     move-object/from16 v1, p0
 
-    move/from16 v46, v0
+    invoke-direct {v0, v1}, Lorg/json/JSONObject;-><init>(Ljava/lang/String;)V
 
-    iget-object v0, v1, Lk3/f;->n:Ljava/util/List;
+    const-string v1, "apps"
 
-    invoke-interface {v0}, Ljava/util/List;->size()I
-
-    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
-
-    move-result v2
-
-    iget-object v1, v1, Lk3/f;->o:Ljava/util/List;
-
-    if-eqz v2, :cond_8
-
-    if-eqz v1, :cond_9
-
-    invoke-interface {v1}, Ljava/util/List;->isEmpty()Z
-
-    move-result v2
-
-    if-nez v2, :cond_9
-
-    :cond_8
-    move-object v13, v6
-
-    move-object v2, v15
-
-    move-object/from16 v4, v48
-
-    goto :goto_a
-
-    :cond_9
-    const v0, -0x7d9852d4
-
-    invoke-virtual {v15, v0}, Ld0/G;->X(I)V
-
-    move-object/from16 v0, v42
-
-    move-object/from16 v13, v43
-
-    invoke-virtual {v13, v0}, Ld0/G;->k(Ld0/r0;)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
 
     move-result-object v0
 
-    check-cast v0, La0/u2;
+    sget-object v1, Lq3/w;->d:Lq3/w;
 
-    iget-object v0, v0, La0/u2;->o:Ld1/O;
+    if-nez v0, :cond_0
 
-    move/from16 v45, v3
+    return-object v1
 
-    move-object/from16 v4, v48
+    :cond_0
+    new-instance v2, Ljava/util/ArrayList;
 
-    iget-wide v2, v4, La0/Q;->s:J
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
-    const/16 v18, 0x0
+    move-result v3
 
-    const v19, 0x1fffa
+    invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(I)V
 
-    move-object/from16 v35, v15
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
 
-    move-object v15, v0
-
-    const-string v0, "Ch\u01b0a c\u00f3 d\u1eef li\u1ec7u"
-
-    const/4 v1, 0x0
-
-    const-wide/16 v4, 0x0
-
-    move-object v13, v6
-
-    const/4 v6, 0x0
-
-    const-wide/16 v7, 0x0
-
-    const-wide/16 v9, 0x0
-
-    const/4 v11, 0x0
-
-    const/4 v12, 0x0
-
-    move-object/from16 v17, v13
-
-    const/4 v13, 0x0
-
-    const/4 v14, 0x0
-
-    move-object/from16 v16, v17
-
-    const/16 v17, 0x6
-
-    move-object/from16 v49, v35
-
-    invoke-static/range {v0 .. v19}, La0/i2;->b(Ljava/lang/String;Lt0/q;JJLh1/l;JJIZIILd1/O;Ld0/k;III)V
-
-    move-object/from16 v2, v49
-
-    const/4 v3, 0x0
-
-    invoke-virtual {v2, v3}, Ld0/G;->q(Z)V
-
-    move-object v15, v2
-
-    :goto_9
-    const/4 v0, 0x1
-
-    goto/16 :goto_10
-
-    :goto_a
-    const v5, -0x7d9657ee
-
-    invoke-virtual {v2, v5}, Ld0/G;->X(I)V
-
-    invoke-virtual {v2}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v5
-
-    sget-object v6, Ld0/j;->a:Ld0/c;
-
-    if-ne v5, v6, :cond_a
-
-    new-instance v5, Ld1/z;
-
-    const/16 v7, 0x1d
-
-    invoke-direct {v5, v7}, Ld1/z;-><init>(I)V
-
-    invoke-virtual {v2, v5}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_a
-    check-cast v5, LE3/c;
-
-    move/from16 v7, v19
-
-    invoke-virtual {v2, v7}, Ld0/G;->h(Z)Z
-
-    move-result v8
-
-    invoke-virtual {v2}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v9
-
-    if-nez v8, :cond_b
-
-    if-ne v9, v6, :cond_c
-
-    :cond_b
-    new-instance v9, LV2/b;
-
-    const/4 v8, 0x2
-
-    invoke-direct {v9, v8, v7}, LV2/b;-><init>(IZ)V
-
-    invoke-virtual {v2, v9}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_c
-    check-cast v9, LE3/c;
-
-    const/4 v8, 0x0
-
-    if-eqz v1, :cond_d
-
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
-
-    move-result v10
-
-    const/4 v11, 0x1
-
-    xor-int/2addr v10, v11
-
-    if-ne v10, v11, :cond_e
-
-    move-object v10, v8
-
-    move-object v8, v1
-
-    goto :goto_b
-
-    :cond_d
-    const/4 v11, 0x1
-
-    :cond_e
-    move-object v10, v8
-
-    :goto_b
-    if-eqz v1, :cond_10
-
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
-
-    move-result v12
-
-    xor-int/2addr v12, v11
-
-    if-ne v12, v11, :cond_10
-
-    const v12, -0x7d8e660a
-
-    invoke-virtual {v2, v12}, Ld0/G;->X(I)V
-
-    invoke-virtual {v2}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v12
-
-    if-ne v12, v6, :cond_f
-
-    new-instance v12, Ld1/z;
-
-    const/16 v14, 0x1b
-
-    invoke-direct {v12, v14}, Ld1/z;-><init>(I)V
-
-    invoke-virtual {v2, v12}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_f
-    check-cast v12, LE3/c;
-
-    invoke-virtual {v2, v3}, Ld0/G;->q(Z)V
-
-    goto :goto_c
-
-    :cond_10
-    const v12, -0x7d8e1d63
-
-    invoke-virtual {v2, v12}, Ld0/G;->X(I)V
-
-    invoke-virtual {v2, v3}, Ld0/G;->q(Z)V
-
-    move-object v12, v10
-
-    :goto_c
-    if-eqz v1, :cond_11
-
-    invoke-interface {v1}, Ljava/util/Collection;->isEmpty()Z
-
-    move-result v1
-
-    xor-int/2addr v1, v11
-
-    if-ne v1, v11, :cond_11
-
-    move-object v1, v10
-
-    move-object/from16 v10, v16
-
-    goto :goto_d
-
-    :cond_11
-    move-object v1, v10
-
-    :goto_d
-    if-eqz v7, :cond_13
-
-    const v14, -0x7d8ba375
-
-    invoke-virtual {v2, v14}, Ld0/G;->X(I)V
-
-    invoke-virtual {v2}, Ld0/G;->M()Ljava/lang/Object;
-
-    move-result-object v14
-
-    if-ne v14, v6, :cond_12
-
-    new-instance v14, Ld1/z;
-
-    const/16 v6, 0x1c
-
-    invoke-direct {v14, v6}, Ld1/z;-><init>(I)V
-
-    invoke-virtual {v2, v14}, Ld0/G;->h0(Ljava/lang/Object;)V
-
-    :cond_12
-    check-cast v14, LE3/c;
-
-    invoke-virtual {v2, v3}, Ld0/G;->q(Z)V
-
-    goto :goto_e
-
-    :cond_13
-    const v6, -0x7d8b3183
-
-    invoke-virtual {v2, v6}, Ld0/G;->X(I)V
-
-    invoke-virtual {v2, v3}, Ld0/G;->q(Z)V
-
-    move-object v14, v1
-
-    :goto_e
-    if-eqz v7, :cond_14
-
-    invoke-static/range {v21 .. v22}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    move-result-object v1
-
-    const-wide/high16 v15, 0x4059000000000000L    # 100.0
-
-    invoke-static/range {v15 .. v16}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    move-result-object v6
-
-    new-instance v15, Lq3/f;
-
-    invoke-direct {v15, v1, v6}, Lq3/f;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
-    goto :goto_f
-
-    :cond_14
-    move-object v15, v1
-
-    :goto_f
-    const/4 v1, 0x0
-
-    const/16 v16, 0x0
-
-    move/from16 v19, v7
-
-    move-object v7, v9
-
-    move-object v9, v12
-
-    move-object v12, v15
-
-    move v15, v1
-
-    move-object v1, v5
+    move-result v3
 
     const/4 v5, 0x0
 
-    move/from16 v46, v11
+    :goto_0
+    if-ge v5, v3, :cond_a
 
-    move-object v11, v14
+    invoke-virtual {v0, v5}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
 
-    const/16 v14, 0x6030
+    move-result-object v6
 
-    move-object/from16 v50, v2
+    if-nez v6, :cond_2
 
-    move-wide/from16 v2, v17
+    :cond_1
+    move-object/from16 v21, v0
 
-    move/from16 v6, v19
+    move-object/from16 v22, v1
 
-    invoke-static/range {v0 .. v16}, Lcom/spark/noticeflow/ui/screens/ChartCanvasKt;->ChartCanvas-isXUH8k(Ljava/util/List;LE3/c;JLa0/Q;ZZLE3/c;Ljava/util/List;LE3/c;LA0/w;LE3/c;Lq3/f;Ld0/k;III)V
+    move/from16 v23, v3
 
-    move-object/from16 v15, v50
+    move/from16 v25, v5
 
-    const/4 v3, 0x0
+    goto/16 :goto_6
 
-    invoke-virtual {v15, v3}, Ld0/G;->q(Z)V
+    :cond_2
+    const-string v7, "id"
 
-    goto/16 :goto_9
+    const-string v8, ""
 
-    :goto_10
-    invoke-virtual {v15, v0}, Ld0/G;->q(Z)V
+    invoke-virtual {v6, v7, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
-    invoke-virtual {v15, v0}, Ld0/G;->q(Z)V
+    move-result-object v10
 
-    goto :goto_11
+    invoke-static {v10}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
 
-    :cond_15
-    move-object v15, v3
+    invoke-static {v10}, LM3/v;->I(Ljava/lang/CharSequence;)Z
 
-    invoke-virtual {v15}, Ld0/G;->S()V
+    move-result v7
 
-    :goto_11
-    sget-object v0, Lq3/m;->a:Lq3/m;
+    if-nez v7, :cond_1
 
-    return-object v0
+    new-instance v9, Lk3/J;
+
+    const-string v7, "name"
+
+    invoke-virtual {v6, v7, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v11
+
+    const-string v7, "optString(...)"
+
+    invoke-static {v11, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v12, "edition"
+
+    invoke-virtual {v6, v12, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v12
+
+    invoke-static {v12, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v13, "title"
+
+    invoke-virtual {v6, v13, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v13
+
+    invoke-static {v13, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v14, "tagline"
+
+    invoke-virtual {v6, v14, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v14
+
+    invoke-static {v14, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v15, "detail"
+
+    invoke-virtual {v6, v15, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v15
+
+    invoke-static {v15, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v4, "icon"
+
+    invoke-virtual {v6, v4, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-static {v4, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move-object/from16 v21, v0
+
+    const-string v0, "packages"
+
+    invoke-virtual {v6, v0}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object v0
+
+    if-nez v0, :cond_3
+
+    move-object/from16 v17, v1
+
+    move-object/from16 v22, v17
+
+    move/from16 v23, v3
+
+    move-object/from16 v16, v4
+
+    goto :goto_2
+
+    :cond_3
+    move-object/from16 v22, v1
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    move/from16 v23, v3
+
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
+
+    move-result v3
+
+    invoke-direct {v1, v3}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {v0}, Lorg/json/JSONArray;->length()I
+
+    move-result v3
+
+    move-object/from16 v16, v4
+
+    const/4 v4, 0x0
+
+    :goto_1
+    if-ge v4, v3, :cond_5
+
+    move/from16 v17, v3
+
+    invoke-virtual {v0, v4, v8}, Lorg/json/JSONArray;->optString(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-static {v3}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    invoke-static {v3}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v18
+
+    if-nez v18, :cond_4
+
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :cond_4
+    add-int/lit8 v4, v4, 0x1
+
+    move/from16 v3, v17
+
+    goto :goto_1
+
+    :cond_5
+    move-object/from16 v17, v1
+
+    :goto_2
+    const-string v0, "latestVersion"
+
+    invoke-virtual {v6, v0, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v1, "changelog"
+
+    invoke-virtual {v6, v1, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v3, "downloads"
+
+    invoke-virtual {v6, v3}, Lorg/json/JSONObject;->optJSONArray(Ljava/lang/String;)Lorg/json/JSONArray;
+
+    move-result-object v3
+
+    if-nez v3, :cond_6
+
+    move-object/from16 v18, v0
+
+    move-object/from16 v20, v22
+
+    move-object/from16 v19, v1
+
+    move/from16 v25, v5
+
+    goto/16 :goto_5
+
+    :cond_6
+    new-instance v4, Ljava/util/ArrayList;
+
+    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
+
+    move-result v6
+
+    invoke-direct {v4, v6}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {v3}, Lorg/json/JSONArray;->length()I
+
+    move-result v6
+
+    move-object/from16 v18, v0
+
+    const/4 v0, 0x0
+
+    :goto_3
+    if-ge v0, v6, :cond_9
+
+    move-object/from16 v19, v1
+
+    invoke-virtual {v3, v0}, Lorg/json/JSONArray;->optJSONObject(I)Lorg/json/JSONObject;
+
+    move-result-object v1
+
+    if-nez v1, :cond_8
+
+    move/from16 v20, v0
+
+    :cond_7
+    move-object/from16 v24, v3
+
+    move/from16 v25, v5
+
+    move/from16 v26, v6
+
+    goto :goto_4
+
+    :cond_8
+    move/from16 v20, v0
+
+    const-string v0, "url"
+
+    invoke-virtual {v1, v0, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/jvm/internal/n;->c(Ljava/lang/Object;)V
+
+    invoke-static {v0}, LM3/v;->I(Ljava/lang/CharSequence;)Z
+
+    move-result v24
+
+    if-nez v24, :cond_7
+
+    move-object/from16 v24, v3
+
+    new-instance v3, Lk3/d;
+
+    move/from16 v25, v5
+
+    const-string v5, "label"
+
+    invoke-virtual {v1, v5, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v5
+
+    invoke-static {v5, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    move/from16 v26, v6
+
+    const-string v6, "note"
+
+    invoke-virtual {v1, v6, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1, v7}, Lkotlin/jvm/internal/n;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-direct {v3, v5, v1, v0}, Lk3/d;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    invoke-virtual {v4, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :goto_4
+    add-int/lit8 v0, v20, 0x1
+
+    move-object/from16 v1, v19
+
+    move-object/from16 v3, v24
+
+    move/from16 v5, v25
+
+    move/from16 v6, v26
+
+    goto :goto_3
+
+    :cond_9
+    move-object/from16 v20, v4
+
+    move/from16 v25, v5
+
+    move-object/from16 v19, v1
+
+    :goto_5
+    invoke-direct/range {v9 .. v20}, Lk3/J;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)V
+
+    invoke-virtual {v2, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    :goto_6
+    add-int/lit8 v5, v25, 0x1
+
+    move-object/from16 v0, v21
+
+    move-object/from16 v1, v22
+
+    move/from16 v3, v23
+
+    goto/16 :goto_0
+
+    :cond_a
+    return-object v2
 .end method

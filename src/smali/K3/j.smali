@@ -3,8 +3,18 @@
 .source "SourceFile"
 
 
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Enum<",
+        "LK3/j;",
+        ">;"
+    }
+.end annotation
+
+
 # static fields
-.field public static final synthetic i:[LK3/j;
+.field public static final synthetic d:[LK3/j;
 
 
 # direct methods
@@ -47,11 +57,19 @@
 
     move-result-object v0
 
-    sput-object v0, LK3/j;->i:[LK3/j;
+    sput-object v0, LK3/j;->d:[LK3/j;
 
-    invoke-static {v0}, Lk/a;->x([Ljava/lang/Enum;)Ly3/b;
+    invoke-static {v0}, LE0/p;->c([Ljava/lang/Enum;)Lx3/b;
 
     return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    const/4 p0, 0x0
+
+    throw p0
 .end method
 
 .method public static valueOf(Ljava/lang/String;)LK3/j;
@@ -71,7 +89,7 @@
 .method public static values()[LK3/j;
     .locals 1
 
-    sget-object v0, LK3/j;->i:[LK3/j;
+    sget-object v0, LK3/j;->d:[LK3/j;
 
     invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 

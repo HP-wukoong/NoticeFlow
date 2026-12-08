@@ -65,16 +65,16 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, Lq2/a;->c(Landroid/content/Context;)Lq2/a;
+    invoke-static {p0}, Lf2/a;->c(Landroid/content/Context;)Lf2/a;
 
     move-result-object p0
 
-    iget-object v0, p0, Lq2/a;->c:Landroid/content/Context;
+    iget-object v0, p0, Lf2/a;->c:Landroid/content/Context;
 
     :try_start_0
     const-string v1, "Startup"
 
-    invoke-static {v1}, Lk/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lg2/a;->b(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -106,7 +106,7 @@
 
     iget-object v0, v0, Landroid/content/pm/ProviderInfo;->metaData:Landroid/os/Bundle;
 
-    invoke-virtual {p0, v0}, Lq2/a;->a(Landroid/os/Bundle;)V
+    invoke-virtual {p0, v0}, Lf2/a;->a(Landroid/os/Bundle;)V
     :try_end_0
     .catch Landroid/content/pm/PackageManager$NameNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -119,7 +119,7 @@
     move-exception p0
 
     :try_start_1
-    new-instance v0, LO3/t;
+    new-instance v0, Lf2/c;
 
     invoke-direct {v0, p0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
 
@@ -141,7 +141,7 @@
     return p0
 
     :cond_1
-    new-instance p0, LO3/t;
+    new-instance p0, Lf2/c;
 
     const-string v0, "Context cannot be null"
 

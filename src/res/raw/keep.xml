@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  资源收缩白名单（AGP isShrinkResources=true 时使用）
+
+  背景：本应用大量资源是「按名 / 反加载」的，静态引用分析看不到：
+    - res/raw/liquidglass_effect.agsl：液态玻璃 AGSL Shader，运行时按 R.raw 读字符串再编译
+    - res/xml/*：无障碍配置、备份规则、FileProvider 路径，由系统按名解析
+    - 通知小图标 / 岛上图标：按包名 + 资源 id 动态解析（LiveUpdateIconResolver）
+    - 渠道与开关文案、设置页按字符串键组织，部分由 LegacyKeyMapping 迁移期动态取用
+    - 无缝动画 SharedView Kit 与 OEM 兼容分支会按名取 anim / interpolator
+
+  因此这里用 tools:shrinkMode="safe" 打开安全模式（保留所有可能被 getIdentifier
+  按名获取的资源），并用 tools:keep 明确保住各类型资源，避免 release 包里出现
+  「功能缺失 / 图标空白 / 动画丢失 / Shader 读不到」这类只在发行版才暴露的问题。
+-->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:shrinkMode="safe"
+    tools:keep="@layout/*,@drawable/*,@mipmap/*,@anim/*,@animator/*,@interpolator/*,@color/*,@xml/*,@raw/*,@string/*,@plurals/*,@array/*,@dimen/*,@style/*,@font/*,@bool/*,@integer/*,@fraction/*,@menu/*,@transition/*,@navigation/*" />
