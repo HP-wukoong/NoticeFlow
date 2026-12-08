@@ -6,7 +6,7 @@ cd "$(dirname "$0")"
 VER=$(tr -d ' \r\n' < ../version.txt); IFS=. read -r MA MI PA <<<"$VER"; CODE=$(( MA*10000 + MI*100 + ${PA:-0} ))
 SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-}}"; [ -n "$SDK" ] || { echo "Cần ANDROID_HOME"; exit 1; }
 SDKM=$(ls "$SDK"/cmdline-tools/*/bin/sdkmanager | head -1)
-yes | "$SDKM" --install "platforms;android-36" "build-tools;36.0.0" >/dev/null
+"$SDKM" --install "platforms;android-36" "build-tools;36.0.0" < <(printf "y\n%.0s" $(seq 1 30)) > /tmp/sdkm.log || { tail -20 /tmp/sdkm.log; exit 1; }
 BT="$SDK/build-tools/36.0.0"; AJ="$SDK/platforms/android-36/android.jar"
 rm -rf out && mkdir -p out/res out/classes out/dex
 "$BT/aapt2" compile --dir res -o out/res.zip
